@@ -1,0 +1,862 @@
+{
+ "words": [
+  {
+   "verse": 135,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 135,
+   "ar": "كُونُواْ",
+   "ml": "നിങ്ങളായിരിക്കുവിൻ",
+   "en": "be you"
+  },
+  {
+   "verse": 135,
+   "ar": "قَوَّـٰمِينَ",
+   "ml": "ശരിക്കും നിലകൊള്ളുന്നവർ , നിലനിർത്തിപ്പോരുന്നവർ",
+   "en": "ones who stand properly , ones who keep maintaining"
+  },
+  {
+   "verse": 135,
+   "ar": "بِٱلۡقِسۡطِ",
+   "ml": "നീതിമുറയനുസരിച്ച്, നീതിമുറയെ",
+   "en": "according to the due measure of justice, the due measure of justice"
+  },
+  {
+   "verse": 135,
+   "ar": "شُهَدَآءَ",
+   "ml": "സാക്ഷികളായികൊണ്ട്",
+   "en": "as witnesses"
+  },
+  {
+   "verse": 135,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിനു വേണ്ടി",
+   "en": "for the sake of Allah"
+  },
+  {
+   "verse": 135,
+   "ar": "وَلَوۡ عَلَىٰٓ أَنفُسِكُمۡ",
+   "ml": "നിങ്ങളുടെ ദേഹങ്ങളുടെ (സ്വന്തങ്ങളുടെ) മേൽ (എതിരിൽ) ആയിരുന്നാലും",
+   "en": "even if it be upon (against) your selves (your own ones)"
+  },
+  {
+   "verse": 135,
+   "ar": "أَوِ ٱلۡوَٰلِدَيۡنِ",
+   "ml": "അല്ലെങ്കിൽ മാതാപിതാക്കളുടെ",
+   "en": "or of the parents"
+  },
+  {
+   "verse": 135,
+   "ar": "وَٱلۡأَقۡرَبِينَۚ",
+   "ml": "ഏറ്റം അടുത്തവരുടെ (അടുത്ത കുടുംബങ്ങളുടെ) യും",
+   "en": "and of the nearest ones (of the close families)"
+  },
+  {
+   "verse": 135,
+   "ar": "إِن يَكُنۡ",
+   "ml": "അവൻ (അയാൾ) ആയിരുന്നാൽ",
+   "en": "if he (that person) is"
+  },
+  {
+   "verse": 135,
+   "ar": "غَنِيًّا",
+   "ml": "ധനികൻ",
+   "en": "rich"
+  },
+  {
+   "verse": 135,
+   "ar": "أَوۡ فَقِيرٗا",
+   "ml": "അല്ലെങ്കിൽ ദരിദ്രൻ",
+   "en": "or poor"
+  },
+  {
+   "verse": 135,
+   "ar": "فَٱللَّهُ",
+   "ml": "എന്നാൽ (അപ്പോൾ) അല്ലാഹു",
+   "en": "then (in that case) Allah"
+  },
+  {
+   "verse": 135,
+   "ar": "أَوۡلَىٰ",
+   "ml": "ഏറ്റവും ബന്ധപ്പെട്ടവനാണ്",
+   "en": "is the most closely connected"
+  },
+  {
+   "verse": 135,
+   "ar": "بِهِمَاۖ",
+   "ml": "അവർ രണ്ടാളുമായും, രണ്ടാളെകുറിച്ചും",
+   "en": "with those two persons, concerning the two persons"
+  },
+  {
+   "verse": 135,
+   "ar": "فَلَا تَتَّبِعُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ പിൻപറ്റരുത്",
+   "en": "therefore do not follow"
+  },
+  {
+   "verse": 135,
+   "ar": "ٱلۡهَوَىٰٓ",
+   "ml": "ഇച്ഛയെ",
+   "en": "desire"
+  },
+  {
+   "verse": 135,
+   "ar": "أَن تَعۡدِلُواْۚ",
+   "ml": "നിങ്ങൾ നീതിപാലിക്കുന്നതിനു (വിഘാതമായി) , നീതി പാലിക്കുന്നതു വിട്ട്",
+   "en": "(as an obstacle) to your keeping justice , leaving off keeping justice"
+  },
+  {
+   "verse": 135,
+   "ar": "وَإِن تَلۡوُۥٓاْ",
+   "ml": "നിങ്ങൾ വളച്ചു (തിരിച്ചു) കളയുന്ന പക്ഷം",
+   "en": "in case you bend (twist) away"
+  },
+  {
+   "verse": 135,
+   "ar": "أَوۡ تُعۡرِضُواْ",
+   "ml": "അല്ലെങ്കിൽ നിങ്ങൾ തിരിഞ്ഞു കളയുക (അവഗണിക്കുക) യോ",
+   "en": "or you turn away (disregard)"
+  },
+  {
+   "verse": 135,
+   "ar": "فَإِنَّ ٱللَّهَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അല്ലാഹു",
+   "en": "then surely Allah"
+  },
+  {
+   "verse": 135,
+   "ar": "كَانَ",
+   "ml": "ആകുന്നു",
+   "en": "is"
+  },
+  {
+   "verse": 135,
+   "ar": "بِمَا تَعۡمَلُونَ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കുന്നതിനെപ്പറ്റി",
+   "en": "about what you do"
+  },
+  {
+   "verse": 135,
+   "ar": "خَبِيرٗا",
+   "ml": "സൂക്ഷ്മജ്ഞാനി.",
+   "en": "One of minute knowledge."
+  },
+  {
+   "verse": 136,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "ഹേ, വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 136,
+   "ar": "ءَامِنُواْ",
+   "ml": "നിങ്ങൾ വിശ്വസിക്കുവിൻ",
+   "en": "believe"
+  },
+  {
+   "verse": 136,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "وَرَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിലും",
+   "en": "and in His Rasul"
+  },
+  {
+   "verse": 136,
+   "ar": "وَٱلۡكِتَٰبِ",
+   "ml": "ഗ്രന്ഥത്തിലും",
+   "en": "and in the Book"
+  },
+  {
+   "verse": 136,
+   "ar": "ٱلَّذِي نَزَّلَ",
+   "ml": "അവൻ അവതരിപ്പിച്ച",
+   "en": "that He has sent down"
+  },
+  {
+   "verse": 136,
+   "ar": "عَلَىٰ رَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിന്റെ മേൽ",
+   "en": "upon His Rasul"
+  },
+  {
+   "verse": 136,
+   "ar": "وَٱلۡكِتَٰبِ ٱلَّذِيٓ",
+   "ml": "യാതൊരു ഗ്രന്ഥത്തിലും",
+   "en": "and in the Book which"
+  },
+  {
+   "verse": 136,
+   "ar": "أَنزَلَ",
+   "ml": "അവൻ ഇറക്കിയ",
+   "en": "He sent down"
+  },
+  {
+   "verse": 136,
+   "ar": "مِن قَبۡلُۚ",
+   "ml": "മുമ്പ്",
+   "en": "before"
+  },
+  {
+   "verse": 136,
+   "ar": "وَمَن يَكۡفُرۡ",
+   "ml": "ആർ അവിശ്വസിക്കുന്നുവോ, ആരെങ്കിലും അവിശ്വസിക്കുന്നപക്ഷം",
+   "en": "whoever disbelieves, in case anyone disbelieves"
+  },
+  {
+   "verse": 136,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "وَمَلَـٰٓئِكَتِهِۦ",
+   "ml": "അവന്റെ മലക്കുകളിലും",
+   "en": "and in His angels"
+  },
+  {
+   "verse": 136,
+   "ar": "وَكُتُبِهِۦ",
+   "ml": "അവന്റെ ഗ്രന്ഥങ്ങളിലും",
+   "en": "and in His Books"
+  },
+  {
+   "verse": 136,
+   "ar": "وَرُسُلِهِۦ",
+   "ml": "അവന്റെ റസൂലുകളിലും",
+   "en": "and in His Rasuls"
+  },
+  {
+   "verse": 136,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യ ദിനത്തിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 136,
+   "ar": "فَقَدۡ ضَلَّ",
+   "ml": "എന്നാൽ തീർച്ചയായും അവൻ പിഴച്ചു",
+   "en": "then surely he has gone astray"
+  },
+  {
+   "verse": 136,
+   "ar": "ضَلَٰلَۢا",
+   "ml": "ഒരു വഴിപ്പിഴവ്",
+   "en": "an error"
+  },
+  {
+   "verse": 136,
+   "ar": "بَعِيدًا",
+   "ml": "വിദൂരമായ",
+   "en": "remote"
+  },
+  {
+   "verse": 137,
+   "ar": "إِنَّ ٱلَّذِينَ",
+   "ml": "നിശ്ചയമായും യാതൊരു കൂട്ടർ",
+   "en": "surely, those who"
+  },
+  {
+   "verse": 137,
+   "ar": "ءَامَنُواْ",
+   "ml": "അവർ വിശ്വസിച്ചു, വിശ്വസിച്ച",
+   "en": "they believed, who believed"
+  },
+  {
+   "verse": 137,
+   "ar": "ثُمَّ كَفَرُواْ",
+   "ml": "പിന്നെ അവർ അവിശ്വസിച്ചു",
+   "en": "then they disbelieved"
+  },
+  {
+   "verse": 137,
+   "ar": "ثُمَّ ءَامَنُواْ",
+   "ml": "പിന്നീട് വിശ്വസിച്ചു",
+   "en": "after that believed"
+  },
+  {
+   "verse": 137,
+   "ar": "ثُمَّ كَفَرُواْ",
+   "ml": "പിന്നെ (യും) അവിശ്വസിച്ചു",
+   "en": "then (again) disbelieved"
+  },
+  {
+   "verse": 137,
+   "ar": "ثُمَّ ٱزۡدَادُواْ",
+   "ml": "പിന്നെ അവർ വർദ്ധിച്ചു, ഏറി",
+   "en": "then they increased, grew"
+  },
+  {
+   "verse": 137,
+   "ar": "كُفۡرٗا",
+   "ml": "അവിശ്വാസം (അവിശ്വാസത്തിൽ)",
+   "en": "disbelief (in disbelief)"
+  },
+  {
+   "verse": 137,
+   "ar": "لَّمۡ يَكُنِ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഇല്ല, ആകുകയില്ല",
+   "en": "Allah is not, will not be"
+  },
+  {
+   "verse": 137,
+   "ar": "لِيَغۡفِرَ",
+   "ml": "പൊറുക്കുവാൻ (പൊറുക്കുകയേ ഇല്ല)",
+   "en": "to forgive (will not forgive at all)"
+  },
+  {
+   "verse": 137,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "them"
+  },
+  {
+   "verse": 137,
+   "ar": "وَلَا لِيَهۡدِيَهُمۡ",
+   "ml": "അവരെ ചേർക്കുവാനും (നയിക്കുവാനും- കാണിച്ചു കൊടുക്കുവാനും) ഇല്ല",
+   "en": "nor to join them (nor to lead- to show)"
+  },
+  {
+   "verse": 137,
+   "ar": "سَبِيلَۢا",
+   "ml": "വഴി, മാർഗം.",
+   "en": "way, path."
+  },
+  {
+   "verse": 138,
+   "ar": "بَشِّرِ",
+   "ml": "നീ സന്തോഷവാർത്ത അറിയിക്കുക",
+   "en": "give glad tidings"
+  },
+  {
+   "verse": 138,
+   "ar": "ٱلۡمُنَٰفِقِينَ",
+   "ml": "കപടവിശ്വാസികൾക്ക്",
+   "en": "to the hypocrites"
+  },
+  {
+   "verse": 138,
+   "ar": "بِأَنَّ لَهُمۡ",
+   "ml": "അവർക്കുണ്ടെന്ന്",
+   "en": "that for them there is"
+  },
+  {
+   "verse": 138,
+   "ar": "عَذَابًا",
+   "ml": "ശിക്ഷ",
+   "en": "punishment"
+  },
+  {
+   "verse": 138,
+   "ar": "أَلِيمًا",
+   "ml": "വേദനയേറിയ.",
+   "en": "painful."
+  },
+  {
+   "verse": 139,
+   "ar": "ٱلَّذِينَ",
+   "ml": "(അതായത്) യാതൊരു കൂട്ടർ",
+   "en": "(that is) those who"
+  },
+  {
+   "verse": 139,
+   "ar": "يَتَّخِذُونَ",
+   "ml": "ആക്കുന്ന, അവർ സ്വീകരിക്കും",
+   "en": "who make, they will take"
+  },
+  {
+   "verse": 139,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളെ",
+   "en": "the disbelievers"
+  },
+  {
+   "verse": 139,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "മിത്രങ്ങൾ, ബന്ധുക്കൾ, കാര്യകർത്താക്കൾ",
+   "en": "friends, kinsmen, ones in charge of affairs"
+  },
+  {
+   "verse": 139,
+   "ar": "مِن دُونِ",
+   "ml": "കൂടാതെ, അല്ലാതെ",
+   "en": "apart from, other than"
+  },
+  {
+   "verse": 139,
+   "ar": "ٱلۡمُؤۡمِنِينَۚ",
+   "ml": "സത്യവിശ്വാസികളെ",
+   "en": "the true believers"
+  },
+  {
+   "verse": 139,
+   "ar": "أَيَبۡتَغُونَ",
+   "ml": "അവർ തേടുകയോ, അന്വേഷിക്കുകയാണോ",
+   "en": "do they seek, is it that they search"
+  },
+  {
+   "verse": 139,
+   "ar": "عِندَهُمُ",
+   "ml": "അവരുടെ അടുക്കൽ",
+   "en": "in their presence"
+  },
+  {
+   "verse": 139,
+   "ar": "ٱلۡعِزَّةَ",
+   "ml": "പ്രതാപം, വീര്യം",
+   "en": "majesty, vigour"
+  },
+  {
+   "verse": 139,
+   "ar": "فَإِنَّ ٱلۡعِزَّةَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും പ്രതാപം",
+   "en": "but surely majesty"
+  },
+  {
+   "verse": 139,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിനാണ്",
+   "en": "is Allah's"
+  },
+  {
+   "verse": 139,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും",
+   "en": "wholly"
+  },
+  {
+   "verse": 140,
+   "ar": "وَقَدۡ نَزَّلَ",
+   "ml": "അവൻ ഇറക്കിയിട്ടുമുണ്ട്, ഇറക്കിയിട്ടുണ്ടല്ലോ",
+   "en": "and He has sent down, He has sent down, has He not"
+  },
+  {
+   "verse": 140,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെമേൽ, നിങ്ങൾക്ക്",
+   "en": "upon you, to you"
+  },
+  {
+   "verse": 140,
+   "ar": "فِي ٱلۡكِتَٰبِ",
+   "ml": "(വേദ) ഗ്രന്ഥത്തിൽ",
+   "en": "in the (Scripture) Book"
+  },
+  {
+   "verse": 140,
+   "ar": "أَنۡ",
+   "ml": "അതായത്, എന്ന്",
+   "en": "that is, that"
+  },
+  {
+   "verse": 140,
+   "ar": "إِذَا سَمِعۡتُمۡ",
+   "ml": "നിങ്ങൾ കേട്ടാൽ",
+   "en": "if you hear"
+  },
+  {
+   "verse": 140,
+   "ar": "ءَايَٰتِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ ആയത്തുകളെ",
+   "en": "the ayat of Allah"
+  },
+  {
+   "verse": 140,
+   "ar": "يُكۡفَرُ بِهَا",
+   "ml": "അതിൽ (അവയിൽ) അവിശ്വസിക്കപ്പെടുന്നതായി",
+   "en": "being disbelieved in (in them)"
+  },
+  {
+   "verse": 140,
+   "ar": "وَيُسۡتَهۡزَأُ بِهَا",
+   "ml": "അതിനെപ്പറ്റി പരിഹാസം കൊള്ളുന്നതായും, അത് പരിഹസിക്കപ്പെടുന്നതായും",
+   "en": "and mockery being made of them, and their being mocked"
+  },
+  {
+   "verse": 140,
+   "ar": "فَلَا تَقۡعُدُواْ",
+   "ml": "എന്നാൽ നിങ്ങൾ ഇരിക്കരുത് (എന്ന്)",
+   "en": "then do not sit (that)"
+  },
+  {
+   "verse": 140,
+   "ar": "مَعَهُمۡ",
+   "ml": "അവരോടുകൂടെ",
+   "en": "together with them"
+  },
+  {
+   "verse": 140,
+   "ar": "حَتَّىٰ يَخُوضُواْ",
+   "ml": "അവർ ഏർപ്പെടുന്നത് (പ്രവേശിക്കും) വരെ",
+   "en": "until they engage (enter)"
+  },
+  {
+   "verse": 140,
+   "ar": "فِي حَدِيثٍ",
+   "ml": "ഒരു വർത്തമാനത്തിൽ",
+   "en": "in a talk"
+  },
+  {
+   "verse": 140,
+   "ar": "غَيۡرِهِۦٓ",
+   "ml": "അതല്ലാത്ത (വേറെ)",
+   "en": "other than that (another)"
+  },
+  {
+   "verse": 140,
+   "ar": "إِنَّكُمۡ إِذٗا",
+   "ml": "നിശ്ചയമായും അപ്പോൾ (എന്നാൽ) നിങ്ങൾ",
+   "en": "surely then (in that case) you"
+  },
+  {
+   "verse": 140,
+   "ar": "مِّثۡلُهُمۡۗ",
+   "ml": "അവരെപ്പോലെയാണ്",
+   "en": "are like them"
+  },
+  {
+   "verse": 140,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 140,
+   "ar": "جَامِعُ",
+   "ml": "ഒരുമിച്ചുകൂട്ടുന്നവനാണ്",
+   "en": "is One who gathers together"
+  },
+  {
+   "verse": 140,
+   "ar": "ٱلۡمُنَٰفِقِينَ",
+   "ml": "കപടവിശ്വാസികളെ",
+   "en": "the hypocrites"
+  },
+  {
+   "verse": 140,
+   "ar": "وَٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളെയും",
+   "en": "and the disbelievers"
+  },
+  {
+   "verse": 140,
+   "ar": "فِي جَهَنَّمَ",
+   "ml": "ജഹന്നമിൽ",
+   "en": "in Jahannam"
+  },
+  {
+   "verse": 140,
+   "ar": "جَمِيعًا",
+   "ml": "മുഴുവനും, എല്ലാവരെയും.",
+   "en": "all, all of them."
+  },
+  {
+   "verse": 141,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുകൂട്ടരാണ്",
+   "en": "are those who"
+  },
+  {
+   "verse": 141,
+   "ar": "يَتَرَبَّصُونَ",
+   "ml": "അവർ കാത്തിരിക്കുന്നു, പ്രതീക്ഷിക്കുന്നു",
+   "en": "they wait, they expect"
+  },
+  {
+   "verse": 141,
+   "ar": "بِكُمۡ",
+   "ml": "നിങ്ങളെപ്പറ്റി, നിങ്ങളിൽ",
+   "en": "about you, in you"
+  },
+  {
+   "verse": 141,
+   "ar": "فَإِن كَانَ",
+   "ml": "എന്നാൽ (എന്നിട്ട്) ഉണ്ടായാൽ",
+   "en": "then (after that) if there came"
+  },
+  {
+   "verse": 141,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 141,
+   "ar": "فَتۡحٞ",
+   "ml": "ഒരു തുറവി, വല്ല വിജയവും",
+   "en": "an opening, any victory"
+  },
+  {
+   "verse": 141,
+   "ar": "مِّنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ നിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 141,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറയും, പറയുകയായി",
+   "en": "they will say, they said"
+  },
+  {
+   "verse": 141,
+   "ar": "أَلَمۡ نَكُن",
+   "ml": "ഞങ്ങൾ ആയിരുന്നില്ലേ , ഉണ്ടായിരുന്നില്ലേ",
+   "en": "were we not , had we not been"
+  },
+  {
+   "verse": 141,
+   "ar": "مَّعَكُمۡ",
+   "ml": "നിങ്ങളുടെ കൂടെ",
+   "en": "with you"
+  },
+  {
+   "verse": 141,
+   "ar": "وَإِن كَانَ",
+   "ml": "ഉണ്ടായാലാകട്ടെ",
+   "en": "if, on the other hand, there came"
+  },
+  {
+   "verse": 141,
+   "ar": "لِلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികൾക്ക്",
+   "en": "to the disbelievers"
+  },
+  {
+   "verse": 141,
+   "ar": "نَصِيبٞ",
+   "ml": "ഒരംശം, വല്ല പങ്കും, ഓഹരി",
+   "en": "a portion, any share, a lot"
+  },
+  {
+   "verse": 141,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 141,
+   "ar": "أَلَمۡ نَسۡتَحۡوِذۡ",
+   "ml": "ഞങ്ങൾ സ്വാധീനം നേടിയില്ലേ, അധികാരം (ശക്തി) പ്രാപിച്ചില്ലേ",
+   "en": "did we not gain influence, did we not attain authority (power)"
+  },
+  {
+   "verse": 141,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ മേൽ (എതിരെ)",
+   "en": "over you (against)"
+  },
+  {
+   "verse": 141,
+   "ar": "وَنَمۡنَعۡكُم",
+   "ml": "നിങ്ങളെ ഞങ്ങൾ തടയുക(രക്ഷിക്കുക)യും ചെയ്തില്ലേ",
+   "en": "and did we not shield (save) you"
+  },
+  {
+   "verse": 141,
+   "ar": "مِّنَ ٱلۡمُؤۡمِنِينَۚ",
+   "ml": "വിശ്വാസികളിൽ നിന്ന്",
+   "en": "from the believers"
+  },
+  {
+   "verse": 141,
+   "ar": "فَٱللَّهُ",
+   "ml": "എന്നാൽ അല്ലാഹു",
+   "en": "then Allah"
+  },
+  {
+   "verse": 141,
+   "ar": "يَحۡكُمُ",
+   "ml": "വിധിക്കും",
+   "en": "will judge"
+  },
+  {
+   "verse": 141,
+   "ar": "بَيۡنَكُمۡ",
+   "ml": "നിങ്ങൾക്കിടയിൽ",
+   "en": "between you"
+  },
+  {
+   "verse": 141,
+   "ar": "يَوۡمَ ٱلۡقِيَٰمَةِۚ",
+   "ml": "ക്വിയാമത്ത് നാളിൽ",
+   "en": "on the Day of Qiyamah"
+  },
+  {
+   "verse": 141,
+   "ar": "وَلَن يَجۡعَلَ",
+   "ml": "ആക്കുക (ഉണ്ടാക്കുക) യേ ഇല്ല",
+   "en": "will not at all make (bring about)"
+  },
+  {
+   "verse": 141,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 141,
+   "ar": "لِلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികൾക്ക്",
+   "en": "for the disbelievers"
+  },
+  {
+   "verse": 141,
+   "ar": "عَلَى ٱلۡمُؤۡمِنِينَ",
+   "ml": "വിശ്വാസികളുടെ മേൽ (എതിരെ)",
+   "en": "over the believers (against)"
+  },
+  {
+   "verse": 141,
+   "ar": "سَبِيلًا",
+   "ml": "ഒരു മാർഗം, ഒരു വഴിയും.",
+   "en": "a way, any path."
+  },
+  {
+   "verse": 142,
+   "ar": "إِنَّ ٱلۡمُنَٰفِقِينَ",
+   "ml": "നിശ്ചയമായും, കപടവിശ്വാസികൾ",
+   "en": "surely, the hypocrites"
+  },
+  {
+   "verse": 142,
+   "ar": "يُخَٰدِعُونَ",
+   "ml": "അവർ വഞ്ചന പ്രവർത്തിക്കുന്നു. അവർ ചതിപ്രയോഗം ചെയ്യും",
+   "en": "they work deceit. they will practise trickery"
+  },
+  {
+   "verse": 142,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനോട്",
+   "en": "towards Allah"
+  },
+  {
+   "verse": 142,
+   "ar": "وَهُوَ",
+   "ml": "അവനാകട്ടെ",
+   "en": "He, for His part"
+  },
+  {
+   "verse": 142,
+   "ar": "خَٰدِعُهُمۡ",
+   "ml": "അവരെ വഞ്ചിക്കുന്ന (ചതിക്കുന്ന) വനുമാണ്",
+   "en": "is also One who deceives (tricks) them"
+  },
+  {
+   "verse": 142,
+   "ar": "وَإِذَا قَامُوٓاْ",
+   "ml": "അവർ നിന്നാൽ (ശ്രമിച്ചാൽ), എഴുനേൽക്കുന്നതായാൽ",
+   "en": "if they stand (set about), if they rise up"
+  },
+  {
+   "verse": 142,
+   "ar": "إِلَى ٱلصَّلَوٰةِ",
+   "ml": "നമസ്കാരത്തിലേക്ക് (നമസ്കാരത്തിന്)",
+   "en": "to the prayer (for the prayer)"
+  },
+  {
+   "verse": 142,
+   "ar": "قَامُواْ",
+   "ml": "അവർ നിൽക്കുന്നതാണ്",
+   "en": "they will stand"
+  },
+  {
+   "verse": 142,
+   "ar": "كُسَالَىٰ",
+   "ml": "മടിയൻമാരായിട്ട്",
+   "en": "as lazy ones"
+  },
+  {
+   "verse": 142,
+   "ar": "يُرَآءُونَ",
+   "ml": "അവർ കാണിച്ചു ചെയ്യുന്നു, കാണിക്കുവാനായി ചെയ്യുന്നു",
+   "en": "they act showing, they act in order to show"
+  },
+  {
+   "verse": 142,
+   "ar": "ٱلنَّاسَ",
+   "ml": "മനുഷ്യരെ",
+   "en": "people"
+  },
+  {
+   "verse": 142,
+   "ar": "وَلَا يَذۡكُرُونَ",
+   "ml": "അവർ ഓർക്കുക (സ്മരിക്കുക) യുമില്ല",
+   "en": "nor do they remember (make remembrance of)"
+  },
+  {
+   "verse": 142,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 142,
+   "ar": "إِلَّا قَلِيلٗا",
+   "ml": "കുറച്ചു (അൽപം) അല്ലാതെ",
+   "en": "except a little (a small amount)"
+  },
+  {
+   "verse": 143,
+   "ar": "مُّذَبۡذَبِينَ",
+   "ml": "ആടിക്കളിച്ചു (പിടപിടച്ചു-ഇളകിയാടി) കൊണ്ടിരിക്കുന്നവരായി",
+   "en": "as ones who keep swaying about (fluttering-swinging to and fro)"
+  },
+  {
+   "verse": 143,
+   "ar": "بَيۡنَ ذَٰلِكَ",
+   "ml": "അതിനിടയിൽ",
+   "en": "in between that"
+  },
+  {
+   "verse": 143,
+   "ar": "لَآ إِلَىٰ هَـٰٓؤُلَآءِ",
+   "ml": "ഇക്കൂട്ടരിലേക്ക് അല്ലാ (ഇല്ലാ)തെ",
+   "en": "without being to these (without going)"
+  },
+  {
+   "verse": 143,
+   "ar": "وَلَآ إِلَىٰ هَـٰٓؤُلَآءِۚ",
+   "ml": "ഇക്കൂട്ടരി (മറ്റേ കൂട്ടത്തി)ലേക്കുമല്ല (ഇല്ല)",
+   "en": "nor to these (the other group) (not going)"
+  },
+  {
+   "verse": 143,
+   "ar": "وَمَن",
+   "ml": "ആരെയെങ്കിലും, വല്ലവനെയും",
+   "en": "whomever, anyone"
+  },
+  {
+   "verse": 143,
+   "ar": "يُضۡلِلِ ٱللَّهُ",
+   "ml": "അല്ലാഹു വഴിപിഴവിലാക്കുന്നതായാൽ",
+   "en": "if Allah leads into error"
+  },
+  {
+   "verse": 143,
+   "ar": "فَلَن تَجِدَ",
+   "ml": "എന്നാൽ നീ കണ്ടെത്തുകയില്ല തന്നെ, നിനക്കു കിട്ടുകയേ ഇല്ല",
+   "en": "then you will not find indeed, you will not get at all"
+  },
+  {
+   "verse": 143,
+   "ar": "لَهُۥ",
+   "ml": "അവന്",
+   "en": "for him"
+  },
+  {
+   "verse": 143,
+   "ar": "سَبِيلٗا",
+   "ml": "ഒരു മാർഗം, വഴി",
+   "en": "a way, path"
+  }
+ ]
+}
