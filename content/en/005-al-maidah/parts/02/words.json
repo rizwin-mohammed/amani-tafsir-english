@@ -1,0 +1,424 @@
+{
+ "words": [
+  {
+   "verse": 3,
+   "ar": "حُرِّمَتۡ",
+   "ml": "ഹറാം (നിഷിദ്ധം) ആക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "have been made haram (forbidden)"
+  },
+  {
+   "verse": 3,
+   "ar": "عَلَيۡكُمُ",
+   "ml": "നിങ്ങളുടെ മേൽ",
+   "en": "upon you"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡمَيۡتَةُ",
+   "ml": "ശവം, ചത്തത്",
+   "en": "carrion, what has died"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱلدَّمُ",
+   "ml": "രക്തവും, ചോരയും",
+   "en": "and blood, and gore"
+  },
+  {
+   "verse": 3,
+   "ar": "وَلَحۡمُ",
+   "ml": "മാംസവും",
+   "en": "and flesh"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡخِنزِيرِ",
+   "ml": "പന്നിയുടെ",
+   "en": "of swine"
+  },
+  {
+   "verse": 3,
+   "ar": "وَمَآ أُهِلَّ",
+   "ml": "ശബ്ദം ഉയർത്തപ്പെട്ടതും",
+   "en": "and that over which the sound has been raised"
+  },
+  {
+   "verse": 3,
+   "ar": "لِغَيۡرِ ٱللَّهِ",
+   "ml": "അല്ലാഹു അല്ലാത്തവർക്കുവേണ്ടി",
+   "en": "for those other than Allah"
+  },
+  {
+   "verse": 3,
+   "ar": "بِهِۦ",
+   "ml": "അതുമൂലം",
+   "en": "by means of it"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱلۡمُنۡخَنِقَةُ",
+   "ml": "കുടുങ്ങിച്ചത്തതും",
+   "en": "and what died entangled"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱلۡمَوۡقُوذَةُ",
+   "ml": "തല്ലി (അടിച്ചു)ക്കൊല്ലപ്പെട്ടതും",
+   "en": "and what was beaten (struck) to death"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱلۡمُتَرَدِّيَةُ",
+   "ml": "(ഉയരത്തിൽ നിന്ന്) വീണു ചത്തതും",
+   "en": "and what died by falling (from a height)"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱلنَّطِيحَةُ",
+   "ml": "കുത്തേറ്റു ചത്തതും",
+   "en": "and what died gored"
+  },
+  {
+   "verse": 3,
+   "ar": "وَمَآ أَكَلَ",
+   "ml": "തിന്നതും",
+   "en": "and what has eaten"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلسَّبُعُ",
+   "ml": "ദുഷ്ടമൃഗം, കാട്ടുജീവി",
+   "en": "a vicious beast, a wild creature"
+  },
+  {
+   "verse": 3,
+   "ar": "إِلَّا مَا",
+   "ml": "യാതൊന്നൊഴികെ",
+   "en": "except that which"
+  },
+  {
+   "verse": 3,
+   "ar": "ذَكَّيۡتُمۡ",
+   "ml": "നിങ്ങൾ അറുത്ത",
+   "en": "you slaughtered"
+  },
+  {
+   "verse": 3,
+   "ar": "وَمَا ذُبِحَ",
+   "ml": "അറുക്കപ്പെട്ടതും",
+   "en": "and what was slaughtered"
+  },
+  {
+   "verse": 3,
+   "ar": "عَلَى ٱلنُّصُبِ",
+   "ml": "നാട്ടപ്പെട്ടതിന്മേൽ, ബലിപീഠത്തിങ്കൽ, പ്രതിഷ്ഠക്കൽ വെച്ചു",
+   "en": "on what has been set up, at the altar, beside the installed image"
+  },
+  {
+   "verse": 3,
+   "ar": "وَأَن تَسۡتَقۡسِمُواْ",
+   "ml": "നിങ്ങൾ ഓഹരി (ഭാഗ്യം) നോക്കലും",
+   "en": "and your consulting shares (fortune)"
+  },
+  {
+   "verse": 3,
+   "ar": "بِٱلۡأَزۡلَٰمِ",
+   "ml": "അമ്പുകോലുകൾ കൊണ്ട്",
+   "en": "with arrow-shafts"
+  },
+  {
+   "verse": 3,
+   "ar": "ذَٰلِكُمۡ",
+   "ml": "അത്, അതൊക്കെ",
+   "en": "that, all that"
+  },
+  {
+   "verse": 3,
+   "ar": "فِسۡقٌ",
+   "ml": "തോന്നിയവാസമാകുന്നു",
+   "en": "is licentiousness"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡيَوۡمَ",
+   "ml": "ഇന്ന്, ഇന്നേ ദിവസം",
+   "en": "today, on this very day"
+  },
+  {
+   "verse": 3,
+   "ar": "يَئِسَ",
+   "ml": "നിരാശപ്പെട്ടിരിക്കുന്നു",
+   "en": "have despaired"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 3,
+   "ar": "مِن دِينِكُمۡ",
+   "ml": "നിങ്ങളുടെ മതത്തെപ്പറ്റി",
+   "en": "about your religion"
+  },
+  {
+   "verse": 3,
+   "ar": "فَلَا تَخۡشَوۡهُمۡ",
+   "ml": "എനി (അതിനാൽ)അവരെ നിങ്ങൾ പേടിക്കരുത്",
+   "en": "now (therefore) do not fear them"
+  },
+  {
+   "verse": 3,
+   "ar": "وَٱخۡشَوۡنِ",
+   "ml": "എന്നെ നിങ്ങൾ പേടിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and fear Me"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡيَوۡمَ",
+   "ml": "ഇന്ന്, ഈ ദിവസം",
+   "en": "today, this day"
+  },
+  {
+   "verse": 3,
+   "ar": "أَكۡمَلۡتُ لَكُمۡ",
+   "ml": "നിങ്ങൾക്കു ഞാൻ പൂർത്തിയാക്കിത്തന്നു",
+   "en": "I have completed for you"
+  },
+  {
+   "verse": 3,
+   "ar": "دِينَكُمۡ",
+   "ml": "നിങ്ങളുടെ മതം",
+   "en": "your religion"
+  },
+  {
+   "verse": 3,
+   "ar": "وَأَتۡمَمۡتُ",
+   "ml": "ഞാൻ പൂർണമാക്കുകയും ചെയ്തു",
+   "en": "and I have perfected"
+  },
+  {
+   "verse": 3,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്, നിങ്ങളിൽ",
+   "en": "for you, upon you"
+  },
+  {
+   "verse": 3,
+   "ar": "نِعۡمَتِي",
+   "ml": "എന്റെ അനുഗ്രഹം",
+   "en": "My favour"
+  },
+  {
+   "verse": 3,
+   "ar": "وَرَضِيتُ",
+   "ml": "ഞാൻ തൃപ്തിപ്പെടുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and I have approved"
+  },
+  {
+   "verse": 3,
+   "ar": "لَكُمُ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "for you"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡإِسۡلَٰمَ",
+   "ml": "ഇസ്ലാമിനെ",
+   "en": "Islam"
+  },
+  {
+   "verse": 3,
+   "ar": "دِينٗا",
+   "ml": "മതമായിട്ട്",
+   "en": "as religion"
+  },
+  {
+   "verse": 3,
+   "ar": "فَمَنِ",
+   "ml": "എന്നാൽ (എനി) ആരെങ്കിലും, ഏതൊരുവൻ",
+   "en": "but (now) whoever, whichever one"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱضۡطُرَّ",
+   "ml": "അവൻ നിർബന്ധിതനായി, കഷ്ടപ്പെട്ടു",
+   "en": "he became compelled, he suffered hardship"
+  },
+  {
+   "verse": 3,
+   "ar": "فِي مَخۡمَصَةٍ",
+   "ml": "പട്ടിണിയിൽ, വല്ല പട്ടിണിയിലും",
+   "en": "in hunger, in some hunger"
+  },
+  {
+   "verse": 3,
+   "ar": "غَيۡرَ مُتَجَانِفٖ",
+   "ml": "ചായ്‌വു കാണിക്കാത്തവനായിക്കൊണ്ട്",
+   "en": "as one who does not show inclination"
+  },
+  {
+   "verse": 3,
+   "ar": "لِّإِثۡمٖ",
+   "ml": "കുറ്റത്തിലേക്ക്, വല്ല കുറ്റത്തിലേക്കും",
+   "en": "towards offence, towards any offence"
+  },
+  {
+   "verse": 3,
+   "ar": "فَإِنَّ ٱللَّهَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അല്ലാഹു",
+   "en": "then surely Allah"
+  },
+  {
+   "verse": 3,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is one who forgives much"
+  },
+  {
+   "verse": 3,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധിയാണ്.",
+   "en": "is the Ever-Merciful."
+  },
+  {
+   "verse": 4,
+   "ar": "يَسۡـَٔلُونَكَ",
+   "ml": "അവർ നിന്നോട് ചോദിക്കുന്നു, ചോദിക്കും",
+   "en": "they ask you, they will ask"
+  },
+  {
+   "verse": 4,
+   "ar": "مَاذَآ",
+   "ml": "എന്താണ്",
+   "en": "what"
+  },
+  {
+   "verse": 4,
+   "ar": "أُحِلَّ لَهُمۡ",
+   "ml": "അവർക്ക് അനുവദിക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "has been permitted for them"
+  },
+  {
+   "verse": 4,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 4,
+   "ar": "أُحِلَّ لَكُمُ",
+   "ml": "നിങ്ങൾക്ക് അനുവദിക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "have been permitted for you"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱلطَّيِّبَٰتُ",
+   "ml": "നല്ല (ശുദ്ധമായ-വിശിഷ്ട) വസ്തുക്കൾ",
+   "en": "good (pure - excellent) things"
+  },
+  {
+   "verse": 4,
+   "ar": "وَمَا عَلَّمۡتُم",
+   "ml": "നിങ്ങൾ പഠിപ്പിക്കുന്നത്, വല്ലതിനെയും പഠിപ്പിച്ചാൽ",
+   "en": "what you teach, if you teach any"
+  },
+  {
+   "verse": 4,
+   "ar": "مِّنَ ٱلۡجَوَارِحِ",
+   "ml": "വേട്ട ജന്തുക്കളിൽ നിന്ന്",
+   "en": "from the hunting animals"
+  },
+  {
+   "verse": 4,
+   "ar": "مُكَلِّبِينَ",
+   "ml": "നായാട്ട് പരിശീലിപ്പിക്കുന്നവരായി",
+   "en": "as ones who train them in hunting"
+  },
+  {
+   "verse": 4,
+   "ar": "تُعَلِّمُونَهُنَّ",
+   "ml": "അവയെ നിങ്ങൾ പഠിപ്പിച്ചുകൊണ്ട്",
+   "en": "you teaching them"
+  },
+  {
+   "verse": 4,
+   "ar": "مِمَّا عَلَّمَكُمُ",
+   "ml": "നിങ്ങളെ പഠിപ്പിച്ചതിൽ നിന്ന്",
+   "en": "from what has taught you"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 4,
+   "ar": "فَكُلُواْ",
+   "ml": "എന്നാൽ നിങ്ങൾ തിന്നുകൊള്ളുവിൻ",
+   "en": "then eat"
+  },
+  {
+   "verse": 4,
+   "ar": "مِمَّآ أَمۡسَكۡنَ",
+   "ml": "അവ പിടിച്ച (പിടിച്ചു തന്ന)തിൽ നിന്ന്",
+   "en": "of what they caught (caught and gave)"
+  },
+  {
+   "verse": 4,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്, നിങ്ങളുടെ പേരിൽ",
+   "en": "for you, on your behalf"
+  },
+  {
+   "verse": 4,
+   "ar": "وَٱذۡكُرُواْ",
+   "ml": "നിങ്ങൾ പറയുക (സ്മരിക്കുക)യും ചെയ്‌വിൻ",
+   "en": "and say (remember)"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱسۡمَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ നാമം",
+   "en": "Allah's name"
+  },
+  {
+   "verse": 4,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിൽ, അതിന്റെ മേൽ",
+   "en": "on it, over it"
+  },
+  {
+   "verse": 4,
+   "ar": "وَٱتَّقُواْ",
+   "ml": "നിങ്ങൾ സൂക്ഷിക്കുകയും ചെയ്യുക",
+   "en": "and guard against"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 4,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 4,
+   "ar": "سَرِيعُ",
+   "ml": "വേഗമുള്ളവനാണ്",
+   "en": "is one who is quick"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱلۡحِسَابِ",
+   "ml": "വിചാരണ",
+   "en": "the reckoning"
+  }
+ ]
+}
