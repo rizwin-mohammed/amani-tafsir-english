@@ -1,0 +1,532 @@
+{
+ "words": [
+  {
+   "verse": 45,
+   "ar": "وَكَتَبۡنَا",
+   "ml": "നാം രേഖപ്പെടുത്തുക (നിയമമാക്കുക)യും ചെയ്തു",
+   "en": "and We recorded (laid down)"
+  },
+  {
+   "verse": 45,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 45,
+   "ar": "فِيهَآ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 45,
+   "ar": "أَنَّ ٱلنَّفۡسَ",
+   "ml": "ആൾ (ജീവൻ-ആത്മാവ്-ദേഹം)",
+   "en": "that the person (life-soul-self)"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱلنَّفۡسِ",
+   "ml": "ആൾക്ക് പകരം എന്ന്",
+   "en": "for a person, that"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلۡعَيۡنَ",
+   "ml": "കണ്ണും",
+   "en": "and the eye"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱلۡعَيۡنِ",
+   "ml": "കണ്ണിനു (പകരം)",
+   "en": "for an eye (in return)"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلۡأَنفَ",
+   "ml": "മൂക്കും",
+   "en": "and the nose"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱلۡأَنفِ",
+   "ml": "മൂക്കിനു (പകരം)",
+   "en": "for a nose (in return)"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلۡأُذُنَ",
+   "ml": "ചെവിയും, കാതും",
+   "en": "and the ear, and the ear"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱلۡأُذُنِ",
+   "ml": "ചെവിക്കു, കാതിനു (പകരം)",
+   "en": "for an ear, for an ear (in return)"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلسِّنَّ",
+   "ml": "പല്ലും",
+   "en": "and the tooth"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱلسِّنِّ",
+   "ml": "പല്ലിനു (പകരം)",
+   "en": "for a tooth (in return)"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلۡجُرُوحَ",
+   "ml": "മുറിവുകളും",
+   "en": "and the wounds"
+  },
+  {
+   "verse": 45,
+   "ar": "قِصَاصٞۚ",
+   "ml": "പ്രതികാര നടപടിയാകുന്നു (എന്ന്)",
+   "en": "are retributive action (that)"
+  },
+  {
+   "verse": 45,
+   "ar": "فَمَن",
+   "ml": "എന്നാൽ (എനി) ആർ, ആരെങ്കിലും",
+   "en": "but (now) whoever, anyone"
+  },
+  {
+   "verse": 45,
+   "ar": "تَصَدَّقَ",
+   "ml": "ദാനധർമമാക്കി (വിട്ടുകൊടുത്തു)",
+   "en": "made a charity (gave up)"
+  },
+  {
+   "verse": 45,
+   "ar": "بِهِۦ",
+   "ml": "അതിനെ",
+   "en": "it"
+  },
+  {
+   "verse": 45,
+   "ar": "فَهُوَ",
+   "ml": "എന്നാലത്",
+   "en": "then it"
+  },
+  {
+   "verse": 45,
+   "ar": "كَفَّارَةٞ",
+   "ml": "പ്രാശ്ചിത്തമാണ്, പൊറുപ്പിക്കുന്നതാണ്",
+   "en": "is an atonement, is what causes forgiveness"
+  },
+  {
+   "verse": 45,
+   "ar": "لَّهُۥۚ",
+   "ml": "അവന്",
+   "en": "for him"
+  },
+  {
+   "verse": 45,
+   "ar": "وَمَن لَّمۡ يَحۡكُم",
+   "ml": "ആർ വിധിച്ചില്ലയോ",
+   "en": "whoever did not judge"
+  },
+  {
+   "verse": 45,
+   "ar": "بِمَآ أَنزَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അവതരിപ്പിച്ചതുകൊണ്ട് (പ്രകാരം)",
+   "en": "by what Allah has sent down (according to)"
+  },
+  {
+   "verse": 45,
+   "ar": "فَأُوْلَـٰٓئِكَ هُمُ",
+   "ml": "എന്നാൽ അക്കൂട്ടർ തന്നെ",
+   "en": "then those people indeed"
+  },
+  {
+   "verse": 45,
+   "ar": "ٱلظَّـٰلِمُونَ",
+   "ml": "അക്രമികൾ",
+   "en": "the wrongdoers"
+  },
+  {
+   "verse": 46,
+   "ar": "وَقَفَّيۡنَا",
+   "ml": "നാം തുടർത്തുക (തുടർന്നയക്കുക)യും ചെയ്തു",
+   "en": "and We made to follow (sent after)"
+  },
+  {
+   "verse": 46,
+   "ar": "عَلَىٰٓ ءَاثَٰرِهِم",
+   "ml": "അവരുടെ (കാൽ) പാടുകളിലായി, പിറകിൽ",
+   "en": "on their (foot)prints, behind"
+  },
+  {
+   "verse": 46,
+   "ar": "بِعِيسَى",
+   "ml": "ഈസായെ, ഈസായെക്കൊണ്ട്",
+   "en": "'Isa, with 'Isa"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱبۡنِ مَرۡيَمَ",
+   "ml": "മർയമിന്റെ മകൻ",
+   "en": "the son of Maryam"
+  },
+  {
+   "verse": 46,
+   "ar": "مُصَدِّقٗا",
+   "ml": "സത്യപ്പെടുത്തിക്കൊണ്ട്",
+   "en": "confirming"
+  },
+  {
+   "verse": 46,
+   "ar": "لِّمَا بَيۡنَ يَدَيۡهِ",
+   "ml": "തന്റെ മുമ്പിലുള്ളതിനെ",
+   "en": "what was before him"
+  },
+  {
+   "verse": 46,
+   "ar": "مِنَ ٱلتَّوۡرَىٰةِۖ",
+   "ml": "തൗറാത്താകുന്ന, തൗറാത്തിൽ നിന്നും",
+   "en": "which is the Torah, from the Torah"
+  },
+  {
+   "verse": 46,
+   "ar": "وَءَاتَيۡنَٰهُ",
+   "ml": "അദ്ദേഹത്തിന് നാം നൽകുകയും ചെയ്തു",
+   "en": "and We gave him"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱلۡإِنجِيلَ",
+   "ml": "ഇൻജീൽ",
+   "en": "the Injil"
+  },
+  {
+   "verse": 46,
+   "ar": "فِيهِ",
+   "ml": "അതിലുണ്ടായിക്കൊണ്ട്",
+   "en": "being in it"
+  },
+  {
+   "verse": 46,
+   "ar": "هُدٗى",
+   "ml": "മാർഗദർശനം, നേർവഴി",
+   "en": "guidance, the right way"
+  },
+  {
+   "verse": 46,
+   "ar": "وَنُورٞ",
+   "ml": "പ്രകാശവും",
+   "en": "and light"
+  },
+  {
+   "verse": 46,
+   "ar": "وَمُصَدِّقٗا",
+   "ml": "സത്യപ്പെടുത്തുന്നതായും",
+   "en": "and as confirming"
+  },
+  {
+   "verse": 46,
+   "ar": "لِّمَا بَيۡنَ يَدَيۡهِ",
+   "ml": "അതിന്റെ മുമ്പിലുള്ളതിനെ",
+   "en": "what was before it"
+  },
+  {
+   "verse": 46,
+   "ar": "مِنَ ٱلتَّوۡرَىٰةِ",
+   "ml": "തൗറാത്താകുന്ന",
+   "en": "which is the Torah"
+  },
+  {
+   "verse": 46,
+   "ar": "وَهُدٗى",
+   "ml": "മാർഗദർശനമായും, മാർഗദർശനമായിക്കൊണ്ടും",
+   "en": "and as guidance, and being guidance"
+  },
+  {
+   "verse": 46,
+   "ar": "وَمَوۡعِظَةٗ",
+   "ml": "സദുപദേശവും",
+   "en": "and good counsel"
+  },
+  {
+   "verse": 46,
+   "ar": "لِّلۡمُتَّقِينَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവർക്ക്",
+   "en": "for those who observe caution"
+  },
+  {
+   "verse": 47,
+   "ar": "وَلۡيَحۡكُمۡ",
+   "ml": "വിധിച്ചുകൊള്ളട്ടെ",
+   "en": "and let (them) judge"
+  },
+  {
+   "verse": 47,
+   "ar": "أَهۡلُ ٱلۡإِنجِيلِ",
+   "ml": "ഇൻജീലിന്റെ ആൾക്കാർ",
+   "en": "the people of the Injil"
+  },
+  {
+   "verse": 47,
+   "ar": "بِمَآ أَنزَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അവതരിപ്പിച്ച പ്രകാരം, ഇറക്കിയതുകൊണ്ട്",
+   "en": "according to what Allah has sent down, by what was brought down"
+  },
+  {
+   "verse": 47,
+   "ar": "فِيهِۚ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 47,
+   "ar": "وَمَن لَّمۡ يَحۡكُم",
+   "ml": "ആർ വിധിച്ചില്ലയോ, വല്ലവരും വിധിക്കാതിരുന്നാൽ",
+   "en": "whoever did not judge, if anyone does not judge"
+  },
+  {
+   "verse": 47,
+   "ar": "بِمَآ أَنزَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അവതരിപ്പിച്ച പ്രകാരം, ഇറക്കിയതുകൊണ്ട്",
+   "en": "according to what Allah has sent down, by what was brought down"
+  },
+  {
+   "verse": 47,
+   "ar": "فَأُوْلَـٰٓئِكَ هُمُ",
+   "ml": "എന്നാൽ അക്കൂട്ടർ തന്നെ",
+   "en": "then those people indeed"
+  },
+  {
+   "verse": 47,
+   "ar": "ٱلۡفَٰسِقُونَ",
+   "ml": "തോന്നിയവാസികൾ, ധിക്കാരികൾ",
+   "en": "the wayward, the defiant"
+  },
+  {
+   "verse": 48,
+   "ar": "وَأَنزَلۡنَآ",
+   "ml": "നാം അവതരിപ്പിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and We have sent down"
+  },
+  {
+   "verse": 48,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിന്നിലേക്ക്, നിനക്ക്",
+   "en": "to you, for you"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "(വേദ) ഗ്രന്ഥം",
+   "en": "the (Scriptural) Book"
+  },
+  {
+   "verse": 48,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥ പ്രകാരം",
+   "en": "according to the truth"
+  },
+  {
+   "verse": 48,
+   "ar": "مُصَدِّقٗا",
+   "ml": "സത്യപ്പെടുത്തിക്കൊണ്ട്",
+   "en": "confirming"
+  },
+  {
+   "verse": 48,
+   "ar": "لِّمَا بَيۡنَ يَدَيۡهِ",
+   "ml": "അതിന്റെ മുമ്പിലുള്ളതിനെ",
+   "en": "what is before it"
+  },
+  {
+   "verse": 48,
+   "ar": "مِنَ ٱلۡكِتَٰبِ",
+   "ml": "(വേദ) ഗ്രന്ഥമാകുന്ന, ഗന്ഥത്തിൽ നിന്നും",
+   "en": "which is the (Scriptural) Book, from the Book"
+  },
+  {
+   "verse": 48,
+   "ar": "وَمُهَيۡمِنًا",
+   "ml": "മേൽനോട്ടം ചെയ്യുന്നതായും, മേലന്വേഷണം വഹിച്ചുകൊണ്ടും, കാവൽക്കാരനായും",
+   "en": "and as keeping oversight, and bearing supervision, and as a guardian"
+  },
+  {
+   "verse": 48,
+   "ar": "عَلَيۡهِۖ",
+   "ml": "അതിന്റെ മേൽ, അതിൽ",
+   "en": "over it, in it"
+  },
+  {
+   "verse": 48,
+   "ar": "فَٱحۡكُم",
+   "ml": "അതിനാൽ നീ വിധിച്ചുകൊള്ളുക",
+   "en": "so judge"
+  },
+  {
+   "verse": 48,
+   "ar": "بَيۡنَهُم",
+   "ml": "അവർക്കിടയിൽ",
+   "en": "between them"
+  },
+  {
+   "verse": 48,
+   "ar": "بِمَآ أَنزَلَ",
+   "ml": "അവതരിപ്പിച്ചതുകൊണ്ട് (പ്രകാരം)",
+   "en": "by what has been sent down (according to)"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱللَّهُۖ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 48,
+   "ar": "وَلَا تَتَّبِعۡ",
+   "ml": "നീ പിൻപറ്റുക(തുടരുക)യും ചെയ്യരുത്",
+   "en": "and do not follow (pursue)"
+  },
+  {
+   "verse": 48,
+   "ar": "أَهۡوَآءَهُمۡ",
+   "ml": "അവരുടെ ഇച്ഛകളെ",
+   "en": "their desires"
+  },
+  {
+   "verse": 48,
+   "ar": "عَمَّا جَآءَكَ",
+   "ml": "നിനക്ക് വന്നതിനെ വിട്ട്",
+   "en": "leaving what has come to you"
+  },
+  {
+   "verse": 48,
+   "ar": "مِنَ ٱلۡحَقِّۚ",
+   "ml": "യഥാർത്ഥമാകുന്ന, യഥാർത്ഥത്തിൽ നിന്ന്",
+   "en": "which is the truth, from the truth"
+  },
+  {
+   "verse": 48,
+   "ar": "لِكُلّٖ",
+   "ml": "എല്ലാവർക്കും (തന്നെ)",
+   "en": "for all (indeed)"
+  },
+  {
+   "verse": 48,
+   "ar": "جَعَلۡنَا",
+   "ml": "നാം ആക്കി (ഏർപ്പെടുത്തി)യിരിക്കുന്നു",
+   "en": "We have made (appointed)"
+  },
+  {
+   "verse": 48,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 48,
+   "ar": "شِرۡعَةٗ",
+   "ml": "ഒരു (ഓരോ) നടപടിക്രമം, നിയമമാർഗം",
+   "en": "a (each a) procedure, a legal way"
+  },
+  {
+   "verse": 48,
+   "ar": "وَمِنۡهَاجٗاۚ",
+   "ml": "ഒരു (ഓരോ) തുറന്ന മാർഗവും, പ്രത്യക്ഷ വഴിയും",
+   "en": "and a (each an) open way, and a manifest path"
+  },
+  {
+   "verse": 48,
+   "ar": "وَلَوۡ شَآءَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "had Allah intended"
+  },
+  {
+   "verse": 48,
+   "ar": "لَجَعَلَكُمۡ",
+   "ml": "നിങ്ങളെ അവൻ ആക്കുക തന്നെ ചെയ്യുമായിരുന്നു",
+   "en": "He would indeed have made you"
+  },
+  {
+   "verse": 48,
+   "ar": "أُمَّةٗ وَٰحِدَةٗ",
+   "ml": "ഏക (ഒരേ) സമുദായം",
+   "en": "a single (one) community"
+  },
+  {
+   "verse": 48,
+   "ar": "وَلَٰكِن",
+   "ml": "എങ്കിലും",
+   "en": "but"
+  },
+  {
+   "verse": 48,
+   "ar": "لِّيَبۡلُوَكُمۡ",
+   "ml": "നിങ്ങളെ പരീക്ഷണം ചെയ്വാൻ വേണ്ടിയാകുന്നു",
+   "en": "it is in order to put you to trial"
+  },
+  {
+   "verse": 48,
+   "ar": "فِي مَآ ءَاتَىٰكُمۡۖ",
+   "ml": "നിങ്ങൾക്കവൻ നൽകിയതിൽ",
+   "en": "in what He has given you"
+  },
+  {
+   "verse": 48,
+   "ar": "فَٱسۡتَبِقُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ മുൻകടന്നുവരുവിൻ, മുൻകടക്കുവാൻ ശ്രമിക്കുവിൻ",
+   "en": "so come forward ahead, strive to get ahead"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱلۡخَيۡرَٰتِۚ",
+   "ml": "നല്ലവക്ക്, നല്ല കാര്യങ്ങളിലേക്ക്",
+   "en": "to good ones, to good things"
+  },
+  {
+   "verse": 48,
+   "ar": "إِلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിങ്കലേക്കാണ്",
+   "en": "it is to Allah"
+  },
+  {
+   "verse": 48,
+   "ar": "مَرۡجِعُكُمۡ",
+   "ml": "നിങ്ങളുടെ മടക്കം, മടങ്ങുന്ന സ്ഥാനം, മടങ്ങിവരവ്",
+   "en": "your return, place of returning, coming back"
+  },
+  {
+   "verse": 48,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും, എല്ലാവരുടെയും",
+   "en": "wholly, of all"
+  },
+  {
+   "verse": 48,
+   "ar": "فَيُنَبِّئُكُم",
+   "ml": "അപ്പോഴവൻ നിങ്ങളെ ബോധ്യപ്പെടുത്തും",
+   "en": "then He will make you aware"
+  },
+  {
+   "verse": 48,
+   "ar": "بِمَا كُنتُمۡ",
+   "ml": "നിങ്ങളായിരുന്നതിനെപ്പറ്റി",
+   "en": "about that which you used to be"
+  },
+  {
+   "verse": 48,
+   "ar": "فِيهِ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 48,
+   "ar": "تَخۡتَلِفُونَ",
+   "ml": "നിങ്ങൾ ഭിന്നാഭിപ്രായത്തിലായിരിക്കും, വ്യത്യാസപ്പെട്ടുകൊണ്ടിരിക്കും.",
+   "en": "you will be in difference of opinion, you will keep differing."
+  }
+ ]
+}
