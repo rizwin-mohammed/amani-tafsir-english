@@ -1,0 +1,784 @@
+{
+ "words": [
+  {
+   "verse": 160,
+   "ar": "فَبِظُلۡمٖ",
+   "ml": "അങ്ങനെ ഒരു (വമ്പിച്ച) അക്രമം കൊണ്ട് (നിമിത്തം)",
+   "en": "so, by a (great) wrongdoing (because of)"
+  },
+  {
+   "verse": 160,
+   "ar": "مِّنَ ٱلَّذِينَ",
+   "ml": "യാതൊരുവരിൽ നിന്ന്",
+   "en": "from those who"
+  },
+  {
+   "verse": 160,
+   "ar": "هَادُواْ",
+   "ml": "യഹൂദികളായ",
+   "en": "became Jews"
+  },
+  {
+   "verse": 160,
+   "ar": "حَرَّمۡنَا",
+   "ml": "നാം നിഷിദ്ധമാക്കി",
+   "en": "We made forbidden"
+  },
+  {
+   "verse": 160,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 160,
+   "ar": "طَيِّبَٰتٍ",
+   "ml": "ചില നല്ല വസ്തുക്കളെ",
+   "en": "some good things"
+  },
+  {
+   "verse": 160,
+   "ar": "أُحِلَّتۡ",
+   "ml": "അനുവദനീയമാക്കപ്പെട്ട",
+   "en": "that were made permissible"
+  },
+  {
+   "verse": 160,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 160,
+   "ar": "وَبِصَدِّهِمۡ",
+   "ml": "അവർ തിരിച്ചു വിട്ടതുകൊണ്ടും, തിരിഞ്ഞു പോയതു നിമിത്തവും",
+   "en": "and by their having diverted also, and because of their having turned away also"
+  },
+  {
+   "verse": 160,
+   "ar": "عَن سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മാർഗത്തിൽ നിന്ന്",
+   "en": "from the way of Allah"
+  },
+  {
+   "verse": 160,
+   "ar": "كَثِيرٗا",
+   "ml": "വളരെ ആളുകളെ , ധാരാളമായി",
+   "en": "very many people , abundantly"
+  },
+  {
+   "verse": 161,
+   "ar": "وَأَخۡذِهِمُ",
+   "ml": "അവർ വാങ്ങിയതും",
+   "en": "and their having taken"
+  },
+  {
+   "verse": 161,
+   "ar": "ٱلرِّبَوٰاْ",
+   "ml": "പലിശ",
+   "en": "interest"
+  },
+  {
+   "verse": 161,
+   "ar": "وَقَدۡ نُهُواْ",
+   "ml": "അവർ വിരോധിക്കപ്പെട്ടിട്ടുണ്ടുതാനും",
+   "en": "and they have been forbidden, moreover"
+  },
+  {
+   "verse": 161,
+   "ar": "عَنۡهُ",
+   "ml": "അതിനെപ്പറ്റി",
+   "en": "about it"
+  },
+  {
+   "verse": 161,
+   "ar": "وَأَكۡلِهِمۡ",
+   "ml": "അവർ തിന്നതും",
+   "en": "and their having eaten"
+  },
+  {
+   "verse": 161,
+   "ar": "أَمۡوَٰلَ ٱلنَّاسِ",
+   "ml": "മനുഷ്യരുടെ സ്വത്തുക്കൾ",
+   "en": "the properties of people"
+  },
+  {
+   "verse": 161,
+   "ar": "بِٱلۡبَٰطِلِ",
+   "ml": "അന്യായമായി",
+   "en": "wrongfully"
+  },
+  {
+   "verse": 161,
+   "ar": "وَأَعۡتَدۡنَا",
+   "ml": "നാം ഒരുക്കി വെക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and We have made ready"
+  },
+  {
+   "verse": 161,
+   "ar": "لِلۡكَٰفِرِينَ مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്നുള്ള അവിശ്വാസികൾക്ക്",
+   "en": "for the disbelievers from among them"
+  },
+  {
+   "verse": 161,
+   "ar": "عَذَابًا أَلِيمٗا",
+   "ml": "വേദനയേറിയ ശിക്ഷ.",
+   "en": "a painful punishment."
+  },
+  {
+   "verse": 162,
+   "ar": "لَّـٰكِنِ",
+   "ml": "എങ്കിലും",
+   "en": "but"
+  },
+  {
+   "verse": 162,
+   "ar": "ٱلرَّـٰسِخُونَ",
+   "ml": "അടിയുറച്ചവർ, പൂണ്ടു പിടിച്ചവർ",
+   "en": "those firmly grounded, those who have taken firm hold"
+  },
+  {
+   "verse": 162,
+   "ar": "فِي ٱلۡعِلۡمِ",
+   "ml": "അറിവിൽ, ജ്ഞാനത്തിൽ",
+   "en": "in knowledge, in learning"
+  },
+  {
+   "verse": 162,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 162,
+   "ar": "وَٱلۡمُؤۡمِنُونَ",
+   "ml": "വിശ്വാസികളും",
+   "en": "and the believers"
+  },
+  {
+   "verse": 162,
+   "ar": "يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നതാണ്",
+   "en": "they are ones who believe"
+  },
+  {
+   "verse": 162,
+   "ar": "بِمَآ أُنزِلَ",
+   "ml": "ഇറക്കപ്പെട്ടതിൽ",
+   "en": "in what has been sent down"
+  },
+  {
+   "verse": 162,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്, നിന്നിലേക്ക്",
+   "en": "to you, towards you"
+  },
+  {
+   "verse": 162,
+   "ar": "وَمَآ أُنزِلَ",
+   "ml": "ഇറക്കപ്പെട്ടതിലും",
+   "en": "and in what was sent down"
+  },
+  {
+   "verse": 162,
+   "ar": "مِن قَبۡلِكَ",
+   "ml": "നിനക്കു മുമ്പായി",
+   "en": "before you"
+  },
+  {
+   "verse": 162,
+   "ar": "وَٱلۡمُقِيمِينَ",
+   "ml": "നിലനിർത്തുന്നവരെയും (പ്രത്യേകം പറയുന്നു)",
+   "en": "and those who establish (it is said specially)"
+  },
+  {
+   "verse": 162,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരം",
+   "en": "the prayer"
+  },
+  {
+   "verse": 162,
+   "ar": "وَٱلۡمُؤۡتُونَ",
+   "ml": "കൊടുക്കുന്നവരും",
+   "en": "and those who give"
+  },
+  {
+   "verse": 162,
+   "ar": "ٱلزَّكَوٰةَ",
+   "ml": "സകാത്ത്",
+   "en": "Zakat"
+  },
+  {
+   "verse": 162,
+   "ar": "وَٱلۡمُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കുന്നവരും",
+   "en": "and those who believe"
+  },
+  {
+   "verse": 162,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 162,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യനാളിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 162,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ",
+   "en": "those people"
+  },
+  {
+   "verse": 162,
+   "ar": "سَنُؤۡتِيهِمۡ",
+   "ml": "വഴിയെ അവർക്കുനാം കൊടുക്കും",
+   "en": "in due course We will give them"
+  },
+  {
+   "verse": 162,
+   "ar": "أَجۡرًا",
+   "ml": "പ്രതിഫലം",
+   "en": "a reward"
+  },
+  {
+   "verse": 162,
+   "ar": "عَظِيمًا",
+   "ml": "വമ്പിച്ച, മഹത്തായ",
+   "en": "great, mighty"
+  },
+  {
+   "verse": 163,
+   "ar": "إِنَّآ أَوۡحَيۡنَآ",
+   "ml": "നിശ്ചയമായും നാം വഹ്യ് നൽകിയിരിക്കുന്നു",
+   "en": "surely We have given wahy"
+  },
+  {
+   "verse": 163,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 163,
+   "ar": "كَمَآ أَوۡحَيۡنَآ",
+   "ml": "നാം വഹ്യ് നൽകിയപോലെ",
+   "en": "just as We gave wahy"
+  },
+  {
+   "verse": 163,
+   "ar": "إِلَىٰ نُوحٖ",
+   "ml": "നൂഹിന്, നൂഹിലേക്ക്",
+   "en": "to Nuh, towards Nuh"
+  },
+  {
+   "verse": 163,
+   "ar": "وَٱلنَّبِيِّـۧنَ",
+   "ml": "നബിമാർക്കും",
+   "en": "and to the prophets"
+  },
+  {
+   "verse": 163,
+   "ar": "مِنۢ بَعۡدِهِۦ",
+   "ml": "അദ്ദേഹത്തിനു ശേഷമുള്ള",
+   "en": "who were after him"
+  },
+  {
+   "verse": 163,
+   "ar": "وَأَوۡحَيۡنَآ",
+   "ml": "നാം വഹ്യ് നൽകുകയും ചെയ്തു",
+   "en": "and We gave wahy"
+  },
+  {
+   "verse": 163,
+   "ar": "إِلَىٰٓ إِبۡرَٰهِيمَ",
+   "ml": "ഇബ്റാഹീമിന്",
+   "en": "to Ibrahim"
+  },
+  {
+   "verse": 163,
+   "ar": "وَإِسۡمَٰعِيلَ",
+   "ml": "ഇസ്മാഈലിനും",
+   "en": "and to Isma'il"
+  },
+  {
+   "verse": 163,
+   "ar": "وَإِسۡحَٰقَ",
+   "ml": "ഇസ്ഹാക്വിനും",
+   "en": "and to Ishaq"
+  },
+  {
+   "verse": 163,
+   "ar": "وَيَعۡقُوبَ",
+   "ml": "യഅ്ക്വൂബിനും",
+   "en": "and to Ya'qub"
+  },
+  {
+   "verse": 163,
+   "ar": "وَٱلۡأَسۡبَاطِ",
+   "ml": "സന്തതികൾക്കും",
+   "en": "and to the descendants"
+  },
+  {
+   "verse": 163,
+   "ar": "وَعِيسَىٰ",
+   "ml": "ഈസാക്കും",
+   "en": "and to 'Isa"
+  },
+  {
+   "verse": 163,
+   "ar": "وَأَيُّوبَ",
+   "ml": "അയ്യൂബിനും",
+   "en": "and to Ayyub"
+  },
+  {
+   "verse": 163,
+   "ar": "وَيُونُسَ",
+   "ml": "യൂനുസിനും",
+   "en": "and to Yunus"
+  },
+  {
+   "verse": 163,
+   "ar": "وَهَٰرُونَ",
+   "ml": "ഹാറൂന്നും",
+   "en": "and to Harun"
+  },
+  {
+   "verse": 163,
+   "ar": "وَسُلَيۡمَٰنَ",
+   "ml": "സുലൈമാനും",
+   "en": "and to Sulaiman"
+  },
+  {
+   "verse": 163,
+   "ar": "وَءَاتَيۡنَا",
+   "ml": "നാം കൊടുക്കുകയും ചെയ്തു",
+   "en": "and We gave"
+  },
+  {
+   "verse": 163,
+   "ar": "دَاوُۥدَ",
+   "ml": "ദാവൂദിന്",
+   "en": "to Dawud"
+  },
+  {
+   "verse": 163,
+   "ar": "زَبُورٗا",
+   "ml": "ഒരു ഏട്, സബൂർ",
+   "en": "a page, Zabur"
+  },
+  {
+   "verse": 164,
+   "ar": "وَرُسُلٗا",
+   "ml": "കുറെ (ചില) റസൂലുകളെയും",
+   "en": "and a number of (some) Rasuls too"
+  },
+  {
+   "verse": 164,
+   "ar": "قَدۡ قَصَصۡنَٰهُمۡ",
+   "ml": "അവരെ നാം വിവരിച്ചു (കഥനം ചെയ്തു) തന്നിട്ടുണ്ട്",
+   "en": "We have described (narrated) them"
+  },
+  {
+   "verse": 164,
+   "ar": "عَلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 164,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പേ, മുമ്പ്",
+   "en": "earlier, before"
+  },
+  {
+   "verse": 164,
+   "ar": "وَرُسُلٗا",
+   "ml": "ചില (കുറെ) റസൂലുകളെയും",
+   "en": "and some (a number of) Rasuls too"
+  },
+  {
+   "verse": 164,
+   "ar": "لَّمۡ نَقۡصُصۡهُمۡ",
+   "ml": "അവരെ നാം വിവരിച്ചു തന്നിട്ടില്ല",
+   "en": "We have not described them"
+  },
+  {
+   "verse": 164,
+   "ar": "عَلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 164,
+   "ar": "وَكَلَّمَ ٱللَّهُ",
+   "ml": "അല്ലാഹു സംസാരിക്കയും ചെയ്തു",
+   "en": "and Allah spoke"
+  },
+  {
+   "verse": 164,
+   "ar": "مُوسَىٰ",
+   "ml": "മൂസായോട്",
+   "en": "with Musa"
+  },
+  {
+   "verse": 164,
+   "ar": "تَكۡلِيمٗا",
+   "ml": "ഒരു (നേരിലുള്ള-ശരിക്കുള്ള)സംസാരം",
+   "en": "a (direct-real)speaking"
+  },
+  {
+   "verse": 165,
+   "ar": "رُّسُلٗا",
+   "ml": "(അതെ) റസൂലുകളെ",
+   "en": "(yes) Rasuls"
+  },
+  {
+   "verse": 165,
+   "ar": "مُّبَشِّرِينَ",
+   "ml": "സന്തോഷവാർത്ത അറിയിക്കുന്നവരായ (ആയിട്ട്)",
+   "en": "who announce glad tidings (as)"
+  },
+  {
+   "verse": 165,
+   "ar": "وَمُنذِرِينَ",
+   "ml": "താക്കീതു (മുന്നറിയിപ്പു-ഭയവാർത്ത) നൽകുന്നവരും",
+   "en": "and ones who give warning (forewarning-news of fear)"
+  },
+  {
+   "verse": 165,
+   "ar": "لِئَلَّا يَكُونَ",
+   "ml": "ഉണ്ടാവാതെ (ഇല്ലാതെ) ഇരിക്കുവാൻ",
+   "en": "so that there may not be (may not exist)"
+  },
+  {
+   "verse": 165,
+   "ar": "لِلنَّاسِ",
+   "ml": "മനുഷ്യർക്ക്",
+   "en": "for mankind"
+  },
+  {
+   "verse": 165,
+   "ar": "عَلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മേൽ (എതിരെ)",
+   "en": "upon (against) Allah"
+  },
+  {
+   "verse": 165,
+   "ar": "حُجَّةُۢ",
+   "ml": "ഒരു ന്യായവും",
+   "en": "any justification"
+  },
+  {
+   "verse": 165,
+   "ar": "بَعۡدَ ٱلرُّسُلِ",
+   "ml": "റസൂലുകളുടെ ശേഷം",
+   "en": "after the Rasuls"
+  },
+  {
+   "verse": 165,
+   "ar": "وَكَانَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആകുന്നു, ആയിരിക്കുന്നു",
+   "en": "Allah is, has been"
+  },
+  {
+   "verse": 165,
+   "ar": "عَزِيزًا",
+   "ml": "പ്രതാപശാലി",
+   "en": "the Majestic"
+  },
+  {
+   "verse": 165,
+   "ar": "حَكِيمٗا",
+   "ml": "യുക്തിമാൻ, അഗാധജ്ഞൻ.",
+   "en": "the Sagacious, the Profoundly Knowing."
+  },
+  {
+   "verse": 166,
+   "ar": "لَّـٰكِنِ ٱللَّهُ",
+   "ml": "എന്നാൽ (എങ്കിലും) അല്ലാഹു",
+   "en": "but (however) Allah"
+  },
+  {
+   "verse": 166,
+   "ar": "يَشۡهَدُ",
+   "ml": "സാക്ഷ്യം വഹിക്കുന്നു",
+   "en": "bears witness"
+  },
+  {
+   "verse": 166,
+   "ar": "بِمَآ أَنزَلَ",
+   "ml": "അവൻ ഇറക്കിയതിന്, ഇറക്കിയതിനെപ്പറ്റി",
+   "en": "to what He has sent down, about what He has sent down"
+  },
+  {
+   "verse": 166,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്, നിന്നിലേക്ക്",
+   "en": "to you, towards you"
+  },
+  {
+   "verse": 166,
+   "ar": "أَنزَلَهُۥ",
+   "ml": "അതവൻ ഇറക്കിയിരിക്കുന്നു",
+   "en": "He has sent it down"
+  },
+  {
+   "verse": 166,
+   "ar": "بِعِلۡمِهِۦ",
+   "ml": "തന്റെ അറിവോടെ, അറിവുപ്രകാരം",
+   "en": "with His knowledge, according to knowledge"
+  },
+  {
+   "verse": 166,
+   "ar": "وَٱلۡمَلَـٰٓئِكَةُ",
+   "ml": "മലക്കുകളും",
+   "en": "and the angels"
+  },
+  {
+   "verse": 166,
+   "ar": "يَشۡهَدُونَ",
+   "ml": "സാക്ഷ്യം വഹിക്കുന്നു",
+   "en": "bear witness"
+  },
+  {
+   "verse": 166,
+   "ar": "وَكَفَىٰ",
+   "ml": "മതി താനും",
+   "en": "and is sufficient, moreover"
+  },
+  {
+   "verse": 166,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹു തന്നെ",
+   "en": "Allah Himself"
+  },
+  {
+   "verse": 166,
+   "ar": "شَهِيدًا",
+   "ml": "സാക്ഷിയായി",
+   "en": "as a witness"
+  },
+  {
+   "verse": 167,
+   "ar": "إِنَّ ٱلَّذِينَ كَفَرُواْ",
+   "ml": "നിശ്ചയമായും, അവിശ്വസിച്ചവർ",
+   "en": "surely, those who disbelieved"
+  },
+  {
+   "verse": 167,
+   "ar": "وَصَدُّواْ",
+   "ml": "അവർ തിരിച്ചുകളയുകയും ചെയ്തു, തിരിഞ്ഞു കളയുകയും",
+   "en": "and they diverted, and turned away also"
+  },
+  {
+   "verse": 167,
+   "ar": "عَن سَبِيلِ",
+   "ml": "മാർഗത്തിൽനിന്ന്",
+   "en": "from the way"
+  },
+  {
+   "verse": 167,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 167,
+   "ar": "قَدۡ ضَلُّواْ",
+   "ml": "അവർ പിഴച്ചു പോയിട്ടുണ്ട്, പിഴച്ചു കഴിഞ്ഞു",
+   "en": "they have gone astray, have already gone astray"
+  },
+  {
+   "verse": 167,
+   "ar": "ضَلَٰلَۢا",
+   "ml": "ഒരു പിഴവ്, വഴിപിഴക്കൽ",
+   "en": "an error, a going astray"
+  },
+  {
+   "verse": 167,
+   "ar": "بَعِيدًا",
+   "ml": "വിദൂരമായ",
+   "en": "far-off"
+  },
+  {
+   "verse": 168,
+   "ar": "إِنَّ ٱلَّذِينَ كَفَرُواْ",
+   "ml": "നിശ്ചയമായും, അവിശ്വസിച്ചവർ",
+   "en": "surely, those who disbelieved"
+  },
+  {
+   "verse": 168,
+   "ar": "وَظَلَمُواْ",
+   "ml": "അവർ അക്രമം ചെയ്കയും ചെയ്തു",
+   "en": "and they did wrong"
+  },
+  {
+   "verse": 168,
+   "ar": "لَمۡ يَكُنِ",
+   "ml": "ഇല്ലാ, ആകുകയില്ല",
+   "en": "is not, will not be"
+  },
+  {
+   "verse": 168,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 168,
+   "ar": "لِيَغۡفِرَ",
+   "ml": "പൊറുക്കുക, പൊറുക്കുവാൻ (ഉദ്ദേശ്യം-ഒരുക്കം)",
+   "en": "to forgive, for forgiving (intention-readiness)"
+  },
+  {
+   "verse": 168,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "them"
+  },
+  {
+   "verse": 168,
+   "ar": "وَلَا لِيَهۡدِيَهُمۡ",
+   "ml": "അവരെ വഴികാട്ടുകയുമില്ല, കാട്ടുവാനും ഇല്ല",
+   "en": "nor guide them, nor to show"
+  },
+  {
+   "verse": 168,
+   "ar": "طَرِيقًا",
+   "ml": "ഒരു വഴിയും",
+   "en": "any way"
+  },
+  {
+   "verse": 169,
+   "ar": "إِلَّا طَرِيقَ",
+   "ml": "വഴിയല്ലാതെ",
+   "en": "except the way"
+  },
+  {
+   "verse": 169,
+   "ar": "جَهَنَّمَ",
+   "ml": "ജഹന്നമിന്റെ",
+   "en": "of Jahannam"
+  },
+  {
+   "verse": 169,
+   "ar": "خَٰلِدِينَ فِيهَآ",
+   "ml": "അതിൽ നിത്യവാസികളായ നിലയിൽ",
+   "en": "in the state of permanent dwellers in it"
+  },
+  {
+   "verse": 169,
+   "ar": "أَبَدٗا",
+   "ml": "എന്നെന്നും, എക്കാലവും",
+   "en": "for ever and ever, for all time"
+  },
+  {
+   "verse": 169,
+   "ar": "وَكَانَ ذَٰلِكَ",
+   "ml": "അതാകുന്നുതാനും",
+   "en": "and that is, moreover"
+  },
+  {
+   "verse": 169,
+   "ar": "عَلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മേൽ",
+   "en": "upon Allah"
+  },
+  {
+   "verse": 169,
+   "ar": "يَسِيرٗا",
+   "ml": "എളുപ്പമുള്ളത് (പ്രയാസമില്ലാത്തത്)",
+   "en": "an easy thing (a thing without difficulty)"
+  },
+  {
+   "verse": 170,
+   "ar": "يَـٰٓأَيُّهَا ٱلنَّاسُ",
+   "ml": "ഹേ മനുഷ്യരേ",
+   "en": "O mankind"
+  },
+  {
+   "verse": 170,
+   "ar": "قَدۡ جَآءَكُمُ",
+   "ml": "നിങ്ങൾക്ക് വന്നിട്ടുണ്ട്",
+   "en": "has come to you"
+  },
+  {
+   "verse": 170,
+   "ar": "ٱلرَّسُولُ",
+   "ml": "റസൂൽ, ദൂതൻ",
+   "en": "the Rasul, the messenger"
+  },
+  {
+   "verse": 170,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥവും കൊണ്ട്, യഥാർത്ഥ സമേതം",
+   "en": "with the real, together with the real"
+  },
+  {
+   "verse": 170,
+   "ar": "مِن رَّبِّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 170,
+   "ar": "فَـَٔامِنُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ വിശ്വസിക്കുവിൻ",
+   "en": "therefore believe"
+  },
+  {
+   "verse": 170,
+   "ar": "خَيۡرٗا لَّكُمۡ",
+   "ml": "നിങ്ങൾക്കു ഗുണ (കര) മായികൊണ്ട്",
+   "en": "as being good (beneficial) for you"
+  },
+  {
+   "verse": 170,
+   "ar": "وَإِن تَكۡفُرُواْ",
+   "ml": "നിങ്ങൾ അവിശ്വസിക്കുകയാണെങ്കിലോ",
+   "en": "and if you disbelieve"
+  },
+  {
+   "verse": 170,
+   "ar": "فَإِنَّ لِلَّهِ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അല്ലാഹുവിനുള്ളതാണ്",
+   "en": "then surely it is Allah's"
+  },
+  {
+   "verse": 170,
+   "ar": "مَا فِي ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളിലുള്ളതും",
+   "en": "what is in the heavens also"
+  },
+  {
+   "verse": 170,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലും (ഉള്ളതും)",
+   "en": "and (what is) in the earth also"
+  },
+  {
+   "verse": 170,
+   "ar": "وَكَانَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആകുന്നു",
+   "en": "Allah is"
+  },
+  {
+   "verse": 170,
+   "ar": "عَلِيمًا",
+   "ml": "അറിയുന്നവൻ",
+   "en": "One who knows"
+  },
+  {
+   "verse": 170,
+   "ar": "حَكِيمٗا",
+   "ml": "അഗാധജ്ഞൻ",
+   "en": "the Profoundly Knowing"
+  }
+ ]
+}
