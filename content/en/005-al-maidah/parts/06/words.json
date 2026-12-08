@@ -1,0 +1,682 @@
+{
+ "words": [
+  {
+   "verse": 25,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 25,
+   "ar": "رَبِّ إِنِّي",
+   "ml": "എന്റെ റബ്ബേ നിശ്ചയമായും ഞാൻ",
+   "en": "O my Rabb, surely I"
+  },
+  {
+   "verse": 25,
+   "ar": "لَآ أَمۡلِكُ",
+   "ml": "ഞാൻ അധീനമാക്കുന്നില്ല (എനിക്കു വിധേയമല്ല)",
+   "en": "I do not control (is not subject to me)"
+  },
+  {
+   "verse": 25,
+   "ar": "إِلَّا نَفۡسِي",
+   "ml": "എന്റെ സ്വന്ത(ദേഹ)മല്ലാതെ",
+   "en": "except my own (self)"
+  },
+  {
+   "verse": 25,
+   "ar": "وَأَخِيۖ",
+   "ml": "എന്റെ സഹോദരനും",
+   "en": "and my brother"
+  },
+  {
+   "verse": 25,
+   "ar": "فَٱفۡرُقۡ",
+   "ml": "ആകയാൽ നീ പിരിച്ചു (വേർപ്പെടുത്തി) തരേണമേ",
+   "en": "therefore part (separate)"
+  },
+  {
+   "verse": 25,
+   "ar": "بَيۡنَنَا",
+   "ml": "ഞങ്ങൾക്കിടയിൽ",
+   "en": "between us"
+  },
+  {
+   "verse": 25,
+   "ar": "وَبَيۡنَ ٱلۡقَوۡمِ",
+   "ml": "(ഈ) ജനങ്ങൾക്കിടയിലും",
+   "en": "and between (these) people"
+  },
+  {
+   "verse": 25,
+   "ar": "ٱلۡفَٰسِقِينَ",
+   "ml": "തോന്നിയ വാസികളായ, ധിക്കാരികളായ",
+   "en": "who are wayward, who are defiant"
+  },
+  {
+   "verse": 26,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 26,
+   "ar": "فَإِنَّهَا",
+   "ml": "എന്നാൽ നിശ്ചയമായും അത്",
+   "en": "then surely it"
+  },
+  {
+   "verse": 26,
+   "ar": "مُحَرَّمَةٌ",
+   "ml": "നിഷിദ്ധമാക്ക (മുടക്ക)പ്പെട്ടതാണ്",
+   "en": "is made forbid(den) (barred)"
+  },
+  {
+   "verse": 26,
+   "ar": "عَلَيۡهِمۡۛ",
+   "ml": "അവരുടെ മേൽ, അവർക്ക്",
+   "en": "upon them, to them"
+  },
+  {
+   "verse": 26,
+   "ar": "أَرۡبَعِينَ",
+   "ml": "നാൽപത്",
+   "en": "forty"
+  },
+  {
+   "verse": 26,
+   "ar": "سَنَةٗۛ",
+   "ml": "കൊല്ലം",
+   "en": "years"
+  },
+  {
+   "verse": 26,
+   "ar": "يَتِيهُونَ",
+   "ml": "അവർ അന്തംവിട്ടു (അലഞ്ഞു-പരിഭ്രമിച്ചു)തിരിയും",
+   "en": "they will go about at a loss (wandering - perplexed)"
+  },
+  {
+   "verse": 26,
+   "ar": "فِي ٱلۡأَرۡضِۚ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the land"
+  },
+  {
+   "verse": 26,
+   "ar": "فَلَا تَأۡسَ",
+   "ml": "അതിനാൽ നീ വ്യസനിക്കേണ്ട, വ്യാകുലപ്പെടരുത്",
+   "en": "therefore you need not grieve, do not be anxious"
+  },
+  {
+   "verse": 26,
+   "ar": "عَلَى ٱلۡقَوۡمِ",
+   "ml": "ജനതയുടെ പേരിൽ",
+   "en": "over the people"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلۡفَٰسِقِينَ",
+   "ml": "തോന്നിയവാസി (ധിക്കാരി)കളായ.",
+   "en": "who are wayward (defiant) ones."
+  },
+  {
+   "verse": 27,
+   "ar": "وَٱتۡلُ",
+   "ml": "ഓതിക്കൊടുക്കുക (പാരായണം ചെയ്യുക)യും ചെയ്യുക",
+   "en": "and recite (read out)"
+  },
+  {
+   "verse": 27,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവർക്ക്, അവരിൽ",
+   "en": "to them, upon them"
+  },
+  {
+   "verse": 27,
+   "ar": "نَبَأَ",
+   "ml": "വൃത്താന്തം, വർത്തമാനം",
+   "en": "the account, the news"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱبۡنَيۡ ءَادَمَ",
+   "ml": "ആദമിന്റെ രണ്ടു പുത്രന്മാരുടെ",
+   "en": "of the two sons of Adam"
+  },
+  {
+   "verse": 27,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥ പ്രകാരം",
+   "en": "according to the truth"
+  },
+  {
+   "verse": 27,
+   "ar": "إِذۡ قَرَّبَا",
+   "ml": "അവർ രണ്ടാൾ ക്വുർബാൻ (ബലികർമം) നടത്തിയപ്പോൾ",
+   "en": "when the two of them performed a qurban (rite of sacrifice)"
+  },
+  {
+   "verse": 27,
+   "ar": "قُرۡبَانٗا",
+   "ml": "ഒരു ബലികർമം",
+   "en": "a rite of sacrifice"
+  },
+  {
+   "verse": 27,
+   "ar": "فَتُقُبِّلَ",
+   "ml": "എന്നിട്ട് സ്വീകരിക്കപ്പെട്ടു",
+   "en": "then it was accepted"
+  },
+  {
+   "verse": 27,
+   "ar": "مِنۡ أَحَدِهِمَا",
+   "ml": "ആ രണ്ടിലൊരാളിൽനിന്ന്",
+   "en": "from one of those two"
+  },
+  {
+   "verse": 27,
+   "ar": "وَلَمۡ يُتَقَبَّلۡ",
+   "ml": "സ്വീകരിക്കപ്പെട്ടതുമില്ല",
+   "en": "and it was not accepted"
+  },
+  {
+   "verse": 27,
+   "ar": "مِنَ ٱلۡأٓخَرِ",
+   "ml": "മറ്റെവനിൽനിന്ന്",
+   "en": "from the other"
+  },
+  {
+   "verse": 27,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 27,
+   "ar": "لَأَقۡتُلَنَّكَۖ",
+   "ml": "നിശ്ചയമായും ഞാൻ നിന്നെ കൊല്ലും",
+   "en": "surely I will kill you"
+  },
+  {
+   "verse": 27,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 27,
+   "ar": "إِنَّمَا يَتَقَبَّلُ",
+   "ml": "സ്വീകരിക്കയുള്ളൂ",
+   "en": "accepts only"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 27,
+   "ar": "مِنَ ٱلۡمُتَّقِينَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവരിൽ (ഭയഭക്തരിൽ) നിന്ന് മാത്രം",
+   "en": "only from those who observe caution (the God-fearing)"
+  },
+  {
+   "verse": 28,
+   "ar": "لَئِنۢ بَسَطتَ",
+   "ml": "നീ നീട്ടിയാൽ (വിരുത്തിയാൽ) തന്നെ",
+   "en": "even if you stretch out (spread out)"
+  },
+  {
+   "verse": 28,
+   "ar": "إِلَيَّ",
+   "ml": "എന്റെ നേരെ, എന്നിലേക്ക്",
+   "en": "towards me, to me"
+  },
+  {
+   "verse": 28,
+   "ar": "يَدَكَ",
+   "ml": "നിന്റെ കൈ",
+   "en": "your hand"
+  },
+  {
+   "verse": 28,
+   "ar": "لِتَقۡتُلَنِي",
+   "ml": "നീ എന്നെ കൊല്ലുവാൻ വേണ്ടി",
+   "en": "in order that you may kill me"
+  },
+  {
+   "verse": 28,
+   "ar": "مَآ أَنَا۠",
+   "ml": "ഞാനല്ല",
+   "en": "I am not"
+  },
+  {
+   "verse": 28,
+   "ar": "بِبَاسِطٖ",
+   "ml": "നീട്ടുന്ന (വിരുത്തുന്ന)വൻ, നീട്ടുന്നവനേ",
+   "en": "one who stretches out (spreads out), not at all one who stretches out"
+  },
+  {
+   "verse": 28,
+   "ar": "يَدِيَ",
+   "ml": "എന്റെ കൈ",
+   "en": "my hand"
+  },
+  {
+   "verse": 28,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിന്റെ നേരെ",
+   "en": "towards you"
+  },
+  {
+   "verse": 28,
+   "ar": "لِأَقۡتُلَكَۖ",
+   "ml": "ഞാൻ നിന്നെ കൊല്ലുവാൻ വേണ്ടി",
+   "en": "in order that I may kill you"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنِّيٓ",
+   "ml": "നിശ്ചയമായും ഞാൻ",
+   "en": "surely I"
+  },
+  {
+   "verse": 28,
+   "ar": "أَخَافُ",
+   "ml": "ഞാൻ ഭയപ്പെടുന്നു",
+   "en": "I fear"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "رَبَّ ٱلۡعَٰلَمِينَ",
+   "ml": "ലോക രക്ഷിതാവായ",
+   "en": "the Lord of the worlds"
+  },
+  {
+   "verse": 29,
+   "ar": "إِنِّيٓ أُرِيدُ",
+   "ml": "നിശ്ചയമായും ഞാൻ ഉദ്ദേശിക്കുന്നു",
+   "en": "surely I intend"
+  },
+  {
+   "verse": 29,
+   "ar": "أَن تَبُوٓأَ",
+   "ml": "നീ മടങ്ങു(സമ്പാദിക്കു-ഏൽക്കു-വഹിക്കു)വാൻ",
+   "en": "that you return (earn - take on - bear)"
+  },
+  {
+   "verse": 29,
+   "ar": "بِإِثۡمِي",
+   "ml": "എന്റെ കുറ്റം കൊണ്ട് (കുറ്റവും)",
+   "en": "with my guilt (my guilt too)"
+  },
+  {
+   "verse": 29,
+   "ar": "وَإِثۡمِكَ",
+   "ml": "നിന്റെ കുറ്റവും",
+   "en": "and your guilt"
+  },
+  {
+   "verse": 29,
+   "ar": "فَتَكُونَ",
+   "ml": "അങ്ങനെ നീ ആയിരിക്കുക",
+   "en": "so that you will be"
+  },
+  {
+   "verse": 29,
+   "ar": "مِنۡ أَصۡحَٰبِ",
+   "ml": "ആൾക്കാരിൽ പെട്ട(വൻ)",
+   "en": "(one) among the people"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلنَّارِۚ",
+   "ml": "നരകത്തിന്റെ",
+   "en": "of the Fire"
+  },
+  {
+   "verse": 29,
+   "ar": "وَذَٰلِكَ",
+   "ml": "അതാകട്ടെ",
+   "en": "and that, moreover"
+  },
+  {
+   "verse": 29,
+   "ar": "جَزَـٰٓؤُاْ",
+   "ml": "പ്രതിഫലമാകുന്നു",
+   "en": "is the recompense"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളുടെ",
+   "en": "of the wrongdoers"
+  },
+  {
+   "verse": 30,
+   "ar": "فَطَوَّعَتۡ",
+   "ml": "എന്നിട്ടു വഴിപ്പെട്ടു, വഴങ്ങി",
+   "en": "then gave in, gave way"
+  },
+  {
+   "verse": 30,
+   "ar": "لَهُۥ",
+   "ml": "അവന്",
+   "en": "to him"
+  },
+  {
+   "verse": 30,
+   "ar": "نَفۡسُهُۥ",
+   "ml": "അവന്റെ ആത്മാവ്, സ്വന്തം (മനസ്സ്)",
+   "en": "his soul, his own (mind)"
+  },
+  {
+   "verse": 30,
+   "ar": "قَتۡلَ",
+   "ml": "കൊലക്ക്, കൊല്ലുന്നതിന്",
+   "en": "to the killing, to killing"
+  },
+  {
+   "verse": 30,
+   "ar": "أَخِيهِ",
+   "ml": "തന്റെ സഹോദരന്റെ, സഹോദരനെ",
+   "en": "of his brother, the brother"
+  },
+  {
+   "verse": 30,
+   "ar": "فَقَتَلَهُۥ",
+   "ml": "അങ്ങനെ അവൻ അവനെ കൊന്നു",
+   "en": "so he killed him"
+  },
+  {
+   "verse": 30,
+   "ar": "فَأَصۡبَحَ",
+   "ml": "അങ്ങനെ (അതിനാൽ) അവൻ (ആയി)",
+   "en": "so (therefore) he (became)"
+  },
+  {
+   "verse": 30,
+   "ar": "مِنَ ٱلۡخَٰسِرِينَ",
+   "ml": "നഷ്ടക്കാരിൽ പെട്ട(വൻ)",
+   "en": "(one) among the losers"
+  },
+  {
+   "verse": 31,
+   "ar": "فَبَعَثَ",
+   "ml": "അപ്പോൾ അയച്ചു, നിയോഗിച്ചു",
+   "en": "then sent, appointed"
+  },
+  {
+   "verse": 31,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 31,
+   "ar": "غُرَابٗا",
+   "ml": "ഒരു കാക്കയെ",
+   "en": "a crow"
+  },
+  {
+   "verse": 31,
+   "ar": "يَبۡحَثُ",
+   "ml": "അത് കുഴിച്ചു നോക്കി (അന്വേഷണം നടത്തി)ക്കൊണ്ട്",
+   "en": "it digging and searching (carrying out a search)"
+  },
+  {
+   "verse": 31,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the ground"
+  },
+  {
+   "verse": 31,
+   "ar": "لِيُرِيَهُۥ",
+   "ml": "അവന് കാണിച്ചു കൊടുക്കുവാൻ വേണ്ടി",
+   "en": "in order to show him"
+  },
+  {
+   "verse": 31,
+   "ar": "كَيۡفَ يُوَٰرِي",
+   "ml": "അവൻ എങ്ങിനെ മറക്കും (മൂടും) എന്ന്",
+   "en": "how he should conceal (cover)"
+  },
+  {
+   "verse": 31,
+   "ar": "سَوۡءَةَ",
+   "ml": "നഗ്ന ജഢം",
+   "en": "the naked corpse"
+  },
+  {
+   "verse": 31,
+   "ar": "أَخِيهِۚ",
+   "ml": "തന്റെ സഹോദരന്റെ",
+   "en": "of his brother"
+  },
+  {
+   "verse": 31,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 31,
+   "ar": "يَٰوَيۡلَتَىٰٓ",
+   "ml": "എന്റെ കഷ്ടമേ, നാശമേ",
+   "en": "woe is me, ruin is me"
+  },
+  {
+   "verse": 31,
+   "ar": "أَعَجَزۡتُ",
+   "ml": "ഞാൻ സാധിക്കാതായോ, എനിക്കു കഴിയാതായോ",
+   "en": "have I become incapable, have I become unable"
+  },
+  {
+   "verse": 31,
+   "ar": "أَنۡ أَكُونَ",
+   "ml": "ഞാനായിരിക്കുവാൻ",
+   "en": "to be"
+  },
+  {
+   "verse": 31,
+   "ar": "مِثۡلَ",
+   "ml": "പോലെ, തുല്യം, മാതിരി",
+   "en": "like, equal to, the like of"
+  },
+  {
+   "verse": 31,
+   "ar": "هَٰذَا ٱلۡغُرَابِ",
+   "ml": "ഈ കാക്കയുടെ",
+   "en": "this crow's"
+  },
+  {
+   "verse": 31,
+   "ar": "فَأُوَٰرِيَ",
+   "ml": "എന്നിട്ട് ഞാൻ (മൂടി) മറക്കുവാൻ",
+   "en": "and then for me to conceal (cover over)"
+  },
+  {
+   "verse": 31,
+   "ar": "سَوۡءَةَ أَخِيۖ",
+   "ml": "എന്റെ സഹോദരന്റെ നഗ്നജഢം",
+   "en": "the naked corpse of my brother"
+  },
+  {
+   "verse": 31,
+   "ar": "فَأَصۡبَحَ",
+   "ml": "അങ്ങനെ അവനായിത്തീർന്നു",
+   "en": "so he became"
+  },
+  {
+   "verse": 31,
+   "ar": "مِنَ ٱلنَّـٰدِمِينَ",
+   "ml": "ഖേദക്കാരിൽ (സങ്കട)ക്കാരിൽ പെട്ട(വൻ).",
+   "en": "(one) among those of remorse, among those of (sorrow)."
+  },
+  {
+   "verse": 32,
+   "ar": "مِنۡ أَجۡلِ ذَٰلِكَ",
+   "ml": "അക്കാരണത്താൽ",
+   "en": "on account of that reason"
+  },
+  {
+   "verse": 32,
+   "ar": "كَتَبۡنَا",
+   "ml": "നാം നിയമിച്ചു, രേഖപ്പെടുത്തി",
+   "en": "We ordained, wrote down"
+  },
+  {
+   "verse": 32,
+   "ar": "عَلَىٰ بَنِيٓ إِسۡرَـٰٓءِيلَ",
+   "ml": "ഇസ്റാഈൽ സന്തതികളുടെ മേൽ",
+   "en": "upon the Children of Isra'il"
+  },
+  {
+   "verse": 32,
+   "ar": "أَنَّهُۥ",
+   "ml": "കാര്യം എന്ന്",
+   "en": "that the matter is"
+  },
+  {
+   "verse": 32,
+   "ar": "مَن قَتَلَ",
+   "ml": "ആരെങ്കിലും കൊന്നാൽ, ആർ കൊല ചെയ്തുവോ",
+   "en": "whoever kills, whoever has killed"
+  },
+  {
+   "verse": 32,
+   "ar": "نَفۡسَۢا",
+   "ml": "ഒരു ദേഹത്തെ, ആളെ",
+   "en": "a self, a person"
+  },
+  {
+   "verse": 32,
+   "ar": "بِغَيۡرِ",
+   "ml": "കൂടാതെ, അല്ലാതെ",
+   "en": "without, other than"
+  },
+  {
+   "verse": 32,
+   "ar": "نَفۡسٍ",
+   "ml": "ഒരു ദേഹം, ആൾ, ദേഹത്തിനു(പകരം)",
+   "en": "a self, a person, (in return) for a self"
+  },
+  {
+   "verse": 32,
+   "ar": "أَوۡ فَسَادٖ",
+   "ml": "അല്ലെങ്കിൽ കുഴപ്പം, കുഴപ്പത്തിന്, നാശത്തിന്",
+   "en": "or disorder, for disorder, for ruin"
+  },
+  {
+   "verse": 32,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the land"
+  },
+  {
+   "verse": 32,
+   "ar": "فَكَأَنَّمَا قَتَلَ",
+   "ml": "എന്നാലവൻ കൊന്നത്പോലെയാകുന്നു",
+   "en": "then it is as though he had killed"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱلنَّاسَ",
+   "ml": "മനുഷ്യരെ",
+   "en": "mankind"
+  },
+  {
+   "verse": 32,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവൻ",
+   "en": "entirely"
+  },
+  {
+   "verse": 32,
+   "ar": "وَمَنۡ أَحۡيَاهَا",
+   "ml": "ആരെങ്കിലും അതിനെ ജീവിപ്പിച്ചാൽ",
+   "en": "and whoever gives life to it"
+  },
+  {
+   "verse": 32,
+   "ar": "فَكَأَنَّمَآ أَحۡيَا",
+   "ml": "എന്നാലവൻ ജീവിപ്പിച്ചത്പോലെയാകുന്നു",
+   "en": "then it is as though he had given life"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱلنَّاسَ",
+   "ml": "മനുഷ്യരെ",
+   "en": "to mankind"
+  },
+  {
+   "verse": 32,
+   "ar": "جَمِيعٗاۚ",
+   "ml": "മുഴുവൻ",
+   "en": "entirely"
+  },
+  {
+   "verse": 32,
+   "ar": "وَلَقَدۡ جَآءَتۡهُمۡ",
+   "ml": "അവർക്ക് വരുകയുണ്ടായിട്ടുണ്ട്, തീർച്ചയായും വന്നിരിക്കുന്നു",
+   "en": "and there has come to them, surely have come"
+  },
+  {
+   "verse": 32,
+   "ar": "رُسُلُنَا",
+   "ml": "നമ്മുടെ റസൂലുകൾ, ദൂതന്മാർ",
+   "en": "Our Rasuls, messengers"
+  },
+  {
+   "verse": 32,
+   "ar": "بِٱلۡبَيِّنَٰتِ",
+   "ml": "വ്യക്തമായ തെളിവുകളുമായി",
+   "en": "with clear proofs"
+  },
+  {
+   "verse": 32,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ, അനന്തരം",
+   "en": "then, thereafter"
+  },
+  {
+   "verse": 32,
+   "ar": "إِنَّ كَثِيرٗا",
+   "ml": "വളരെ (ആളുകൾ)",
+   "en": "many (people)"
+  },
+  {
+   "verse": 32,
+   "ar": "مِّنۡهُم",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 32,
+   "ar": "بَعۡدَ ذَٰلِكَ",
+   "ml": "അതിന് ശേഷം",
+   "en": "after that"
+  },
+  {
+   "verse": 32,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the land"
+  },
+  {
+   "verse": 32,
+   "ar": "لَمُسۡرِفُونَ",
+   "ml": "അതിരു കവിഞ്ഞ (വിട്ട)വർതന്നെ.",
+   "en": "are indeed ones who exceed (go beyond) the bounds."
+  }
+ ]
+}
