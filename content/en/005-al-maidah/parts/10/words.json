@@ -1,0 +1,622 @@
+{
+ "words": [
+  {
+   "verse": 49,
+   "ar": "وَأَنِ ٱحۡكُم",
+   "ml": "നീ വിധിക്കണമെന്നും",
+   "en": "and that you must judge"
+  },
+  {
+   "verse": 49,
+   "ar": "بَيۡنَهُم",
+   "ml": "അവർക്കിടയിൽ",
+   "en": "between them"
+  },
+  {
+   "verse": 49,
+   "ar": "بِمَآ أَنزَلَ",
+   "ml": "അവതരിപ്പിച്ചതു പ്രകാരം",
+   "en": "according to what has sent down"
+  },
+  {
+   "verse": 49,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 49,
+   "ar": "وَلَا تَتَّبِعۡ",
+   "ml": "നീ പിൻപറ്റുകയും ചെയ്യരുത്(എന്നും)",
+   "en": "and (that) you must not follow"
+  },
+  {
+   "verse": 49,
+   "ar": "أَهۡوَآءَهُمۡ",
+   "ml": "അവരുടെ ഇച്ഛകളെ",
+   "en": "their desires"
+  },
+  {
+   "verse": 49,
+   "ar": "وَٱحۡذَرۡهُمۡ",
+   "ml": "അവരെ നീ കരുതി (കാത്തു-ശ്രദ്ധിച്ചു-ജാഗ്രതയോടെ)യിരിക്കുകയും ചെയ്യുക",
+   "en": "and be heedful (on guard - attentive - with vigilance) of them"
+  },
+  {
+   "verse": 49,
+   "ar": "أَن يَفۡتِنُوكَ",
+   "ml": "അവർ നിന്നെ കുഴപ്പത്തിലാക്കുന്ന (തെറ്റിച്ചു കളയുന്ന)തിനെക്കുറിച്ച്",
+   "en": "about their putting you into trouble (making you go wrong)"
+  },
+  {
+   "verse": 49,
+   "ar": "عَنۢ بَعۡضِ",
+   "ml": "ചിലതിനെ വിട്ട്, ചിലരിൽ നിന്ന്",
+   "en": "away from some, from some"
+  },
+  {
+   "verse": 49,
+   "ar": "مَآ أَنزَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അവതരിപ്പിച്ചതിലെ",
+   "en": "of what Allah has sent down"
+  },
+  {
+   "verse": 49,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്, നിന്നിലേക്ക്",
+   "en": "to you, towards you"
+  },
+  {
+   "verse": 49,
+   "ar": "فَإِن تَوَلَّوۡاْ",
+   "ml": "എനി അവർ തിരിഞ്ഞു പോകുന്ന പക്ഷം",
+   "en": "now, in case they turn away"
+  },
+  {
+   "verse": 49,
+   "ar": "فَٱعۡلَمۡ",
+   "ml": "അപ്പോൾ നീ അറിയുക",
+   "en": "then know"
+  },
+  {
+   "verse": 49,
+   "ar": "أَنَّمَا يُرِيدُ",
+   "ml": "ഉദ്ദേശിക്കുകതന്നെയാണെന്ന്",
+   "en": "that (He) indeed intends"
+  },
+  {
+   "verse": 49,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 49,
+   "ar": "أَن يُصِيبَهُم",
+   "ml": "അവർക്ക് (അവരെ) ബാധിപ്പിക്കുവാൻ, വിപത്തു വരുത്തുവാൻ",
+   "en": "to make (it) befall them (them), to bring calamity"
+  },
+  {
+   "verse": 49,
+   "ar": "بِبَعۡضِ",
+   "ml": "ചിലത് നിമിത്തം",
+   "en": "because of some"
+  },
+  {
+   "verse": 49,
+   "ar": "ذُنُوبِهِمۡ",
+   "ml": "അവരുടെ പാപങ്ങളിലെ",
+   "en": "of their sins"
+  },
+  {
+   "verse": 49,
+   "ar": "وَإِنَّ كَثِيرٗا",
+   "ml": "നിശ്ചയമായും വളരെ (ആളുകൾ)",
+   "en": "surely many (people)"
+  },
+  {
+   "verse": 49,
+   "ar": "مِّنَ ٱلنَّاسِ",
+   "ml": "മനുഷ്യരിൽ നിന്ന്",
+   "en": "from mankind"
+  },
+  {
+   "verse": 49,
+   "ar": "لَفَٰسِقُونَ",
+   "ml": "തോന്നിയവാസികൾ തന്നെ",
+   "en": "are indeed wayward"
+  },
+  {
+   "verse": 50,
+   "ar": "أَفَحُكۡمَ",
+   "ml": "അപ്പോൾ വിധിയെയോ",
+   "en": "then, is it the ruling"
+  },
+  {
+   "verse": 50,
+   "ar": "ٱلۡجَٰهِلِيَّةِ",
+   "ml": "ജാഹിലിയ്യത്തിന്റെ, അജ്ഞാനകാലത്തെ",
+   "en": "of the Jahiliyyah, of the age of ignorance"
+  },
+  {
+   "verse": 50,
+   "ar": "يَبۡغُونَ",
+   "ml": "അവർ തേടുന്നു, അന്വേഷിക്കുന്നു",
+   "en": "they seek, they search for"
+  },
+  {
+   "verse": 50,
+   "ar": "وَمَنۡ أَحۡسَنُ",
+   "ml": "അധികം നല്ലവൻ ആരുണ്ട്, (ആരാണ്)",
+   "en": "who is there who is better, (who is)"
+  },
+  {
+   "verse": 50,
+   "ar": "مِنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കാൾ",
+   "en": "than Allah"
+  },
+  {
+   "verse": 50,
+   "ar": "حُكۡمٗا",
+   "ml": "വിധിയാൽ, വിധി",
+   "en": "in ruling, ruling"
+  },
+  {
+   "verse": 50,
+   "ar": "لِّقَوۡمٖ",
+   "ml": "ഒരു ജനതക്ക്",
+   "en": "for a people"
+  },
+  {
+   "verse": 50,
+   "ar": "يُوقِنُونَ",
+   "ml": "ഉറപ്പിക്കുന്ന, ഉറച്ചു വിശ്വസിക്കുന്ന",
+   "en": "who are certain, who firmly believe"
+  },
+  {
+   "verse": 51,
+   "ar": "۞يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 51,
+   "ar": "لَا تَتَّخِذُواْ",
+   "ml": "നിങ്ങൾ ആക്കരുത്, സ്വീകരിക്കരുത്",
+   "en": "do not make, do not take"
+  },
+  {
+   "verse": 51,
+   "ar": "ٱلۡيَهُودَ",
+   "ml": "യഹൂദികളെ",
+   "en": "the Jews"
+  },
+  {
+   "verse": 51,
+   "ar": "وَٱلنَّصَٰرَىٰٓ",
+   "ml": "നസ്വ്റാനി (ക്രിസ്ത്യാനി)കളെയും",
+   "en": "and the Nasranis (Christians)"
+  },
+  {
+   "verse": 51,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "മിത്രങ്ങൾ, ബന്ധുക്കൾ, ഉടയവർ, സഹായികൾ, കൈകാര്യക്കാർ",
+   "en": "friends, kinsmen, masters, helpers, managers"
+  },
+  {
+   "verse": 51,
+   "ar": "بَعۡضُهُمۡ",
+   "ml": "അവരിൽ ചിലർ",
+   "en": "some of them"
+  },
+  {
+   "verse": 51,
+   "ar": "أَوۡلِيَآءُ",
+   "ml": "മിത്രങ്ങളാകുന്നു, ബന്ധുക്കളാകുന്നു",
+   "en": "are friends, are kinsmen"
+  },
+  {
+   "verse": 51,
+   "ar": "بَعۡضٖ",
+   "ml": "ചിലരുടെ",
+   "en": "of some"
+  },
+  {
+   "verse": 51,
+   "ar": "وَمَن",
+   "ml": "ആരെങ്കിലും",
+   "en": "whoever"
+  },
+  {
+   "verse": 51,
+   "ar": "يَتَوَلَّهُم",
+   "ml": "അവരോട് മൈത്രിസ്ഥാപിച്ചാൽ, അവരെ ബന്ധുവാക്കിയാൽ",
+   "en": "if (he) establishes friendship with them, if (he) makes them kinsmen"
+  },
+  {
+   "verse": 51,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 51,
+   "ar": "فَإِنَّهُۥ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അവൻ",
+   "en": "then surely he"
+  },
+  {
+   "verse": 51,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ പെട്ടവനാണ്",
+   "en": "is one belonging to them"
+  },
+  {
+   "verse": 51,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 51,
+   "ar": "لَا يَهۡدِي",
+   "ml": "സന്മാർഗത്തിലാക്കുക (വഴിചേർക്കുക)യില്ല",
+   "en": "will not put on the right path (guide on the way)"
+  },
+  {
+   "verse": 51,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "the people"
+  },
+  {
+   "verse": 51,
+   "ar": "ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളായ",
+   "en": "who are wrongdoers"
+  },
+  {
+   "verse": 52,
+   "ar": "فَتَرَى",
+   "ml": "എന്നാൽ നീ കാണും, നിനക്ക് കാണാം",
+   "en": "then you will see, you can see"
+  },
+  {
+   "verse": 52,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവരെ",
+   "en": "those who"
+  },
+  {
+   "verse": 52,
+   "ar": "فِي قُلُوبِهِم",
+   "ml": "അവരുടെ ഹൃദയങ്ങളിലുണ്ട്",
+   "en": "there is in their hearts"
+  },
+  {
+   "verse": 52,
+   "ar": "مَّرَضٞ",
+   "ml": "ഒരു രോഗം, വല്ല രോഗവും",
+   "en": "a disease, some disease"
+  },
+  {
+   "verse": 52,
+   "ar": "يُسَٰرِعُونَ",
+   "ml": "അവർ ധൃതികൂട്ടുന്നതായി",
+   "en": "as hastening"
+  },
+  {
+   "verse": 52,
+   "ar": "فِيهِمۡ",
+   "ml": "അവരിൽ",
+   "en": "in them"
+  },
+  {
+   "verse": 52,
+   "ar": "يَقُولُونَ",
+   "ml": "അവർ പറയുന്നു, പറഞ്ഞുകൊണ്ട്",
+   "en": "they say, saying"
+  },
+  {
+   "verse": 52,
+   "ar": "نَخۡشَىٰٓ",
+   "ml": "ഞങ്ങൾ ഭയപ്പെടുന്നു",
+   "en": "we fear"
+  },
+  {
+   "verse": 52,
+   "ar": "أَن تُصِيبَنَا",
+   "ml": "ഞങ്ങളെ ബാധിക്കുമെന്ന്",
+   "en": "that (it) will befall us"
+  },
+  {
+   "verse": 52,
+   "ar": "دَآئِرَةٞ",
+   "ml": "വല്ല അത്യാഹിതവും",
+   "en": "some disaster"
+  },
+  {
+   "verse": 52,
+   "ar": "فَعَسَى ٱللَّهُ",
+   "ml": "എന്നാൽ അല്ലാഹു ആയേക്കാം",
+   "en": "but Allah may"
+  },
+  {
+   "verse": 52,
+   "ar": "أَن يَأۡتِيَ",
+   "ml": "വരുക, വരുവാൻ",
+   "en": "come, to come"
+  },
+  {
+   "verse": 52,
+   "ar": "بِٱلۡفَتۡحِ",
+   "ml": "വിജയം കൊണ്ട്",
+   "en": "with victory"
+  },
+  {
+   "verse": 52,
+   "ar": "أَوۡ أَمۡرٖ",
+   "ml": "അല്ലെങ്കിൽ വല്ല കാര്യവും",
+   "en": "or some matter"
+  },
+  {
+   "verse": 52,
+   "ar": "مِّنۡ عِندِهِۦ",
+   "ml": "തന്റെ പക്കൽ നിന്ന്",
+   "en": "from Him"
+  },
+  {
+   "verse": 52,
+   "ar": "فَيُصۡبِحُواْ",
+   "ml": "അങ്ങനെ അവരായിത്തീരും, ആയിരിക്കുക",
+   "en": "so they will become, be"
+  },
+  {
+   "verse": 52,
+   "ar": "عَلَىٰ مَآ أَسَرُّواْ",
+   "ml": "അവർ രഹസ്യമാക്കി വെച്ചതിനെപ്പറ്റി",
+   "en": "about what they kept secret"
+  },
+  {
+   "verse": 52,
+   "ar": "فِيٓ أَنفُسِهِمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങളിൽ, മനസ്സുകളിൽ",
+   "en": "in their own selves, in their minds"
+  },
+  {
+   "verse": 52,
+   "ar": "نَٰدِمِينَ",
+   "ml": "ഖേദിക്കുന്നവർ, ഖേദക്കാർ",
+   "en": "ones who regret, regretful ones"
+  },
+  {
+   "verse": 53,
+   "ar": "وَيَقُولُ",
+   "ml": "പറയുകയും ചെയ്യും",
+   "en": "and will say"
+  },
+  {
+   "verse": 53,
+   "ar": "ٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "വിശ്വസിച്ചവർ",
+   "en": "those who have believed"
+  },
+  {
+   "verse": 53,
+   "ar": "أَهَـٰٓؤُلَآءِ",
+   "ml": "ഇക്കൂട്ടരോ",
+   "en": "is it these people"
+  },
+  {
+   "verse": 53,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യൊതൊരു കൂട്ടർ",
+   "en": "the group who"
+  },
+  {
+   "verse": 53,
+   "ar": "أَقۡسَمُواْ",
+   "ml": "അവർ സത്യം ചെയ്തു (ഉറപ്പിച്ചു)",
+   "en": "they swore (confirmed)"
+  },
+  {
+   "verse": 53,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കൊണ്ട്, അല്ലാഹുവിൽ",
+   "en": "by Allah, by Allah"
+  },
+  {
+   "verse": 53,
+   "ar": "جَهۡدَ",
+   "ml": "കഴിവത് (ഞെരുങ്ങിയത്-അദ്ധ്വാനം)",
+   "en": "as far as possible (the utmost - the exertion)"
+  },
+  {
+   "verse": 53,
+   "ar": "أَيۡمَٰنِهِمۡ",
+   "ml": "തങ്ങളുടെ സത്യങ്ങളിൽ [جَهۡدَ أَيۡمَٰنِهِمۡ തങ്ങളുടെ കഴിവു പ്രകാരമുള്ള സത്യം]",
+   "en": "in their oaths [جَهۡدَ أَيۡمَٰنِهِمۡ an oath according to their capacity]"
+  },
+  {
+   "verse": 53,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 53,
+   "ar": "لَمَعَكُمۡ",
+   "ml": "നിങ്ങളുടെ കൂടെത്തന്നെ (എന്ന്)",
+   "en": "are indeed with you (that)"
+  },
+  {
+   "verse": 53,
+   "ar": "حَبِطَتۡ",
+   "ml": "പൊളിഞ്ഞു (നിഷ്ഫലമായി)",
+   "en": "have collapsed (have become fruitless)"
+  },
+  {
+   "verse": 53,
+   "ar": "أَعۡمَٰلُهُمۡ",
+   "ml": "അവരുടെ പ്രവൃത്തികൾ",
+   "en": "their deeds"
+  },
+  {
+   "verse": 53,
+   "ar": "فَأَصۡبَحُواْ",
+   "ml": "അങ്ങനെ അവരായിത്തീർന്നു",
+   "en": "so they have become"
+  },
+  {
+   "verse": 53,
+   "ar": "خَٰسِرِينَ",
+   "ml": "നഷ്ടപ്പെട്ടവർ",
+   "en": "ones who have lost"
+  },
+  {
+   "verse": 54,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 54,
+   "ar": "مَن يَرۡتَدَّ",
+   "ml": "ആരെങ്കിലും മടങ്ങിക്കളഞ്ഞാൽ, (ഭ്രഷ്ടായിപ്പോകുന്ന പക്ഷം)",
+   "en": "if anyone turns back, (in case he becomes an outcast)"
+  },
+  {
+   "verse": 54,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 54,
+   "ar": "عَن دِينِهِۦ",
+   "ml": "തന്റെ മതത്തെ വിട്ട്",
+   "en": "leaving his religion"
+  },
+  {
+   "verse": 54,
+   "ar": "فَسَوۡفَ",
+   "ml": "എന്നാൽ (അപ്പോൾ) വഴിയെ",
+   "en": "then (at that time) in due course"
+  },
+  {
+   "verse": 54,
+   "ar": "يَأۡتِي ٱللَّهُ",
+   "ml": "അല്ലാഹു വരും",
+   "en": "Allah will come"
+  },
+  {
+   "verse": 54,
+   "ar": "بِقَوۡمٖ",
+   "ml": "ഒരു ജനതയെക്കൊണ്ട്",
+   "en": "with a people"
+  },
+  {
+   "verse": 54,
+   "ar": "يُحِبُّهُمۡ",
+   "ml": "അവൻ അവരെ സ്നേഹിക്കും",
+   "en": "He will love them"
+  },
+  {
+   "verse": 54,
+   "ar": "وَيُحِبُّونَهُۥٓ",
+   "ml": "അവർ അവനെയും സ്നേഹിക്കും",
+   "en": "they will love Him, too"
+  },
+  {
+   "verse": 54,
+   "ar": "أَذِلَّةٍ",
+   "ml": "എളിയവരായ",
+   "en": "who are lowly ones"
+  },
+  {
+   "verse": 54,
+   "ar": "عَلَى ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളോട്",
+   "en": "towards the true believers"
+  },
+  {
+   "verse": 54,
+   "ar": "أَعِزَّةٍ",
+   "ml": "പ്രതാപവാന്മാരായ, ഗൗരമുള്ളവർ",
+   "en": "who are majestic ones, ones having dignity"
+  },
+  {
+   "verse": 54,
+   "ar": "عَلَى ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളോട്",
+   "en": "towards the unbelievers"
+  },
+  {
+   "verse": 54,
+   "ar": "يُجَٰهِدُونَ",
+   "ml": "അവർ സമരം ചെയ്യും",
+   "en": "they will struggle"
+  },
+  {
+   "verse": 54,
+   "ar": "فِي سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മാർഗത്തിൽ",
+   "en": "in the way of Allah"
+  },
+  {
+   "verse": 54,
+   "ar": "وَلَا يَخَافُونَ",
+   "ml": "അവർ ഭയപ്പെടുകയില്ല",
+   "en": "they will not fear"
+  },
+  {
+   "verse": 54,
+   "ar": "لَوۡمَةَ",
+   "ml": "ആക്ഷേപം, ആരോപണം",
+   "en": "reproach, accusation"
+  },
+  {
+   "verse": 54,
+   "ar": "لَآئِمٖ",
+   "ml": "ഒരാക്ഷേപക്കാരന്റെയും",
+   "en": "of any reproacher"
+  },
+  {
+   "verse": 54,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 54,
+   "ar": "فَضۡلُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അനുഗ്രഹം (ദയവ്-ഔദാര്യം) ആകുന്നു",
+   "en": "is the favour of Allah (kindness - generosity)"
+  },
+  {
+   "verse": 54,
+   "ar": "يُؤۡتِيهِ",
+   "ml": "അവൻ അത് നൽകുന്നു, നൽകും",
+   "en": "He gives it, will give"
+  },
+  {
+   "verse": 54,
+   "ar": "مَن يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവർക്ക്",
+   "en": "to whom He intends"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱللَّهُ وَٰسِعٌ",
+   "ml": "അല്ലാഹു വിശാലനാണ്",
+   "en": "Allah is Vast"
+  },
+  {
+   "verse": 54,
+   "ar": "عَلِيمٌ",
+   "ml": "(സർവ്വ)ജ്ഞനാണ്.",
+   "en": "is (All-)Knowing."
+  }
+ ]
+}

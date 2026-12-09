@@ -1,0 +1,580 @@
+{
+ "words": [
+  {
+   "verse": 33,
+   "ar": "إِنَّمَا جَزَـٰٓؤُاْ",
+   "ml": "നിശ്ചയമായും പ്രതിഫലം (തന്നെ-മാത്രം)",
+   "en": "surely the recompense (indeed - only)"
+  },
+  {
+   "verse": 33,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടരുടെ",
+   "en": "of those who"
+  },
+  {
+   "verse": 33,
+   "ar": "يُحَارِبُونَ",
+   "ml": "പോരാടുന്ന, യുദ്ധം നടത്തുന്ന",
+   "en": "fight, wage war"
+  },
+  {
+   "verse": 33,
+   "ar": "ٱللَّهَ وَرَسُولَهُۥ",
+   "ml": "അല്ലാഹുവിനോടും അവന്റെ റസൂലിനോടും",
+   "en": "against Allah and against His Rasul"
+  },
+  {
+   "verse": 33,
+   "ar": "وَيَسۡعَوۡنَ",
+   "ml": "പരിശ്രമിക്കുക (അദ്ധ്വാനിക്കുക-പ്രവർത്തിക്കുക)യും ചെയ്യുന്നു",
+   "en": "and make effort (labour - work)"
+  },
+  {
+   "verse": 33,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ (നാട്ടിൽ)",
+   "en": "in the land (in the country)"
+  },
+  {
+   "verse": 33,
+   "ar": "فَسَادًا",
+   "ml": "കുഴപ്പത്തിന്",
+   "en": "for disorder"
+  },
+  {
+   "verse": 33,
+   "ar": "أَن يُقَتَّلُوٓاْ",
+   "ml": "അവർ ധാരാളം (നിർദ്ദയമായി) കൊല്ലപ്പെടുകയാണ്",
+   "en": "is that they be killed much (mercilessly)"
+  },
+  {
+   "verse": 33,
+   "ar": "أَوۡ يُصَلَّبُوٓاْ",
+   "ml": "അല്ലെങ്കിൽ (ധാരാളം) ക്രൂശിക്കപ്പെടുക",
+   "en": "or be crucified (much)"
+  },
+  {
+   "verse": 33,
+   "ar": "أَوۡ تُقَطَّعَ",
+   "ml": "അല്ലെങ്കിൽ (ധാരാളം) മുറിക്കപ്പെടുക",
+   "en": "or be cut off (much)"
+  },
+  {
+   "verse": 33,
+   "ar": "أَيۡدِيهِمۡ",
+   "ml": "അവരുടെ കൈകൾ",
+   "en": "their hands"
+  },
+  {
+   "verse": 33,
+   "ar": "وَأَرۡجُلُهُم",
+   "ml": "അവരുടെ കാലുകളും",
+   "en": "and their feet"
+  },
+  {
+   "verse": 33,
+   "ar": "مِّنۡ خِلَٰفٍ",
+   "ml": "എതിരിൽ നിന്നായി, എതിർവശത്തു നിന്ന്",
+   "en": "from opposite, from the opposite side"
+  },
+  {
+   "verse": 33,
+   "ar": "أَوۡ يُنفَوۡاْ",
+   "ml": "അല്ലെങ്കിൽ അവർ നിഷേധിക്ക(നീക്കം ചെയ്യ)പ്പെടുക (നാടു കടത്തപ്പെടുക)",
+   "en": "or that they be expelled (removed) (be banished)"
+  },
+  {
+   "verse": 33,
+   "ar": "مِنَ ٱلۡأَرۡضِۚ",
+   "ml": "ഭൂമിയിൽ (നാട്ടിൽ) നിന്ന്",
+   "en": "from the land (from the country)"
+  },
+  {
+   "verse": 33,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 33,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക് ഉണ്ട്താനും",
+   "en": "for them there is, moreover *[TN: in the book the gloss with താനും (\"moreover\") stands against لَهُمۡ and the plain അവർക്ക് against وَلَهُمۡ; in verses 36 and 37 അവർക്കുണ്ട്താനും glosses وَلَهُمۡ, so the two glosses here may have been exchanged in print.]*"
+  },
+  {
+   "verse": 33,
+   "ar": "خِزۡيٞ",
+   "ml": "അപമാനമാണ്, നിന്ദ്യതയാകുന്നു",
+   "en": "is a disgrace, is ignominy"
+  },
+  {
+   "verse": 33,
+   "ar": "فِي ٱلدُّنۡيَاۖ",
+   "ml": "ഇഹത്തിൽ",
+   "en": "in this world"
+  },
+  {
+   "verse": 33,
+   "ar": "وَلَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 33,
+   "ar": "فِي ٱلۡأٓخِرَةِ",
+   "ml": "പരലോകത്തിൽ",
+   "en": "in the Hereafter"
+  },
+  {
+   "verse": 33,
+   "ar": "عَذَابٌ عَظِيمٌ",
+   "ml": "വമ്പിച്ച ശിക്ഷ",
+   "en": "a great punishment"
+  },
+  {
+   "verse": 34,
+   "ar": "إِلَّا ٱلَّذِينَ",
+   "ml": "യാതൊരുവരൊഴികെ",
+   "en": "except those who"
+  },
+  {
+   "verse": 34,
+   "ar": "تَابُواْ",
+   "ml": "പശ്ചാത്തപിച്ച, അവർ ഖേദിച്ചു മടങ്ങി",
+   "en": "repented, they turned back in remorse"
+  },
+  {
+   "verse": 34,
+   "ar": "مِن قَبۡلِ",
+   "ml": "മുമ്പായി",
+   "en": "before"
+  },
+  {
+   "verse": 34,
+   "ar": "أَن تَقۡدِرُواْ",
+   "ml": "നിങ്ങൾക്കു കഴിയുന്നതിന്",
+   "en": "you are able"
+  },
+  {
+   "verse": 34,
+   "ar": "عَلَيۡهِمۡۖ",
+   "ml": "അവരുടെ മേൽ, അവരോട്",
+   "en": "upon them, towards them"
+  },
+  {
+   "verse": 34,
+   "ar": "فَٱعۡلَمُوٓاْ",
+   "ml": "എന്നാൽ നിങ്ങൾ അറിയുവിൻ, അറിയുക",
+   "en": "then know, know"
+  },
+  {
+   "verse": 34,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) എന്ന്",
+   "en": "that Allah (is)"
+  },
+  {
+   "verse": 34,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവൻ",
+   "en": "One who forgives much"
+  },
+  {
+   "verse": 34,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധി",
+   "en": "the Ever-Merciful"
+  },
+  {
+   "verse": 35,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱتَّقُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ സൂക്ഷിക്കുവിൻ",
+   "en": "guard against Allah"
+  },
+  {
+   "verse": 35,
+   "ar": "وَٱبۡتَغُوٓاْ",
+   "ml": "നിങ്ങൾ തേടുക (അന്വേഷിക്കുക)യും ചെയ്യുവിൻ",
+   "en": "and seek (search for)"
+  },
+  {
+   "verse": 35,
+   "ar": "إِلَيۡهِ",
+   "ml": "അവങ്കലേക്ക്",
+   "en": "to Him"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡوَسِيلَةَ",
+   "ml": "സമീപനമാർഗം",
+   "en": "the way of approach"
+  },
+  {
+   "verse": 35,
+   "ar": "وَجَٰهِدُواْ",
+   "ml": "നിങ്ങൾ സമരം ചെയ്കയും ചെയ്യുവിൻ",
+   "en": "and struggle"
+  },
+  {
+   "verse": 35,
+   "ar": "فِي سَبِيلِهِۦ",
+   "ml": "അവന്റെ മാർഗത്തിൽ",
+   "en": "in His way"
+  },
+  {
+   "verse": 35,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളായേക്കാം, ആകുവാൻ വേണ്ടി",
+   "en": "you may be, in order to be"
+  },
+  {
+   "verse": 35,
+   "ar": "تُفۡلِحُونَ",
+   "ml": "നിങ്ങൾ വിജയം പ്രാപിക്കുക",
+   "en": "you attain success"
+  },
+  {
+   "verse": 36,
+   "ar": "إِنَّ ٱلَّذِينَ كَفَرُواْ",
+   "ml": "നിശ്ചയമായും അവിശ്വസിച്ചവർ",
+   "en": "surely those who have disbelieved"
+  },
+  {
+   "verse": 36,
+   "ar": "لَوۡ أَنَّ لَهُم",
+   "ml": "അവർക്കുണ്ടായിരുന്നാലും",
+   "en": "even if they had"
+  },
+  {
+   "verse": 36,
+   "ar": "مَّا فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലുള്ളത്",
+   "en": "what is in the earth"
+  },
+  {
+   "verse": 36,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവൻ",
+   "en": "entirely"
+  },
+  {
+   "verse": 36,
+   "ar": "وَمِثۡلَهُۥ",
+   "ml": "അതുപോലുള്ളതും, അതിന്റെ അത്രയും",
+   "en": "and the like of it, as much as it"
+  },
+  {
+   "verse": 36,
+   "ar": "مَعَهُۥ",
+   "ml": "അതോടുകൂടി",
+   "en": "along with it"
+  },
+  {
+   "verse": 36,
+   "ar": "لِيَفۡتَدُواْ",
+   "ml": "അവർ തെണ്ടം നൽകുവാൻ (മോചനം നേടുവാൻ)",
+   "en": "in order that they may give ransom (obtain release) *[DOUBT: തെണ്ടം rendered “ransom”, as in earlier parts, where the meaning of this word is an open doubt.]*"
+  },
+  {
+   "verse": 36,
+   "ar": "بِهِۦ",
+   "ml": "അതുകൊണ്ട്, അതിനാൽ",
+   "en": "with it, by it"
+  },
+  {
+   "verse": 36,
+   "ar": "مِنۡ عَذَابِ",
+   "ml": "ശിക്ഷയിൽ നിന്ന്",
+   "en": "from the punishment"
+  },
+  {
+   "verse": 36,
+   "ar": "يَوۡمِ ٱلۡقِيَٰمَةِ",
+   "ml": "ക്വിയാമത്ത് നാളിലെ",
+   "en": "of the Day of Qiyamah"
+  },
+  {
+   "verse": 36,
+   "ar": "مَا تُقُبِّلَ",
+   "ml": "സ്വീകരിക്കപ്പെടുകയില്ല",
+   "en": "it will not be accepted"
+  },
+  {
+   "verse": 36,
+   "ar": "مِنۡهُمۡۖ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from them"
+  },
+  {
+   "verse": 36,
+   "ar": "وَلَهُمۡ",
+   "ml": "അവർക്കുണ്ട്താനും",
+   "en": "and for them there is"
+  },
+  {
+   "verse": 36,
+   "ar": "عَذَابٌ",
+   "ml": "ശിക്ഷ",
+   "en": "a punishment"
+  },
+  {
+   "verse": 36,
+   "ar": "أَلِيمٞ",
+   "ml": "വേദനയേറിയ",
+   "en": "painful"
+  },
+  {
+   "verse": 37,
+   "ar": "يُرِيدُونَ",
+   "ml": "അവർ ഉദ്ദേശിക്കും, ഉദ്യമിക്കും",
+   "en": "they will intend, they will endeavour"
+  },
+  {
+   "verse": 37,
+   "ar": "أَن يَخۡرُجُواْ",
+   "ml": "അവർ പുറത്തു പോകുവാൻ",
+   "en": "to go out"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنَ ٱلنَّارِ",
+   "ml": "നരകത്തിൽ നിന്ന്",
+   "en": "from Hell"
+  },
+  {
+   "verse": 37,
+   "ar": "وَمَا هُم",
+   "ml": "അവരല്ല താനും",
+   "en": "and they are not, moreover"
+  },
+  {
+   "verse": 37,
+   "ar": "بِخَٰرِجِينَ",
+   "ml": "പുറത്തുപോകുന്നവർ",
+   "en": "ones who go out"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنۡهَاۖ",
+   "ml": "അതിൽ നിന്ന്",
+   "en": "from it"
+  },
+  {
+   "verse": 37,
+   "ar": "وَلَهُمۡ",
+   "ml": "അവർക്കുണ്ട്താനും",
+   "en": "and for them there is"
+  },
+  {
+   "verse": 37,
+   "ar": "عَذَابٞ مُّقِيمٞ",
+   "ml": "നിലനിൽക്കുന്ന ശിക്ഷ",
+   "en": "a punishment that remains"
+  },
+  {
+   "verse": 38,
+   "ar": "وَٱلسَّارِقُ",
+   "ml": "മോഷ്ടിച്ചവൻ, കട്ടവൻ",
+   "en": "the man who has stolen, the man who has thieved"
+  },
+  {
+   "verse": 38,
+   "ar": "وَٱلسَّارِقَةُ",
+   "ml": "മോഷ്ടിച്ചവളും, കട്ടവളും",
+   "en": "and the woman who has stolen, and the woman who has thieved"
+  },
+  {
+   "verse": 38,
+   "ar": "فَٱقۡطَعُوٓاْ",
+   "ml": "നിങ്ങൾ മുറിക്കുവിൻ",
+   "en": "cut off"
+  },
+  {
+   "verse": 38,
+   "ar": "أَيۡدِيَهُمَا",
+   "ml": "അവർ രണ്ടാളുടെയും കൈകൾ",
+   "en": "the hands of both of them"
+  },
+  {
+   "verse": 38,
+   "ar": "جَزَآءَۢ",
+   "ml": "പ്രതിഫലമായിട്ട്, കൂലിയായിട്ട്",
+   "en": "as a recompense, as a wage"
+  },
+  {
+   "verse": 38,
+   "ar": "بِمَا كَسَبَا",
+   "ml": "അവർ സമ്പാദിച്ച (പ്രവർത്തിച്ച)തിന്",
+   "en": "for what they earned (worked)"
+  },
+  {
+   "verse": 38,
+   "ar": "نَكَٰلٗا",
+   "ml": "ഒരു (പാഠമായ) ശിക്ഷയായിട്ട്, കൂലിയായിട്ട്",
+   "en": "as a (lesson-giving) punishment, as a wage"
+  },
+  {
+   "verse": 38,
+   "ar": "مِّنَ ٱللَّهِۗ",
+   "ml": "അല്ലാഹുവിൽ നിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 38,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, for His part"
+  },
+  {
+   "verse": 38,
+   "ar": "عَزِيزٌ",
+   "ml": "പ്രതാപശാലിയാണ്",
+   "en": "is the Majestic"
+  },
+  {
+   "verse": 38,
+   "ar": "حَكِيمٞ",
+   "ml": "അഗാധജ്ഞനാണ്",
+   "en": "is Profoundly Knowing"
+  },
+  {
+   "verse": 39,
+   "ar": "فَمَن تَابَ",
+   "ml": "എന്നാൽ ആരെങ്കിലും പശ്ചാത്തപിച്ചാൽ, ആർ മടങ്ങിയോ",
+   "en": "but if anyone repents, whoever turns back"
+  },
+  {
+   "verse": 39,
+   "ar": "مِنۢ بَعۡدِ",
+   "ml": "ശേഷമായി",
+   "en": "after"
+  },
+  {
+   "verse": 39,
+   "ar": "ظُلۡمِهِۦ",
+   "ml": "തന്റെ അക്രമത്തിന്റെ",
+   "en": "his wrongdoing"
+  },
+  {
+   "verse": 39,
+   "ar": "وَأَصۡلَحَ",
+   "ml": "അവൻ നന്നായിത്തീരുകയും, (കർമം) നന്നാക്കുകയും",
+   "en": "and he becomes good, and makes (deeds) good"
+  },
+  {
+   "verse": 39,
+   "ar": "فَإِنَّ ٱللَّهَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അല്ലാഹു",
+   "en": "then surely Allah"
+  },
+  {
+   "verse": 39,
+   "ar": "يَتُوبُ عَلَيۡهِۚ",
+   "ml": "അവന്റെ പശ്ചാത്താപം സ്വീകരിക്കും",
+   "en": "will accept his repentance"
+  },
+  {
+   "verse": 39,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 39,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is One who forgives much"
+  },
+  {
+   "verse": 39,
+   "ar": "رَّحِيمٌ",
+   "ml": "കരുണാനിധിയാണ്",
+   "en": "is the Ever-Merciful"
+  },
+  {
+   "verse": 40,
+   "ar": "أَلَمۡ تَعۡلَمۡ",
+   "ml": "നീ അറിയുകയില്ലേ, നിനക്കറിഞ്ഞുകൂടേ",
+   "en": "do you not know, do you not know"
+  },
+  {
+   "verse": 40,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "لَهُۥ",
+   "ml": "അവന്നാണ്, അവന്റെതാണ് (എന്ന്)",
+   "en": "is His, belongs to Him (that)"
+  },
+  {
+   "verse": 40,
+   "ar": "مُلۡكُ",
+   "ml": "രാജത്വം, രാജാധിപത്യം",
+   "en": "kingship, sovereign dominion"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളുടെ",
+   "en": "of the heavens"
+  },
+  {
+   "verse": 40,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയുടെയും",
+   "en": "and of the earth"
+  },
+  {
+   "verse": 40,
+   "ar": "يُعَذِّبُ",
+   "ml": "അവൻ ശിക്ഷിക്കും, ശിക്ഷിക്കുന്നു",
+   "en": "He will punish, He punishes"
+  },
+  {
+   "verse": 40,
+   "ar": "مَن يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവരെ",
+   "en": "whom He intends"
+  },
+  {
+   "verse": 40,
+   "ar": "وَيَغۡفِرُ",
+   "ml": "അവൻ പൊറുക്കുകയും ചെയ്യും, ചെയ്യുന്നു",
+   "en": "and He will forgive, and does"
+  },
+  {
+   "verse": 40,
+   "ar": "لِمَن يَشَآءُۗ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവർക്ക്",
+   "en": "whom He intends"
+  },
+  {
+   "verse": 40,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "عَلَىٰ كُلِّ شَيۡءٖ",
+   "ml": "എല്ലാ കാര്യത്തിനും, വസ്തുവിനും",
+   "en": "over every matter, every thing"
+  },
+  {
+   "verse": 40,
+   "ar": "قَدِيرٞ",
+   "ml": "കഴിവുള്ളവനാണ്",
+   "en": "is One who has power"
+  }
+ ]
+}

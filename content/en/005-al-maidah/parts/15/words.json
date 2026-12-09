@@ -1,0 +1,610 @@
+{
+ "words": [
+  {
+   "verse": 90,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 90,
+   "ar": "إِنَّمَا ٱلۡخَمۡرُ",
+   "ml": "നിശ്ചയമായും (തന്നെ-മാത്രം) കള്ള് (മദ്യം)",
+   "en": "surely (indeed - only) liquor (alcohol)"
+  },
+  {
+   "verse": 90,
+   "ar": "وَٱلۡمَيۡسِرُ",
+   "ml": "മയ്സിറും (ചൂതാട്ടവും)",
+   "en": "and maisir (and gambling)"
+  },
+  {
+   "verse": 90,
+   "ar": "وَٱلۡأَنصَابُ",
+   "ml": "ബലിപീഠങ്ങളും, പ്രതിഷ്ഠകളും",
+   "en": "and altars, and installed images"
+  },
+  {
+   "verse": 90,
+   "ar": "وَٱلۡأَزۡلَٰمُ",
+   "ml": "അമ്പുകോലുകളും",
+   "en": "and arrow-shafts"
+  },
+  {
+   "verse": 90,
+   "ar": "رِجۡسٞ",
+   "ml": "മ്ലേച്ഛം (തന്നെ-മാത്രം)ആകുന്നു",
+   "en": "are (indeed - only) filth"
+  },
+  {
+   "verse": 90,
+   "ar": "مِّنۡ عَمَلِ",
+   "ml": "പ്രവർത്തനത്തിൽ പെട്ട",
+   "en": "from among the work"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلشَّيۡطَٰنِ",
+   "ml": "പിശാചിന്റെ",
+   "en": "of Satan"
+  },
+  {
+   "verse": 90,
+   "ar": "فَٱجۡتَنِبُوهُ",
+   "ml": "അതിനാൽ അതിനെ നിങ്ങൾ വർജ്ജിക്കുവിൻ, വെടിയുവിൻ",
+   "en": "therefore avoid it, abandon it"
+  },
+  {
+   "verse": 90,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളായേക്കാം",
+   "en": "you may be"
+  },
+  {
+   "verse": 90,
+   "ar": "تُفۡلِحُونَ",
+   "ml": "നിങ്ങൾ വിജയം പ്രാപിക്കും",
+   "en": "you will attain success"
+  },
+  {
+   "verse": 91,
+   "ar": "إِنَّمَا يُرِيدُ",
+   "ml": "നിശ്ചയമായും ഉദ്ദേശിക്കുകതന്നെ (മാത്രം) ചെയ്യുന്നു",
+   "en": "surely does indeed (only) intend"
+  },
+  {
+   "verse": 91,
+   "ar": "ٱلشَّيۡطَٰنُ",
+   "ml": "പിശാച്",
+   "en": "Satan"
+  },
+  {
+   "verse": 91,
+   "ar": "أَن يُوقِعَ",
+   "ml": "ഉണ്ടാക്കുവാൻ (തന്നെ-മാത്രം)",
+   "en": "to bring about (indeed - only)"
+  },
+  {
+   "verse": 91,
+   "ar": "بَيۡنَكُمُ",
+   "ml": "നിങ്ങൾക്കിടയിൽ",
+   "en": "among you"
+  },
+  {
+   "verse": 91,
+   "ar": "ٱلۡعَدَٰوَةَ",
+   "ml": "ശത്രുത",
+   "en": "enmity"
+  },
+  {
+   "verse": 91,
+   "ar": "وَٱلۡبَغۡضَآءَ",
+   "ml": "വിദ്വേഷവും",
+   "en": "and hatred"
+  },
+  {
+   "verse": 91,
+   "ar": "فِي ٱلۡخَمۡرِ",
+   "ml": "കള്ളിൽ (കള്ളിലൂടെ)",
+   "en": "in liquor (through liquor)"
+  },
+  {
+   "verse": 91,
+   "ar": "وَٱلۡمَيۡسِرِ",
+   "ml": "മൈസിറിലും",
+   "en": "and in maisir"
+  },
+  {
+   "verse": 91,
+   "ar": "وَيَصُدَّكُمۡ",
+   "ml": "നിങ്ങളെ തടയു(തടുക്കു)വാനും",
+   "en": "and to hinder (hold back) you"
+  },
+  {
+   "verse": 91,
+   "ar": "عَن ذِكۡرِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെ ഓർമിക്കുന്നതിൽ നിന്ന്",
+   "en": "from remembering Allah"
+  },
+  {
+   "verse": 91,
+   "ar": "وَعَنِ ٱلصَّلَوٰةِ",
+   "ml": "നമസ്കാരത്തിൽ നിന്നും",
+   "en": "and from the prayer"
+  },
+  {
+   "verse": 91,
+   "ar": "فَهَلۡ أَنتُم",
+   "ml": "എന്നാൽ (അതിനാൽ) നിങ്ങൾ ആകുന്നുവോ",
+   "en": "then (therefore) are you"
+  },
+  {
+   "verse": 91,
+   "ar": "مُّنتَهُونَ",
+   "ml": "വിരമിക്കുന്നവർ",
+   "en": "ones who desist"
+  },
+  {
+   "verse": 92,
+   "ar": "وَأَطِيعُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ അനുസരിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and obey Allah"
+  },
+  {
+   "verse": 92,
+   "ar": "وَأَطِيعُواْ ٱلرَّسُولَ",
+   "ml": "റസൂലിനെയും നിങ്ങൾ അനുസരിക്കുവിൻ",
+   "en": "and obey the Rasul too"
+  },
+  {
+   "verse": 92,
+   "ar": "وَٱحۡذَرُواْ",
+   "ml": "നിങ്ങൾ കാത്തുകൊള്ളുക (ജാഗ്രത വെക്കുക)യും ചെയ്യുക",
+   "en": "and guard (keep vigilance)"
+  },
+  {
+   "verse": 92,
+   "ar": "فَإِن تَوَلَّيۡتُمۡ",
+   "ml": "എനി നിങ്ങൾ തിരിഞ്ഞുകളഞ്ഞെങ്കിൽ",
+   "en": "now if you have turned away"
+  },
+  {
+   "verse": 92,
+   "ar": "فَٱعۡلَمُوٓاْ",
+   "ml": "നിങ്ങൾ അറിയുവിൻ",
+   "en": "know"
+  },
+  {
+   "verse": 92,
+   "ar": "أَنَّمَا",
+   "ml": "മാത്രമെന്ന്, നിശ്ചയമായും എന്ന്",
+   "en": "that only, that surely"
+  },
+  {
+   "verse": 92,
+   "ar": "عَلَىٰ رَسُولِنَا",
+   "ml": "നമ്മുടെ റസൂലിന്റെ മേൽ (ഉള്ളത്)",
+   "en": "(what there is) upon Our Rasul"
+  },
+  {
+   "verse": 92,
+   "ar": "ٱلۡبَلَٰغُ",
+   "ml": "പ്രബോധനം, എത്തിക്കൽ (മാത്രമാണെന്ന്)",
+   "en": "is preaching, conveying (only)"
+  },
+  {
+   "verse": 92,
+   "ar": "ٱلۡمُبِينُ",
+   "ml": "പ്രത്യക്ഷമായ, വ്യക്തമായ",
+   "en": "manifest, clear"
+  },
+  {
+   "verse": 93,
+   "ar": "لَيۡسَ",
+   "ml": "ഇല്ല",
+   "en": "there is not"
+  },
+  {
+   "verse": 93,
+   "ar": "عَلَى ٱلَّذِينَ",
+   "ml": "യാതൊരുവരുടെ മേൽ",
+   "en": "upon those who"
+  },
+  {
+   "verse": 93,
+   "ar": "ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ച",
+   "en": "believed"
+  },
+  {
+   "verse": 93,
+   "ar": "وَعَمِلُواْ",
+   "ml": "പ്രവർത്തിക്കുകയും ചെയ്ത",
+   "en": "and did"
+  },
+  {
+   "verse": 93,
+   "ar": "ٱلصَّـٰلِحَٰتِ",
+   "ml": "സൽകർമങ്ങൾ",
+   "en": "good deeds"
+  },
+  {
+   "verse": 93,
+   "ar": "جُنَاحٞ",
+   "ml": "കുറ്റം, തെറ്റ്",
+   "en": "offence, wrong"
+  },
+  {
+   "verse": 93,
+   "ar": "فِيمَا طَعِمُوٓاْ",
+   "ml": "അവർ ഭക്ഷിച്ചതിൽ",
+   "en": "in what they ate"
+  },
+  {
+   "verse": 93,
+   "ar": "إِذَا مَا ٱتَّقَواْ",
+   "ml": "അവർ സൂക്ഷിച്ചാൽ",
+   "en": "if they guard"
+  },
+  {
+   "verse": 93,
+   "ar": "وَّءَامَنُواْ",
+   "ml": "അവർ വിശ്വസിക്കുകയും",
+   "en": "and they believe"
+  },
+  {
+   "verse": 93,
+   "ar": "وَعَمِلُواْ",
+   "ml": "അവർ പ്രവർത്തിക്കുകയും",
+   "en": "and they do"
+  },
+  {
+   "verse": 93,
+   "ar": "ٱلصَّـٰلِحَٰتِ",
+   "ml": "സൽക്കർമങ്ങളെ",
+   "en": "good deeds"
+  },
+  {
+   "verse": 93,
+   "ar": "ثُمَّ ٱتَّقَواْ",
+   "ml": "പിന്നെയും അവർ സൂക്ഷിച്ചു",
+   "en": "again they guarded"
+  },
+  {
+   "verse": 93,
+   "ar": "وَّءَامَنُواْ",
+   "ml": "അവർ വിശ്വസിക്കുകയും ചെയ്തു",
+   "en": "and they believed"
+  },
+  {
+   "verse": 93,
+   "ar": "ثُمَّ ٱتَّقَواْ",
+   "ml": "പിന്നെയും അവർ സൂക്ഷിച്ചു",
+   "en": "again they guarded"
+  },
+  {
+   "verse": 93,
+   "ar": "وَّأَحۡسَنُواْ",
+   "ml": "അവർ നന്മ (സുകൃതം) പ്രവർത്തിക്കുകയും",
+   "en": "and they do good (well)"
+  },
+  {
+   "verse": 93,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു, അല്ലാഹുവാകട്ടെ",
+   "en": "Allah, and Allah, for His part"
+  },
+  {
+   "verse": 93,
+   "ar": "يُحِبُّ",
+   "ml": "സ്നേഹിക്കുന്നു, ഇഷ്ടപ്പെടുന്നു",
+   "en": "loves, likes"
+  },
+  {
+   "verse": 93,
+   "ar": "ٱلۡمُحۡسِنِينَ",
+   "ml": "നന്മ (സുകൃതം) ചെയ്യുന്നവരെ",
+   "en": "those who do good (well)"
+  },
+  {
+   "verse": 94,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 94,
+   "ar": "لَيَبۡلُوَنَّكُمُ",
+   "ml": "നിശ്ചയമായും നിങ്ങളെ പരീക്ഷണം ചെയ്യുക തന്നെ ചെയ്യും",
+   "en": "surely will indeed test you"
+  },
+  {
+   "verse": 94,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 94,
+   "ar": "بِشَيۡءٖ",
+   "ml": "വല്ല വസ്തുവെയും കൊണ്ട്, വല്ലതും മുഖേന",
+   "en": "with some thing, by means of something"
+  },
+  {
+   "verse": 94,
+   "ar": "مِّنَ ٱلصَّيۡدِ",
+   "ml": "വേട്ടജന്തുവിൽപെട്ട",
+   "en": "from among the hunted animals"
+  },
+  {
+   "verse": 94,
+   "ar": "تَنَالُهُۥٓ",
+   "ml": "അതിനോട് എത്തുമാറ്, അതിനെ കിട്ടത്തക്കവണ്ണം",
+   "en": "such that they reach it, such that they get it"
+  },
+  {
+   "verse": 94,
+   "ar": "أَيۡدِيكُمۡ",
+   "ml": "നിങ്ങളുടെ കൈകൾ, കൈകൾക്ക്",
+   "en": "your hands, for hands"
+  },
+  {
+   "verse": 94,
+   "ar": "وَرِمَاحُكُمۡ",
+   "ml": "നിങ്ങളുടെ കുന്തങ്ങളും, കുന്തങ്ങൾക്കും",
+   "en": "and your spears, and for spears"
+  },
+  {
+   "verse": 94,
+   "ar": "لِيَعۡلَمَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അറിയുവാൻ വേണ്ടി",
+   "en": "in order that Allah may know"
+  },
+  {
+   "verse": 94,
+   "ar": "مَن يَخَافُهُۥ",
+   "ml": "അവനെ ഭയപ്പെടുന്നവനെ, ആർ ഭയപ്പെടുമെന്ന്",
+   "en": "the one who fears Him, who will fear"
+  },
+  {
+   "verse": 94,
+   "ar": "بِٱلۡغَيۡبِ",
+   "ml": "അദൃശ്യത്തിൽ (കാണാതെ)",
+   "en": "in the unseen (without seeing)"
+  },
+  {
+   "verse": 94,
+   "ar": "فَمَنِ",
+   "ml": "എന്നിട്ടു വല്ലവരും, ആർ",
+   "en": "then anyone, whoever"
+  },
+  {
+   "verse": 94,
+   "ar": "ٱعۡتَدَىٰ",
+   "ml": "അതിരുവിട്ടു(വെങ്കിൽ)",
+   "en": "overstepped the bounds (if)"
+  },
+  {
+   "verse": 94,
+   "ar": "بَعۡدَ ذَٰلِكَ",
+   "ml": "അതിനു ശേഷം",
+   "en": "after that"
+  },
+  {
+   "verse": 94,
+   "ar": "فَلَهُۥ عَذَابٌ",
+   "ml": "എന്നാലവന് ശിക്ഷയുണ്ടായിരിക്കും",
+   "en": "then for him there will be a punishment"
+  },
+  {
+   "verse": 94,
+   "ar": "أَلِيمٞ",
+   "ml": "വേദനയേറിയ",
+   "en": "painful"
+  },
+  {
+   "verse": 95,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 95,
+   "ar": "لَا تَقۡتُلُواْ",
+   "ml": "നിങ്ങൾ കൊലപ്പെടുത്തരുത്",
+   "en": "do not kill"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱلصَّيۡدَ",
+   "ml": "വേട്ട (വേട്ടയാടി പിടിക്കപ്പെടുന്ന) ജന്തുവെ",
+   "en": "the hunt (hunted-and-caught) animal"
+  },
+  {
+   "verse": 95,
+   "ar": "وَأَنتُمۡ",
+   "ml": "നിങ്ങൾ ആയിരിക്കെ",
+   "en": "while you are"
+  },
+  {
+   "verse": 95,
+   "ar": "حُرُمٞ",
+   "ml": "ഇഹ്റാം ചെയ്തവർ (ഇഹ്റാമിൽ പ്രവേശിച്ചവർ)",
+   "en": "ones who have done ihram (ones who have entered into ihram)"
+  },
+  {
+   "verse": 95,
+   "ar": "وَمَن قَتَلَهُۥ",
+   "ml": "അതിനെ ആരെങ്കിലും കൊല്ലുന്ന പക്ഷം",
+   "en": "in case anyone kills it"
+  },
+  {
+   "verse": 95,
+   "ar": "مِنكُم",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 95,
+   "ar": "مُّتَعَمِّدٗا",
+   "ml": "കൽപിച്ചു (കരുതി) കൂട്ടിയവനായിട്ട്",
+   "en": "as one who has done it deliberately (intending)"
+  },
+  {
+   "verse": 95,
+   "ar": "فَجَزَآءٞ",
+   "ml": "എന്നാൽ ഒരു പ്രതിഫലമാകുന്നു (വേണ്ടത്)",
+   "en": "then a recompense is (what is required)"
+  },
+  {
+   "verse": 95,
+   "ar": "مِّثۡلُ مَا",
+   "ml": "യാതൊന്നുപോലെയുള്ള, തുല്യമായി",
+   "en": "that which is like what, equal to"
+  },
+  {
+   "verse": 95,
+   "ar": "قَتَلَ",
+   "ml": "അവൻ കൊന്ന",
+   "en": "he killed"
+  },
+  {
+   "verse": 95,
+   "ar": "مِنَ ٱلنَّعَمِ",
+   "ml": "കാലി (ആടുമാടൊട്ടകം)കളിൽ നിന്ന്",
+   "en": "from the cattle (goats, cows and camels)"
+  },
+  {
+   "verse": 95,
+   "ar": "يَحۡكُمُ بِهِۦ",
+   "ml": "അതിനെപ്പറ്റി വിധി കൽപിക്കും",
+   "en": "will pronounce judgement about it"
+  },
+  {
+   "verse": 95,
+   "ar": "ذَوَا عَدۡلٖ",
+   "ml": "രണ്ടു നീതിമാന്മാർ",
+   "en": "two just men"
+  },
+  {
+   "verse": 95,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 95,
+   "ar": "هَدۡيَۢا",
+   "ml": "ബലിമൃഗമായിക്കൊണ്ട്",
+   "en": "as a sacrificial animal"
+  },
+  {
+   "verse": 95,
+   "ar": "بَٰلِغَ ٱلۡكَعۡبَةِ",
+   "ml": "കഅ്ബത്തിങ്കൽ എത്തുന്ന",
+   "en": "that reaches the Ka'bah"
+  },
+  {
+   "verse": 95,
+   "ar": "أَوۡ كَفَّـٰرَةٞ",
+   "ml": "അല്ലെങ്കിൽ ഒരു പ്രായശ്ചിത്തം",
+   "en": "or an atonement"
+  },
+  {
+   "verse": 95,
+   "ar": "طَعَامُ",
+   "ml": "അതായത് ഭക്ഷണം",
+   "en": "that is, food"
+  },
+  {
+   "verse": 95,
+   "ar": "مَسَٰكِينَ",
+   "ml": "സാധുക്കളുടെ, പാവങ്ങൾക്ക്",
+   "en": "of poor people, for the needy"
+  },
+  {
+   "verse": 95,
+   "ar": "أَوۡ عَدۡلُ",
+   "ml": "അല്ലെങ്കിൽ കിടയായത്, സമാനമായത്",
+   "en": "or what is matching, what is equivalent"
+  },
+  {
+   "verse": 95,
+   "ar": "ذَٰلِكَ",
+   "ml": "അതിന്റെ, അതിന്",
+   "en": "of that, to that"
+  },
+  {
+   "verse": 95,
+   "ar": "صِيَامٗا",
+   "ml": "നോമ്പ്, നോമ്പായിട്ട്",
+   "en": "fasting, as fasting"
+  },
+  {
+   "verse": 95,
+   "ar": "لِّيَذُوقَ",
+   "ml": "അവൻ രുചി നോക്കു (ആസ്വദിക്കു-അനുഭവിക്കു)വാൻ വേണ്ടി",
+   "en": "in order that he may taste (savour - experience)"
+  },
+  {
+   "verse": 95,
+   "ar": "وَبَالَ",
+   "ml": "ദോഷം, കെടുതി, ദുഷ്ഫലം",
+   "en": "the ill, the harm, the evil result"
+  },
+  {
+   "verse": 95,
+   "ar": "أَمۡرِهِۦ",
+   "ml": "അവന്റെ കാര്യത്തിന്റെ",
+   "en": "of his affair"
+  },
+  {
+   "verse": 95,
+   "ar": "عَفَا ٱللَّهُ",
+   "ml": "അല്ലാഹു മാപ്പു നൽകിയിരിക്കുന്നു",
+   "en": "Allah has pardoned"
+  },
+  {
+   "verse": 95,
+   "ar": "عَمَّا سَلَفَ",
+   "ml": "മുൻകഴിഞ്ഞതിനെക്കുറിച്ച്",
+   "en": "concerning what has gone before"
+  },
+  {
+   "verse": 95,
+   "ar": "وَمَنۡ عَادَ",
+   "ml": "വല്ലവരും മടങ്ങിയാൽ, (ആവർത്തിച്ചാൽ-വീണ്ടും ചെയ്താൽ)",
+   "en": "if anyone returns, (if he repeats - if he does it again)"
+  },
+  {
+   "verse": 95,
+   "ar": "فَيَنتَقِمُ",
+   "ml": "അപ്പോൾ ശിക്ഷാ (പ്രതികാര) നടപടിയെടുക്കും",
+   "en": "then will take punitive (retributive) action"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 95,
+   "ar": "مِنۡهُ",
+   "ml": "അവനോട്, അവനെക്കുറിച്ച്",
+   "en": "against him, concerning him"
+  },
+  {
+   "verse": 95,
+   "ar": "وَٱللَّهُ عَزِيزٞ",
+   "ml": "അല്ലാഹു പ്രതാപശാലിയാകുന്നു",
+   "en": "Allah is Majestic"
+  },
+  {
+   "verse": 95,
+   "ar": "ذُو ٱنتِقَامٍ",
+   "ml": "ശിക്ഷാ (പ്രതികാര) നടപടിയെടുക്കുന്നവൻ",
+   "en": "One who takes punitive (retributive) action"
+  }
+ ]
+}

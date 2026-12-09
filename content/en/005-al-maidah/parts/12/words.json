@@ -1,0 +1,796 @@
+{
+ "words": [
+  {
+   "verse": 64,
+   "ar": "وَقَالَتِ ٱلۡيَهُودُ",
+   "ml": "യഹൂദികൾ പറഞ്ഞു, പറയുന്നു",
+   "en": "the Jews said, say"
+  },
+  {
+   "verse": 64,
+   "ar": "يَدُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ കൈ",
+   "en": "the hand of Allah"
+  },
+  {
+   "verse": 64,
+   "ar": "مَغۡلُولَةٌ",
+   "ml": "ബന്ധിക്കപ്പെട്ടതാണ്, കൂടുക്കപ്പെട്ടതാണ്",
+   "en": "is bound, is tied up"
+  },
+  {
+   "verse": 64,
+   "ar": "غُلَّتۡ",
+   "ml": "ബന്ധിക്കപ്പെടട്ടെ, ബന്ധിക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "may they be bound, they have been bound"
+  },
+  {
+   "verse": 64,
+   "ar": "أَيۡدِيهِمۡ",
+   "ml": "അവരുടെ കൈകൾ",
+   "en": "their hands"
+  },
+  {
+   "verse": 64,
+   "ar": "وَلُعِنُواْ",
+   "ml": "അവർ ശപിക്കപ്പെടുകയും ചെയ്യട്ടെ, ശപിക്കപ്പെടുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and may they be cursed, and they have been cursed"
+  },
+  {
+   "verse": 64,
+   "ar": "بِمَا قَالُواْ",
+   "ml": "അവർ പറഞ്ഞതു നിമിത്തം",
+   "en": "because of what they said"
+  },
+  {
+   "verse": 64,
+   "ar": "بَلۡ",
+   "ml": "പക്ഷേ, എന്നാൽ",
+   "en": "but, however"
+  },
+  {
+   "verse": 64,
+   "ar": "يَدَاهُ",
+   "ml": "അവന്റെ രണ്ടു കൈകൾ",
+   "en": "His two hands"
+  },
+  {
+   "verse": 64,
+   "ar": "مَبۡسُوطَتَانِ",
+   "ml": "വിരുത്ത(പരത്ത-നിവർത്ത)പ്പെട്ടതാണ്",
+   "en": "are spread (outspread - stretched) out"
+  },
+  {
+   "verse": 64,
+   "ar": "يُنفِقُ",
+   "ml": "അവൻ ചിലവഴിക്കും",
+   "en": "He will spend"
+  },
+  {
+   "verse": 64,
+   "ar": "كَيۡفَ يَشَآءُ",
+   "ml": "അവൻ എങ്ങിനെ ഉദ്ദേശിക്കുന്നുവോ (അങ്ങിനെ), ഉദ്ദേശിക്കുന്ന പ്രകാരം",
+   "en": "however He wills (so), in the manner He wills"
+  },
+  {
+   "verse": 64,
+   "ar": "وَلَيَزِيدَنَّ",
+   "ml": "അവൻ വർദ്ധിപ്പിക്കുകതന്നെ ചെയ്യും",
+   "en": "it will indeed increase"
+  },
+  {
+   "verse": 64,
+   "ar": "كَثِيرٗا مِّنۡهُم",
+   "ml": "അവരിൽ നിന്നു ധാരാളം പേർക്കും",
+   "en": "for many of them"
+  },
+  {
+   "verse": 64,
+   "ar": "مَّآ أُنزِلَ",
+   "ml": "അവതരിപ്പിക്കപ്പെട്ടത്",
+   "en": "what has been sent down"
+  },
+  {
+   "verse": 64,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്, നിന്നിലേക്ക്",
+   "en": "to you, towards you"
+  },
+  {
+   "verse": 64,
+   "ar": "مِن رَّبِّكَ",
+   "ml": "നിന്റെ റബ്ബിൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 64,
+   "ar": "طُغۡيَٰنٗا",
+   "ml": "അതിരു കവിച്ചൽ, ധിക്കാരം",
+   "en": "transgression of bounds, defiance"
+  },
+  {
+   "verse": 64,
+   "ar": "وَكُفۡرٗا",
+   "ml": "അവിശ്വാസവും",
+   "en": "and unbelief"
+  },
+  {
+   "verse": 64,
+   "ar": "وَأَلۡقَيۡنَا",
+   "ml": "നാം ഇടുകയും (ഏർപ്പെടുത്തുകയും) ചെയ്തിരിക്കുന്നു",
+   "en": "and We have put (and set up)"
+  },
+  {
+   "verse": 64,
+   "ar": "بَيۡنَهُمُ",
+   "ml": "അവർക്കിടയിൽ",
+   "en": "among them"
+  },
+  {
+   "verse": 64,
+   "ar": "ٱلۡعَدَٰوَةَ",
+   "ml": "ശത്രുത",
+   "en": "enmity"
+  },
+  {
+   "verse": 64,
+   "ar": "وَٱلۡبَغۡضَآءَ",
+   "ml": "വിദ്വേഷവും, ഈർഷ്യതയും",
+   "en": "and hatred, and spite"
+  },
+  {
+   "verse": 64,
+   "ar": "إِلَىٰ يَوۡمِ ٱلۡقِيَٰمَةِ",
+   "ml": "ക്വിയാമത്തുനാൾ വരെ",
+   "en": "until the Day of Qiyamah"
+  },
+  {
+   "verse": 64,
+   "ar": "كُلَّمَآ أَوۡقَدُواْ",
+   "ml": "അവർ കത്തിക്കുമ്പോഴെല്ലാം",
+   "en": "whenever they kindle"
+  },
+  {
+   "verse": 64,
+   "ar": "نَارٗا",
+   "ml": "തീ",
+   "en": "a fire"
+  },
+  {
+   "verse": 64,
+   "ar": "لِّلۡحَرۡبِ",
+   "ml": "യുദ്ധത്തിന്, പടക്ക്",
+   "en": "for war, for battle"
+  },
+  {
+   "verse": 64,
+   "ar": "أَطۡفَأَهَا",
+   "ml": "അതിനെ കെടുത്തുന്നതാണ്",
+   "en": "puts it out"
+  },
+  {
+   "verse": 64,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 64,
+   "ar": "وَيَسۡعَوۡنَ",
+   "ml": "അവർ പരിശ്രമിക്കു(അദ്ധ്വാനിക്കു)കയും ചെയ്യുന്നു",
+   "en": "and they strive (toil)"
+  },
+  {
+   "verse": 64,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the earth"
+  },
+  {
+   "verse": 64,
+   "ar": "فَسَادٗا",
+   "ml": "കുഴപ്പത്തിന്, നാശത്തിന്",
+   "en": "for mischief, for ruin"
+  },
+  {
+   "verse": 64,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, as for Him"
+  },
+  {
+   "verse": 64,
+   "ar": "لَا يُحِبُّ",
+   "ml": "ഇഷ്ടപ്പെടുകയില്ല",
+   "en": "does not like"
+  },
+  {
+   "verse": 64,
+   "ar": "ٱلۡمُفۡسِدِينَ",
+   "ml": "കുഴപ്പം (നാശം) ഉണ്ടാക്കുന്നവരെ",
+   "en": "those who make mischief (ruin)"
+  },
+  {
+   "verse": 65,
+   "ar": "وَلَوۡ أَنَّ",
+   "ml": "ആയിരുന്നെങ്കിൽ",
+   "en": "if it had been that"
+  },
+  {
+   "verse": 65,
+   "ar": "أَهۡلَ ٱلۡكِتَٰبِ",
+   "ml": "വേദക്കാർ",
+   "en": "the People of the Scripture"
+  },
+  {
+   "verse": 65,
+   "ar": "ءَامَنُواْ",
+   "ml": "അവർ വിശ്വസിച്ചു",
+   "en": "they believed"
+  },
+  {
+   "verse": 65,
+   "ar": "وَٱتَّقَوۡاْ",
+   "ml": "അവർ സൂക്ഷിക്കുകയും ചെയ്തു",
+   "en": "and they guarded"
+  },
+  {
+   "verse": 65,
+   "ar": "لَكَفَّرۡنَا",
+   "ml": "നാം മൂടിക്കളയുക(മറക്കുക) തന്നെ ചെയ്യുമായിരുന്നു",
+   "en": "We would indeed have covered over (hidden)"
+  },
+  {
+   "verse": 65,
+   "ar": "عَنۡهُمۡ",
+   "ml": "അവർക്ക്, അവരിൽ നിന്ന്",
+   "en": "for them, from them"
+  },
+  {
+   "verse": 65,
+   "ar": "سَيِّـَٔاتِهِمۡ",
+   "ml": "അവരുടെ തിന്മകളെ",
+   "en": "their evil deeds"
+  },
+  {
+   "verse": 65,
+   "ar": "وَلَأَدۡخَلۡنَٰهُمۡ",
+   "ml": "അവരെ നാം പ്രവേശിപ്പിക്കുകയുംതന്നെ ചെയ്യും",
+   "en": "and We will indeed make them enter"
+  },
+  {
+   "verse": 65,
+   "ar": "جَنَّـٰتِ",
+   "ml": "സ്വർഗങ്ങളിൽ",
+   "en": "into the Gardens"
+  },
+  {
+   "verse": 65,
+   "ar": "ٱلنَّعِيمِ",
+   "ml": "സുഖാനുഗ്രഹത്തിന്റെ",
+   "en": "of bliss"
+  },
+  {
+   "verse": 66,
+   "ar": "وَلَوۡ أَنَّهُمۡ أَقَامُواْ",
+   "ml": "അവർ നിലനിർത്തിയിരുന്നുവെങ്കിൽ",
+   "en": "if they had kept up"
+  },
+  {
+   "verse": 66,
+   "ar": "ٱلتَّوۡرَىٰةَ",
+   "ml": "തൗറാത്തിനെ",
+   "en": "the Torah"
+  },
+  {
+   "verse": 66,
+   "ar": "وَٱلۡإِنجِيلَ",
+   "ml": "ഇൻജീലിനെയും",
+   "en": "and the Injil"
+  },
+  {
+   "verse": 66,
+   "ar": "وَمَآ أُنزِلَ",
+   "ml": "അവതരിപ്പിക്കപ്പെട്ടതിനെയും",
+   "en": "and what has been sent down"
+  },
+  {
+   "verse": 66,
+   "ar": "إِلَيۡهِم",
+   "ml": "അവരിലേക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 66,
+   "ar": "مِّن رَّبِّهِمۡ",
+   "ml": "അവരുടെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from their Rabb"
+  },
+  {
+   "verse": 66,
+   "ar": "لَأَكَلُواْ",
+   "ml": "അവർ തിന്നുക തന്നെ ചെയ്യുമായിരുന്നു",
+   "en": "they would indeed have eaten"
+  },
+  {
+   "verse": 66,
+   "ar": "مِن فَوۡقِهِمۡ",
+   "ml": "അവരുടെ മീതെ (മുകൾ ഭാഗത്തു) നിന്ന്",
+   "en": "from above them (from the upper part)"
+  },
+  {
+   "verse": 66,
+   "ar": "وَمِن تَحۡتِ",
+   "ml": "താഴെ (അടിഭാഗത്തു)നിന്നും",
+   "en": "and from below (from the bottom part)"
+  },
+  {
+   "verse": 66,
+   "ar": "أَرۡجُلِهِم",
+   "ml": "അവരുടെ കാലുകളുടെ",
+   "en": "of their feet"
+  },
+  {
+   "verse": 66,
+   "ar": "مِّنۡهُمۡ",
+   "ml": "അവരിൽ ഉണ്ട്",
+   "en": "among them there is"
+  },
+  {
+   "verse": 66,
+   "ar": "أُمَّةٞ",
+   "ml": "ഒരു സമുദായം (സമൂഹം)",
+   "en": "a community (body)"
+  },
+  {
+   "verse": 66,
+   "ar": "مُّقۡتَصِدَةٞ",
+   "ml": "മിതത്വം പാലിക്കുന്ന, മദ്ധ്യാവസ്ഥ സ്വീകരിക്കുന്ന",
+   "en": "that observes moderation, that adopts a middle state"
+  },
+  {
+   "verse": 66,
+   "ar": "وَكَثِيرٞ مِّنۡهُمۡ",
+   "ml": "അവരിൽ വളരെ പേർ",
+   "en": "and many of them"
+  },
+  {
+   "verse": 66,
+   "ar": "سَآءَ",
+   "ml": "വളരെ ചീത്ത",
+   "en": "very evil"
+  },
+  {
+   "verse": 66,
+   "ar": "مَا يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിച്ചുകൊണ്ടിരിക്കുന്നത്",
+   "en": "is what they keep doing"
+  },
+  {
+   "verse": 67,
+   "ar": "يَـٰٓأَيُّهَا ٱلرَّسُولُ",
+   "ml": "ഹേ, റസൂലേ",
+   "en": "O Rasul"
+  },
+  {
+   "verse": 67,
+   "ar": "بَلِّغۡ",
+   "ml": "നീ എത്തിക്കുക",
+   "en": "convey"
+  },
+  {
+   "verse": 67,
+   "ar": "مَآ أُنزِلَ إِلَيۡكَ",
+   "ml": "നിനക്ക് അവതരിപ്പിക്കപ്പെട്ടത്",
+   "en": "what has been sent down to you"
+  },
+  {
+   "verse": 67,
+   "ar": "مِن رَّبِّكَ",
+   "ml": "നിന്റെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 67,
+   "ar": "وَإِن لَّمۡ تَفۡعَلۡ",
+   "ml": "എന്നാൽ നീ ചെയ്തില്ലെങ്കിൽ",
+   "en": "but if you do not do"
+  },
+  {
+   "verse": 67,
+   "ar": "فَمَا بَلَّغۡتَ",
+   "ml": "നീ എത്തിച്ചില്ല",
+   "en": "you have not conveyed"
+  },
+  {
+   "verse": 67,
+   "ar": "رِسَالَتَهُۥ",
+   "ml": "അവന്റെ ദൗത്യത്തെ",
+   "en": "His mission"
+  },
+  {
+   "verse": 67,
+   "ar": "وَٱللَّهُ يَعۡصِمُكَ",
+   "ml": "അല്ലാഹു നിന്നെ കാക്കും, രക്ഷിക്കും",
+   "en": "Allah will guard you, will protect you"
+  },
+  {
+   "verse": 67,
+   "ar": "مِنَ ٱلنَّاسِ",
+   "ml": "മനുഷ്യരിൽ നിന്ന്",
+   "en": "from mankind"
+  },
+  {
+   "verse": 67,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 67,
+   "ar": "لَا يَهۡدِي",
+   "ml": "നേർമാർഗത്തിലാക്കുകയില്ല",
+   "en": "will not put on the straight path"
+  },
+  {
+   "verse": 67,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "the people"
+  },
+  {
+   "verse": 67,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളായ",
+   "en": "who are unbelievers"
+  },
+  {
+   "verse": 68,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 68,
+   "ar": "يَـٰٓأَهۡلَ ٱلۡكِتَٰبِ",
+   "ml": "വേദക്കാരേ",
+   "en": "O People of the Scripture"
+  },
+  {
+   "verse": 68,
+   "ar": "لَسۡتُمۡ",
+   "ml": "നിങ്ങളല്ല",
+   "en": "you are not"
+  },
+  {
+   "verse": 68,
+   "ar": "عَلَىٰ شَيۡءٍ",
+   "ml": "യാതൊന്നിലും, ഒരു കാര്യത്തിലും",
+   "en": "on anything at all, on any matter"
+  },
+  {
+   "verse": 68,
+   "ar": "حَتَّىٰ تُقِيمُواْ",
+   "ml": "നിങ്ങൾ നിലനിറുത്തുവോളം",
+   "en": "until you keep up"
+  },
+  {
+   "verse": 68,
+   "ar": "ٱلتَّوۡرَىٰةَ",
+   "ml": "തൗറാത്തിനെ",
+   "en": "the Torah"
+  },
+  {
+   "verse": 68,
+   "ar": "وَٱلۡإِنجِيلَ",
+   "ml": "ഇൻജീലിനെയും",
+   "en": "and the Injil"
+  },
+  {
+   "verse": 68,
+   "ar": "وَمَآ أُنزِلَ إِلَيۡكُم",
+   "ml": "നിങ്ങൾക്ക് അവതരിപ്പിക്കപ്പെട്ടതും",
+   "en": "and what has been sent down to you"
+  },
+  {
+   "verse": 68,
+   "ar": "مِّن رَّبِّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 68,
+   "ar": "وَلَيَزِيدَنَّ",
+   "ml": "വർദ്ധിപ്പിക്കുക തന്നെ ചെയ്യും",
+   "en": "it will indeed increase"
+  },
+  {
+   "verse": 68,
+   "ar": "كَثِيرٗا مِّنۡهُم",
+   "ml": "അവരിൽ നിന്ന് വളരെ പേർക്കും",
+   "en": "for many from among them"
+  },
+  {
+   "verse": 68,
+   "ar": "مَّآ أُنزِلَ إِلَيۡكَ",
+   "ml": "നിനക്ക് അവതരിപ്പിക്കപ്പെട്ടത്",
+   "en": "what has been sent down to you"
+  },
+  {
+   "verse": 68,
+   "ar": "مِن رَّبِّكَ",
+   "ml": "നിന്റെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 68,
+   "ar": "طُغۡيَٰنٗا",
+   "ml": "ധിക്കാരം, അതിക്രമം, അതിരുകവിയൽ",
+   "en": "defiance, transgression, transgression of bounds"
+  },
+  {
+   "verse": 68,
+   "ar": "وَكُفۡرٗا",
+   "ml": "അവിശ്വാസവും",
+   "en": "and unbelief"
+  },
+  {
+   "verse": 68,
+   "ar": "فَلَا تَأۡسَ",
+   "ml": "അതിനാൽ നീ വ്യസനപ്പെടേണ്ടാ, സങ്കടപ്പെടരുത്",
+   "en": "therefore you need not grieve, do not be sad"
+  },
+  {
+   "verse": 68,
+   "ar": "عَلَى ٱلۡقَوۡمِ",
+   "ml": "ജനങ്ങളുടെ മേൽ",
+   "en": "over the people"
+  },
+  {
+   "verse": 68,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളായ",
+   "en": "who are unbelievers"
+  },
+  {
+   "verse": 69,
+   "ar": "إِنَّ ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "നിശ്ചയമായും വിശ്വസിച്ചവർ",
+   "en": "surely those who have believed"
+  },
+  {
+   "verse": 69,
+   "ar": "وَٱلَّذِينَ هَادُواْ",
+   "ml": "യഹൂദരായവരും",
+   "en": "and those who are Jews"
+  },
+  {
+   "verse": 69,
+   "ar": "وَٱلصَّـٰبِـُٔونَ",
+   "ml": "‘സ്വാബിഉ’കളും",
+   "en": "and the ‘Sabi'u’s"
+  },
+  {
+   "verse": 69,
+   "ar": "وَٱلنَّصَٰرَىٰ",
+   "ml": "ക്രിസ്ത്യാനികളും,",
+   "en": "and the Christians,"
+  },
+  {
+   "verse": 69,
+   "ar": "مَنۡ ءَامَنَ",
+   "ml": "ആർ വിശ്വസിച്ചു",
+   "en": "whoever believed"
+  },
+  {
+   "verse": 69,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 69,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യദിനത്തിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 69,
+   "ar": "وَعَمِلَ",
+   "ml": "പ്രവർത്തിക്കുകയും ചെയ്തു",
+   "en": "and did"
+  },
+  {
+   "verse": 69,
+   "ar": "صَٰلِحٗا",
+   "ml": "സൽകർമം",
+   "en": "good deeds"
+  },
+  {
+   "verse": 69,
+   "ar": "فَلَا خَوۡفٌ",
+   "ml": "എന്നാൽ ഭയമില്ല",
+   "en": "then there is no fear"
+  },
+  {
+   "verse": 69,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 69,
+   "ar": "وَلَا هُمۡ يَحۡزَنُونَ",
+   "ml": "അവർ വ്യസനിക്കുന്നതുമല്ല.",
+   "en": "nor are they ones who grieve."
+  },
+  {
+   "verse": 70,
+   "ar": "لَقَدۡ أَخَذۡنَا",
+   "ml": "തീർച്ചയായും നാം വാങ്ങി",
+   "en": "certainly We took"
+  },
+  {
+   "verse": 70,
+   "ar": "مِيثَٰقَ",
+   "ml": "ഉറപ്പ്, കരാർ",
+   "en": "the assurance, the pact"
+  },
+  {
+   "verse": 70,
+   "ar": "بَنِيٓ إِسۡرَـٰٓءِيلَ",
+   "ml": "ഇസ്റാഈൽ സന്തതികളുടെ",
+   "en": "of the Children of Isra'il"
+  },
+  {
+   "verse": 70,
+   "ar": "وَأَرۡسَلۡنَآ",
+   "ml": "നാം അയക്കുകയും ചെയ്തു",
+   "en": "and We sent"
+  },
+  {
+   "verse": 70,
+   "ar": "إِلَيۡهِمۡ",
+   "ml": "അവരിലേക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 70,
+   "ar": "رُسُلٗا",
+   "ml": "റസൂലുകളെ",
+   "en": "Rasuls"
+  },
+  {
+   "verse": 70,
+   "ar": "كُلَّمَا جَآءَهُمۡ",
+   "ml": "അവർക്ക് വരു(ചെല്ലു)മ്പോഴെല്ലാം",
+   "en": "whenever there came (went) to them"
+  },
+  {
+   "verse": 70,
+   "ar": "رَسُولُۢ",
+   "ml": "ഒരു റസൂൽ",
+   "en": "a Rasul"
+  },
+  {
+   "verse": 70,
+   "ar": "بِمَا لَا تَهۡوَىٰٓ",
+   "ml": "ഇച്ഛിക്കാത്തതുമായി, ഇഷ്ടപ്പെടാത്തതും കൊണ്ട്",
+   "en": "with what does not desire, with what does not like"
+  },
+  {
+   "verse": 70,
+   "ar": "أَنفُسُهُمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങൾ (മനസ്സുകൾ)",
+   "en": "their own selves (minds)"
+  },
+  {
+   "verse": 70,
+   "ar": "فَرِيقٗا",
+   "ml": "ഒരു വിഭാഗത്തെ, സംഘത്തെ",
+   "en": "a group, a band"
+  },
+  {
+   "verse": 70,
+   "ar": "كَذَّبُواْ",
+   "ml": "അവർ വ്യാജമാക്കി, കളവാക്കുകയായി",
+   "en": "they made out to be false, took to treating as lies"
+  },
+  {
+   "verse": 70,
+   "ar": "وَفَرِيقٗا",
+   "ml": "ഒരു വിഭാഗത്തെ",
+   "en": "and a group"
+  },
+  {
+   "verse": 70,
+   "ar": "يَقۡتُلُونَ",
+   "ml": "അവർ കൊലപ്പെടുത്തുകയും ചെയ്യുന്നു (ചെയ്തിരുന്നു)",
+   "en": "they kill (were killing)"
+  },
+  {
+   "verse": 71,
+   "ar": "وَحَسِبُوٓاْ",
+   "ml": "അവർ കണക്കുകൂട്ടി, ധരിച്ചു, വിചാരിച്ചു",
+   "en": "and they reckoned, supposed, thought"
+  },
+  {
+   "verse": 71,
+   "ar": "أَلَّا تَكُونَ",
+   "ml": "ഉണ്ടാകുകയില്ലെന്ന്",
+   "en": "that there would not be"
+  },
+  {
+   "verse": 71,
+   "ar": "فِتۡنَةٞ",
+   "ml": "പരീക്ഷണം, കുഴപ്പം",
+   "en": "trial, mischief"
+  },
+  {
+   "verse": 71,
+   "ar": "فَعَمُواْ",
+   "ml": "അങ്ങനെ അവർ അന്ധരായി, അവർക്ക് അന്ധതയായി",
+   "en": "so they became blind, blindness came upon them"
+  },
+  {
+   "verse": 71,
+   "ar": "وَصَمُّواْ",
+   "ml": "അവർ ബധിരരുമായി, ബധിരത ബാധിച്ചു",
+   "en": "and they became deaf, deafness afflicted (them)"
+  },
+  {
+   "verse": 71,
+   "ar": "ثُمَّ تَابَ",
+   "ml": "പിന്നെ മടങ്ങി (പശ്ചാത്താപം സ്വീകരിച്ചു)",
+   "en": "then turned back (accepted repentance)"
+  },
+  {
+   "verse": 71,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 71,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ",
+   "en": "their"
+  },
+  {
+   "verse": 71,
+   "ar": "ثُمَّ عَمُواْ",
+   "ml": "പിന്നീട് അവർ അന്ധരായി",
+   "en": "afterwards they became blind"
+  },
+  {
+   "verse": 71,
+   "ar": "وَصَمُّواْ",
+   "ml": "അവർ ബധിരരുമായി",
+   "en": "and they became deaf"
+  },
+  {
+   "verse": 71,
+   "ar": "كَثِيرٞ مِّنۡهُمۡ",
+   "ml": "അവരിൽ നിന്നു വളരെ (ആളുകൾ)",
+   "en": "many (people) from among them"
+  },
+  {
+   "verse": 71,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, as for Him"
+  },
+  {
+   "verse": 71,
+   "ar": "بَصِيرُۢ",
+   "ml": "കണ്ടറിയുന്നവനാണ്",
+   "en": "is One who sees and knows"
+  },
+  {
+   "verse": 71,
+   "ar": "بِمَا يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കുന്നതിനെപ്പറ്റി",
+   "en": "about what they do"
+  }
+ ]
+}
