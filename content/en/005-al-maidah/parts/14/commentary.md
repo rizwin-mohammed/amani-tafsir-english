@@ -1,5 +1,7 @@
 ### Juz' – 7
 
+*[TN: the book prints this heading after the word meanings of its verse 85 (verse 82 in this site's numbering), directly above its verse 86 (verse 83).]*
+
 *[Verses 82–86]* *[TN: the book's verses 85–89; in this site's numbering they are verses 82–86.]*
 
 *[p. 1359]* At the time the Quran was coming down, those who were the open enemies of Islam were, were they not, the Jews, and the mushriks, and the Christians. Allah informs the true believers that, of these three parties, it is the Jews and the mushriks who keep harbouring the most enmity towards the true believers, and that, among the three parties, those who have more love towards them are the Christians. The hint of this is that the dealing with each party must be in that manner. Allah has not made clear here the reason for the enmity of the Jews and of the mushriks being more severe. That is something that can be known even without making it clear, too. The reason for the enmity of the Christians not being so severe, and for their feeling more affection towards the true believers compared with the others, Allah Himself has gone on to explain.
@@ -18,7 +20,7 @@ Imam Ibn Taimiyyah (r) points out thus the reason for there coming about a light
 
 > **Note:** (\*) راجع ص 55 وص 56 ج 2 من الجواب الصحيح لمن بدل دين المسيح لابن تيمية رح – طبع مطابع المجد التجارية
 
-It is ‘scholar-masters’ for the word قِسِّيسُون (qissisun), and ‘priests’ for the word رُهْبَان (ruhban), that we have translated here. The first word is used in meanings such as ‘those who have devoted themselves to study, devout scholars, religious preachers, eminent teachers, bishops, masters, padre-fathers’. For the second too, meanings such as ‘those immersed in worship, ascetics, monastery-dwellers, yogis, devout men’ will come. It is among the People of the Scripture that the use of these words mostly is.
+It is ‘scholar-masters’ for the word قِسِيسُون (qissisun), and ‘priests’ for the word رُهْبَان (ruhban), that we have translated here. The first word is used in meanings such as ‘those who have devoted themselves to study, devout scholars, religious preachers, eminent teachers, bishops, masters, padre-fathers’. For the second too, meanings such as ‘those immersed in worship, ascetics, monastery-dwellers, yogis, devout men’ will come. It is among the People of the Scripture that the use of these words mostly is.
 
 ### Section – 12
 
