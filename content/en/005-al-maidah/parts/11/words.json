@@ -1,0 +1,628 @@
+{
+ "words": [
+  {
+   "verse": 55,
+   "ar": "إِنَّمَا",
+   "ml": "നിശ്ചയമായും തന്നെ (മാത്രം)",
+   "en": "surely, indeed (only)"
+  },
+  {
+   "verse": 55,
+   "ar": "وَلِيُّكُمُ",
+   "ml": "നിങ്ങളുടെ ബന്ധുമിത്രം(ങ്ങൾ), സഹായകൻ (സഹായകർ)",
+   "en": "your kin friend(s), helper (helpers)"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹുവാകുന്നു",
+   "en": "is Allah"
+  },
+  {
+   "verse": 55,
+   "ar": "وَرَسُولُهُۥ",
+   "ml": "അവന്റെ റസൂലും",
+   "en": "and His Rasul"
+  },
+  {
+   "verse": 55,
+   "ar": "وَٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരും",
+   "en": "and those who have believed"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവരായ",
+   "en": "who are those who"
+  },
+  {
+   "verse": 55,
+   "ar": "يُقِيمُونَ",
+   "ml": "അവർ നിലനിർത്തും",
+   "en": "they will keep up"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരം",
+   "en": "the prayer"
+  },
+  {
+   "verse": 55,
+   "ar": "وَيُؤۡتُونَ",
+   "ml": "അവർ കൊടുക്കുകയും (ചെയ്യും-ചെയ്യുന്ന)",
+   "en": "and they (will) give (- who give)"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱلزَّكَوٰةَ",
+   "ml": "സകാത്ത്",
+   "en": "the zakat"
+  },
+  {
+   "verse": 55,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ, അവരായുംകൊണ്ട്",
+   "en": "and they, as for them, they being"
+  },
+  {
+   "verse": 55,
+   "ar": "رَٰكِعُونَ",
+   "ml": "കുമ്പിടുന്ന (ഭയഭക്തി അർപ്പിക്കുന്ന)വരാണ്",
+   "en": "are ones who bow (who offer God-fearing reverence)"
+  },
+  {
+   "verse": 56,
+   "ar": "وَمَن يَتَوَلَّ",
+   "ml": "ആർ (വല്ലവരും) മൈത്രി സ്ഥാപിച്ചാൽ, ബന്ധുവാക്കിയാൽ",
+   "en": "whoever (anyone) establishes friendship, if he makes as kin"
+  },
+  {
+   "verse": 56,
+   "ar": "ٱللَّهَ وَرَسُولَهُۥ",
+   "ml": "അല്ലാഹുവിനെയും അവന്റെ റസൂലിനെയും",
+   "en": "Allah and His Rasul"
+  },
+  {
+   "verse": 56,
+   "ar": "وَٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരെയും",
+   "en": "and those who have believed"
+  },
+  {
+   "verse": 56,
+   "ar": "فَإِنَّ حِزۡبَ ٱللَّهِ",
+   "ml": "എന്നാൽ നിശ്ചയമായും അല്ലാഹുവിന്റെ കക്ഷി, സംഘം",
+   "en": "then surely the party, the band of Allah"
+  },
+  {
+   "verse": 56,
+   "ar": "هُمُ",
+   "ml": "അവർ (തന്നെ)",
+   "en": "they (indeed)"
+  },
+  {
+   "verse": 56,
+   "ar": "ٱلۡغَٰلِبُونَ",
+   "ml": "ജയിച്ചടക്കുന്നവർ, വിജയികൾ",
+   "en": "are the ones who overcome, the victorious"
+  },
+  {
+   "verse": 57,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ, വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 57,
+   "ar": "لَا تَتَّخِذُواْ",
+   "ml": "നിങ്ങൾ ആക്കിവെക്ക(സ്വീകരിക്ക)രുത്",
+   "en": "do not keep as (take as)"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلَّذِينَ ٱتَّخَذُواْ",
+   "ml": "ആക്കിത്തീർത്തവരെ",
+   "en": "those who have made"
+  },
+  {
+   "verse": 57,
+   "ar": "دِينَكُمۡ",
+   "ml": "നിങ്ങളുടെ മതത്തെ",
+   "en": "your religion"
+  },
+  {
+   "verse": 57,
+   "ar": "هُزُوٗا",
+   "ml": "പരിഹാസം",
+   "en": "a ridicule"
+  },
+  {
+   "verse": 57,
+   "ar": "وَلَعِبٗا",
+   "ml": "കളിയും, വിളയാട്ടം",
+   "en": "and a play, a sport"
+  },
+  {
+   "verse": 57,
+   "ar": "مِّنَ ٱلَّذِينَ",
+   "ml": "യാതൊരുകൂട്ടരിൽ നിന്ന്",
+   "en": "from among those"
+  },
+  {
+   "verse": 57,
+   "ar": "أُوتُواْ ٱلۡكِتَٰبَ",
+   "ml": "ഗ്രന്ഥം നൽകപ്പെട്ട",
+   "en": "who were given the Scripture"
+  },
+  {
+   "verse": 57,
+   "ar": "مِن قَبۡلِكُمۡ",
+   "ml": "നിങ്ങളുടെ മുമ്പ്",
+   "en": "before you"
+  },
+  {
+   "verse": 57,
+   "ar": "وَٱلۡكُفَّارَ",
+   "ml": "അവിശ്വാസികളെയും, നിഷേധികളെയും",
+   "en": "and the unbelievers, and the deniers"
+  },
+  {
+   "verse": 57,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "ബന്ധുമിത്രങ്ങൾ",
+   "en": "kin friends"
+  },
+  {
+   "verse": 57,
+   "ar": "وَٱتَّقُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ സൂക്ഷിക്കുകയും ചെയ്‌വിൻ",
+   "en": "and guard against Allah"
+  },
+  {
+   "verse": 57,
+   "ar": "إِن كُنتُم",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 57,
+   "ar": "مُّؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾ",
+   "en": "true believers"
+  },
+  {
+   "verse": 58,
+   "ar": "وَإِذَا نَادَيۡتُمۡ",
+   "ml": "നിങ്ങൾ വിളിച്ചാൽ",
+   "en": "when you call"
+  },
+  {
+   "verse": 58,
+   "ar": "إِلَى ٱلصَّلَوٰةِ",
+   "ml": "നമസ്കാരത്തിലേക്ക്",
+   "en": "to the prayer"
+  },
+  {
+   "verse": 58,
+   "ar": "ٱتَّخَذُوهَا",
+   "ml": "അതിനെ അവർ ആക്കും",
+   "en": "they will make it"
+  },
+  {
+   "verse": 58,
+   "ar": "هُزُوٗا",
+   "ml": "പരിഹാസം",
+   "en": "a ridicule"
+  },
+  {
+   "verse": 58,
+   "ar": "وَلَعِبٗا",
+   "ml": "കളിയും",
+   "en": "and a play"
+  },
+  {
+   "verse": 58,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 58,
+   "ar": "بِأَنَّهُمۡ قَوۡمٞ",
+   "ml": "അവർ ഒരു ജനതയാണെന്നതുകൊണ്ടാണ്",
+   "en": "is because they are a people"
+  },
+  {
+   "verse": 58,
+   "ar": "لَّا يَعۡقِلُونَ",
+   "ml": "ബുദ്ധികൊടുക്കാത്ത, ഗ്രഹിക്കാത്ത",
+   "en": "who do not apply the intellect, who do not understand"
+  },
+  {
+   "verse": 59,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 59,
+   "ar": "يَـٰٓأَهۡلَ ٱلۡكِتَٰبِ",
+   "ml": "വേദക്കാരേ",
+   "en": "O People of the Scripture"
+  },
+  {
+   "verse": 59,
+   "ar": "هَلۡ تَنقِمُونَ",
+   "ml": "നിങ്ങൾ അധിക്ഷേപിക്കുന്നുവോ, കുറ്റപ്പെടുത്തുന്നോ",
+   "en": "do you reproach, do you find fault"
+  },
+  {
+   "verse": 59,
+   "ar": "مِنَّآ",
+   "ml": "ഞങ്ങളെക്കുറിച്ച്",
+   "en": "about us"
+  },
+  {
+   "verse": 59,
+   "ar": "إِلَّآ أَنۡ ءَامَنَّا",
+   "ml": "ഞങ്ങൾ വിശ്വസിച്ചുവെന്നതല്ലാതെ",
+   "en": "other than that we have believed"
+  },
+  {
+   "verse": 59,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 59,
+   "ar": "وَمَآ أُنزِلَ إِلَيۡنَا",
+   "ml": "ഞങ്ങൾക്ക് അവതരിപ്പിക്കപ്പെട്ടതിലും",
+   "en": "and in what has been sent down to us"
+  },
+  {
+   "verse": 59,
+   "ar": "وَمَآ أُنزِلَ",
+   "ml": "അവതരിപ്പിക്കപ്പെട്ടതിലും",
+   "en": "and in what has been sent down"
+  },
+  {
+   "verse": 59,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പ്",
+   "en": "before"
+  },
+  {
+   "verse": 59,
+   "ar": "وَأَنَّ أَكۡثَرَكُمۡ",
+   "ml": "നിങ്ങളിൽ അധികമാളുമാണെന്നതും",
+   "en": "and that most of you are"
+  },
+  {
+   "verse": 59,
+   "ar": "فَٰسِقُونَ",
+   "ml": "തോന്നിയവാസികൾ, ധിക്കാരികൾ",
+   "en": "the wayward, the defiant"
+  },
+  {
+   "verse": 60,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 60,
+   "ar": "هَلۡ أُنَبِّئُكُم",
+   "ml": "ഞാൻ നിങ്ങൾക്ക് വിവരമറിയിക്കട്ടെയോ, നിങ്ങളെ ബോധ്യപ്പെടുത്തെട്ടെയോ",
+   "en": "shall I inform you, shall I make you aware"
+  },
+  {
+   "verse": 60,
+   "ar": "بِشَرّٖ",
+   "ml": "മോശമായവരെപ്പറ്റി",
+   "en": "about ones who are worse"
+  },
+  {
+   "verse": 60,
+   "ar": "مِّن ذَٰلِكَ",
+   "ml": "അതിനെക്കാൾ",
+   "en": "than that"
+  },
+  {
+   "verse": 60,
+   "ar": "مَثُوبَةً",
+   "ml": "പ്രതിഫലം, പ്രതിഫലത്തിൽ",
+   "en": "in recompense, in respect of recompense"
+  },
+  {
+   "verse": 60,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അടുക്കൽ",
+   "en": "with Allah"
+  },
+  {
+   "verse": 60,
+   "ar": "مَن",
+   "ml": "യാതൊരുവനാണ്, ആരോ ആകുന്നു",
+   "en": "it is the one who, is whoever"
+  },
+  {
+   "verse": 60,
+   "ar": "لَّعَنَهُ ٱللَّهُ",
+   "ml": "അവനെ (അവരെ) അല്ലാഹു ശപിച്ചിരിക്കുന്നു",
+   "en": "Allah has cursed him (them)"
+  },
+  {
+   "verse": 60,
+   "ar": "وَغَضِبَ عَلَيۡهِ",
+   "ml": "അവന്റെ (അവരുടെ) മേൽ അവൻ കോപിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and He has been angry with him (them)"
+  },
+  {
+   "verse": 60,
+   "ar": "وَجَعَلَ مِنۡهُمُ",
+   "ml": "അവരിൽ നിന്നും അവൻ ആക്കുക (ഉണ്ടാക്കുക)യും ചെയ്തു",
+   "en": "and from among them He made (brought into being)"
+  },
+  {
+   "verse": 60,
+   "ar": "ٱلۡقِرَدَةَ",
+   "ml": "കുരങ്ങുകളെ",
+   "en": "monkeys"
+  },
+  {
+   "verse": 60,
+   "ar": "وَٱلۡخَنَازِيرَ",
+   "ml": "പന്നികളെയും",
+   "en": "and pigs"
+  },
+  {
+   "verse": 60,
+   "ar": "وَعَبَدَ",
+   "ml": "അവൻ (അവർ) ആരാധിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and he (they) has worshipped"
+  },
+  {
+   "verse": 60,
+   "ar": "ٱلطَّـٰغُوتَ",
+   "ml": "ദുർമൂർത്തിയെ",
+   "en": "the evil deity"
+  },
+  {
+   "verse": 60,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കുട്ടർ",
+   "en": "that company"
+  },
+  {
+   "verse": 60,
+   "ar": "شَرّٞ",
+   "ml": "(കൂടുതൽ-ഏറ്റം) മോശമാണ്",
+   "en": "are (more - most) evil"
+  },
+  {
+   "verse": 60,
+   "ar": "مَّكَانٗا",
+   "ml": "സ്ഥാനം, സ്ഥാനത്താൽ",
+   "en": "in station, by station"
+  },
+  {
+   "verse": 60,
+   "ar": "وَأَضَلُّ",
+   "ml": "അധികം പിഴച്ചവരാണ്",
+   "en": "and are ones who have strayed more"
+  },
+  {
+   "verse": 60,
+   "ar": "عَن سَوَآءِ ٱلسَّبِيلِ",
+   "ml": "ശരിയായ മാർഗം വിട്ട്",
+   "en": "away from the right path"
+  },
+  {
+   "verse": 61,
+   "ar": "وَإِذَا جَآءُوكُمۡ",
+   "ml": "അവർ നിങ്ങളുടെ അടുക്കൽ വന്നാൽ",
+   "en": "when they come to you"
+  },
+  {
+   "verse": 61,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറയുന്നതാണ്",
+   "en": "they will say"
+  },
+  {
+   "verse": 61,
+   "ar": "ءَامَنَّا",
+   "ml": "ഞങ്ങൾ വിശ്വസിച്ചിരിക്കുന്നു",
+   "en": "we have believed"
+  },
+  {
+   "verse": 61,
+   "ar": "وَقَد دَّخَلُواْ",
+   "ml": "അവർ കടന്നുവന്നിട്ടുണ്ട് താനും",
+   "en": "while they have come in"
+  },
+  {
+   "verse": 61,
+   "ar": "بِٱلۡكُفۡرِ",
+   "ml": "അവിശ്വാസത്തോടെ",
+   "en": "with unbelief"
+  },
+  {
+   "verse": 61,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ",
+   "en": "and they, as for them"
+  },
+  {
+   "verse": 61,
+   "ar": "قَدۡ خَرَجُواْ",
+   "ml": "പുറത്തുപോകുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "have gone out, too"
+  },
+  {
+   "verse": 61,
+   "ar": "بِهِۦ",
+   "ml": "അതുകൊണ്ട്, അതുമായി, അതോടെ",
+   "en": "with it, along with it, with that"
+  },
+  {
+   "verse": 61,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "and Allah"
+  },
+  {
+   "verse": 61,
+   "ar": "أَعۡلَمُ",
+   "ml": "ഏറ്റം (അധികം-വളരെ) അറിയുന്നവനാണ്",
+   "en": "is the One who knows most (more - very much)"
+  },
+  {
+   "verse": 61,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവർ ആയിരുന്നതിനെപ്പറ്റി",
+   "en": "about what they used to"
+  },
+  {
+   "verse": 61,
+   "ar": "يَكۡتُمُونَ",
+   "ml": "ഒളിച്ചു (മറച്ചു-മൂടി)വെക്കും",
+   "en": "hide (conceal - cover up)"
+  },
+  {
+   "verse": 62,
+   "ar": "وَتَرَىٰ",
+   "ml": "നീ കാണും, നിനക്കു കാണാം",
+   "en": "you will see, you can see"
+  },
+  {
+   "verse": 62,
+   "ar": "كَثِيرٗا",
+   "ml": "പലരെയും, വളരെ ആളുകളെ",
+   "en": "many, very many people"
+  },
+  {
+   "verse": 62,
+   "ar": "مِّنۡهُمۡ",
+   "ml": "അവരിൽനിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 62,
+   "ar": "يُسَٰرِعُونَ",
+   "ml": "അവർ ധൃതി കൂട്ടുന്നതായി",
+   "en": "hastening"
+  },
+  {
+   "verse": 62,
+   "ar": "فِي ٱلۡإِثۡمِ",
+   "ml": "കുറ്റത്തിൽ (പാപത്തിൽ)",
+   "en": "into offence (into sin)"
+  },
+  {
+   "verse": 62,
+   "ar": "وَٱلۡعُدۡوَٰنِ",
+   "ml": "അതിക്രമത്തിലും",
+   "en": "and into transgression"
+  },
+  {
+   "verse": 62,
+   "ar": "وَأَكۡلِهِمُ",
+   "ml": "അവർ തിന്നുന്നതിലും",
+   "en": "and into their eating"
+  },
+  {
+   "verse": 62,
+   "ar": "ٱلسُّحۡتَ",
+   "ml": "ഹറാമിനെ, നിഷിദ്ധത്തെ",
+   "en": "the haram, the forbidden"
+  },
+  {
+   "verse": 62,
+   "ar": "لَبِئۡسَ",
+   "ml": "വളരെ മേശം (ചീത്ത)തന്നെ",
+   "en": "very bad (evil) indeed"
+  },
+  {
+   "verse": 62,
+   "ar": "مَا كَانُواْ",
+   "ml": "അവരായിരുന്നത്, ആയിക്കൊണ്ടിരിക്കുന്നത്",
+   "en": "is what they used to, what they keep"
+  },
+  {
+   "verse": 62,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രർത്തിക്കും",
+   "en": "they do"
+  },
+  {
+   "verse": 63,
+   "ar": "لَوۡلَا",
+   "ml": "എന്തുകൊണ്ടില്ല, ആയിക്കൂടേ",
+   "en": "why not, could it not be"
+  },
+  {
+   "verse": 63,
+   "ar": "يَنۡهَىٰهُمُ",
+   "ml": "അവരെ വിരോധിക്കുക",
+   "en": "forbidding them"
+  },
+  {
+   "verse": 63,
+   "ar": "ٱلرَّبَّـٰنِيُّونَ",
+   "ml": "റബ്ബാനികൾ, പുണ്യപുരുഷന്മാർ",
+   "en": "the Rabbanis, the pious men"
+  },
+  {
+   "verse": 63,
+   "ar": "وَٱلۡأَحۡبَارُ",
+   "ml": "പണ്ഡിതന്മാരും, വേദശാസ്ത്രിമാരും",
+   "en": "and the scholars, and the scripture-scholars"
+  },
+  {
+   "verse": 63,
+   "ar": "عَن قَوۡلِهِمُ",
+   "ml": "അവർ പറയുന്നതിനെപ്പറ്റി",
+   "en": "about their saying"
+  },
+  {
+   "verse": 63,
+   "ar": "ٱلۡإِثۡمَ",
+   "ml": "പാപം",
+   "en": "sin"
+  },
+  {
+   "verse": 63,
+   "ar": "وَأَكۡلِهِمُ",
+   "ml": "അവർ തിന്നുന്നതിനെയും",
+   "en": "and their eating"
+  },
+  {
+   "verse": 63,
+   "ar": "ٱلسُّحۡتَ",
+   "ml": "ഹറാം, നിഷിദ്ധം",
+   "en": "the haram, the forbidden"
+  },
+  {
+   "verse": 63,
+   "ar": "لَبِئۡسَ",
+   "ml": "വളരെ മോശം തന്നെ",
+   "en": "very bad indeed"
+  },
+  {
+   "verse": 63,
+   "ar": "مَا كَانُواْ",
+   "ml": "അവരായിരുന്നത്, ആയിവരുന്നത്",
+   "en": "is what they used to, what they come to"
+  },
+  {
+   "verse": 63,
+   "ar": "يَصۡنَعُونَ",
+   "ml": "തൊഴിലാക്കുക, പ്രവർത്തിച്ചുണ്ടാക്കുക",
+   "en": "make (it) an occupation, work (it) out"
+  }
+ ]
+}
