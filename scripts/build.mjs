@@ -199,7 +199,7 @@ function listenBar() {
 <span class="listen-field"><label for="listen-ar-mode">Arabic verses</label><select id="listen-ar-mode"><option value="recite">Recitation (Mishary Alafasy)</option><option value="voice">Device’s Arabic voice</option><option value="off">Skip the Arabic</option></select></span>
 <span class="listen-field listen-ar"><input type="checkbox" id="listen-only"><label for="listen-only">Recitation only (skip the English)</label></span>
 <p class="listen-ar-note"></p>
-<p class="listen-help">Plays each verse recited in Arabic by Mishary Rashid Alafasy, then reads the English with your device’s own voice. Malayalam is skipped. The recitation needs an internet connection; offline, the device’s Arabic voice is used if it has one. Your place is remembered on this device, so Play continues where you stopped. Previous and Next move one verse or paragraph; the speaker button next to any verse or heading starts there.</p>
+<p class="listen-help">Plays each verse recited in Arabic by Mishary Rashid Alafasy, then reads the English with your device’s own voice. Malayalam is skipped. The recitation needs an internet connection; offline, the device’s Arabic voice is used if it has one. Your place is remembered on this device, so Play continues where you stopped. Previous and Next move one verse or paragraph; the speaker button next to any verse or heading starts there. Under each verse, Recitation plays only its Arabic and Translation reads only its English.</p>
 <p class="listen-help">Recitation audio: <a href="https://everyayah.com/" rel="noopener">EveryAyah.com</a>.</p>
 <p class="listen-close"><button type="button" class="listen-go" data-listen="close">Close options</button></p>
 </div>
