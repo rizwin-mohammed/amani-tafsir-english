@@ -1,6 +1,8 @@
 // Listen: reads the English of a surah page aloud with the browser's own voices (Web Speech API).
 // Free and offline-capable, but the voices depend on the reader's device and browser.
-// Arabic is read with an Arabic voice when the device has one and "Read Arabic too" is on;
+// Each verse's Arabic is played as a recitation (Mishary Alafasy, one MP3 per verse from EveryAyah.com),
+// or read with the device's Arabic voice, or skipped, as the reader chooses. Offline, a recitation that
+// cannot load falls back to the Arabic voice when the device has one. "Recitation only" skips the English.
 // Malayalam is always left out, and so are buttons, notes, review controls and book-page markers. Long passages are read one sentence at a time, so Pause,
 // Resume and Stop stay reliable and the place is never lost.
 (function () {
@@ -29,7 +31,13 @@
   const fromSel = bar.querySelector('#listen-from');
   const rateSel = bar.querySelector('#listen-rate');
   const voiceSel = bar.querySelector('#listen-voice');
-  const arBox = bar.querySelector('#listen-ar');
+  const arSel = bar.querySelector('#listen-ar-mode');
+  const onlyBox = bar.querySelector('#listen-only');
+  const surah = Number(article.dataset.surah) || 0;
+  // Recitation files: https://everyayah.com/data/<reciter>/SSSVVV.mp3 (surah and verse, three digits each).
+  const RECITE = 'https://everyayah.com/data/Alafasy_64kbps/';
+  const pad3 = (x) => String(x).padStart(3, '0');
+  const reciteUrl = (s, v) => RECITE + pad3(s) + pad3(v) + '.mp3';
 
   // ---------- Voices ----------
   let voices = [], arVoices = [];
@@ -43,14 +51,23 @@
     voices.forEach((v) => voiceSel.append(new Option(`${v.name} (${v.lang})`, v.voiceURI)));
     voiceSel.value = voices.some((v) => v.voiceURI === prefs.voice) ? prefs.voice : '';
     voiceSel.closest('.listen-field').hidden = voices.length === 0;
-    if (arBox) {
-      arBox.disabled = arVoices.length === 0;
-      arBox.checked = arVoices.length > 0 && prefs.ar !== false;
+    if (arSel) {
+      arSel.querySelector('option[value="voice"]').disabled = arVoices.length === 0;
+      arSel.value = arMode();
+      if (onlyBox) { onlyBox.checked = arSel.value === 'recite' && !!prefs.only; onlyBox.disabled = arSel.value !== 'recite'; }
       const note = bar.querySelector('.listen-ar-note');
-      if (note) note.textContent = arVoices.length ? '' : 'This device has no Arabic voice, so Arabic is skipped. An Arabic voice can be added in the phone’s text-to-speech settings.';
+      if (note) note.textContent = arVoices.length || arSel.value === 'off' ? '' : 'This device has no Arabic voice, so the Arabic quoted in the commentary is skipped.';
     }
   }
-  const readArabic = () => !!(arBox && arBox.checked && arVoices.length);
+  // recite | voice | off. The earlier "Read Arabic too" box, when it was turned off, means off.
+  function arMode() {
+    let m = prefs.arMode || (prefs.ar === false ? 'off' : 'recite');
+    if (m === 'voice' && !arVoices.length) m = 'recite';
+    return ['recite', 'voice', 'off'].includes(m) ? m : 'recite';
+  }
+  const reciteOnly = () => arMode() === 'recite' && !!prefs.only;
+  // Arabic read with the device's voice: verses in "voice" mode, and Arabic quoted in the commentary.
+  const readArabic = () => arMode() !== 'off' && arVoices.length > 0;
   function pickArVoice() {
     return arVoices.find((v) => v.localService && v.default) || arVoices.find((v) => v.default)
       || arVoices.find((v) => v.localService) || arVoices[0] || null;
@@ -67,7 +84,9 @@
   voiceSel.addEventListener('change', () => { prefs.voice = voiceSel.value; savePrefs(); restartChunk(); });
 
   rateSel.value = ['0.75', '0.9', '1', '1.15', '1.3', '1.5'].includes(String(prefs.rate)) ? String(prefs.rate) : '1';
-  if (arBox) arBox.addEventListener('change', () => { prefs.ar = arBox.checked; savePrefs(); if (state === 'playing') startAt(bi); });
+  const replay = () => { if (state === 'playing') startAt(bi); else { refresh(); bi = Math.min(bi, Math.max(0, blocks.length - 1)); } };
+  if (arSel) arSel.addEventListener('change', () => { prefs.arMode = arSel.value; delete prefs.ar; savePrefs(); loadVoices(); replay(); });
+  if (onlyBox) onlyBox.addEventListener('change', () => { prefs.only = onlyBox.checked; savePrefs(); replay(); });
   rateSel.addEventListener('change', () => { prefs.rate = Number(rateSel.value); savePrefs(); restartChunk(); });
 
   // ---------- What is read, in order ----------
@@ -122,22 +141,25 @@
       for (const el of root.children) {
         if (el.matches('.mark-tools,.note-box,.rv-ui,.listen-bar,.crumbs,.source,.status,.tools,details.toc,.part-meta,.words-block,#top')) continue;
         if (!visible(el)) continue;
-        if (/^H[1-4]$/.test(el.tagName)) { add(el, speakable(el), segments(el), 'heading'); continue; }
+        if (/^H[1-4]$/.test(el.tagName)) { if (!reciteOnly()) add(el, speakable(el), segments(el), 'heading'); continue; }
         if (el.matches('.table-wrap')) {
           el.querySelectorAll('table.verses tbody tr').forEach((tr) => {
             const en = tr.querySelector('.en');
             if (!en || !visible(tr)) return;
             const n = tr.id.split('-')[1];
             const ar = tr.querySelector('td.ar');
-            const segs = [{ lang: 'en', text: 'Verse ' + n + '.' }];
-            if (readArabic() && ar && visible(ar)) segs.push(...segments(ar).filter((r) => r.lang === 'ar'));
-            segs.push(...segments(en));
+            const segs = reciteOnly() ? [] : [{ lang: 'en', text: 'Verse ' + n + '.' }];
+            // The recitation plays even when the Arabic column is hidden; the device voice reads only what shows.
+            if (arMode() === 'recite' && ar && surah) {
+              segs.push({ lang: 'recite', verse: Number(n), text: cleanAr(ar.textContent) });
+            } else if (arMode() === 'voice' && readArabic() && ar && visible(ar)) segs.push(...segments(ar).filter((r) => r.lang === 'ar'));
+            if (!reciteOnly()) segs.push(...segments(en));
             add(tr, 'Verse ' + n, segs, 'verse');
           });
           continue;
         }
         if (el.matches('section.part, .commentary, .reader, div:not([class])')) { walk(el); continue; }
-        if (el.matches('p, blockquote, ul, ol, li, dl, table')) { add(el, null, segments(el), 'para'); continue; }
+        if (el.matches('p, blockquote, ul, ol, li, dl, table')) { if (!reciteOnly()) add(el, null, segments(el), 'para'); continue; }
         walk(el);
       }
     };
@@ -180,7 +202,18 @@
     return out;
   }
 
-  const partsOf = (b) => b.segs.flatMap((g) => (g.lang === 'en' ? chunks(g.text) : chunksAr(g.text)).map((t) => ({ lang: g.lang, text: t })));
+  // A recitation is one part, one file. Verse 1 of every surah but 1 and 9 starts with the basmala
+  // (EveryAyah's file for 1:1), as in a recited mushaf.
+  const BASMALA = 'بسم الله الرحمن الرحيم';
+  const partsOf = (b) => b.segs.flatMap((g) => {
+    if (g.lang === 'recite') {
+      const p = [];
+      if (g.verse === 1 && surah !== 1 && surah !== 9) p.push({ lang: 'recite', src: reciteUrl(1, 1), text: BASMALA });
+      p.push({ lang: 'recite', src: reciteUrl(surah, g.verse), text: g.text });
+      return p;
+    }
+    return (g.lang === 'en' ? chunks(g.text) : chunksAr(g.text)).map((t) => ({ lang: g.lang, text: t }));
+  });
   // Arabic has few full stops: cut long runs at a space, about 200 characters at most.
   function chunksAr(text) {
     const out = [];
@@ -201,6 +234,18 @@
   let state = 'stopped';   // stopped | playing | paused
   let token = 0;           // ends callbacks from an utterance that was cancelled
   let errors = 0;
+  // One audio element plays every recitation (phones allow sound more readily on an element that has
+  // already played); a second, silent one only loads the next verse ahead, so verses follow without a gap.
+  const player = new Audio();
+  const warm = new Audio();
+  player.preload = warm.preload = 'auto';
+  let audio = null;        // set while a recitation is playing or paused, so Resume continues mid-verse
+  let audioPart = null;    // the part it belongs to
+  function hush() {
+    token++; synth.cancel();
+    if (audio) audio.pause();
+    audio = null; audioPart = null;
+  }
 
   // The place is remembered per page on this device: the block's opening words, with its number
   // as a fallback, so it survives small changes to the page.
@@ -280,6 +325,7 @@
     }
     if (bi >= blocks.length) { finish('Finished reading this surah.', true); return; }
     const part = parts[ci];
+    if (part.lang === 'recite') { recite(part); return; }
     const u = new SpeechSynthesisUtterance(part.text);
     u.lang = part.lang;
     const v = part.lang === 'ar' ? pickArVoice() : pickVoice();
@@ -295,8 +341,47 @@
     };
     synth.speak(u);
   }
+  // The next recitation after the current part, for loading ahead.
+  function upcomingRecite() {
+    let b = bi, c = ci + 1, p = parts;
+    for (let guard = 0; guard < 400 && b < blocks.length; guard++) {
+      if (c < p.length) { if (p[c].lang === 'recite') return p[c].src; c++; continue; }
+      b++; c = 0; if (b < blocks.length) p = partsOf(blocks[b]);
+    }
+    return null;
+  }
+  function recite(part) {
+    const my = ++token;
+    const again = audio && audioPart === part;   // Resume after Pause: carry on where it stopped
+    audio = player; audioPart = part;
+    if (!again) player.src = part.src;
+    player.onended = () => { if (my !== token) return; errors = 0; audio = null; audioPart = null; ci++; speakNext(); };
+    player.onerror = () => {
+      if (my !== token) return;
+      audio = null; audioPart = null;
+      if (readArabic() && part.text) {
+        // Offline, or the file would not load: the device's Arabic voice reads the verse instead.
+        status.textContent = 'The recitation could not load, so the device’s Arabic voice reads this verse.';
+        parts.splice(ci, 1, ...chunksAr(part.text).map((t) => ({ lang: 'ar', text: t })));
+        speakNext();
+        return;
+      }
+      if (++errors > 3) { finish('Listening stopped: the recitation could not load. Check the internet connection.'); return; }
+      status.textContent = 'The recitation could not load, so it is skipped.';
+      ci++; speakNext();
+    };
+    const pr = player.play();
+    // A phone may refuse sound that did not start from a tap: stop at this verse and ask for one.
+    if (pr && pr.catch) pr.catch((e) => {
+      if (my !== token || !e || e.name !== 'NotAllowedError') return;
+      pause();
+      status.textContent = 'Press Resume to hear the recitation.';
+    });
+    const up = upcomingRecite();
+    if (up && warm.dataset.src !== up) { warm.dataset.src = up; warm.src = up; }
+  }
   function startAt(index, label) {
-    token++; synth.cancel();
+    hush();
     refresh();
     if (!blocks.length) { setState('stopped', 'There is no text to read here.'); return; }
     errors = 0;
@@ -306,25 +391,26 @@
     speakNext();
   }
   // Pause is a cancel that keeps the place: the browsers' own pause is unreliable on phones.
-  function pause() { if (state !== 'playing') return; token++; synth.cancel(); setState('paused', 'Paused at ' + (blocks[bi] ? blocks[bi].label : '') + '.'); mark(blocks[bi], false); }
+  function pause() { if (state !== 'playing') return; token++; synth.cancel(); if (audio) audio.pause(); setState('paused', 'Paused at ' + (blocks[bi] ? blocks[bi].label : '') + '.'); mark(blocks[bi], false); }
   function resume() { if (state !== 'paused') return; setState('playing', 'Resumed.'); mark(blocks[bi], false); speakNext(); }
   // Stop keeps the place for next time; only reaching the end clears it.
   function finish(message, atEnd) {
-    token++; synth.cancel();
+    hush();
     if (atEnd) { savePos(null); bi = 0; mark(null); } else mark(blocks[bi], false);
     ci = 0; parts = [];
     setState('stopped', message);
   }
-  function restartChunk() { if (state === 'playing') { token++; synth.cancel(); speakNext(); } }
+  // A new speed or voice applies from the sentence being read; a recitation plays on untouched.
+  function restartChunk() { if (state === 'playing' && !audio) { token++; synth.cancel(); speakNext(); } }
   // Previous / Next: one verse or paragraph. While playing they jump and keep reading;
   // otherwise they only move the place and say where it is.
   function step(d) {
     if (!blocks.length) refresh();
     if (!blocks.length) return;
     const to = Math.max(0, Math.min(bi + d, blocks.length - 1));
-    if (state === 'playing') { token++; synth.cancel(); go(to); speakNext(); status.textContent = blocks[bi].label; return; }
+    if (state === 'playing') { hush(); go(to); speakNext(); status.textContent = blocks[bi].label; return; }
     go(to);
-    if (state === 'paused') ci = 0;
+    if (state === 'paused') { ci = 0; hush(); }
     status.textContent = 'At ' + blocks[bi].label + '. Press Play to listen.';
     labelPlay();
   }
@@ -359,7 +445,7 @@
   }
   minBtn.addEventListener('click', () => { setMini(true); maxBtn.focus(); });
   maxBtn.addEventListener('click', () => { setMini(false); minBtn.focus(); });
-  window.addEventListener('pagehide', () => { token++; synth.cancel(); });
+  window.addEventListener('pagehide', () => { hush(); });
 
   // The player sits at the bottom of the screen; keep the page's last lines clear of it.
   function padBody() { document.body.style.paddingBottom = (bar.offsetHeight + 12) + 'px'; document.documentElement.style.setProperty('--player-h', bar.offsetHeight + 'px'); }

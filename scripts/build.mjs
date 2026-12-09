@@ -110,6 +110,8 @@ const CSP = [
   "font-src https://fonts.gstatic.com",
   `img-src 'self' data:${GC_URL ? ' ' + GC_URL : ''}`,
   `connect-src 'self' https://api.github.com${GC_URL ? ' ' + GC_URL : ''}`,
+  // Arabic recitation in the audio player: Mishary Alafasy, one file per verse, from EveryAyah.
+  "media-src https://everyayah.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self' https://github.com",
@@ -194,9 +196,11 @@ function listenBar() {
 <div class="listen-from"><label for="listen-from">Start from</label><select id="listen-from"></select><button type="button" class="listen-go" data-listen="go">Play from here</button></div>
 <span class="listen-field"><label for="listen-rate">Speed</label><select id="listen-rate"><option value="0.75">Slow</option><option value="0.9">A little slow</option><option value="1">Normal</option><option value="1.15">A little fast</option><option value="1.3">Fast</option><option value="1.5">Very fast</option></select></span>
 <span class="listen-field"><label for="listen-voice">Voice</label><select id="listen-voice"></select></span>
-<span class="listen-field listen-ar"><input type="checkbox" id="listen-ar" checked><label for="listen-ar">Read Arabic too</label></span>
+<span class="listen-field"><label for="listen-ar-mode">Arabic verses</label><select id="listen-ar-mode"><option value="recite">Recitation (Mishary Alafasy)</option><option value="voice">Device’s Arabic voice</option><option value="off">Skip the Arabic</option></select></span>
+<span class="listen-field listen-ar"><input type="checkbox" id="listen-only"><label for="listen-only">Recitation only (skip the English)</label></span>
 <p class="listen-ar-note"></p>
-<p class="listen-help">Reads the English with your device’s own voice, and the Arabic verses and words with its Arabic voice. Malayalam is skipped. The Arabic is the device’s voice, not a recitation. Your place is remembered on this device, so Play continues where you stopped. Previous and Next move one verse or paragraph; the speaker button next to any verse or heading starts there.</p>
+<p class="listen-help">Plays each verse recited in Arabic by Mishary Rashid Alafasy, then reads the English with your device’s own voice. Malayalam is skipped. The recitation needs an internet connection; offline, the device’s Arabic voice is used if it has one. Your place is remembered on this device, so Play continues where you stopped. Previous and Next move one verse or paragraph; the speaker button next to any verse or heading starts there.</p>
+<p class="listen-help">Recitation audio: <a href="https://everyayah.com/" rel="noopener">EveryAyah.com</a>.</p>
 <p class="listen-close"><button type="button" class="listen-go" data-listen="close">Close options</button></p>
 </div>
 </div>
