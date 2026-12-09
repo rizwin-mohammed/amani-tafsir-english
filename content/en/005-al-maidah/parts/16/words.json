@@ -1,0 +1,472 @@
+{
+ "words": [
+  {
+   "verse": 96,
+   "ar": "أُحِلَّ لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക് അനുവദനീയമാക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "have been made permissible for you"
+  },
+  {
+   "verse": 96,
+   "ar": "صَيۡدُ ٱلۡبَحۡرِ",
+   "ml": "സമുദ്രത്തിലെ വേട്ട ജന്തു(ക്കൾ)",
+   "en": "the hunted animal(s) of the sea"
+  },
+  {
+   "verse": 96,
+   "ar": "وَطَعَامُهُۥ",
+   "ml": "അതിലെ ഭക്ഷണവും (ഭക്ഷ്യവും)",
+   "en": "and the food in it (and the eatables)"
+  },
+  {
+   "verse": 96,
+   "ar": "مَتَٰعٗا لَّكُمۡ",
+   "ml": "നിങ്ങൾക്ക് ഉപയോഗത്തിനായിക്കൊണ്ട്, സുഖഭോഗമായിട്ട്",
+   "en": "as being for use for you, as enjoyment"
+  },
+  {
+   "verse": 96,
+   "ar": "وَلِلسَّيَّارَةِ",
+   "ml": "യാത്രാസംഘത്തിനും",
+   "en": "and for the caravan"
+  },
+  {
+   "verse": 96,
+   "ar": "وَحُرِّمَ عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ മേൽ നിഷിദ്ധമാക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "have been made forbidden upon you"
+  },
+  {
+   "verse": 96,
+   "ar": "صَيۡدُ ٱلۡبَرِّ",
+   "ml": "കരയിലെ വേട്ട ജന്തു(ക്കൾ)",
+   "en": "the hunted animal(s) of the land"
+  },
+  {
+   "verse": 96,
+   "ar": "مَا دُمۡتُمۡ",
+   "ml": "നിങ്ങളായിക്കൊണ്ടിരിക്കുമ്പോൾ",
+   "en": "while you continue to be"
+  },
+  {
+   "verse": 96,
+   "ar": "حُرُمٗا",
+   "ml": "ഇഹ്റാമിൽ പ്രവേശിച്ചവർ",
+   "en": "ones who have entered into ihram"
+  },
+  {
+   "verse": 96,
+   "ar": "وَٱتَّقُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ സൂക്ഷിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and guard against Allah"
+  },
+  {
+   "verse": 96,
+   "ar": "ٱلَّذِيٓ",
+   "ml": "യാതൊരുവനായ",
+   "en": "the One who"
+  },
+  {
+   "verse": 96,
+   "ar": "إِلَيۡهِ",
+   "ml": "അവങ്കലേക്ക്",
+   "en": "to Him"
+  },
+  {
+   "verse": 96,
+   "ar": "تُحۡشَرُونَ",
+   "ml": "നിങ്ങൾ ഒരുമിച്ചു കൂട്ടപ്പെടുന്നു",
+   "en": "you are gathered together"
+  },
+  {
+   "verse": 97,
+   "ar": "۞جَعَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആക്കി, ഏർപ്പെടുത്തിയിരിക്കുന്നു",
+   "en": "Allah made, has instituted"
+  },
+  {
+   "verse": 97,
+   "ar": "ٱلۡكَعۡبَةَ",
+   "ml": "കഅ്ബഃയെ",
+   "en": "the Ka'bah"
+  },
+  {
+   "verse": 97,
+   "ar": "ٱلۡبَيۡتَ ٱلۡحَرَامَ",
+   "ml": "അലംഘനീയ വീടാകുന്ന (വീടായ)",
+   "en": "which is the unbreachable house (that is the house)"
+  },
+  {
+   "verse": 97,
+   "ar": "قِيَٰمٗا",
+   "ml": "ഒരു നിലനിൽപ്",
+   "en": "a mainstay"
+  },
+  {
+   "verse": 97,
+   "ar": "لِّلنَّاسِ",
+   "ml": "മനുഷ്യർക്ക്",
+   "en": "for mankind"
+  },
+  {
+   "verse": 97,
+   "ar": "وَٱلشَّهۡرَ",
+   "ml": "മാസത്തെയും",
+   "en": "and the month"
+  },
+  {
+   "verse": 97,
+   "ar": "ٱلۡحَرَامَ",
+   "ml": "അലംഘനീയമായ",
+   "en": "that is unbreachable"
+  },
+  {
+   "verse": 97,
+   "ar": "وَٱلۡهَدۡيَ",
+   "ml": "ബലിമൃഗത്തെയും",
+   "en": "and the sacrificial animal"
+  },
+  {
+   "verse": 97,
+   "ar": "وَٱلۡقَلَـٰٓئِدَ",
+   "ml": "(ബലിമൃഗങ്ങളുടെ) കഴുത്തിൽ തൂക്കപ്പെട്ടവയും, കണ്ഠാഭരണങ്ങളെയും",
+   "en": "and the things hung on the necks (of the sacrificial animals), and the neck ornaments"
+  },
+  {
+   "verse": 97,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 97,
+   "ar": "لِتَعۡلَمُوٓاْ",
+   "ml": "നിങ്ങൾ അറിയുവാൻ വേണ്ടിയാണ്",
+   "en": "is in order that you may know"
+  },
+  {
+   "verse": 97,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) എന്ന്",
+   "en": "that Allah (is)"
+  },
+  {
+   "verse": 97,
+   "ar": "يَعۡلَمُ",
+   "ml": "അറിയുന്നതാണ് (എന്ന്)",
+   "en": "knows (that)"
+  },
+  {
+   "verse": 97,
+   "ar": "مَا فِي ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളിലുള്ളത്",
+   "en": "what is in the heavens"
+  },
+  {
+   "verse": 97,
+   "ar": "وَمَا فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലുള്ളതും",
+   "en": "and what is in the earth"
+  },
+  {
+   "verse": 97,
+   "ar": "وَأَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു)എന്നും",
+   "en": "and that Allah (is)"
+  },
+  {
+   "verse": 97,
+   "ar": "بِكُلِّ شَيۡءٍ",
+   "ml": "എല്ലാ കാര്യത്തെ (വസ്തുവെ)ക്കുറിച്ചും",
+   "en": "about every matter (thing)"
+  },
+  {
+   "verse": 97,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ് (എന്നും)",
+   "en": "is One who knows (and that)"
+  },
+  {
+   "verse": 98,
+   "ar": "ٱعۡلَمُوٓاْ",
+   "ml": "നിങ്ങൾ അറിയുവിൻ",
+   "en": "know"
+  },
+  {
+   "verse": 98,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു ആകുന്നു എന്ന്",
+   "en": "that Allah is"
+  },
+  {
+   "verse": 98,
+   "ar": "شَدِيدُ",
+   "ml": "കഠിനമായവനാണ് (എന്ന്)",
+   "en": "the One who is severe (that)"
+  },
+  {
+   "verse": 98,
+   "ar": "ٱلۡعِقَابِ",
+   "ml": "ശിക്ഷാ നടപടി, പ്രതികാര നടപടി",
+   "en": "in punitive action, retributive action"
+  },
+  {
+   "verse": 98,
+   "ar": "وَأَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) എന്നും",
+   "en": "and that Allah (is)"
+  },
+  {
+   "verse": 98,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവൻ",
+   "en": "One who forgives much"
+  },
+  {
+   "verse": 98,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധി",
+   "en": "the Ever-Merciful"
+  },
+  {
+   "verse": 99,
+   "ar": "مَّا عَلَى ٱلرَّسُولِ",
+   "ml": "റസൂലിന്റെ മേൽ ഇല്ല",
+   "en": "there is not upon the Rasul"
+  },
+  {
+   "verse": 99,
+   "ar": "إِلَّا ٱلۡبَلَٰغُ",
+   "ml": "എത്തിക്കൽ (പ്രബോധനം) അല്ലാതെ",
+   "en": "except conveying (preaching)"
+  },
+  {
+   "verse": 99,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, for His part"
+  },
+  {
+   "verse": 99,
+   "ar": "يَعۡلَمُ",
+   "ml": "അറിയും, അറിയുന്നുതാനും",
+   "en": "will know, and knows, moreover"
+  },
+  {
+   "verse": 99,
+   "ar": "مَا تُبۡدُونَ",
+   "ml": "നിങ്ങൾ വെളിവാക്കുന്നത്",
+   "en": "what you disclose"
+  },
+  {
+   "verse": 99,
+   "ar": "وَمَا تَكۡتُمُونَ",
+   "ml": "നിങ്ങൾ ഒളിച്ചു (മറച്ചു) വെക്കുന്നതും",
+   "en": "and what you hide (conceal)"
+  },
+  {
+   "verse": 100,
+   "ar": "قُل",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 100,
+   "ar": "لَّا يَسۡتَوِي",
+   "ml": "സമമാകുകയില്ല",
+   "en": "will not be equal"
+  },
+  {
+   "verse": 100,
+   "ar": "ٱلۡخَبِيثُ",
+   "ml": "ചീത്തയായത്, ദുഷിച്ചത്",
+   "en": "what is bad, what is corrupt"
+  },
+  {
+   "verse": 100,
+   "ar": "وَٱلطَّيِّبُ",
+   "ml": "നല്ലതും, വിശിഷ്ടമായതും",
+   "en": "and what is good, and what is excellent"
+  },
+  {
+   "verse": 100,
+   "ar": "وَلَوۡ أَعۡجَبَكَ",
+   "ml": "നിന്നെ ആശ്ചര്യപ്പെടുത്തിയാലും ശരി",
+   "en": "even if it astonishes you"
+  },
+  {
+   "verse": 100,
+   "ar": "كَثۡرَةُ",
+   "ml": "ആധിക്യം",
+   "en": "the abundance"
+  },
+  {
+   "verse": 100,
+   "ar": "ٱلۡخَبِيثِ",
+   "ml": "ചീത്തയുടെ, ദുഷിച്ചതിന്റെ",
+   "en": "of the bad, of the corrupt"
+  },
+  {
+   "verse": 100,
+   "ar": "فَٱتَّقُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ സൂക്ഷിക്കുവിൻ",
+   "en": "therefore guard against"
+  },
+  {
+   "verse": 100,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 100,
+   "ar": "يَـٰٓأُوْلِي ٱلۡأَلۡبَٰبِ",
+   "ml": "ബുദ്ധിമാന്മാരേ, (സൽ) ബുദ്ധിയുള്ളവരേ",
+   "en": "O men of intelligence, O those who have (good) intelligence"
+  },
+  {
+   "verse": 100,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളായേക്കാം, ആകുവാൻ വേണ്ടി",
+   "en": "you may be, in order that you may be"
+  },
+  {
+   "verse": 100,
+   "ar": "تُفۡلِحُونَ",
+   "ml": "നിങ്ങൾ വിജയം പ്രാപിക്കും",
+   "en": "you will attain success"
+  },
+  {
+   "verse": 101,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 101,
+   "ar": "لَا تَسۡـَٔلُواْ",
+   "ml": "നിങ്ങൾ ചോദിക്കരുത് (അന്വേഷിക്കരുത്)",
+   "en": "do not ask (do not inquire)"
+  },
+  {
+   "verse": 101,
+   "ar": "عَنۡ أَشۡيَآءَ",
+   "ml": "ചില (പല)കാര്യങ്ങളെക്കുറിച്ച്",
+   "en": "about some (many) matters"
+  },
+  {
+   "verse": 101,
+   "ar": "إِن تُبۡدَ",
+   "ml": "അവ വെളിവാക്ക(വ്യക്തമാക്ക)പ്പെട്ടാൽ",
+   "en": "if they are disclosed (made clear)"
+  },
+  {
+   "verse": 101,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 101,
+   "ar": "تَسُؤۡكُمۡ",
+   "ml": "അവ നിങ്ങളെ അതൃപ്തിപ്പെടുത്തും, നിങ്ങൾക്ക് അനിഷ്ടം വരുത്തും",
+   "en": "they will displease you, they will cause you dislike"
+  },
+  {
+   "verse": 101,
+   "ar": "وَإِن تَسۡـَٔلُواْ",
+   "ml": "നിങ്ങൾ ചോദിക്കുന്ന പക്ഷം",
+   "en": "in case you ask"
+  },
+  {
+   "verse": 101,
+   "ar": "عَنۡهَا",
+   "ml": "അവയെപ്പറ്റി",
+   "en": "about them"
+  },
+  {
+   "verse": 101,
+   "ar": "حِينَ يُنَزَّلُ",
+   "ml": "ഇറക്ക(അവതരപ്പിക്ക)പ്പെടുന്ന സമയത്ത്",
+   "en": "at the time when is sent down (revealed)"
+  },
+  {
+   "verse": 101,
+   "ar": "ٱلۡقُرۡءَانُ",
+   "ml": "ക്വുർആൻ",
+   "en": "the Quran"
+  },
+  {
+   "verse": 101,
+   "ar": "تُبۡدَ لَكُمۡ",
+   "ml": "അവ നിങ്ങൾക്ക് വെളിവാക്കപ്പെടും",
+   "en": "they will be disclosed to you"
+  },
+  {
+   "verse": 101,
+   "ar": "عَفَا ٱللَّهُ",
+   "ml": "അല്ലാഹു മാപ്പു ചെയ്തിരിക്കുന്നു",
+   "en": "Allah has pardoned"
+  },
+  {
+   "verse": 101,
+   "ar": "عَنۡهَا",
+   "ml": "അവയെപ്പറ്റി",
+   "en": "concerning them"
+  },
+  {
+   "verse": 101,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 101,
+   "ar": "غَفُورٌ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is One who forgives much"
+  },
+  {
+   "verse": 101,
+   "ar": "حَلِيمٞ",
+   "ml": "സഹനശീലനാണ്",
+   "en": "is Forbearing"
+  },
+  {
+   "verse": 102,
+   "ar": "قَدۡ سَأَلَهَا",
+   "ml": "അവ ചോദിച്ചിട്ടുണ്ട്",
+   "en": "have asked them"
+  },
+  {
+   "verse": 102,
+   "ar": "قَوۡمٞ",
+   "ml": "ഒരു ജനത",
+   "en": "a people"
+  },
+  {
+   "verse": 102,
+   "ar": "مِّن قَبۡلِكُمۡ",
+   "ml": "നിങ്ങളുടെ മുമ്പ്, മുമ്പുള്ള",
+   "en": "before you, who were before"
+  },
+  {
+   "verse": 102,
+   "ar": "ثُمَّ أَصۡبَحُواْ",
+   "ml": "പിന്നീട് അവരായിത്തീർന്നു",
+   "en": "then they became"
+  },
+  {
+   "verse": 102,
+   "ar": "بِهَا",
+   "ml": "അവയിൽ, അവയെപ്പറ്റി",
+   "en": "in them, about them"
+  },
+  {
+   "verse": 102,
+   "ar": "كَٰفِرِينَ",
+   "ml": "അവിശ്വാസികൾ, നിഷേധികൾ",
+   "en": "unbelievers, deniers"
+  }
+ ]
+}
