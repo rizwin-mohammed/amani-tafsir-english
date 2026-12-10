@@ -1,0 +1,634 @@
+{
+ "words": [
+  {
+   "verse": 103,
+   "ar": "مَا جَعَلَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആക്കി (ഏർപ്പെടുത്തി)യിട്ടില്ല",
+   "en": "Allah has not made (instituted)"
+  },
+  {
+   "verse": 103,
+   "ar": "مِنۢ بَحِيرَةٖ",
+   "ml": "ഒരു ബഹീറത്തിനെയും",
+   "en": "any bahirah at all"
+  },
+  {
+   "verse": 103,
+   "ar": "وَلَا سَآئِبَةٖ",
+   "ml": "സാഇബത്തിനെയുമില്ല",
+   "en": "nor any sa'ibah"
+  },
+  {
+   "verse": 103,
+   "ar": "وَلَا وَصِيلَةٖ",
+   "ml": "വസ്വീലത്തിനെയുമില്ല",
+   "en": "nor any wasilah"
+  },
+  {
+   "verse": 103,
+   "ar": "وَلَا حَامٖ",
+   "ml": "ഹാമിനെയും ഇല്ല",
+   "en": "nor any ham"
+  },
+  {
+   "verse": 103,
+   "ar": "وَلَٰكِنَّ",
+   "ml": "എങ്കിലും",
+   "en": "but"
+  },
+  {
+   "verse": 103,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who have disbelieved"
+  },
+  {
+   "verse": 103,
+   "ar": "يَفۡتَرُونَ",
+   "ml": "അവർ കെട്ടിച്ചമക്കുന്നു",
+   "en": "they fabricate"
+  },
+  {
+   "verse": 103,
+   "ar": "عَلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മേൽ",
+   "en": "against Allah"
+  },
+  {
+   "verse": 103,
+   "ar": "ٱلۡكَذِبَ",
+   "ml": "കളവ്, വ്യാജം",
+   "en": "falsehood, a lie"
+  },
+  {
+   "verse": 103,
+   "ar": "وَأَكۡثَرُهُمۡ",
+   "ml": "അവരിൽ അധികമാളും",
+   "en": "and most of them"
+  },
+  {
+   "verse": 103,
+   "ar": "لَا يَعۡقِلُونَ",
+   "ml": "ബുദ്ധി കൊടുക്കുന്നില്ല, ഗ്രഹിക്കുന്നില്ല, ചിന്തിക്കുന്നില്ല",
+   "en": "do not use reason, do not understand, do not think"
+  },
+  {
+   "verse": 104,
+   "ar": "وَإِذَا قِيلَ لَهُمۡ",
+   "ml": "അവരോടു പറയപ്പെട്ടാൽ",
+   "en": "if it is said to them"
+  },
+  {
+   "verse": 104,
+   "ar": "تَعَالَوۡاْ",
+   "ml": "നിങ്ങൾ വരുവിൻ",
+   "en": "come"
+  },
+  {
+   "verse": 104,
+   "ar": "إِلَىٰ مَآ أَنزَلَ",
+   "ml": "ഇറക്കിയതിലേക്ക്",
+   "en": "to what has sent down"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 104,
+   "ar": "وَإِلَى ٱلرَّسُولِ",
+   "ml": "റസൂലിലേക്കും",
+   "en": "and to the Rasul"
+  },
+  {
+   "verse": 104,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും, പറയുകയായി",
+   "en": "they will say, they said"
+  },
+  {
+   "verse": 104,
+   "ar": "حَسۡبُنَا",
+   "ml": "ഞങ്ങൾക്കുമതി",
+   "en": "enough for us"
+  },
+  {
+   "verse": 104,
+   "ar": "مَا وَجَدۡنَا عَلَيۡهِ",
+   "ml": "ഞങ്ങൾ (യാതൊരു പ്രകാരം) കണ്ടെത്തിയോ അത്",
+   "en": "that (in which manner) we found"
+  },
+  {
+   "verse": 104,
+   "ar": "ءَابَآءَنَآ",
+   "ml": "ഞങ്ങളുടെ പിതാക്കളെ",
+   "en": "our fathers"
+  },
+  {
+   "verse": 104,
+   "ar": "أَوَلَوۡ كَانَ",
+   "ml": "ആയിരുന്നാലുമോ",
+   "en": "even if were"
+  },
+  {
+   "verse": 104,
+   "ar": "ءَابَآؤُهُمۡ",
+   "ml": "അവരുടെ പിതാക്കൾ",
+   "en": "their fathers"
+  },
+  {
+   "verse": 104,
+   "ar": "لَا يَعۡلَمُونَ",
+   "ml": "അവർ അറിയാതെ, അറിയുകയില്ല",
+   "en": "they not knowing, they will not know"
+  },
+  {
+   "verse": 104,
+   "ar": "شَيۡـٔٗا",
+   "ml": "യാതൊന്നും",
+   "en": "anything at all"
+  },
+  {
+   "verse": 104,
+   "ar": "وَلَا يَهۡتَدُونَ",
+   "ml": "അവർ നേർമാർഗം പ്രാപിക്കാതെയും (പ്രാപിക്കുന്നുമില്ല)",
+   "en": "and they not attaining the straight way (and they do not attain either)"
+  },
+  {
+   "verse": 105,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 105,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ ബാധ്യത, നിങ്ങൾ മുറുകെ പിടിക്കുക, കാത്തുകൊള്ളുക, സൂക്ഷിക്കുക",
+   "en": "your obligation, hold fast, guard, take care of"
+  },
+  {
+   "verse": 105,
+   "ar": "أَنفُسَكُمۡ",
+   "ml": "നിങ്ങളുടെ സ്വന്തങ്ങൾ, ദേഹങ്ങളെ, ആത്മാക്കളെ, ശരീരങ്ങളെ (സ്വന്തംകാര്യങ്ങൾ)",
+   "en": "your own selves, selves, souls, bodies (own affairs)"
+  },
+  {
+   "verse": 105,
+   "ar": "لَا يَضُرُّكُم",
+   "ml": "നിങ്ങളെ ദ്രോഹിക്കയില്ല, നിങ്ങൾക്ക് ഉപദ്രവം ചെയ്കയില്ല",
+   "en": "will not injure you, will not do you harm"
+  },
+  {
+   "verse": 105,
+   "ar": "مَّن ضَلَّ",
+   "ml": "വഴിപിഴച്ചവർ",
+   "en": "those who have gone astray"
+  },
+  {
+   "verse": 105,
+   "ar": "إِذَا ٱهۡتَدَيۡتُمۡ",
+   "ml": "നിങ്ങൾ സന്മാർഗം പ്രാപിച്ചാൽ, നേർമാർഗത്തിലായാൽ",
+   "en": "if you attain right guidance, if you are on the straight way"
+  },
+  {
+   "verse": 105,
+   "ar": "إِلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിങ്കലേക്കാണ്",
+   "en": "is to Allah"
+  },
+  {
+   "verse": 105,
+   "ar": "مَرۡجِعُكُمۡ",
+   "ml": "നിങ്ങളുടെ മടക്കം, മടങ്ങി വരവ്",
+   "en": "your return, coming back"
+  },
+  {
+   "verse": 105,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും, എല്ലാവരും",
+   "en": "wholly, all"
+  },
+  {
+   "verse": 105,
+   "ar": "فَيُنَبِّئُكُم",
+   "ml": "അപ്പോൾ അവൻ നിങ്ങളെ ബോധ്യപ്പെടുത്തും, നിങ്ങൾക്ക് അറിയിച്ചു തരും",
+   "en": "then He will make you realise, will inform you"
+  },
+  {
+   "verse": 105,
+   "ar": "بِمَا كُنتُمۡ",
+   "ml": "നിങ്ങൾ ആയിരുന്നതിനെപ്പറ്റി",
+   "en": "about what you were"
+  },
+  {
+   "verse": 105,
+   "ar": "تَعۡمَلُونَ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കും",
+   "en": "you do"
+  },
+  {
+   "verse": 106,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 106,
+   "ar": "شَهَٰدَةُ",
+   "ml": "സാക്ഷ്യം",
+   "en": "the testimony"
+  },
+  {
+   "verse": 106,
+   "ar": "بَيۡنِكُمۡ",
+   "ml": "നിങ്ങൾക്കിടയിൽ",
+   "en": "between you"
+  },
+  {
+   "verse": 106,
+   "ar": "إِذَا حَضَرَ",
+   "ml": "ആസന്നമായാൽ",
+   "en": "when draws near"
+  },
+  {
+   "verse": 106,
+   "ar": "أَحَدَكُمُ",
+   "ml": "നിങ്ങളിലൊരാൾക്ക്",
+   "en": "to one of you"
+  },
+  {
+   "verse": 106,
+   "ar": "ٱلۡمَوۡتُ",
+   "ml": "മരണം",
+   "en": "death"
+  },
+  {
+   "verse": 106,
+   "ar": "حِينَ ٱلۡوَصِيَّةِ",
+   "ml": "വസിയ്യത്തിന്റെ സമയത്ത്",
+   "en": "at the time of the wasiyyah"
+  },
+  {
+   "verse": 106,
+   "ar": "ٱثۡنَانِ",
+   "ml": "രണ്ടാളാകുന്നു",
+   "en": "is two persons"
+  },
+  {
+   "verse": 106,
+   "ar": "ذَوَا عَدۡلٖ",
+   "ml": "നീതിമാന്മാരായ, മര്യാദയുള്ളവരായ",
+   "en": "who are just, who have propriety"
+  },
+  {
+   "verse": 106,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്നുള്ള",
+   "en": "from among you"
+  },
+  {
+   "verse": 106,
+   "ar": "أَوۡ ءَاخَرَانِ",
+   "ml": "അല്ലെങ്കിൽ വേറെ (മറ്റു) രണ്ടാൾ",
+   "en": "or two other (different) persons"
+  },
+  {
+   "verse": 106,
+   "ar": "مِنۡ غَيۡرِكُمۡ",
+   "ml": "നിങ്ങളല്ലാത്തവരിൽ നിന്ന്",
+   "en": "from those other than you"
+  },
+  {
+   "verse": 106,
+   "ar": "إِنۡ أَنتُمۡ",
+   "ml": "നിങ്ങൾ (ആയി) എങ്കിൽ",
+   "en": "if you (have been)"
+  },
+  {
+   "verse": 106,
+   "ar": "ضَرَبۡتُمۡ",
+   "ml": "നിങ്ങൾ യാത്ര ചെയ്തു (എങ്കിൽ)",
+   "en": "you have travelled (if)"
+  },
+  {
+   "verse": 106,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the land"
+  },
+  {
+   "verse": 106,
+   "ar": "فَأَصَٰبَتۡكُم",
+   "ml": "എന്നിട്ട് നിങ്ങളെ ബാധിച്ചു (എങ്കിൽ)",
+   "en": "and then has befallen you (if)"
+  },
+  {
+   "verse": 106,
+   "ar": "مُّصِيبَةُ",
+   "ml": "വിപത്ത്",
+   "en": "the calamity"
+  },
+  {
+   "verse": 106,
+   "ar": "ٱلۡمَوۡتِ",
+   "ml": "മരണത്തിന്റെ, മരണമാകുന്ന",
+   "en": "of death, which is death"
+  },
+  {
+   "verse": 106,
+   "ar": "تَحۡبِسُونَهُمَا",
+   "ml": "അവരെ രണ്ടാളെയും നിങ്ങൾ തടഞ്ഞു നിറുത്തണം, തടഞ്ഞുംകൊണ്ട്",
+   "en": "you must detain the two of them, detaining"
+  },
+  {
+   "verse": 106,
+   "ar": "مِنۢ بَعۡدِ ٱلصَّلَوٰةِ",
+   "ml": "നമസ്കാരത്തിനു ശേഷം",
+   "en": "after the prayer"
+  },
+  {
+   "verse": 106,
+   "ar": "فَيُقۡسِمَانِ",
+   "ml": "എന്നിട്ടവർ രണ്ടാളും സത്യം ചെയ്യണം",
+   "en": "and then the two of them must swear"
+  },
+  {
+   "verse": 106,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ, അല്ലാഹുവിനെക്കൊണ്ട്",
+   "en": "by Allah, in the name of Allah"
+  },
+  {
+   "verse": 106,
+   "ar": "إِنِ ٱرۡتَبۡتُمۡ",
+   "ml": "നിങ്ങൾ സന്ദേഹപ്പെട്ടാൽ, സംശയിച്ചുവെങ്കിൽ",
+   "en": "if you are in doubt, if you have suspected"
+  },
+  {
+   "verse": 106,
+   "ar": "لَا نَشۡتَرِي بِهِۦ",
+   "ml": "അതിനു (പകരം) ഞങ്ങൾ വാങ്ങുകയില്ല (എന്ന്)",
+   "en": "we will not take for it (in exchange) (that)"
+  },
+  {
+   "verse": 106,
+   "ar": "ثَمَنٗا",
+   "ml": "ഒരു വില (പ്രതിഫലം)",
+   "en": "a price (recompense)"
+  },
+  {
+   "verse": 106,
+   "ar": "وَلَوۡ كَانَ",
+   "ml": "ആയിരുന്നാലും",
+   "en": "even if he be"
+  },
+  {
+   "verse": 106,
+   "ar": "ذَا قُرۡبَىٰ",
+   "ml": "അടുത്ത (കുടുംബ) ബന്ധമുള്ളവൻ",
+   "en": "one who has close (family) relationship"
+  },
+  {
+   "verse": 106,
+   "ar": "وَلَا نَكۡتُمُ",
+   "ml": "ഞങ്ങൾ ഒളിച്ചു (മൂടി) വെക്കുകയുമില്ല",
+   "en": "nor will we hide (cover up)"
+  },
+  {
+   "verse": 106,
+   "ar": "شَهَٰدَةَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ സാക്ഷ്യത്തെ",
+   "en": "the testimony of Allah"
+  },
+  {
+   "verse": 106,
+   "ar": "إِنَّآ",
+   "ml": "നിശ്ചമായും ഞങ്ങൾ",
+   "en": "certainly we"
+  },
+  {
+   "verse": 106,
+   "ar": "إِذٗا",
+   "ml": "അപ്പോൾ, എന്നാൽ (അങ്ങിനെയെങ്കിൽ), അന്നേരം",
+   "en": "then, if so (if that is so), at that time"
+  },
+  {
+   "verse": 106,
+   "ar": "لَّمِنَ ٱلۡأٓثِمِينَ",
+   "ml": "കുറ്റക്കാരിൽ (പാപികളിൽ)പെട്ടവർ തന്നെ",
+   "en": "are indeed among the offenders (the sinners)"
+  },
+  {
+   "verse": 107,
+   "ar": "فَإِنۡ عُثِرَ",
+   "ml": "എനി (എന്നിട്ട്) വെളിവായെങ്കിൽ",
+   "en": "now (and then) if it has become clear"
+  },
+  {
+   "verse": 107,
+   "ar": "عَلَىٰٓ أَنَّهُمَا",
+   "ml": "അവർ രണ്ടാളുമെന്ന്",
+   "en": "that the two of them"
+  },
+  {
+   "verse": 107,
+   "ar": "ٱسۡتَحَقَّآ",
+   "ml": "രണ്ടാളും അവകാശപ്പെട്ടിരിക്കുന്നു, അർഹമായിരിക്കുന്നു",
+   "en": "the two have become entitled, have become deserving"
+  },
+  {
+   "verse": 107,
+   "ar": "إِثۡمٗا",
+   "ml": "കുറ്റത്തിന്, പാപത്തിന്",
+   "en": "to an offence, to a sin"
+  },
+  {
+   "verse": 107,
+   "ar": "فَـَٔاخَرَانِ",
+   "ml": "എന്നാൽ വേറെ രണ്ടാൾ",
+   "en": "then two other persons"
+  },
+  {
+   "verse": 107,
+   "ar": "يَقُومَانِ",
+   "ml": "എഴുന്നേൽക്കണം",
+   "en": "must rise up"
+  },
+  {
+   "verse": 107,
+   "ar": "مَقَامَهُمَا",
+   "ml": "അവർ രണ്ടാളുടെ സ്ഥാനത്ത്",
+   "en": "in the place of the two of them"
+  },
+  {
+   "verse": 107,
+   "ar": "مِنَ ٱلَّذِينَ",
+   "ml": "യാതൊരുവരിൽ നിന്ന്",
+   "en": "from among those who"
+  },
+  {
+   "verse": 107,
+   "ar": "ٱسۡتَحَقَّ",
+   "ml": "അതവകാശപ്പെട്ടു",
+   "en": "it became entitled"
+  },
+  {
+   "verse": 107,
+   "ar": "عَلَيۡهِمُ",
+   "ml": "അവരുടെ മേൽ (അവർക്കെതിരെ)",
+   "en": "upon them (against them)"
+  },
+  {
+   "verse": 107,
+   "ar": "ٱلۡأَوۡلَيَٰنِ",
+   "ml": "കൂടുതൽ ബന്ധപ്പെട്ട രണ്ടാൾ",
+   "en": "two who are more closely connected"
+  },
+  {
+   "verse": 107,
+   "ar": "فَيُقۡسِمَانِ",
+   "ml": "എന്നിട്ട് അവർ രണ്ടാളും സത്യം ചെയ്യണം",
+   "en": "and then the two of them must swear"
+  },
+  {
+   "verse": 107,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "by Allah"
+  },
+  {
+   "verse": 107,
+   "ar": "لَشَهَٰدَتُنَآ",
+   "ml": "തീർച്ചയായും ഞങ്ങളുടെ സാക്ഷ്യം",
+   "en": "surely our testimony"
+  },
+  {
+   "verse": 107,
+   "ar": "أَحَقُّ",
+   "ml": "കൂടുതൽ യഥാർത്ഥ (ന്യായ)മാണ്, അധികം അർഹമായതാണ്",
+   "en": "is more true (just), is more deserving"
+  },
+  {
+   "verse": 107,
+   "ar": "مِن شَهَٰدَتِهِمَا",
+   "ml": "അവർ രണ്ടാളുടെയും സാക്ഷ്യത്തെക്കാൾ",
+   "en": "than the testimony of the two of them"
+  },
+  {
+   "verse": 107,
+   "ar": "وَمَا ٱعۡتَدَيۡنَآ",
+   "ml": "ഞങ്ങൾ അതിരു വിട്ടിട്ടുമില്ല, ക്രമം തെറ്റിയിട്ടുമില്ല",
+   "en": "and we have not overstepped the bounds, nor gone out of order"
+  },
+  {
+   "verse": 107,
+   "ar": "إِنَّآ",
+   "ml": "നിശ്ചയമായും ഞങ്ങൾ",
+   "en": "certainly we"
+  },
+  {
+   "verse": 107,
+   "ar": "إِذٗا",
+   "ml": "എന്നാൽ, അന്നേരം, അപ്പോൾ",
+   "en": "if so, at that time, then"
+  },
+  {
+   "verse": 107,
+   "ar": "لَّمِنَ ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളിൽപെട്ടവർതന്നെ",
+   "en": "are indeed among the wrongdoers"
+  },
+  {
+   "verse": 108,
+   "ar": "ذَٰلِكَ أَدۡنَىٰٓ",
+   "ml": "അത് കൂടുതൽ അടുത്ത (അണഞ്ഞ-ഉപകരിക്കുന്ന-സൗകര്യപ്പെടുന്ന)താണ്",
+   "en": "that is more near (close- helpful- convenient)"
+  },
+  {
+   "verse": 108,
+   "ar": "أَن يَأۡتُواْ",
+   "ml": "അവർ വരുവാൻ",
+   "en": "for them to come"
+  },
+  {
+   "verse": 108,
+   "ar": "بِٱلشَّهَٰدَةِ",
+   "ml": "സാക്ഷ്യവും കൊണ്ട്",
+   "en": "with the testimony"
+  },
+  {
+   "verse": 108,
+   "ar": "عَلَىٰ وَجۡهِهَآ",
+   "ml": "അതിന്റെ വിധത്തിൽ (വഴിപ്രകാരം)",
+   "en": "in its manner (according to its way)"
+  },
+  {
+   "verse": 108,
+   "ar": "أَوۡ يَخَافُوٓاْ",
+   "ml": "അല്ലെങ്കിൽ അവർ ഭയപ്പെടുവാൻ",
+   "en": "or for them to fear"
+  },
+  {
+   "verse": 108,
+   "ar": "أَن تُرَدَّ",
+   "ml": "തിരിച്ചുവിട(മടക്ക-തള്ള)പ്പെടുന്നതിനെ",
+   "en": "being turned back (returned- rejected)"
+  },
+  {
+   "verse": 108,
+   "ar": "أَيۡمَٰنُۢ",
+   "ml": "സത്യങ്ങൾ, വല്ലസത്യങ്ങളും",
+   "en": "oaths, any oaths"
+  },
+  {
+   "verse": 108,
+   "ar": "بَعۡدَ أَيۡمَٰنِهِمۡ",
+   "ml": "അവരുടെ (തങ്ങളുടെ) സത്യങ്ങൾക്ക് ശേഷം",
+   "en": "after their (own) oaths"
+  },
+  {
+   "verse": 108,
+   "ar": "وَٱتَّقُواْ",
+   "ml": "നിങ്ങൾ സൂക്ഷിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and guard against"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 108,
+   "ar": "وَٱسۡمَعُواْ",
+   "ml": "നിങ്ങൾ കേൾക്കുകയും ചെയ്യുവിൻ",
+   "en": "and listen"
+  },
+  {
+   "verse": 108,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു ആകട്ടെ",
+   "en": "and Allah, for His part"
+  },
+  {
+   "verse": 108,
+   "ar": "لَا يَهۡدِي",
+   "ml": "അവൻ സന്മാർഗത്തിലാക്കുകയില്ല",
+   "en": "He will not put on the right path"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "the people"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱلۡفَٰسِقِينَ",
+   "ml": "തോന്നിയവാസികളായ, ദുർന്നടപ്പുകാരായ, തെമ്മാടികളായ",
+   "en": "who are wayward, who are of evil conduct, who are rogues"
+  }
+ ]
+}

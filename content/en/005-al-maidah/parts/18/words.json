@@ -1,0 +1,736 @@
+{
+ "words": [
+  {
+   "verse": 109,
+   "ar": "يَوۡمَ يَجۡمَعُ",
+   "ml": "ഒരുമിച്ചു കൂട്ടുന്ന ദിവസം",
+   "en": "the day of gathering together"
+  },
+  {
+   "verse": 109,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 109,
+   "ar": "ٱلرُّسُلَ",
+   "ml": "റസൂലുകളെ",
+   "en": "the Rasuls"
+  },
+  {
+   "verse": 109,
+   "ar": "فَيَقُولُ",
+   "ml": "എന്നിട്ട് (അപ്പോൾ) അവൻ പറയും (ചോദിക്കും)",
+   "en": "then (at that time) He will say (will ask)"
+  },
+  {
+   "verse": 109,
+   "ar": "مَاذَآ",
+   "ml": "എന്താണ്",
+   "en": "what is it"
+  },
+  {
+   "verse": 109,
+   "ar": "أُجِبۡتُمۡ",
+   "ml": "നിങ്ങൾക്ക് ഉത്തരം (മറുപടി) നൽകപ്പെട്ടത്",
+   "en": "that was given to you as answer (reply)"
+  },
+  {
+   "verse": 109,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 109,
+   "ar": "لَا عِلۡمَ",
+   "ml": "അറിവില്ല",
+   "en": "there is no knowledge"
+  },
+  {
+   "verse": 109,
+   "ar": "لَنَآ",
+   "ml": "ഞങ്ങൾക്ക്",
+   "en": "for us"
+  },
+  {
+   "verse": 109,
+   "ar": "إِنَّكَ أَنتَ",
+   "ml": "നിശ്ചയമായും നീ തന്നെ",
+   "en": "certainly You indeed"
+  },
+  {
+   "verse": 109,
+   "ar": "عَلَّـٰمُ",
+   "ml": "നല്ലപോലെ (വളരെ) അറിയുന്നവൻ",
+   "en": "the One who knows well (greatly)"
+  },
+  {
+   "verse": 109,
+   "ar": "ٱلۡغُيُوبِ",
+   "ml": "അദൃശ്യ(മറഞ്ഞ) കാര്യങ്ങളെ",
+   "en": "the unseen (hidden) matters"
+  },
+  {
+   "verse": 110,
+   "ar": "إِذۡ قَالَ",
+   "ml": "പറഞ്ഞപ്പോൾ, പറഞ്ഞ (പറയുന്ന) സന്ദർഭം",
+   "en": "when said, the occasion when said (says)"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 110,
+   "ar": "يَٰعِيسَى ٱبۡنَ مَرۡيَمَ",
+   "ml": "മർയമിന്റെ മകൻ ഈസാ",
+   "en": "'Isa, son of Maryam"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱذۡكُرۡ",
+   "ml": "നീ ഓർക്കുക, സ്മരിക്കുക",
+   "en": "remember, call to mind"
+  },
+  {
+   "verse": 110,
+   "ar": "نِعۡمَتِي",
+   "ml": "എന്റെ അനുഗ്രഹം",
+   "en": "My favour"
+  },
+  {
+   "verse": 110,
+   "ar": "عَلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 110,
+   "ar": "وَعَلَىٰ وَٰلِدَتِكَ",
+   "ml": "നിന്റെ മാതാവിനും",
+   "en": "and to your mother"
+  },
+  {
+   "verse": 110,
+   "ar": "إِذۡ أَيَّدتُّكَ",
+   "ml": "നിന്നെ ഞാൻ ബലപ്പെടുത്തിയ സന്ദർഭം",
+   "en": "the occasion when I strengthened you"
+  },
+  {
+   "verse": 110,
+   "ar": "بِرُوحِ ٱلۡقُدُسِ",
+   "ml": "പരിശുദ്ധാത്മാവിനെക്കൊണ്ട്",
+   "en": "with the Holy Spirit"
+  },
+  {
+   "verse": 110,
+   "ar": "تُكَلِّمُ",
+   "ml": "നീ സംസാരിക്കുന്ന നിലക്ക്",
+   "en": "in the state of your speaking"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلنَّاسَ",
+   "ml": "മനുഷ്യരോട്",
+   "en": "to mankind"
+  },
+  {
+   "verse": 110,
+   "ar": "فِي ٱلۡمَهۡدِ",
+   "ml": "തൊട്ടിലിൽ വെച്ച്",
+   "en": "in the cradle"
+  },
+  {
+   "verse": 110,
+   "ar": "وَكَهۡلٗا",
+   "ml": "മദ്ധ്യവയസ്കനായും",
+   "en": "and as one middle-aged"
+  },
+  {
+   "verse": 110,
+   "ar": "وَإِذۡ عَلَّمۡتُكَ",
+   "ml": "നിനക്ക് ഞാൻ പഠിപ്പിച്ചു തന്ന സന്ദർഭവും",
+   "en": "and the occasion when I taught you"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "ഗ്രന്ഥം, എഴുത്ത്",
+   "en": "the book, writing"
+  },
+  {
+   "verse": 110,
+   "ar": "وَٱلۡحِكۡمَةَ",
+   "ml": "വിജ്ഞാനവും",
+   "en": "and wisdom"
+  },
+  {
+   "verse": 110,
+   "ar": "وَٱلتَّوۡرَىٰةَ",
+   "ml": "തൗറാത്തും",
+   "en": "and the Torah"
+  },
+  {
+   "verse": 110,
+   "ar": "وَٱلۡإِنجِيلَ",
+   "ml": "ഇൻജീലും",
+   "en": "and the Injil"
+  },
+  {
+   "verse": 110,
+   "ar": "وَإِذۡ تَخۡلُقُ",
+   "ml": "നീ സൃഷ്ടിക്കു (രൂപപ്പെടുത്തു)ന്ന സന്ദർഭവും",
+   "en": "and the occasion when you create (shape)"
+  },
+  {
+   "verse": 110,
+   "ar": "مِنَ ٱلطِّينِ",
+   "ml": "കളിമണ്ണിനാൽ",
+   "en": "out of clay"
+  },
+  {
+   "verse": 110,
+   "ar": "كَهَيۡـَٔةِ",
+   "ml": "ആകൃതി പോലെ, മാതിരി",
+   "en": "like the shape, the likeness"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلطَّيۡرِ",
+   "ml": "പക്ഷി(പറവ)യുടെ",
+   "en": "of a bird (flying creature)"
+  },
+  {
+   "verse": 110,
+   "ar": "بِإِذۡنِي",
+   "ml": "എന്റെ സമ്മത (അനുമതി-ഉത്തരവ്) പ്രകാരം",
+   "en": "according to My consent (permission-order)"
+  },
+  {
+   "verse": 110,
+   "ar": "فَتَنفُخُ",
+   "ml": "എന്നിട്ടു നീ ഊതും",
+   "en": "then you blow"
+  },
+  {
+   "verse": 110,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "into it"
+  },
+  {
+   "verse": 110,
+   "ar": "فَتَكُونُ",
+   "ml": "അപ്പോൾ അതായിത്തീരും",
+   "en": "then it becomes"
+  },
+  {
+   "verse": 110,
+   "ar": "طَيۡرَۢا",
+   "ml": "പക്ഷി, പറവ",
+   "en": "a bird, a flying creature"
+  },
+  {
+   "verse": 110,
+   "ar": "بِإِذۡنِي",
+   "ml": "എന്റെ സമ്മതപ്രകാരം, അനുമതികൊണ്ട്",
+   "en": "according to My consent, by My permission"
+  },
+  {
+   "verse": 110,
+   "ar": "وَتُبۡرِئُ",
+   "ml": "നീ സുഖപ്പെടുത്തുകയും ചെയ്തിരുന്ന",
+   "en": "and you were healing"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلۡأَكۡمَهَ",
+   "ml": "ജാത്യാന്ധനെ (ജനനാൽ കാഴ്ചയില്ലാത്തവനെ)",
+   "en": "the one born blind (the one without sight from birth)"
+  },
+  {
+   "verse": 110,
+   "ar": "وَٱلۡأَبۡرَصَ",
+   "ml": "വെള്ളപ്പാണ്ഡുകാരനെയും",
+   "en": "and the one with white leprosy"
+  },
+  {
+   "verse": 110,
+   "ar": "بِإِذۡنِي",
+   "ml": "എന്റെ അനുവാദം കൊണ്ട്, ഉത്തരവു പ്രകാരം",
+   "en": "by My leave, according to My order"
+  },
+  {
+   "verse": 110,
+   "ar": "وَإِذۡ تُخۡرِجُ",
+   "ml": "നീ പുറത്തു വരുത്തുന്ന സന്ദർഭവും",
+   "en": "and the occasion when you bring out"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلۡمَوۡتَىٰ",
+   "ml": "മരണപ്പെട്ടവരെ",
+   "en": "the dead"
+  },
+  {
+   "verse": 110,
+   "ar": "بِإِذۡنِي",
+   "ml": "എന്റെ അനുവാദം കൊണ്ട്. അനുമതി പ്രകാരം",
+   "en": "by My leave. according to My permission"
+  },
+  {
+   "verse": 110,
+   "ar": "وَإِذۡ كَفَفۡتُ",
+   "ml": "ഞാൻ തടുത്ത സന്ദർഭവും",
+   "en": "and the occasion when I held back"
+  },
+  {
+   "verse": 110,
+   "ar": "بَنِيٓ إِسۡرَـٰٓءِيلَ",
+   "ml": "ഇസ്റാഈൽ സന്തതികളെ",
+   "en": "the Children of Isra'il"
+  },
+  {
+   "verse": 110,
+   "ar": "عَنكَ",
+   "ml": "നിന്നിൽ നിന്ന്",
+   "en": "from you"
+  },
+  {
+   "verse": 110,
+   "ar": "إِذۡ جِئۡتَهُم",
+   "ml": "നീ അവരുടെ അടുക്കൽ ചെന്നപ്പോൾ",
+   "en": "when you went to them"
+  },
+  {
+   "verse": 110,
+   "ar": "بِٱلۡبَيِّنَٰتِ",
+   "ml": "വ്യക്തമായ തെളിവുകളുമായി",
+   "en": "with clear proofs"
+  },
+  {
+   "verse": 110,
+   "ar": "فَقَالَ",
+   "ml": "അപ്പോൾ പറഞ്ഞു",
+   "en": "then said"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 110,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "of them"
+  },
+  {
+   "verse": 110,
+   "ar": "إِنۡ هَٰذَآ",
+   "ml": "ഇതല്ല",
+   "en": "this is not"
+  },
+  {
+   "verse": 110,
+   "ar": "إِلَّا سِحۡرٞ",
+   "ml": "സിഹ്ർ (ആഭിചാരം-മാരണം) അല്ലാതെ",
+   "en": "except sihr (sorcery-witchcraft)"
+  },
+  {
+   "verse": 110,
+   "ar": "مُّبِينٞ",
+   "ml": "വ്യക്ത(സ്പഷ്ട)മായ",
+   "en": "clear (plain)"
+  },
+  {
+   "verse": 111,
+   "ar": "وَإِذۡ أَوۡحَيۡتُ",
+   "ml": "ഞാൻ വഹ്യ് (സ്വകാര്യ സന്ദേശം) നൽകിയ സന്ദർഭവും",
+   "en": "and the occasion when I gave wahy (private message)"
+  },
+  {
+   "verse": 111,
+   "ar": "إِلَى ٱلۡحَوَارِيِّـۧنَ",
+   "ml": "ഹവാരിയ്യുകൾക്ക്",
+   "en": "to the Hawariyys"
+  },
+  {
+   "verse": 111,
+   "ar": "أَنۡ ءَامِنُواْ",
+   "ml": "നിങ്ങൾ വിശ്വസിക്കുവിൻ എന്ന്",
+   "en": "that you believe"
+  },
+  {
+   "verse": 111,
+   "ar": "بِي",
+   "ml": "എന്നിൽ, എന്നെക്കൊണ്ട്",
+   "en": "in Me, with Me"
+  },
+  {
+   "verse": 111,
+   "ar": "وَبِرَسُولِي",
+   "ml": "എന്റെ റസൂലിലും, റസൂലിനെക്കൊണ്ടും",
+   "en": "and in My Rasul, and with the Rasul"
+  },
+  {
+   "verse": 111,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 111,
+   "ar": "ءَامَنَّا",
+   "ml": "ഞങ്ങൾ വിശ്വസിച്ചു (എന്ന്)",
+   "en": "we have believed (thus)"
+  },
+  {
+   "verse": 111,
+   "ar": "وَٱشۡهَدۡ",
+   "ml": "നീസാക്ഷ്യം വഹിക്കുക (എന്നും)",
+   "en": "and you bear witness (thus too)"
+  },
+  {
+   "verse": 111,
+   "ar": "بِأَنَّنَا",
+   "ml": "ഞങ്ങൾ (ആകുന്നു) എന്ന്",
+   "en": "that we (are)"
+  },
+  {
+   "verse": 111,
+   "ar": "مُسۡلِمُونَ",
+   "ml": "മുസ്ലിംകൾ, കീഴൊതുങ്ങിയവർ",
+   "en": "Muslims, those who have submitted"
+  },
+  {
+   "verse": 112,
+   "ar": "إِذۡ قَالَ",
+   "ml": "പറഞ്ഞ സന്ദർഭം",
+   "en": "the occasion when said"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡحَوَارِيُّونَ",
+   "ml": "ഹവാരിയ്യുകൾ",
+   "en": "the Hawariyys"
+  },
+  {
+   "verse": 112,
+   "ar": "يَٰعِيسَى ٱبۡنَ مَرۡيَمَ",
+   "ml": "മർയമിന്റെ മകനായ ഈസാ",
+   "en": "'Isa, who is the son of Maryam"
+  },
+  {
+   "verse": 112,
+   "ar": "هَلۡ يَسۡتَطِيعُ",
+   "ml": "സാധിക്കുമോ, സാധ്യമാണോ",
+   "en": "can, is it possible"
+  },
+  {
+   "verse": 112,
+   "ar": "رَبُّكَ",
+   "ml": "നിന്റെ (താങ്കളുടെ) റബ്ബ് (റബ്ബിന്)",
+   "en": "your (your) Rabb (for your Rabb)"
+  },
+  {
+   "verse": 112,
+   "ar": "أَن يُنَزِّلَ",
+   "ml": "ഇറക്കുവാൻ",
+   "en": "to send down"
+  },
+  {
+   "verse": 112,
+   "ar": "عَلَيۡنَا",
+   "ml": "ഞങ്ങളുടെമേൽ (ഞങ്ങൾക്ക്)",
+   "en": "upon us (to us)"
+  },
+  {
+   "verse": 112,
+   "ar": "مَآئِدَةٗ",
+   "ml": "ഒരു ഭക്ഷണത്തളിക",
+   "en": "a food-platter"
+  },
+  {
+   "verse": 112,
+   "ar": "مِّنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്തു നിന്ന്",
+   "en": "from the sky"
+  },
+  {
+   "verse": 112,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱتَّقُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ സൂക്ഷിക്കുവിൻ",
+   "en": "guard against Allah"
+  },
+  {
+   "verse": 112,
+   "ar": "إِن كُنتُم",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 112,
+   "ar": "مُّؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾ",
+   "en": "true believers"
+  },
+  {
+   "verse": 113,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 113,
+   "ar": "نُرِيدُ",
+   "ml": "ഞങ്ങൾ ഉദ്ദേശിക്കുന്നു",
+   "en": "we intend"
+  },
+  {
+   "verse": 113,
+   "ar": "أَن نَّأۡكُلَ",
+   "ml": "ഞങ്ങൾ തിന്നുവാൻ",
+   "en": "for us to eat"
+  },
+  {
+   "verse": 113,
+   "ar": "مِنۡهَا",
+   "ml": "അതിൽ നിന്ന്",
+   "en": "from it"
+  },
+  {
+   "verse": 113,
+   "ar": "وَتَطۡمَئِنَّ",
+   "ml": "സമാധാനമടയുവാനും, ശാന്തമാകുവാനും",
+   "en": "and to attain peace, and to become calm"
+  },
+  {
+   "verse": 113,
+   "ar": "قُلُوبُنَا",
+   "ml": "ഞങ്ങളുടെ ഹൃദയങ്ങൾ",
+   "en": "our hearts"
+  },
+  {
+   "verse": 113,
+   "ar": "وَنَعۡلَمَ",
+   "ml": "ഞങ്ങൾ അറിയുവാനും",
+   "en": "and for us to know"
+  },
+  {
+   "verse": 113,
+   "ar": "أَن قَدۡ",
+   "ml": "ഉണ്ടെന്ന്",
+   "en": "that has"
+  },
+  {
+   "verse": 113,
+   "ar": "صَدَقۡتَنَا",
+   "ml": "നീ (താങ്കൾ) ഞങ്ങളോടു സത്യം പറഞ്ഞു (പറഞ്ഞിട്ടുണ്ടെന്ന്)",
+   "en": "you (you) told us the truth (that you have told)"
+  },
+  {
+   "verse": 113,
+   "ar": "وَنَكُونَ",
+   "ml": "ഞങ്ങൾ ആയിരിക്കുവാനും",
+   "en": "and for us to be"
+  },
+  {
+   "verse": 113,
+   "ar": "عَلَيۡهَا",
+   "ml": "അതിന്റെ മേൽ, അതിന്",
+   "en": "over it, to it"
+  },
+  {
+   "verse": 113,
+   "ar": "مِنَ ٱلشَّـٰهِدِينَ",
+   "ml": "സാക്ഷ്യം വഹിക്കുന്നവരിൽപെട്ട(വർ)",
+   "en": "(ones) among those who bear witness"
+  },
+  {
+   "verse": 114,
+   "ar": "قَالَ",
+   "ml": "പറഞ്ഞു",
+   "en": "said"
+  },
+  {
+   "verse": 114,
+   "ar": "عِيسَى ٱبۡنُ مَرۡيَمَ",
+   "ml": "മർയമിന്റെ മകൻ ഈസാ",
+   "en": "'Isa, the son of Maryam"
+  },
+  {
+   "verse": 114,
+   "ar": "ٱللَّهُمَّ",
+   "ml": "അല്ലാഹുവേ",
+   "en": "O Allah"
+  },
+  {
+   "verse": 114,
+   "ar": "رَبَّنَآ",
+   "ml": "ഞങ്ങളുടെ റബ്ബേ, റബ്ബായ",
+   "en": "our Rabb, who is Rabb"
+  },
+  {
+   "verse": 114,
+   "ar": "أَنزِلۡ عَلَيۡنَا",
+   "ml": "ഞങ്ങൾക്ക് ഇറക്കിത്തരേണമേ",
+   "en": "do send down to us"
+  },
+  {
+   "verse": 114,
+   "ar": "مَآئِدَةٗ",
+   "ml": "ഒരു ഭക്ഷണത്തളിക",
+   "en": "a food-platter"
+  },
+  {
+   "verse": 114,
+   "ar": "مِّنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്തു നിന്ന്",
+   "en": "from the sky"
+  },
+  {
+   "verse": 114,
+   "ar": "تَكُونُ",
+   "ml": "അതായിരിക്കുമാറ്, ആകുന്ന",
+   "en": "so that it may be, which is"
+  },
+  {
+   "verse": 114,
+   "ar": "لَنَا",
+   "ml": "ഞങ്ങൾക്ക്",
+   "en": "for us"
+  },
+  {
+   "verse": 114,
+   "ar": "عِيدٗا",
+   "ml": "ഒരു ഉൽസവം, പെരുന്നാൾ",
+   "en": "a festival, a feast-day"
+  },
+  {
+   "verse": 114,
+   "ar": "لِّأَوَّلِنَا",
+   "ml": "ഞങ്ങളിൽ ആദ്യത്തേവർക്കും",
+   "en": "for the first of us"
+  },
+  {
+   "verse": 114,
+   "ar": "وَءَاخِرِنَا",
+   "ml": "ഞങ്ങളിൽ അവസാനത്തേവർക്കും",
+   "en": "and for the last of us"
+  },
+  {
+   "verse": 114,
+   "ar": "وَءَايَةٗ",
+   "ml": "ഒരു ദൃഷ്ടാന്തവും",
+   "en": "and a sign"
+  },
+  {
+   "verse": 114,
+   "ar": "مِّنكَ",
+   "ml": "നിന്റെ പക്കൽ നിന്നുള്ള",
+   "en": "from You"
+  },
+  {
+   "verse": 114,
+   "ar": "وَٱرۡزُقۡنَا",
+   "ml": "ഞങ്ങൾക്ക് നീ ആഹാരം (ഉപജീവനം) നൽകുകയും ചെയ്യേണമേ",
+   "en": "and do give us provision (livelihood)"
+  },
+  {
+   "verse": 114,
+   "ar": "وَأَنتَ",
+   "ml": "നീയാകട്ടെ",
+   "en": "and You, for Your part"
+  },
+  {
+   "verse": 114,
+   "ar": "خَيۡرُ ٱلرَّـٰزِقِينَ",
+   "ml": "ആഹാരം (ഉപജീവനം) നൽകുന്നവരിൽ ഉത്തമനുമാകുന്നു",
+   "en": "are also the best of those who give provision (livelihood)"
+  },
+  {
+   "verse": 115,
+   "ar": "قَالَ ٱللَّهُ",
+   "ml": "അല്ലാഹു പറഞ്ഞു",
+   "en": "Allah said"
+  },
+  {
+   "verse": 115,
+   "ar": "إِنِّي",
+   "ml": "നിശ്ചയമായും ഞാൻ",
+   "en": "certainly I"
+  },
+  {
+   "verse": 115,
+   "ar": "مُنَزِّلُهَا",
+   "ml": "അതിനെ ഇറക്കുന്നവനാണ് (ഇറക്കിത്തരാം)",
+   "en": "am the One who sends it down (will send it down)"
+  },
+  {
+   "verse": 115,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 115,
+   "ar": "فَمَن يَكۡفُرۡ",
+   "ml": "എന്നാൽ ആരെങ്കിലും അവിശ്വസിക്കുന്നപക്ഷം",
+   "en": "but in case anyone disbelieves"
+  },
+  {
+   "verse": 115,
+   "ar": "بَعۡدُ",
+   "ml": "പിന്നീട്, ശേഷം",
+   "en": "afterwards, after"
+  },
+  {
+   "verse": 115,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 115,
+   "ar": "فَإِنِّيٓ أُعَذِّبُهُۥ",
+   "ml": "എന്നാൽ നിശ്ചയമായും ഞാൻ അവനെ ശിക്ഷിക്കും",
+   "en": "then certainly I will punish him"
+  },
+  {
+   "verse": 115,
+   "ar": "عَذَابٗا",
+   "ml": "ഒരു ശിക്ഷ",
+   "en": "a punishment"
+  },
+  {
+   "verse": 115,
+   "ar": "لَّآ أُعَذِّبُهُۥٓ",
+   "ml": "ഞാൻ അതു ശിക്ഷിക്കുകയില്ല",
+   "en": "that I will not punish with"
+  },
+  {
+   "verse": 115,
+   "ar": "أَحَدٗا",
+   "ml": "ഒരാളെയും",
+   "en": "anyone"
+  },
+  {
+   "verse": 115,
+   "ar": "مِّنَ ٱلۡعَٰلَمِينَ",
+   "ml": "ലോകരിൽ നിന്ന്",
+   "en": "from among the people of the world"
+  }
+ ]
+}
