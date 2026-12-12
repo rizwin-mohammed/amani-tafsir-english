@@ -394,10 +394,15 @@ select:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px 
 .toast { bottom: calc(24px + var(--player-h, 0px)); }
 .listening { background: var(--accent-soft); box-shadow: -4px 0 0 var(--accent); border-radius: 4px; }
 tr.listening > td { background: var(--accent-soft); }
+/* Under each verse: play its Arabic recitation, or hear its English translation, on its own. */
+td .mark-tools.verse-play { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.vp-btn { display: inline-flex; align-items: center; gap: 5px; min-height: 32px; padding: 3px 12px; font: 600 13px var(--sans); color: var(--accent); background: none; border: 1px solid var(--line); border-radius: 999px; cursor: pointer; }
+.vp-btn:hover, .vp-btn[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); }
+.vp-btn .ico { display: inline-flex; }
 @media (max-width: 560px) { .listen-field select { max-width: 100%; flex: 1; } .listen-field { width: 100%; } }
 @media (max-width: 420px) { .listen-btn.play .lbl { display: none; } .listen-btn.play { width: 56px; padding: 0; } .listen-main { gap: 6px; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
-@media print { .listen-bar, .skip-link { display: none; } }
+@media print { .listen-bar, .skip-link, .verse-play { display: none; } }
 
 /* Continue reading: the home-page button and the offer at the top of a surah. */
 .continue { margin: 18px 0 8px; }

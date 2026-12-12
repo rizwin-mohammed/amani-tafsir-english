@@ -239,6 +239,9 @@
   const player = new Audio();
   const warm = new Audio();
   player.preload = warm.preload = 'auto';
+  // One verse on its own, from the buttons under each verse: { el, kind: 'ar' | 'en' }. The player
+  // stops when it ends, and the reader's place in the surah is left as it was.
+  let solo = null;
   let audio = null;        // set while a recitation is playing or paused, so Resume continues mid-verse
   let audioPart = null;    // the part it belongs to
   function hush() {
@@ -314,11 +317,12 @@
     bi = Math.max(0, Math.min(i, blocks.length - 1)); ci = 0;
     parts = partsOf(blocks[bi]);
     mark(blocks[bi]);
-    savePos(bi);
+    if (!solo) savePos(bi);
     fromSel.value = String(bi);
   }
   function speakNext() {
     if (state !== 'playing') return;
+    if (solo && ci >= parts.length) { finish('Finished ' + (solo.kind === 'ar' ? 'the recitation of ' : 'the translation of ') + blocks[bi].label + '.'); return; }
     while (bi < blocks.length && ci >= parts.length) {
       bi++; ci = 0;
       if (bi < blocks.length) { parts = partsOf(blocks[bi]); mark(blocks[bi]); savePos(bi); fromSel.value = String(bi); }
@@ -346,6 +350,7 @@
     let b = bi, c = ci + 1, p = parts;
     for (let guard = 0; guard < 400 && b < blocks.length; guard++) {
       if (c < p.length) { if (p[c].lang === 'recite') return p[c].src; c++; continue; }
+      if (solo) return null;   // one verse only: nothing follows
       b++; c = 0; if (b < blocks.length) p = partsOf(blocks[b]);
     }
     return null;
@@ -382,6 +387,7 @@
   }
   function startAt(index, label) {
     hush();
+    if (solo) { solo = null; playing(null); }
     refresh();
     if (!blocks.length) { setState('stopped', 'There is no text to read here.'); return; }
     errors = 0;
@@ -396,6 +402,7 @@
   // Stop keeps the place for next time; only reaching the end clears it.
   function finish(message, atEnd) {
     hush();
+    if (solo) { solo = null; playing(null); bi = savedIndex(); ci = 0; parts = []; mark(null); if (bi > 0 && blocks[bi]) now.textContent = 'Your place: ' + blocks[bi].label; setState('stopped', message); return; }
     if (atEnd) { savePos(null); bi = 0; mark(null); } else mark(blocks[bi], false);
     ci = 0; parts = [];
     setState('stopped', message);
@@ -405,6 +412,7 @@
   // Previous / Next: one verse or paragraph. While playing they jump and keep reading;
   // otherwise they only move the place and say where it is.
   function step(d) {
+    if (solo) { solo = null; playing(null); }
     if (!blocks.length) refresh();
     if (!blocks.length) return;
     const to = Math.max(0, Math.min(bi + d, blocks.length - 1));
@@ -472,8 +480,66 @@
       tools.append(b);
     });
   }
+  // ---------- One verse: "Recitation" and "Translation" under each verse ----------
+  const PLAY_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path d="M7 5l12 7-12 7z" fill="currentColor"/></svg>';
+  const STOP_SVG = '<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14"><path d="M6 6h12v12H6z" fill="currentColor"/></svg>';
+  // Shows which verse button is playing, so a second tap stops it.
+  function playing(btnEl) {
+    article.querySelectorAll('.vp-btn[aria-pressed="true"]').forEach((x) => { x.setAttribute('aria-pressed', 'false'); x.querySelector('.ico').innerHTML = PLAY_SVG; });
+    if (btnEl) { btnEl.setAttribute('aria-pressed', 'true'); btnEl.querySelector('.ico').innerHTML = STOP_SVG; }
+  }
+  function startSolo(tr, kind, btnEl) {
+    if (solo && solo.el === tr && solo.kind === kind && state !== 'stopped') { finish('Stopped.'); return; }
+    hush();
+    solo = null;
+    refresh();
+    const n = Number(tr.id.split('-')[1]);
+    const en = tr.querySelector('.en'), ar = tr.querySelector('td.ar');
+    let segs;
+    if (kind === 'ar') {
+      segs = [{ lang: 'recite', verse: n, text: ar ? cleanAr(ar.textContent) : '' }];
+    } else {
+      segs = en ? segments(en).filter((r) => r.lang === 'en' || readArabic()) : [];
+      if (!segs.length) { status.textContent = 'This verse has no translation to read yet.'; return; }
+    }
+    let i = blocks.findIndex((b) => b.el === tr);
+    if (i < 0) { blocks.push({ el: tr, label: 'Verse ' + n, segs, kind: 'verse', snip: '' }); i = blocks.length - 1; }
+    solo = { el: tr, kind };
+    errors = 0;
+    state = 'playing';
+    bi = i; ci = 0;
+    parts = partsOf({ segs });
+    mark(blocks[bi]);
+    playing(btnEl);
+    setState('playing', (kind === 'ar' ? 'Reciting ' : 'Reading the translation of ') + 'verse ' + n + '.');
+    now.textContent = (kind === 'ar' ? 'Recitation: ' : 'Translation: ') + 'Verse ' + n;
+    speakNext();
+  }
+  function addVerseButtons() {
+    article.querySelectorAll('table.verses tbody tr[id]').forEach((tr) => {
+      const en = tr.querySelector('td.en');
+      if (!en || en.querySelector('.verse-play')) return;
+      const n = tr.id.split('-')[1];
+      const row = document.createElement('span');
+      row.className = 'mark-tools verse-play';
+      const make = (kind, text, aria) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'vp-btn';
+        b.setAttribute('aria-pressed', 'false');
+        b.setAttribute('aria-label', aria + ' of verse ' + n);
+        b.innerHTML = '<span class="ico">' + PLAY_SVG + '</span>' + text;
+        b.addEventListener('click', () => startSolo(tr, kind, b));
+        return b;
+      };
+      if (surah) row.append(make('ar', 'Recitation', 'Play the Arabic recitation'));
+      row.append(make('en', 'Translation', 'Listen to the English translation'));
+      en.append(row);
+    });
+  }
   function init() {
     addHereButtons();
+    addVerseButtons();
     refresh();
     bi = savedIndex();
     bar.classList.add('player');
