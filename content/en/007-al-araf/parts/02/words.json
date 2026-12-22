@@ -1,0 +1,634 @@
+{
+ "words": [
+  {
+   "verse": 16,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 16,
+   "ar": "فَبِمَآ أَغۡوَيۡتَنِي",
+   "ml": "എന്നാൽ നീ എന്നെ വഴിപിഴവിലാക്കിയ (വഴി തെറ്റിയവനാക്കിയ)തുകൊണ്ട്",
+   "en": "then because You have put me into error (made me one who has gone astray)"
+  },
+  {
+   "verse": 16,
+   "ar": "لَأَقۡعُدَنَّ",
+   "ml": "തീർച്ചയായും ഞാൻ ഇരിക്കുക തന്നെ ചെയ്യും",
+   "en": "surely I will indeed sit"
+  },
+  {
+   "verse": 16,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുവേണ്ടി, അവർക്കായി",
+   "en": "for the sake of them, for them"
+  },
+  {
+   "verse": 16,
+   "ar": "صِرَٰطَكَ",
+   "ml": "നിന്റെ പാതയിൽ",
+   "en": "on Your path"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلۡمُسۡتَقِيمَ",
+   "ml": "ചൊവ്വായ",
+   "en": "straight"
+  },
+  {
+   "verse": 17,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ",
+   "en": "then"
+  },
+  {
+   "verse": 17,
+   "ar": "لَأٓتِيَنَّهُم",
+   "ml": "ഞാൻ അവരുടെ അടുക്കൽ ചെല്ലുക തന്നെ ചെയ്യും",
+   "en": "I will indeed come to them"
+  },
+  {
+   "verse": 17,
+   "ar": "مِّنۢ بَيۡنِ أَيۡدِيهِمۡ",
+   "ml": "അവരുടെ കൈകൾക്കിടയിലൂടെ (മുമ്പിലൂടെ)",
+   "en": "through between their hands (through their front)"
+  },
+  {
+   "verse": 17,
+   "ar": "وَمِنۡ خَلۡفِهِمۡ",
+   "ml": "അവരുടെ പിമ്പിലൂടെയും",
+   "en": "and through their back"
+  },
+  {
+   "verse": 17,
+   "ar": "وَعَنۡ أَيۡمَٰنِهِمۡ",
+   "ml": "അവരുടെ വലതുകളിലായും, വലവശത്തും",
+   "en": "and at their rights, and on the right side"
+  },
+  {
+   "verse": 17,
+   "ar": "وَعَن شَمَآئِلِهِمۡ",
+   "ml": "അവരുടെ ഇടതുകളിലായും, ഇടവശത്തും",
+   "en": "and at their lefts, and on the left side"
+  },
+  {
+   "verse": 17,
+   "ar": "وَلَا تَجِدُ",
+   "ml": "നീ കണ്ടെത്തുകയുമില്ല (കാണുകയുമില്ല)",
+   "en": "and You will not find (will not see)"
+  },
+  {
+   "verse": 17,
+   "ar": "أَكۡثَرَهُمۡ",
+   "ml": "അവരിൽ അധികമാളുകളെ",
+   "en": "most people among them"
+  },
+  {
+   "verse": 17,
+   "ar": "شَٰكِرِينَ",
+   "ml": "നന്ദി കാണിക്കുന്നവരായിട്ട്",
+   "en": "as ones who show gratitude"
+  },
+  {
+   "verse": 18,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 18,
+   "ar": "ٱخۡرُجۡ",
+   "ml": "നീ പുറത്തുപോകുക",
+   "en": "go out"
+  },
+  {
+   "verse": 18,
+   "ar": "مِنۡهَا",
+   "ml": "ഇതിൽ (ഇവിടത്തിൽ) നിന്ന്",
+   "en": "from this (from this place)"
+  },
+  {
+   "verse": 18,
+   "ar": "مَذۡءُومٗا",
+   "ml": "അപമാനിക്കപെട്ടവനായി, ആക്ഷേപിക്കപെട്ടവനായിട്ട്",
+   "en": "as one disgraced, as one reproached"
+  },
+  {
+   "verse": 18,
+   "ar": "مَّدۡحُورٗا",
+   "ml": "ആട്ടപെട്ടവനായി",
+   "en": "as one driven away"
+  },
+  {
+   "verse": 18,
+   "ar": "لَّمَن",
+   "ml": "തീർച്ചയായും ആർ",
+   "en": "surely whoever"
+  },
+  {
+   "verse": 18,
+   "ar": "تَبِعَكَ",
+   "ml": "നിന്നെ തുടർന്നു, പിൻപറ്റി",
+   "en": "went after you, followed you"
+  },
+  {
+   "verse": 18,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 18,
+   "ar": "لَأَمۡلَأَنَّ",
+   "ml": "നിശ്ചയമായും നാം നിറക്കുക തന്നെ ചെയ്യും",
+   "en": "surely We will indeed fill *[TN: the table prints നാം (“We”); the Arabic is first person singular, and panel «18» has ഞാൻ (“I”).]*"
+  },
+  {
+   "verse": 18,
+   "ar": "جَهَنَّمَ",
+   "ml": "ജഹന്നമിനെ, നരകത്തെ",
+   "en": "Jahannam, Hell"
+  },
+  {
+   "verse": 18,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളാൽ (നിങ്ങളെക്കൊണ്ട്)",
+   "en": "by you (with you)"
+  },
+  {
+   "verse": 18,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "എല്ലാവരെയും",
+   "en": "all"
+  },
+  {
+   "verse": 19,
+   "ar": "وَيَـٰٓـَٔادَمُ",
+   "ml": "ആദമേ",
+   "en": "O Adam"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱسۡكُنۡ",
+   "ml": "നീ താമസിക്കുക, പാർക്കുക",
+   "en": "you dwell, reside"
+  },
+  {
+   "verse": 19,
+   "ar": "أَنتَ",
+   "ml": "നീ(യും)",
+   "en": "you (and)"
+  },
+  {
+   "verse": 19,
+   "ar": "وَزَوۡجُكَ",
+   "ml": "നിന്റെ ഇണ(ഭാര്യ)യും",
+   "en": "and your mate (wife)"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱلۡجَنَّةَ",
+   "ml": "സ്വർഗത്തിൽ",
+   "en": "in Paradise"
+  },
+  {
+   "verse": 19,
+   "ar": "فَكُلَا",
+   "ml": "എന്നിട്ട് നിങ്ങൾ രണ്ടുപേരും തിന്നുകൊള്ളുക",
+   "en": "then both of you eat"
+  },
+  {
+   "verse": 19,
+   "ar": "مِنۡ حَيۡثُ",
+   "ml": "ഇടത്തിൽനിന്നു, വിധേന",
+   "en": "from the place, in the manner"
+  },
+  {
+   "verse": 19,
+   "ar": "شِئۡتُمَا",
+   "ml": "നിങ്ങൾ ഉദ്ദേശിച്ച",
+   "en": "that you wished"
+  },
+  {
+   "verse": 19,
+   "ar": "وَلَا تَقۡرَبَا",
+   "ml": "നിങ്ങൾ രണ്ടുപേരും സമീപിക്കയും ചെയ്യരുത്",
+   "en": "and both of you do not approach"
+  },
+  {
+   "verse": 19,
+   "ar": "هَٰذِهِ ٱلشَّجَرَةَ",
+   "ml": "ഈ വൃക്ഷത്തെ",
+   "en": "this tree"
+  },
+  {
+   "verse": 19,
+   "ar": "فَتَكُونَا",
+   "ml": "എന്നാൽ നിങ്ങൾ ആയിത്തീരും",
+   "en": "then you will become"
+  },
+  {
+   "verse": 19,
+   "ar": "مِنَ ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളിൽപെട്ട(വർ)",
+   "en": "(ones) among the wrongdoers"
+  },
+  {
+   "verse": 20,
+   "ar": "فَوَسۡوَسَ",
+   "ml": "എന്നിട്ടു ദുർമന്ത്രണം നടത്തി",
+   "en": "then carried out evil counselling"
+  },
+  {
+   "verse": 20,
+   "ar": "لَهُمَا",
+   "ml": "അവർ രണ്ടാളോടും",
+   "en": "to them both"
+  },
+  {
+   "verse": 20,
+   "ar": "ٱلشَّيۡطَٰنُ",
+   "ml": "പിശാച്",
+   "en": "Satan"
+  },
+  {
+   "verse": 20,
+   "ar": "لِيُبۡدِيَ",
+   "ml": "അവൻ വെളിവാക്കുവാൻവേണ്ടി",
+   "en": "in order that he might make manifest"
+  },
+  {
+   "verse": 20,
+   "ar": "لَهُمَا",
+   "ml": "അവർക്ക് രണ്ടാൾക്കും",
+   "en": "to them both"
+  },
+  {
+   "verse": 20,
+   "ar": "مَا وُۥرِيَ",
+   "ml": "മറക്ക(മൂടിവെക്ക)പ്പെട്ടത്",
+   "en": "what had been concealed (covered up)"
+  },
+  {
+   "verse": 20,
+   "ar": "عَنۡهُمَا",
+   "ml": "അവരിൽ നിന്ന്, അവർക്ക്",
+   "en": "from them, for them"
+  },
+  {
+   "verse": 20,
+   "ar": "مِن سَوۡءَٰتِهِمَا",
+   "ml": "അവരുടെ നഗ്നതയിൽ നിന്ന്",
+   "en": "from their nakedness"
+  },
+  {
+   "verse": 20,
+   "ar": "وَقَالَ",
+   "ml": "അവൻ പറയുകയും ചെയ്തു",
+   "en": "and he said"
+  },
+  {
+   "verse": 20,
+   "ar": "مَا نَهَىٰكُمَا",
+   "ml": "നിങ്ങളെ രണ്ടാളെയും വിരോധിച്ചിട്ടില്ല",
+   "en": "has not forbidden you both"
+  },
+  {
+   "verse": 20,
+   "ar": "رَبُّكُمَا",
+   "ml": "നിങ്ങളുടെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 20,
+   "ar": "عَنۡ هَٰذِهِ ٱلشَّجَرَةِ",
+   "ml": "ഈ വൃക്ഷത്തിൽ നിന്ന്, മരത്തെപറ്റി",
+   "en": "from this tree, about the tree"
+  },
+  {
+   "verse": 20,
+   "ar": "إِلَّآ أَن تَكُونَا",
+   "ml": "നിങ്ങൾ ആകുന്നതിനാലല്ലാതെ, ആയിത്തീരുമെന്നതുകൊണ്ടല്ലാതെ",
+   "en": "except because you will be, except because you will become"
+  },
+  {
+   "verse": 20,
+   "ar": "مَلَكَيۡنِ",
+   "ml": "രണ്ടു മലക്കുകൾ",
+   "en": "two angels"
+  },
+  {
+   "verse": 20,
+   "ar": "أَوۡ تَكُونَا",
+   "ml": "അല്ലെങ്കിൽ നിങ്ങൾ ആയിത്തീരുമെന്നതിനാൽ",
+   "en": "or because you will become"
+  },
+  {
+   "verse": 20,
+   "ar": "مِنَ ٱلۡخَٰلِدِينَ",
+   "ml": "ശാശ്വതന്മാരിൽ, നിത്യവാസികളിൽപെട്ട(വർ)",
+   "en": "(ones) among the everlasting ones, among the permanent dwellers"
+  },
+  {
+   "verse": 21,
+   "ar": "وَقَاسَمَهُمَآ",
+   "ml": "അവൻ അവരോട് സത്യംചെയ്തു കാട്ടുക(പറയുക)യും ചെയ്തു",
+   "en": "and he swore and showed (said) to them"
+  },
+  {
+   "verse": 21,
+   "ar": "إِنِّي",
+   "ml": "നിശ്ചയമായും ഞാൻ",
+   "en": "surely I"
+  },
+  {
+   "verse": 21,
+   "ar": "لَكُمَا",
+   "ml": "നിങ്ങൾ രണ്ടാൾക്കും",
+   "en": "to you both"
+  },
+  {
+   "verse": 21,
+   "ar": "لَمِنَ ٱلنَّـٰصِحِينَ",
+   "ml": "ഗുണകാംക്ഷികളിൽപെട്ട(വൻ)തന്നെ",
+   "en": "(am one) among the well-wishers indeed"
+  },
+  {
+   "verse": 22,
+   "ar": "فَدَلَّىٰهُمَا",
+   "ml": "എന്നിട്ട് അവൻ അവരെ താഴ്ത്തി, അധഃപതിപ്പിച്ചു, താഴെ ഇറക്കി",
+   "en": "then he lowered them, degraded them, brought them down"
+  },
+  {
+   "verse": 22,
+   "ar": "بِغُرُورٖ",
+   "ml": "വഞ്ചനയാൽ, വഞ്ചനമൂലം",
+   "en": "by deception, by means of deception"
+  },
+  {
+   "verse": 22,
+   "ar": "فَلَمَّا ذَاقَا",
+   "ml": "അങ്ങനെ അവർ രണ്ടുപേരും രുചി നോക്കിയപ്പോൾ, ആസ്വദിച്ചാരെ",
+   "en": "thus when both of them tasted, when they relished"
+  },
+  {
+   "verse": 22,
+   "ar": "ٱلشَّجَرَةَ",
+   "ml": "വൃക്ഷത്തെ",
+   "en": "the tree"
+  },
+  {
+   "verse": 22,
+   "ar": "بَدَتۡ",
+   "ml": "വെളിവായി",
+   "en": "became manifest"
+  },
+  {
+   "verse": 22,
+   "ar": "لَهُمَا",
+   "ml": "അവർക്ക് രണ്ടാൾക്കും",
+   "en": "to them both"
+  },
+  {
+   "verse": 22,
+   "ar": "سَوۡءَٰتُهُمَا",
+   "ml": "അവരുടെ നഗ്നത",
+   "en": "their nakedness"
+  },
+  {
+   "verse": 22,
+   "ar": "وَطَفِقَا",
+   "ml": "അവർ രണ്ടാളും തുടങ്ങി",
+   "en": "they both began"
+  },
+  {
+   "verse": 22,
+   "ar": "يَخۡصِفَانِ",
+   "ml": "പറ്റിക്കുവാൻ, വെച്ചുചേർക്കുവാൻ",
+   "en": "to stick on, to put together"
+  },
+  {
+   "verse": 22,
+   "ar": "عَلَيۡهِمَا",
+   "ml": "രണ്ടാളുടെയുംമേൽ",
+   "en": "on both of them"
+  },
+  {
+   "verse": 22,
+   "ar": "مِن وَرَقِ",
+   "ml": "ഇലയിൽനിന്ന്",
+   "en": "from leaf"
+  },
+  {
+   "verse": 22,
+   "ar": "ٱلۡجَنَّةِ",
+   "ml": "സ്വർഗത്തിലെ",
+   "en": "of Paradise"
+  },
+  {
+   "verse": 22,
+   "ar": "وَنَادَىٰهُمَا",
+   "ml": "അവരെ രണ്ടാളെയും വിളിക്കുകയും ചെയ്തു",
+   "en": "and called them both"
+  },
+  {
+   "verse": 22,
+   "ar": "رَبُّهُمَآ",
+   "ml": "അവരുടെ റബ്ബ്",
+   "en": "their Rabb"
+  },
+  {
+   "verse": 22,
+   "ar": "أَلَمۡ أَنۡهَكُمَا",
+   "ml": "ഞാൻ നിങ്ങളെ വിരോധിച്ചില്ലേ",
+   "en": "did I not forbid you"
+  },
+  {
+   "verse": 22,
+   "ar": "عَن تِلۡكُمَا ٱلشَّجَرَةِ",
+   "ml": "ആ വൃക്ഷത്തെപറ്റി",
+   "en": "about that tree"
+  },
+  {
+   "verse": 22,
+   "ar": "وَأَقُل لَّكُمَآ",
+   "ml": "നിങ്ങളോട് ഞാൻ പറയുകയും (ചെയ്തില്ലേ?)",
+   "en": "and (did) I (not) say to you?"
+  },
+  {
+   "verse": 22,
+   "ar": "إِنَّ ٱلشَّيۡطَٰنَ",
+   "ml": "നിശ്ചയമായും പിശാച്",
+   "en": "surely Satan"
+  },
+  {
+   "verse": 22,
+   "ar": "لَّكُمَآ",
+   "ml": "നിങ്ങൾ രണ്ടാൾക്കും",
+   "en": "to you both"
+  },
+  {
+   "verse": 22,
+   "ar": "عَدُوّٞ",
+   "ml": "ശത്രുവാണ്",
+   "en": "is an enemy"
+  },
+  {
+   "verse": 22,
+   "ar": "مُّبِينٞ",
+   "ml": "പ്രത്യക്ഷ, സ്പഷ്ടമായ",
+   "en": "open, manifest"
+  },
+  {
+   "verse": 23,
+   "ar": "قَالَا رَبَّنَا",
+   "ml": "അവർ രണ്ടാളും പറഞ്ഞു ഞങ്ങളുടെ റബ്ബേ",
+   "en": "they both said, our Rabb"
+  },
+  {
+   "verse": 23,
+   "ar": "ظَلَمۡنَآ",
+   "ml": "ഞങ്ങൾ അക്രമം (അനീതി) ചെയ്തു",
+   "en": "we did wrong (injustice)"
+  },
+  {
+   "verse": 23,
+   "ar": "أَنفُسَنَا",
+   "ml": "ഞങ്ങളോട് തന്നെ, ഞങ്ങളുടെ സ്വന്തങ്ങളെ",
+   "en": "to ourselves indeed, our own selves"
+  },
+  {
+   "verse": 23,
+   "ar": "وَإِن لَّمۡ تَغۡفِرۡ",
+   "ml": "നീ പൊറുത്തില്ലെങ്കിൽ",
+   "en": "if You do not forgive"
+  },
+  {
+   "verse": 23,
+   "ar": "لَنَا",
+   "ml": "ഞങ്ങൾക്ക്",
+   "en": "us"
+  },
+  {
+   "verse": 23,
+   "ar": "وَتَرۡحَمۡنَا",
+   "ml": "ഞങ്ങളോട് കരുണ ചെയ്യുകയും (ചെയ്തില്ലെങ്കിൽ)",
+   "en": "and (if You do not) have mercy on us"
+  },
+  {
+   "verse": 23,
+   "ar": "لَنَكُونَنَّ",
+   "ml": "നിശ്ചയമായും ഞങ്ങൾ ആയിത്തീരുകതന്നെ ചെയ്യും",
+   "en": "surely we will indeed become"
+  },
+  {
+   "verse": 23,
+   "ar": "مِنَ ٱلۡخَٰسِرِينَ",
+   "ml": "നഷ്ടപെട്ടവരുടെ കൂട്ടത്തിൽ",
+   "en": "among the company of those who have lost"
+  },
+  {
+   "verse": 24,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱهۡبِطُواْ",
+   "ml": "നിങ്ങൾ ഇറങ്ങുവിൻ",
+   "en": "you go down"
+  },
+  {
+   "verse": 24,
+   "ar": "بَعۡضُكُمۡ",
+   "ml": "നിങ്ങളിൽ ചിലർ",
+   "en": "some of you"
+  },
+  {
+   "verse": 24,
+   "ar": "لِبَعۡضٍ",
+   "ml": "ചിലർക്ക്",
+   "en": "to some"
+  },
+  {
+   "verse": 24,
+   "ar": "عَدُوّٞ",
+   "ml": "ശത്രുവാകുന്നു",
+   "en": "are an enemy"
+  },
+  {
+   "verse": 24,
+   "ar": "وَلَكُمۡ",
+   "ml": "നിങ്ങൾക്കുണ്ട്",
+   "en": "and for you there is"
+  },
+  {
+   "verse": 24,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "on the earth"
+  },
+  {
+   "verse": 24,
+   "ar": "مُسۡتَقَرّٞ",
+   "ml": "താമസം, തങ്ങുന്ന സ്ഥാനം, വാസസ്ഥലം",
+   "en": "dwelling, a place of staying, a dwelling place"
+  },
+  {
+   "verse": 24,
+   "ar": "وَمَتَٰعٌ",
+   "ml": "ഉപയോഗവും, ഉപകരണവും",
+   "en": "and use, and provision"
+  },
+  {
+   "verse": 24,
+   "ar": "إِلَىٰ حِينٖ",
+   "ml": "ഒരു സമയംവരെ",
+   "en": "until a time"
+  },
+  {
+   "verse": 25,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 25,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ (തന്നെ)",
+   "en": "in it (indeed)"
+  },
+  {
+   "verse": 25,
+   "ar": "تَحۡيَوۡنَ",
+   "ml": "നിങ്ങൾ ജീവിക്കും",
+   "en": "you will live"
+  },
+  {
+   "verse": 25,
+   "ar": "وَفِيهَا",
+   "ml": "അതിൽ (തന്നെ)",
+   "en": "in it (indeed)"
+  },
+  {
+   "verse": 25,
+   "ar": "تَمُوتُونَ",
+   "ml": "നിങ്ങൾ മരിക്കുന്നു",
+   "en": "you die"
+  },
+  {
+   "verse": 25,
+   "ar": "وَمِنۡهَا",
+   "ml": "അതിൽ നിന്ന് (തന്നെ)",
+   "en": "from it (indeed)"
+  },
+  {
+   "verse": 25,
+   "ar": "تُخۡرَجُونَ",
+   "ml": "നിങ്ങൾ പുറപ്പെടുവിക്ക(പുറത്തുകൊണ്ടുവര)പ്പെടുകയും ചെയ്യുന്നു",
+   "en": "and you are made to come forth (brought out)"
+  }
+ ]
+}
