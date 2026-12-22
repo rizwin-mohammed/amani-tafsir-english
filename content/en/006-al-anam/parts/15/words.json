@@ -1,0 +1,502 @@
+{
+ "words": [
+  {
+   "verse": 150,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 150,
+   "ar": "هَلُمَّ",
+   "ml": "കൊണ്ടുവരുവിൻ",
+   "en": "bring"
+  },
+  {
+   "verse": 150,
+   "ar": "شُهَدَآءَكُمُ",
+   "ml": "നിങ്ങളുടെ സാക്ഷികളെ",
+   "en": "your witnesses"
+  },
+  {
+   "verse": 150,
+   "ar": "ٱلَّذِينَ يَشۡهَدُونَ",
+   "ml": "സാക്ഷ്യം വഹിക്കുന്നവരായ",
+   "en": "who are ones who bear witness"
+  },
+  {
+   "verse": 150,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 150,
+   "ar": "حَرَّمَ هَٰذَا",
+   "ml": "ഇത് നിഷിദ്ധമാക്കിയിരിക്കുന്നു (എന്ന്)",
+   "en": "has made this unlawful (that)"
+  },
+  {
+   "verse": 150,
+   "ar": "فَإِن شَهِدُواْ",
+   "ml": "എന്നിട്ട് (എന്നാൽ) അവർ സാക്ഷ്യം വഹിച്ചെങ്കിൽ",
+   "en": "then (but) if they have borne witness"
+  },
+  {
+   "verse": 150,
+   "ar": "فَلَا تَشۡهَدۡ",
+   "ml": "നീ സാക്ഷ്യം വഹിക്കരുത്",
+   "en": "do not bear witness"
+  },
+  {
+   "verse": 150,
+   "ar": "مَعَهُمۡ",
+   "ml": "അവരോടൊപ്പം",
+   "en": "along with them"
+  },
+  {
+   "verse": 150,
+   "ar": "وَلَا تَتَّبِعۡ",
+   "ml": "നീ പിൻപറ്റുകയും ചെയ്യരുത്",
+   "en": "and do not follow"
+  },
+  {
+   "verse": 150,
+   "ar": "أَهۡوَآءَ",
+   "ml": "ഇച്ഛ(തന്നിഷ്ടം)കളെ",
+   "en": "the desire(whim)s"
+  },
+  {
+   "verse": 150,
+   "ar": "ٱلَّذِينَ كَذَّبُواْ",
+   "ml": "വ്യാജമാക്കിയവരുടെ",
+   "en": "of those who made out to be false"
+  },
+  {
+   "verse": 150,
+   "ar": "بِـَٔايَٰتِنَا",
+   "ml": "നമ്മുടെ ലക്ഷ്യ(ദൃഷ്ടാന്ത)ങ്ങളെ",
+   "en": "Our evidence(sign)s"
+  },
+  {
+   "verse": 150,
+   "ar": "وَٱلَّذِينَ",
+   "ml": "യാതൊരുവരുടെയും",
+   "en": "and of those who"
+  },
+  {
+   "verse": 150,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നില്ല",
+   "en": "they do not believe"
+  },
+  {
+   "verse": 150,
+   "ar": "بِٱلۡأٓخِرَةِ",
+   "ml": "പരലോകത്തിൽ",
+   "en": "in the Hereafter"
+  },
+  {
+   "verse": 150,
+   "ar": "وَهُم",
+   "ml": "അവരാകട്ടെ",
+   "en": "and they, for their part"
+  },
+  {
+   "verse": 150,
+   "ar": "بِرَبِّهِمۡ",
+   "ml": "തങ്ങളുടെ റബ്ബിനോട്",
+   "en": "to their Rabb"
+  },
+  {
+   "verse": 150,
+   "ar": "يَعۡدِلُونَ",
+   "ml": "സമപ്പെടുത്തുന്നു",
+   "en": "make equal"
+  },
+  {
+   "verse": 151,
+   "ar": "قُلۡ تَعَالَوۡاْ",
+   "ml": "നീ പറയുക, നിങ്ങൾ വരുവിൻ",
+   "en": "you say, come"
+  },
+  {
+   "verse": 151,
+   "ar": "أَتۡلُ",
+   "ml": "ഞാൻ ഓതിത്തരാം, പാരായണം ചെയ്യാം",
+   "en": "I will recite to you, I will read out"
+  },
+  {
+   "verse": 151,
+   "ar": "مَا حَرَّمَ",
+   "ml": "നിഷിദ്ധമാക്കിയത്",
+   "en": "what … has made unlawful"
+  },
+  {
+   "verse": 151,
+   "ar": "رَبُّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 151,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ മേൽ, നിങ്ങൾക്ക്",
+   "en": "upon you, for you"
+  },
+  {
+   "verse": 151,
+   "ar": "أَلَّا تُشۡرِكُواْ",
+   "ml": "അതായത് നിങ്ങൾ ശിർക്ക് (പങ്കുചേർക്കൽ) ചെയ്യരുത് (എന്ന്)",
+   "en": "that is, do not commit shirk (associating partners) (that)"
+  },
+  {
+   "verse": 151,
+   "ar": "بِهِۦ",
+   "ml": "അവനോട്, അവനിൽ",
+   "en": "with Him, in Him"
+  },
+  {
+   "verse": 151,
+   "ar": "شَيۡـٔٗا",
+   "ml": "ഒരു വസ്തുവെയും",
+   "en": "any thing"
+  },
+  {
+   "verse": 151,
+   "ar": "وَبِٱلۡوَٰلِدَيۡنِ",
+   "ml": "മാതാപിതാക്കളോടാകട്ടെ",
+   "en": "and to parents, for their part"
+  },
+  {
+   "verse": 151,
+   "ar": "إِحۡسَٰنٗا",
+   "ml": "നന്മചെയ്യലും (വേണമെന്ന്)",
+   "en": "doing good too (that it is a must)"
+  },
+  {
+   "verse": 151,
+   "ar": "وَلَا تَقۡتُلُوٓاْ",
+   "ml": "നിങ്ങൾ കൊലപ്പെടുത്തുക(വധിക്കുക)യും ചെയ്യരുത്",
+   "en": "and do not kill (slay) either"
+  },
+  {
+   "verse": 151,
+   "ar": "أَوۡلَٰدَكُم",
+   "ml": "നിങ്ങളുടെ സന്താനങ്ങളെ, കുട്ടികളെ",
+   "en": "your offspring, your children"
+  },
+  {
+   "verse": 151,
+   "ar": "مِّنۡ إِمۡلَٰقٖ",
+   "ml": "ദാരിദ്ര്യം നിമിത്തം",
+   "en": "because of poverty"
+  },
+  {
+   "verse": 151,
+   "ar": "نَّحۡنُ",
+   "ml": "നാമത്രെ, നാം (തന്നെ)",
+   "en": "it is We indeed, We (Ourselves)"
+  },
+  {
+   "verse": 151,
+   "ar": "نَرۡزُقُكُمۡ",
+   "ml": "നിങ്ങൾക്ക് ആഹാരം (ഉപജീവനം) നൽകുന്നു",
+   "en": "give food (livelihood) to you"
+  },
+  {
+   "verse": 151,
+   "ar": "وَإِيَّاهُمۡ",
+   "ml": "അവർക്കും",
+   "en": "and to them"
+  },
+  {
+   "verse": 151,
+   "ar": "وَلَا تَقۡرَبُواْ",
+   "ml": "നിങ്ങൾ സമീപിക്കുകയും അരുത്",
+   "en": "and do not approach either"
+  },
+  {
+   "verse": 151,
+   "ar": "ٱلۡفَوَٰحِشَ",
+   "ml": "നീചവൃത്തികളെ",
+   "en": "vile deeds"
+  },
+  {
+   "verse": 151,
+   "ar": "مَا ظَهَرَ",
+   "ml": "പ്രത്യക്ഷമായ",
+   "en": "what is open"
+  },
+  {
+   "verse": 151,
+   "ar": "مِنۡهَا",
+   "ml": "അവയിൽ നിന്ന്",
+   "en": "of them"
+  },
+  {
+   "verse": 151,
+   "ar": "وَمَا بَطَنَ",
+   "ml": "പരോക്ഷമായത്",
+   "en": "what is hidden"
+  },
+  {
+   "verse": 151,
+   "ar": "وَلَا تَقۡتُلُواْ",
+   "ml": "നിങ്ങൾ കൊലപ്പെടുത്തുകയും അരുത്",
+   "en": "and do not kill either"
+  },
+  {
+   "verse": 151,
+   "ar": "ٱلنَّفۡسَ",
+   "ml": "ദേഹത്തെ (ആളെ-ആത്മാവിനെ)",
+   "en": "the self (the person-the soul)"
+  },
+  {
+   "verse": 151,
+   "ar": "ٱلَّتِي حَرَّمَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഹറാമാക്കിയ (നിഷിദ്ധമാക്കിയ-പരിപാവനമാക്കിയ)",
+   "en": "that Allah has made haram (made unlawful-made sacred)"
+  },
+  {
+   "verse": 151,
+   "ar": "إِلَّا بِٱلۡحَقِّ",
+   "ml": "ന്യായ (മുറ-അവകാശ)പ്രകാരമല്ലാതെ",
+   "en": "except in accordance with justice (due order-right)"
+  },
+  {
+   "verse": 151,
+   "ar": "ذَٰلِكُمۡ",
+   "ml": "അത് (ഒക്കെ)",
+   "en": "that (all)"
+  },
+  {
+   "verse": 151,
+   "ar": "وَصَّىٰكُم بِهِۦ",
+   "ml": "അതിനെപറ്റി അവൻ നിങ്ങളോട് വസ്വിയ്യത്ത് ചെയ്തിരിക്കുന്നു",
+   "en": "He has made wasiyyah to you about it"
+  },
+  {
+   "verse": 151,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളാകുവാൻ, ആയേക്കാം",
+   "en": "in order that you be, you may be"
+  },
+  {
+   "verse": 151,
+   "ar": "تَعۡقِلُونَ",
+   "ml": "നിങ്ങൾ ബുദ്ധികൊടുക്കും.",
+   "en": "you will use reason."
+  },
+  {
+   "verse": 152,
+   "ar": "وَلَا تَقۡرَبُواْ",
+   "ml": "നിങ്ങൾ സമീപിക്കുക (അടുക്കുക)യും ചെയ്യരുത്",
+   "en": "and do not approach (come near) either"
+  },
+  {
+   "verse": 152,
+   "ar": "مَالَ ٱلۡيَتِيمِ",
+   "ml": "അനാഥയുടെ ധനത്തെ",
+   "en": "the wealth of the orphan"
+  },
+  {
+   "verse": 152,
+   "ar": "إِلَّا بِٱلَّتِي",
+   "ml": "യാതൊന്നനുസരിച്ചല്ലാതെ",
+   "en": "except in accordance with that which"
+  },
+  {
+   "verse": 152,
+   "ar": "هِيَ أَحۡسَنُ",
+   "ml": "അത് ഏറ്റം നല്ലതാണ്",
+   "en": "it is the best"
+  },
+  {
+   "verse": 152,
+   "ar": "حَتَّىٰ يَبۡلُغَ",
+   "ml": "അവൻ പ്രാപിക്കുന്നതുവരെ",
+   "en": "until he reaches"
+  },
+  {
+   "verse": 152,
+   "ar": "أَشُدَّهُۥ",
+   "ml": "അവന്റെ ശക്തി (പ്രായപൂർത്തി)",
+   "en": "his strength (maturity)"
+  },
+  {
+   "verse": 152,
+   "ar": "وَأَوۡفُواْ",
+   "ml": "നിങ്ങൾ നിറവേറ്റുകയും ചെയ്യുവിൻ",
+   "en": "and give in full"
+  },
+  {
+   "verse": 152,
+   "ar": "ٱلۡكَيۡلَ",
+   "ml": "അളവ്",
+   "en": "measure"
+  },
+  {
+   "verse": 152,
+   "ar": "وَٱلۡمِيزَانَ",
+   "ml": "തൂക്കവും",
+   "en": "and weight"
+  },
+  {
+   "verse": 152,
+   "ar": "بِٱلۡقِسۡطِ",
+   "ml": "നീതി (മുറ)പ്രകാരം",
+   "en": "in accordance with justice (due order)"
+  },
+  {
+   "verse": 152,
+   "ar": "لَا نُكَلِّفُ",
+   "ml": "നാം ശാസിക്കുകയില്ല (നിർബ്ബന്ധപ്പെടുത്തുന്നതല്ല)",
+   "en": "We will not charge (will not compel)"
+  },
+  {
+   "verse": 152,
+   "ar": "نَفۡسًا",
+   "ml": "ഒരു ദേഹത്തോ (ആത്മാവിനോ-ആളോ)ടും",
+   "en": "any self (soul-person)"
+  },
+  {
+   "verse": 152,
+   "ar": "إِلَّا وُسۡعَهَا",
+   "ml": "അതിന്റെ സൗകര്യം (കഴിവ്) അല്ലാതെ",
+   "en": "except its convenience (capacity)"
+  },
+  {
+   "verse": 152,
+   "ar": "وَإِذَا قُلۡتُمۡ",
+   "ml": "നിങ്ങൾ പറഞ്ഞാൽ",
+   "en": "when you say"
+  },
+  {
+   "verse": 152,
+   "ar": "فَٱعۡدِلُواْ",
+   "ml": "അപ്പോൾ നിങ്ങൾ നീതി ചെയ്യുവിൻ",
+   "en": "then do justice"
+  },
+  {
+   "verse": 152,
+   "ar": "وَلَوۡ كَانَ",
+   "ml": "അവനായിരുന്നാലും (ശരി)",
+   "en": "even if he is (all the same)"
+  },
+  {
+   "verse": 152,
+   "ar": "ذَا قُرۡبَىٰ",
+   "ml": "അടുത്ത ബന്ധമുള്ളവൻ",
+   "en": "one who has close kinship"
+  },
+  {
+   "verse": 152,
+   "ar": "وَبِعَهۡدِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ (വക) കരാറിനെ, അല്ലാഹുവിന്റെതായ പ്രതിജ്ഞ",
+   "en": "Allah's (own) covenant, the pledge that is Allah's"
+  },
+  {
+   "verse": 152,
+   "ar": "أَوۡفُواْ",
+   "ml": "നിങ്ങൾ നിറവേറ്റുകയും ചെയ്യുവിൻ",
+   "en": "and fulfil"
+  },
+  {
+   "verse": 152,
+   "ar": "ذَٰلِكُمۡ",
+   "ml": "അത് (ഒക്കെ)",
+   "en": "that (all)"
+  },
+  {
+   "verse": 152,
+   "ar": "وَصَّىٰكُم بِهِۦ",
+   "ml": "അതിനെപറ്റി അവൻ വസ്വിയ്യത്ത് ചെയ്തിരിക്കുന്നു",
+   "en": "He has made wasiyyah about it"
+  },
+  {
+   "verse": 152,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളാകുവാൻവേണ്ടി, ആയേക്കാം",
+   "en": "in order that you be, you may be"
+  },
+  {
+   "verse": 152,
+   "ar": "تَذَكَّرُونَ",
+   "ml": "നിങ്ങൾ ഉറ്റാലോചിക്കും, ഓർമവെക്കും.",
+   "en": "you will reflect intently, will keep in memory."
+  },
+  {
+   "verse": 153,
+   "ar": "وَأَنَّ هَٰذَا",
+   "ml": "ഇതാണെന്നും, ഇതായതിനാൽ",
+   "en": "and that this is, because this is"
+  },
+  {
+   "verse": 153,
+   "ar": "صِرَٰطِي",
+   "ml": "എന്റെ പാത (വഴി)",
+   "en": "My path (way)"
+  },
+  {
+   "verse": 153,
+   "ar": "مُسۡتَقِيمٗا",
+   "ml": "നേരായ (ചൊവ്വായ) നിലയിൽ",
+   "en": "in an upright (straight) state"
+  },
+  {
+   "verse": 153,
+   "ar": "فَٱتَّبِعُوهُ",
+   "ml": "അതിനാൽ അതിനെ നിങ്ങൾ പിൻപറ്റുവിൻ",
+   "en": "therefore follow it"
+  },
+  {
+   "verse": 153,
+   "ar": "وَلَا تَتَّبِعُواْ",
+   "ml": "നിങ്ങൾ പിൻപറ്റുകയും അരുത്",
+   "en": "and do not follow either"
+  },
+  {
+   "verse": 153,
+   "ar": "ٱلسُّبُلَ",
+   "ml": "(മറ്റു) മാർഗങ്ങളെ",
+   "en": "the (other) ways"
+  },
+  {
+   "verse": 153,
+   "ar": "فَتَفَرَّقَ بِكُمۡ",
+   "ml": "അപ്പോൾ (എന്നാൽ) അവ നിങ്ങളെയുംകൊണ്ട് ഭിന്നിക്കും (നിങ്ങളെ ഭിന്നിപ്പിക്കും)",
+   "en": "then (but) they will split off taking you along (will split you off)"
+  },
+  {
+   "verse": 153,
+   "ar": "عَن سَبِيلِهِۦ",
+   "ml": "അവന്റെ മാർഗത്തിൽ നിന്ന്",
+   "en": "from His way"
+  },
+  {
+   "verse": 153,
+   "ar": "ذَٰلِكُمۡ",
+   "ml": "അത് (ഒക്കെ)",
+   "en": "that (all)"
+  },
+  {
+   "verse": 153,
+   "ar": "وَصَّىٰكُم بِهِۦ",
+   "ml": "അതിനെപറ്റി അവൻ നിങ്ങളോട് വസ്വിയ്യത്ത് ചെയ്തിരിക്കുന്നു",
+   "en": "He has made wasiyyah to you about it"
+  },
+  {
+   "verse": 153,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളാകുവാൻ വേണ്ടി, ആയേക്കാം",
+   "en": "in order that you be, you may be"
+  },
+  {
+   "verse": 153,
+   "ar": "تَتَّقُونَ",
+   "ml": "നിങ്ങൾ സൂക്ഷ്മത പാലിക്കുക",
+   "en": "you observe caution"
+  }
+ ]
+}
