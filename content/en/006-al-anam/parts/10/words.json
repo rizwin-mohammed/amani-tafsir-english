@@ -1,0 +1,910 @@
+{
+ "words": [
+  {
+   "verse": 105,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അതുപോലെ, അപ്രകാരം",
+   "en": "like that, in this way"
+  },
+  {
+   "verse": 105,
+   "ar": "نُصَرِّفُ",
+   "ml": "നാം വിവിധ രൂപത്തിൽ വിവരിക്കുന്നു",
+   "en": "We explain in various forms"
+  },
+  {
+   "verse": 105,
+   "ar": "ٱلۡأٓيَٰتِ",
+   "ml": "ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "the signs"
+  },
+  {
+   "verse": 105,
+   "ar": "وَلِيَقُولُواْ",
+   "ml": "അവർ പറയുവാൻ വേണ്ടിയും",
+   "en": "and in order that they may say"
+  },
+  {
+   "verse": 105,
+   "ar": "دَرَسۡتَ",
+   "ml": "നീ പഠിച്ചുവെച്ചിരിക്കുന്നു",
+   "en": "you have studied and kept"
+  },
+  {
+   "verse": 105,
+   "ar": "وَلِنُبَيِّنَهُۥ",
+   "ml": "അതിനെ നാം വിവരിച്ചു കൊടുക്കുവാനും",
+   "en": "and in order that We may explain it"
+  },
+  {
+   "verse": 105,
+   "ar": "لِقَوۡمٖ",
+   "ml": "ഒരു ജനത (ജനങ്ങൾ)ക്ക്",
+   "en": "for a people (for people)"
+  },
+  {
+   "verse": 105,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അറിയുന്ന",
+   "en": "who know"
+  },
+  {
+   "verse": 106,
+   "ar": "ٱتَّبِعۡ",
+   "ml": "നീ പിൻപറ്റുക",
+   "en": "you follow"
+  },
+  {
+   "verse": 106,
+   "ar": "مَآ أُوحِيَ",
+   "ml": "വഹ്യ് നൽകപ്പെട്ടിട്ടുള്ളതിനെ",
+   "en": "what has been given as wahy"
+  },
+  {
+   "verse": 106,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 106,
+   "ar": "مِن رَّبِّكَ",
+   "ml": "നിന്റെ റബ്ബിൽനിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 106,
+   "ar": "لَآ إِلَٰهَ",
+   "ml": "ആരാധ്യനേയില്ല",
+   "en": "there is no object of worship at all"
+  },
+  {
+   "verse": 106,
+   "ar": "إِلَّا هُوَ",
+   "ml": "അവനല്ലാതെ",
+   "en": "other than Him"
+  },
+  {
+   "verse": 106,
+   "ar": "وَأَعۡرِضۡ",
+   "ml": "നീ തിരിഞ്ഞുകളയുകയും (അവഗണിക്കുകയും) ചെയ്യുക",
+   "en": "and you turn away (and disregard)"
+  },
+  {
+   "verse": 106,
+   "ar": "عَنِ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്രിക്കുകളിൽ നിന്ന്, ബഹുദൈവ വിശ്വാസങ്ങളെപറ്റി",
+   "en": "from the mushriks, about polytheistic beliefs"
+  },
+  {
+   "verse": 107,
+   "ar": "وَلَوۡ شَآءَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "if Allah had willed"
+  },
+  {
+   "verse": 107,
+   "ar": "مَآ أَشۡرَكُواْ",
+   "ml": "അവർ ശിർക്ക് (പങ്കുചേർക്കൽ) ചെയ്യുമായിരുന്നില്ല",
+   "en": "they would not have committed shirk (associating partners)"
+  },
+  {
+   "verse": 107,
+   "ar": "وَمَا جَعَلۡنَٰكَ",
+   "ml": "നിന്നെ നാം ആക്കിയിട്ടുമില്ല",
+   "en": "and We have not made you"
+  },
+  {
+   "verse": 107,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെമേൽ, അവരിൽ",
+   "en": "over them, among them"
+  },
+  {
+   "verse": 107,
+   "ar": "حَفِيظٗا",
+   "ml": "സൂക്ഷിപ്പു(കാവൽ)കാരൻ",
+   "en": "keep(guard)er"
+  },
+  {
+   "verse": 107,
+   "ar": "وَمَآ أَنتَ",
+   "ml": "നീ അല്ലതാനും",
+   "en": "and you are not, moreover"
+  },
+  {
+   "verse": 107,
+   "ar": "عَلَيۡهِم",
+   "ml": "അവരുടെ മേൽ",
+   "en": "over them"
+  },
+  {
+   "verse": 107,
+   "ar": "بِوَكِيلٖ",
+   "ml": "ഏറ്റെടുത്തവൻ, ഏൽപിക്കപ്പെട്ടവൻ",
+   "en": "one who has taken upon himself, one who has been entrusted"
+  },
+  {
+   "verse": 108,
+   "ar": "وَلَا تَسُبُّواْ",
+   "ml": "നിങ്ങൾ പഴിക്കരുത്, ശകാരിക്കരുത്",
+   "en": "you must not abuse, you must not revile"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱلَّذِينَ يَدۡعُونَ",
+   "ml": "അവർ വിളിക്കുന്ന (പ്രാർത്ഥിക്കുന്ന)വരെ",
+   "en": "those whom they call (pray to)"
+  },
+  {
+   "verse": 108,
+   "ar": "مِن دُونِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനു പുറമെ",
+   "en": "besides Allah"
+  },
+  {
+   "verse": 108,
+   "ar": "فَيَسُبُّواْ",
+   "ml": "അപ്പോൾ അവർ പഴിച്ചേക്കും, ശകാരിക്കും",
+   "en": "then they may abuse, will revile"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 108,
+   "ar": "عَدۡوَۢا",
+   "ml": "ക്രമം തെറ്റി (അതിരുവിട്ടു)കൊണ്ട്",
+   "en": "going out of order (overstepping the limit)"
+  },
+  {
+   "verse": 108,
+   "ar": "بِغَيۡرِ عِلۡمٖ",
+   "ml": "വിവരമില്ലാതെ",
+   "en": "without knowledge"
+  },
+  {
+   "verse": 108,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "in this way"
+  },
+  {
+   "verse": 108,
+   "ar": "زَيَّنَّا",
+   "ml": "നാം ഭംഗിയാക്കി (അലങ്കാരമാക്കി)യിരിക്കുന്നു",
+   "en": "We have made beautiful (made an adornment)"
+  },
+  {
+   "verse": 108,
+   "ar": "لِكُلِّ أُمَّةٍ",
+   "ml": "എല്ലാ സമുദായത്തിനും",
+   "en": "for every community"
+  },
+  {
+   "verse": 108,
+   "ar": "عَمَلَهُمۡ",
+   "ml": "അവരുടെ പ്രവർത്തനം",
+   "en": "their action"
+  },
+  {
+   "verse": 108,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ, പിന്നീട്",
+   "en": "then, afterwards"
+  },
+  {
+   "verse": 108,
+   "ar": "إِلَىٰ رَبِّهِم",
+   "ml": "അവരുടെ റബ്ബിങ്കലേക്കാണ്",
+   "en": "is to their Rabb"
+  },
+  {
+   "verse": 108,
+   "ar": "مَّرۡجِعُهُمۡ",
+   "ml": "അവരുടെ മടങ്ങിവരവ്",
+   "en": "their return"
+  },
+  {
+   "verse": 108,
+   "ar": "فَيُنَبِّئُهُم",
+   "ml": "അപ്പോൾ അവൻ അവരെ ബോധ്യപ്പെടുത്തും, തെര്യപെടുത്തും",
+   "en": "then He will make them aware, will inform them"
+  },
+  {
+   "verse": 108,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവരായിരുന്നതിനെപറ്റി",
+   "en": "about what they have been"
+  },
+  {
+   "verse": 108,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും.",
+   "en": "they do."
+  },
+  {
+   "verse": 109,
+   "ar": "وَأَقۡسَمُواْ",
+   "ml": "അവർ സത്യം ചെയ്തു (പറഞ്ഞു), സത്യം ചെയ്യുന്നു, (ചെയ്യുകയാണ്)",
+   "en": "they swore (and said), they swear, (are swearing)"
+  },
+  {
+   "verse": 109,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ, അല്ലാഹുവിനെക്കൊണ്ട്",
+   "en": "in Allah, by Allah"
+  },
+  {
+   "verse": 109,
+   "ar": "جَهۡدَ",
+   "ml": "കഴിയും പ്രകാരം (ബുദ്ധിമുട്ടാവുന്നത്ര)",
+   "en": "as far as they are able (as much as can be strained)"
+  },
+  {
+   "verse": 109,
+   "ar": "أَيۡمَٰنِهِمۡ",
+   "ml": "തങ്ങളുടെ സത്യ(ശപഥ)ങ്ങളിൽവെച്ച്",
+   "en": "among their oath(vow)s"
+  },
+  {
+   "verse": 109,
+   "ar": "لَئِن جَآءَتۡهُمۡ",
+   "ml": "തീർച്ചയായും തങ്ങൾക്ക് വന്നുവെങ്കിൽ",
+   "en": "certainly, if there came to them"
+  },
+  {
+   "verse": 109,
+   "ar": "ءَايَةٞ",
+   "ml": "വല്ല ദൃഷ്ടാന്തവും, ഒരു ദൃഷ്ടാന്തം",
+   "en": "any sign, a sign"
+  },
+  {
+   "verse": 109,
+   "ar": "لَّيُؤۡمِنُنَّ",
+   "ml": "അവർ വിശ്വസിക്കുക തന്നെ ചെയ്യും",
+   "en": "they will indeed believe"
+  },
+  {
+   "verse": 109,
+   "ar": "بِهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 109,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 109,
+   "ar": "إِنَّمَا ٱلۡأٓيَٰتُ",
+   "ml": "നിശ്ചയമായും ദൃഷ്ടാന്തങ്ങൾ",
+   "en": "surely the signs"
+  },
+  {
+   "verse": 109,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അടുക്കൽ (മാത്രം) ആകുന്നു",
+   "en": "are with Allah (only)"
+  },
+  {
+   "verse": 109,
+   "ar": "وَمَا يُشۡعِرُكُمۡ",
+   "ml": "നിങ്ങൾക്ക് എന്തറിയാം, നിങ്ങളെ ബോധ്യപ്പെടുത്തുന്നതെന്ത്",
+   "en": "what do you know, what is it that makes you aware"
+  },
+  {
+   "verse": 109,
+   "ar": "أَنَّهَآ",
+   "ml": "അത് (ആകുന്നു) എന്നുള്ളത്",
+   "en": "that it (is)"
+  },
+  {
+   "verse": 109,
+   "ar": "إِذَا جَآءَتۡ",
+   "ml": "അതുവന്നാൽ",
+   "en": "if it comes"
+  },
+  {
+   "verse": 109,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുകയില്ല (എന്ന്)",
+   "en": "they will not believe (thus)"
+  },
+  {
+   "verse": 110,
+   "ar": "وَنُقَلِّبُ",
+   "ml": "നാം മറിച്ചുകൊണ്ടിരിക്കുന്നു",
+   "en": "We keep turning over"
+  },
+  {
+   "verse": 110,
+   "ar": "أَفۡـِٔدَتَهُمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങളെ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 110,
+   "ar": "وَأَبۡصَٰرَهُمۡ",
+   "ml": "അവരുടെ ദൃഷ്ടി(കാഴ്ച)കളെയും",
+   "en": "and their sight(vision)s"
+  },
+  {
+   "verse": 110,
+   "ar": "كَمَا لَمۡ يُؤۡمِنُواْ",
+   "ml": "അവർ വിശ്വസിക്കാത്തപോലെ",
+   "en": "just as they did not believe"
+  },
+  {
+   "verse": 110,
+   "ar": "بِهِۦٓ",
+   "ml": "ഇതിൽ, അതിൽ",
+   "en": "in this, in it"
+  },
+  {
+   "verse": 110,
+   "ar": "أَوَّلَ مَرَّةٖ",
+   "ml": "ഒന്നാം (ആദ്യ) പ്രാവശ്യം",
+   "en": "the first (the initial) time"
+  },
+  {
+   "verse": 110,
+   "ar": "وَنَذَرُهُمۡ",
+   "ml": "അവരെ നാം വിടുകയും ചെയ്യുന്നു",
+   "en": "and We leave them"
+  },
+  {
+   "verse": 110,
+   "ar": "فِي طُغۡيَٰنِهِمۡ",
+   "ml": "അവരുടെ അതിരുകവിച്ചലിൽ, ധിക്കാരത്തിൽ",
+   "en": "in their overstepping of the limits, in their insolence"
+  },
+  {
+   "verse": 110,
+   "ar": "يَعۡمَهُونَ",
+   "ml": "അവർ അന്തംവിട്ടു(പരിഭ്രമിച്ചു-അന്ധാളിച്ചു-അലഞ്ഞു)കൊണ്ടിരിക്കുമാറ്",
+   "en": "so that they keep being at a loss (flustered - bewildered - wandering)"
+  },
+  {
+   "verse": 111,
+   "ar": "وَلَوۡ أَنَّنَا",
+   "ml": "നാമായിരുന്നെങ്കിൽ",
+   "en": "if it had been that We"
+  },
+  {
+   "verse": 111,
+   "ar": "نَزَّلۡنَآ",
+   "ml": "നാം ഇറക്കി(യിരുന്നു)",
+   "en": "We sent down (had sent down)"
+  },
+  {
+   "verse": 111,
+   "ar": "إِلَيۡهِمُ",
+   "ml": "അവരിലേക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلۡمَلَـٰٓئِكَةَ",
+   "ml": "മലക്കുകളെ",
+   "en": "the angels"
+  },
+  {
+   "verse": 111,
+   "ar": "وَكَلَّمَهُمُ",
+   "ml": "അവരോട് സംസാരിക്കുകയും ചെയ്തു",
+   "en": "and spoke to them"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلۡمَوۡتَىٰ",
+   "ml": "മരണപ്പെട്ടവർ",
+   "en": "the dead"
+  },
+  {
+   "verse": 111,
+   "ar": "وَحَشَرۡنَا",
+   "ml": "നാം ശേഖരിക്കുക (ഒരുമിച്ചുകൂട്ടുക)യും ചെയ്തു",
+   "en": "and We gathered (assembled together)"
+  },
+  {
+   "verse": 111,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 111,
+   "ar": "كُلَّ شَيۡءٖ",
+   "ml": "എല്ലാ വസ്തുക്കളും",
+   "en": "all things"
+  },
+  {
+   "verse": 111,
+   "ar": "قُبُلٗا",
+   "ml": "കൂട്ടങ്ങളായി, കൂട്ടംകൂട്ടമായി",
+   "en": "in groups, group by group"
+  },
+  {
+   "verse": 111,
+   "ar": "مَّا كَانُواْ",
+   "ml": "അവർ ഉണ്ടാകുകയില്ല, ആകുകയില്ല",
+   "en": "they will not be, will not become"
+  },
+  {
+   "verse": 111,
+   "ar": "لِيُؤۡمِنُوٓاْ",
+   "ml": "അവർ വിശ്വസിക്കുക, വിശ്വസിക്കുവാൻ",
+   "en": "they believe, to believe"
+  },
+  {
+   "verse": 111,
+   "ar": "إِلَّآ أَن يَشَآءَ",
+   "ml": "ഉദ്ദേശിക്കുന്നതായാലല്ലാതെ",
+   "en": "unless it be that ... wills"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 111,
+   "ar": "وَلَٰكِنَّ",
+   "ml": "പക്ഷേ",
+   "en": "but"
+  },
+  {
+   "verse": 111,
+   "ar": "أَكۡثَرَهُمۡ",
+   "ml": "അവരിൽ അധികവും",
+   "en": "most of them"
+  },
+  {
+   "verse": 111,
+   "ar": "يَجۡهَلُونَ",
+   "ml": "അറിയാതിരിക്കുന്നു (അജ്ഞരാണ്).",
+   "en": "are without knowing (are ignorant)."
+  },
+  {
+   "verse": 112,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അപ്രകാരം, അതുപോലെ",
+   "en": "in this way, like that"
+  },
+  {
+   "verse": 112,
+   "ar": "جَعَلۡنَا",
+   "ml": "നാം ആക്കി (ഏർപ്പെടുത്തി)യിരിക്കുന്നു",
+   "en": "We have made (appointed)"
+  },
+  {
+   "verse": 112,
+   "ar": "لِكُلِّ نَبِيٍّ",
+   "ml": "എല്ലാ പ്രവാചകന്നും",
+   "en": "for every prophet"
+  },
+  {
+   "verse": 112,
+   "ar": "عَدُوّٗا",
+   "ml": "ഒരു (ഓരോ) ശത്രുവെ",
+   "en": "an (each an) enemy"
+  },
+  {
+   "verse": 112,
+   "ar": "شَيَٰطِينَ",
+   "ml": "അതായത് പിശാചുക്കളെ",
+   "en": "that is, devils"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡإِنسِ",
+   "ml": "മനുഷ്യരിലെ",
+   "en": "among men"
+  },
+  {
+   "verse": 112,
+   "ar": "وَٱلۡجِنِّ",
+   "ml": "ജിന്നിലെയും",
+   "en": "and among the jinn"
+  },
+  {
+   "verse": 112,
+   "ar": "يُوحِي",
+   "ml": "വഹ്യ് (രഹസ്യ ഭാഷണം) നൽകുന്നതുമാണ്",
+   "en": "are also ones who give wahy (secret speech)"
+  },
+  {
+   "verse": 112,
+   "ar": "بَعۡضُهُمۡ",
+   "ml": "അവരിൽ ചിലർ",
+   "en": "some of them"
+  },
+  {
+   "verse": 112,
+   "ar": "إِلَىٰ بَعۡضٖ",
+   "ml": "ചിലരിലേക്ക്, ചിലരോട്",
+   "en": "to some, to some others"
+  },
+  {
+   "verse": 112,
+   "ar": "زُخۡرُفَ ٱلۡقَوۡلِ",
+   "ml": "മോടിവാക്ക്, കൃത്രിമവാക്ക്, തങ്കമൊഴി",
+   "en": "embellished speech, artificial speech, gilded words"
+  },
+  {
+   "verse": 112,
+   "ar": "غُرُورٗا",
+   "ml": "വഞ്ചന (ചതി)യായിട്ട്, കൃത്രിമമായി",
+   "en": "by way of deception (trickery), artificially"
+  },
+  {
+   "verse": 112,
+   "ar": "وَلَوۡ شَآءَ",
+   "ml": "ഉദ്ദേശിച്ചിരുന്നുവെങ്കിൽ",
+   "en": "if ... had willed"
+  },
+  {
+   "verse": 112,
+   "ar": "رَبُّكَ",
+   "ml": "നിന്റെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 112,
+   "ar": "مَا فَعَلُوهُ",
+   "ml": "അവരത് ചെയ്യുമായിരുന്നില്ല",
+   "en": "they would not have done it"
+  },
+  {
+   "verse": 112,
+   "ar": "فَذَرۡهُمۡ",
+   "ml": "അതിനാൽ അവരെ നീ വിട്ടേക്കുക",
+   "en": "therefore, you leave them"
+  },
+  {
+   "verse": 112,
+   "ar": "وَمَا يَفۡتَرُونَ",
+   "ml": "അവർ കെട്ടിച്ചമക്കുന്നതിനെയും.",
+   "en": "and what they fabricate."
+  },
+  {
+   "verse": 113,
+   "ar": "وَلِتَصۡغَىٰٓ",
+   "ml": "ചായ്വാനും, മറിയുവാനും",
+   "en": "and in order to incline, and to turn"
+  },
+  {
+   "verse": 113,
+   "ar": "إِلَيۡهِ",
+   "ml": "അതിലേക്ക്",
+   "en": "towards it"
+  },
+  {
+   "verse": 113,
+   "ar": "أَفۡـِٔدَةُ",
+   "ml": "ഹൃദയങ്ങൾ",
+   "en": "the hearts"
+  },
+  {
+   "verse": 113,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവരുടെ",
+   "en": "of those who"
+  },
+  {
+   "verse": 113,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കാത്ത",
+   "en": "do not believe"
+  },
+  {
+   "verse": 113,
+   "ar": "بِٱلۡأٓخِرَةِ",
+   "ml": "പരലോകത്തിൽ",
+   "en": "in the Hereafter"
+  },
+  {
+   "verse": 113,
+   "ar": "وَلِيَرۡضَوۡهُ",
+   "ml": "അതവർ തൃപ്തിപ്പെടുവാനും",
+   "en": "and in order that they may be pleased with it"
+  },
+  {
+   "verse": 113,
+   "ar": "وَلِيَقۡتَرِفُواْ",
+   "ml": "അവർ പ്രവർത്തിച്ചു (സമ്പാദിച്ചു)ണ്ടാക്കുവാനും",
+   "en": "and in order that they may produce by deeds (by earning)"
+  },
+  {
+   "verse": 113,
+   "ar": "مَا",
+   "ml": "യാതൊന്ന്",
+   "en": "that which"
+  },
+  {
+   "verse": 113,
+   "ar": "هُم",
+   "ml": "അവർ",
+   "en": "they"
+  },
+  {
+   "verse": 113,
+   "ar": "مُّقۡتَرِفُونَ",
+   "ml": "പ്രവർത്തിച്ചുണ്ടാക്കുന്നവരാണ്.",
+   "en": "are ones who produce by deeds."
+  },
+  {
+   "verse": 114,
+   "ar": "أَفَغَيۡرَ ٱللَّهِ",
+   "ml": "അപ്പോൾ അല്ലാഹു അല്ലാത്തവരെയോ",
+   "en": "then, is it other than Allah"
+  },
+  {
+   "verse": 114,
+   "ar": "أَبۡتَغِي",
+   "ml": "ഞാൻ തേടുന്നു, അന്വേഷിക്കുന്നു",
+   "en": "I seek, I search for"
+  },
+  {
+   "verse": 114,
+   "ar": "حَكَمٗا",
+   "ml": "വിധികർത്താവായിട്ട്",
+   "en": "as judge"
+  },
+  {
+   "verse": 114,
+   "ar": "وَهُوَ ٱلَّذِيٓ",
+   "ml": "അവനത്രെ യാതൊരുവൻ",
+   "en": "He indeed is the One who"
+  },
+  {
+   "verse": 114,
+   "ar": "أَنزَلَ إِلَيۡكُمُ",
+   "ml": "നിങ്ങളിലേക്ക് അവതരിപ്പിച്ച, ഇറക്കിയ",
+   "en": "revealed to you, sent down"
+  },
+  {
+   "verse": 114,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "(വേദ) ഗ്രന്ഥത്തെ",
+   "en": "the (scriptural) Book"
+  },
+  {
+   "verse": 114,
+   "ar": "مُفَصَّلٗا",
+   "ml": "വിശദീകരിക്കപ്പെട്ടതായിക്കൊണ്ട്",
+   "en": "being explained in detail"
+  },
+  {
+   "verse": 114,
+   "ar": "وَٱلَّذِينَ",
+   "ml": "യാതൊരുകൂട്ടരാവട്ടെ",
+   "en": "those, for their part, whom"
+  },
+  {
+   "verse": 114,
+   "ar": "ءَاتَيۡنَٰهُمُ",
+   "ml": "അവർക്ക് നാം നൽകിയിരിക്കുന്നു",
+   "en": "We have given to them"
+  },
+  {
+   "verse": 114,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "(വേദ) ഗ്രന്ഥം",
+   "en": "the (scriptural) Book"
+  },
+  {
+   "verse": 114,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അവരറിയും, അവർക്കറിയാം",
+   "en": "they will know, they know"
+  },
+  {
+   "verse": 114,
+   "ar": "أَنَّهُۥ مُنَزَّلٞ",
+   "ml": "അത് ഇറക്കപ്പെട്ടതാണെന്ന്",
+   "en": "that it has been sent down"
+  },
+  {
+   "verse": 114,
+   "ar": "مِّن رَّبِّكَ",
+   "ml": "നിന്റെ റബ്ബിങ്കൽനിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 114,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥ(മുറ)പ്രകാരം",
+   "en": "in accordance with the real (the due way)"
+  },
+  {
+   "verse": 114,
+   "ar": "فَلَا تَكُونَنَّ",
+   "ml": "അതിനാൽ നിശ്ചയമായും നീ ആയിരിക്കരുത്",
+   "en": "therefore, surely, you must not be"
+  },
+  {
+   "verse": 114,
+   "ar": "مِنَ ٱلۡمُمۡتَرِينَ",
+   "ml": "സന്ദേഹപ്പെടുന്നവരിൽ(പെട്ടവൻ)",
+   "en": "(one) among those who doubt"
+  },
+  {
+   "verse": 115,
+   "ar": "وَتَمَّتۡ",
+   "ml": "പരിപൂർണമായിരിക്കുന്നു",
+   "en": "is perfectly complete"
+  },
+  {
+   "verse": 115,
+   "ar": "كَلِمَتُ",
+   "ml": "വാക്ക്, വചനം",
+   "en": "the word, the saying"
+  },
+  {
+   "verse": 115,
+   "ar": "رَبِّكَ",
+   "ml": "നിന്റെ റബ്ബിന്റെ",
+   "en": "of your Rabb"
+  },
+  {
+   "verse": 115,
+   "ar": "صِدۡقٗا",
+   "ml": "സത്യത്തിൽ (സത്യത്താൽ-സത്യംകൊണ്ട്)",
+   "en": "in truth (by truth - with truth)"
+  },
+  {
+   "verse": 115,
+   "ar": "وَعَدۡلٗا",
+   "ml": "നീതിയിലും (നീതിയാലും)",
+   "en": "and in justice (and by justice)"
+  },
+  {
+   "verse": 115,
+   "ar": "لَّا مُبَدِّلَ",
+   "ml": "മാറ്റംവരുത്തുന്ന (പകരമുണ്ടാക്കുന്ന)വരില്ല",
+   "en": "there are none who make a change (who make a substitute)"
+  },
+  {
+   "verse": 115,
+   "ar": "لِكَلِمَٰتِهِۦ",
+   "ml": "അവന്റെ വചന(വാക്ക്-വാക്യ)ങ്ങൾക്ക്",
+   "en": "to His saying(word - sentence)s"
+  },
+  {
+   "verse": 115,
+   "ar": "وَهُوَ ٱلسَّمِيعُ",
+   "ml": "അവൻ കേൾക്കുന്നവനത്രെ",
+   "en": "He indeed is the One who hears"
+  },
+  {
+   "verse": 115,
+   "ar": "ٱلۡعَلِيمُ",
+   "ml": "അറിയുന്നവൻ",
+   "en": "the One who knows"
+  },
+  {
+   "verse": 116,
+   "ar": "وَإِن تُطِعۡ",
+   "ml": "നീ അനുസരിക്കുന്നപക്ഷം",
+   "en": "if you obey"
+  },
+  {
+   "verse": 116,
+   "ar": "أَكۡثَرَ",
+   "ml": "അധികമാളെയും",
+   "en": "most of the people"
+  },
+  {
+   "verse": 116,
+   "ar": "مَن فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലുള്ളവരിൽ",
+   "en": "among those who are on the earth"
+  },
+  {
+   "verse": 116,
+   "ar": "يُضِلُّوكَ",
+   "ml": "അവർ നിന്നെ വഴിപിഴപ്പിക്കും, വ്യതിചലിപ്പിക്കും",
+   "en": "they will lead you astray, will make you deviate"
+  },
+  {
+   "verse": 116,
+   "ar": "عَن سَبِيلِ",
+   "ml": "മാർഗത്തിൽ (വഴിയിൽ)നിന്ന്",
+   "en": "from the path (the way)"
+  },
+  {
+   "verse": 116,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 116,
+   "ar": "إِن يَتَّبِعُونَ",
+   "ml": "അവർ പിൻപറ്റുന്നില്ല",
+   "en": "they do not follow"
+  },
+  {
+   "verse": 116,
+   "ar": "إِلَّا ٱلظَّنَّ",
+   "ml": "ഊഹത്തെ (ഭാവനയെ) അല്ലാതെ",
+   "en": "except conjecture (imagination)"
+  },
+  {
+   "verse": 116,
+   "ar": "وَإِنۡ هُمۡ",
+   "ml": "അവരല്ലതാനും",
+   "en": "and they are not, moreover"
+  },
+  {
+   "verse": 116,
+   "ar": "إِلَّا يَخۡرُصُونَ",
+   "ml": "അവർ മതിപ്പിടുക (മതിപ്പ് പറയുക)യല്ലാതെ",
+   "en": "except that they estimate (speak by estimate)"
+  },
+  {
+   "verse": 117,
+   "ar": "إِنَّ رَبَّكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 117,
+   "ar": "هُوَ أَعۡلَمُ",
+   "ml": "അവൻ തന്നെ ഏറ്റം അറിയുന്നവൻ",
+   "en": "He indeed is the One who knows best"
+  },
+  {
+   "verse": 117,
+   "ar": "مَن يَضِلُّ",
+   "ml": "പിഴച്ചു(വ്യതിചലിച്ചു)പോകുന്നവരെ",
+   "en": "those who go astray (deviate)"
+  },
+  {
+   "verse": 117,
+   "ar": "عَن سَبِيلِهِۦ",
+   "ml": "അവന്റെ മാർഗത്തിൽ നിന്ന്",
+   "en": "from His path"
+  },
+  {
+   "verse": 117,
+   "ar": "وَهُوَ أَعۡلَمُ",
+   "ml": "അവൻ തന്നെ ഏറ്റം അറിയുന്നവനും",
+   "en": "and He indeed is also the One who knows best"
+  },
+  {
+   "verse": 117,
+   "ar": "بِٱلۡمُهۡتَدِينَ",
+   "ml": "നേർവഴി (സന്മാർഗം) പ്രാപിക്കുന്നവരെപറ്റി (അറിയുന്നവനും)",
+   "en": "about those who attain the straight way (the right path) (is also the One who knows)"
+  }
+ ]
+}
