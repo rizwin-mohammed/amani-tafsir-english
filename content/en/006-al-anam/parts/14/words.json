@@ -1,0 +1,496 @@
+{
+ "words": [
+  {
+   "verse": 145,
+   "ar": "قُل",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 145,
+   "ar": "لَّآ أَجِدُ",
+   "ml": "ഞാൻ കാണുന്നില്ല",
+   "en": "I do not see"
+  },
+  {
+   "verse": 145,
+   "ar": "فِي مَآ أُوحِيَ",
+   "ml": "വഹ്‌യ് നൽകപ്പെട്ടതിൽ",
+   "en": "in what has been given as wahy"
+  },
+  {
+   "verse": 145,
+   "ar": "إِلَيَّ",
+   "ml": "എനിക്ക്, എന്നിലേക്ക്",
+   "en": "to me, towards me"
+  },
+  {
+   "verse": 145,
+   "ar": "مُحَرَّمًا",
+   "ml": "ഒരു നിഷിദ്ധമാക്കപെട്ടതും, ഹറാമാക്കപെട്ടത് ഒന്നും",
+   "en": "any thing made unlawful, anything made haram"
+  },
+  {
+   "verse": 145,
+   "ar": "عَلَىٰ طَاعِمٖ",
+   "ml": "ഒരു ഭക്ഷണം കഴിക്കുന്നവന്റെമേലും",
+   "en": "upon even one who eats food"
+  },
+  {
+   "verse": 145,
+   "ar": "يَطۡعَمُهُۥٓ",
+   "ml": "അതിനെ ഭക്ഷിക്കുന്ന",
+   "en": "who eats it"
+  },
+  {
+   "verse": 145,
+   "ar": "إِلَّآ أَن يَكُونَ",
+   "ml": "അതായിരുന്നാലല്ലാതെ",
+   "en": "unless it is"
+  },
+  {
+   "verse": 145,
+   "ar": "مَيۡتَةً",
+   "ml": "ശവം, ചത്തത്",
+   "en": "carrion, what has died"
+  },
+  {
+   "verse": 145,
+   "ar": "أَوۡ دَمٗا",
+   "ml": "അല്ലെങ്കിൽ രക്തം",
+   "en": "or blood"
+  },
+  {
+   "verse": 145,
+   "ar": "مَّسۡفُوحًا",
+   "ml": "ചിന്തപെട്ട (ഒഴുകുന്ന)",
+   "en": "spilt (flowing)"
+  },
+  {
+   "verse": 145,
+   "ar": "أَوۡ لَحۡمَ",
+   "ml": "അല്ലെങ്കിൽ മാംസം",
+   "en": "or flesh"
+  },
+  {
+   "verse": 145,
+   "ar": "خِنزِيرٖ",
+   "ml": "പന്നിയുടെ",
+   "en": "of swine"
+  },
+  {
+   "verse": 145,
+   "ar": "فَإِنَّهُۥ",
+   "ml": "എന്നാൽ (കാരണം) അത്",
+   "en": "then (because) it"
+  },
+  {
+   "verse": 145,
+   "ar": "رِجۡسٌ",
+   "ml": "മ്ലേച്ഛമാണ്",
+   "en": "is filthy"
+  },
+  {
+   "verse": 145,
+   "ar": "أَوۡ فِسۡقًا",
+   "ml": "അല്ലെങ്കിൽ തോന്നിയവാസം",
+   "en": "or licentiousness"
+  },
+  {
+   "verse": 145,
+   "ar": "أُهِلَّ",
+   "ml": "ശബ്‌ദം ഉയർത്തപ്പെട്ട",
+   "en": "over which the sound has been raised"
+  },
+  {
+   "verse": 145,
+   "ar": "لِغَيۡرِ ٱللَّهِ",
+   "ml": "അല്ലാഹു അല്ലാത്തവർക്കുവേണ്ടി",
+   "en": "for those other than Allah"
+  },
+  {
+   "verse": 145,
+   "ar": "بِهِۦ",
+   "ml": "അതിനെ, അതിൽ, അതുമൂലം",
+   "en": "it, over it, by means of it"
+  },
+  {
+   "verse": 145,
+   "ar": "فَمَنِ",
+   "ml": "എന്നാൽ (എനി-അപ്പോൾ) ആരെങ്കിലും, വല്ലവനും",
+   "en": "but (now-then) anyone, whoever"
+  },
+  {
+   "verse": 145,
+   "ar": "ٱضۡطُرَّ",
+   "ml": "നിർബന്ധിതനായി (എങ്കിൽ)",
+   "en": "became compelled (if)"
+  },
+  {
+   "verse": 145,
+   "ar": "غَيۡرَ بَاغٖ",
+   "ml": "കാംക്ഷിക്കുന്ന (തേടുന്ന-നിയമലംഘനം നടത്തുന്ന)വനല്ലാതെ",
+   "en": "without being one who covets (who seeks-who commits breach of the law)"
+  },
+  {
+   "verse": 145,
+   "ar": "وَلَا عَادٖ",
+   "ml": "അതിരു വിടുന്നവനല്ലാതെയും",
+   "en": "and without being one who oversteps the bounds"
+  },
+  {
+   "verse": 145,
+   "ar": "فَإِنَّ رَبَّكَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "then surely your Rabb"
+  },
+  {
+   "verse": 145,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is one who forgives much"
+  },
+  {
+   "verse": 145,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധിയാണ്.",
+   "en": "is the Ever-Merciful."
+  },
+  {
+   "verse": 146,
+   "ar": "وَعَلَى ٱلَّذِينَ",
+   "ml": "യാതൊരുത്തരുടെ മേലാകട്ടെ",
+   "en": "and upon those who, for their part"
+  },
+  {
+   "verse": 146,
+   "ar": "هَادُواْ",
+   "ml": "യഹൂദികളായ (യഹൂദ നാമം സ്വീകരിച്ച)",
+   "en": "became Jews (took the Jewish name)"
+  },
+  {
+   "verse": 146,
+   "ar": "حَرَّمۡنَا",
+   "ml": "നാം നിഷിദ്ധമാക്കി",
+   "en": "We made unlawful"
+  },
+  {
+   "verse": 146,
+   "ar": "كُلَّ ذِي ظُفُرٖ",
+   "ml": "നഖമുള്ള എല്ലാറ്റിനെയും",
+   "en": "everything that has claws"
+  },
+  {
+   "verse": 146,
+   "ar": "وَمِنَ ٱلۡبَقَرِ",
+   "ml": "മാട്ടിൽ നിന്നും",
+   "en": "and from the cattle"
+  },
+  {
+   "verse": 146,
+   "ar": "وَٱلۡغَنَمِ",
+   "ml": "ആടിൽ നിന്നും",
+   "en": "and from the sheep"
+  },
+  {
+   "verse": 146,
+   "ar": "حَرَّمۡنَا عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ നാം നിഷിദ്ധമാക്കി",
+   "en": "We made unlawful upon them"
+  },
+  {
+   "verse": 146,
+   "ar": "شُحُومَهُمَآ",
+   "ml": "അവ രണ്ടിന്റെയും കൊഴുപ്പുകൾ",
+   "en": "the fats of both of them"
+  },
+  {
+   "verse": 146,
+   "ar": "إِلَّا مَا حَمَلَتۡ",
+   "ml": "വഹിച്ച (ഉൾക്കൊണ്ട)തൊഴികെ",
+   "en": "except what … carried (contained)"
+  },
+  {
+   "verse": 146,
+   "ar": "ظُهُورُهُمَآ",
+   "ml": "അവയുടെ (രണ്ടിന്റെയും) മുതുകുകൾ",
+   "en": "their (both's) backs"
+  },
+  {
+   "verse": 146,
+   "ar": "أَوِ ٱلۡحَوَايَآ",
+   "ml": "അല്ലെങ്കിൽ കുടലുകൾ",
+   "en": "or the intestines"
+  },
+  {
+   "verse": 146,
+   "ar": "أَوۡ مَا ٱخۡتَلَطَ",
+   "ml": "അല്ലെങ്കിൽ കലർന്നത്",
+   "en": "or what is mixed"
+  },
+  {
+   "verse": 146,
+   "ar": "بِعَظۡمٖ",
+   "ml": "എല്ലിനോട്",
+   "en": "with bone"
+  },
+  {
+   "verse": 146,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 146,
+   "ar": "جَزَيۡنَٰهُم",
+   "ml": "അവർക്ക് നാം പ്രതിഫലം നൽകി (നൽകിയതാണ്)",
+   "en": "We gave them recompense (is what We gave as recompense)"
+  },
+  {
+   "verse": 146,
+   "ar": "بِبَغۡيِهِمۡ",
+   "ml": "അവരുടെ ധിക്കാരം (അതിക്രമം-നിയമലംഘനം)കൊണ്ട്",
+   "en": "because of their defiance (transgression-breach of the law)"
+  },
+  {
+   "verse": 146,
+   "ar": "وَإِنَّا",
+   "ml": "നിശ്ചയമായും നാം",
+   "en": "and surely We"
+  },
+  {
+   "verse": 146,
+   "ar": "لَصَٰدِقُونَ",
+   "ml": "സത്യം പറയുന്നവർതന്നെ.",
+   "en": "are indeed ones who speak the truth."
+  },
+  {
+   "verse": 147,
+   "ar": "فَإِن كَذَّبُوكَ",
+   "ml": "എനി (എന്നാൽ) അവർ നിന്നെ വ്യാജമാക്കിയെങ്കിൽ",
+   "en": "now (but) if they have made you out to be false"
+  },
+  {
+   "verse": 147,
+   "ar": "فَقُل",
+   "ml": "അപ്പോൾ നീ പറയുക",
+   "en": "then you say"
+  },
+  {
+   "verse": 147,
+   "ar": "رَّبُّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 147,
+   "ar": "ذُو رَحۡمَةٖ",
+   "ml": "കാരുണ്യമുള്ളവനാകുന്നു",
+   "en": "is One who has mercy"
+  },
+  {
+   "verse": 147,
+   "ar": "وَٰسِعَةٖ",
+   "ml": "വിശാലമായ",
+   "en": "vast"
+  },
+  {
+   "verse": 147,
+   "ar": "وَلَا يُرَدُّ",
+   "ml": "തട്ടിക്കളയ (തടുക്ക)പ്പെടുകയുമില്ല",
+   "en": "and will not be thrust away (warded off)"
+  },
+  {
+   "verse": 147,
+   "ar": "بَأۡسُهُۥ",
+   "ml": "അവന്റെ ശൗര്യം (ശക്തി-ശിക്ഷ)",
+   "en": "His fierceness (force-punishment)"
+  },
+  {
+   "verse": 147,
+   "ar": "عَنِ ٱلۡقَوۡمِ",
+   "ml": "ജനങ്ങളിൽ നിന്ന്",
+   "en": "from the people"
+  },
+  {
+   "verse": 147,
+   "ar": "ٱلۡمُجۡرِمِينَ",
+   "ml": "കുറ്റവാളികളായ",
+   "en": "who are guilty ones"
+  },
+  {
+   "verse": 148,
+   "ar": "سَيَقُولُ",
+   "ml": "പറയും, പറഞ്ഞേക്കും",
+   "en": "will say, may say"
+  },
+  {
+   "verse": 148,
+   "ar": "ٱلَّذِينَ أَشۡرَكُواْ",
+   "ml": "ശിർക്ക് ചെയ്തവർ, പങ്കുചേർത്തവർ (ബഹുദൈവ വിശ്വാസികൾ)",
+   "en": "those who committed shirk, those who associated partners (polytheists)"
+  },
+  {
+   "verse": 148,
+   "ar": "لَوۡ شَآءَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "had Allah willed"
+  },
+  {
+   "verse": 148,
+   "ar": "مَآ أَشۡرَكۡنَا",
+   "ml": "ഞങ്ങൾ ശിർക്ക് ചെയ്യുമായിരുന്നില്ല",
+   "en": "we would not have committed shirk"
+  },
+  {
+   "verse": 148,
+   "ar": "وَلَآ ءَابَآؤُنَا",
+   "ml": "ഞങ്ങളുടെ പിതാക്കളും (ചെയ്ക) ഇല്ല",
+   "en": "our fathers too (doing) not"
+  },
+  {
+   "verse": 148,
+   "ar": "وَلَا حَرَّمۡنَا",
+   "ml": "ഞങ്ങൾ നിഷിദ്ധമാക്കുകയുമില്ല",
+   "en": "and we will not make unlawful either"
+  },
+  {
+   "verse": 148,
+   "ar": "مِن شَيۡءٖ",
+   "ml": "ഒരു വസ്തുവിനെയും",
+   "en": "any thing"
+  },
+  {
+   "verse": 148,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "in like manner"
+  },
+  {
+   "verse": 148,
+   "ar": "كَذَّبَ",
+   "ml": "വ്യാജമാക്കി, കളവാക്കി",
+   "en": "made out to be false, treated as a lie"
+  },
+  {
+   "verse": 148,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവർ (യാതൊരു കൂട്ടരും)",
+   "en": "those who (the people who)"
+  },
+  {
+   "verse": 148,
+   "ar": "مِن قَبۡلِهِمۡ",
+   "ml": "അവരുടെ മുമ്പുള്ള",
+   "en": "who were before them"
+  },
+  {
+   "verse": 148,
+   "ar": "حَتَّىٰ ذَاقُواْ",
+   "ml": "അവർ രുചി നോക്കുന്ന(അനുഭവിച്ച)തുവരെ",
+   "en": "until they taste (experienced)"
+  },
+  {
+   "verse": 148,
+   "ar": "بَأۡسَنَا",
+   "ml": "നമ്മുടെ ശൗര്യം, ശിക്ഷ",
+   "en": "Our fierceness, punishment"
+  },
+  {
+   "verse": 148,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 148,
+   "ar": "هَلۡ عِندَكُم",
+   "ml": "നിങ്ങളുടെ പക്കലുണ്ടോ",
+   "en": "is there with you"
+  },
+  {
+   "verse": 148,
+   "ar": "مِّنۡ عِلۡمٖ",
+   "ml": "വല്ല അറിവും, വിവരവും",
+   "en": "any knowledge, information"
+  },
+  {
+   "verse": 148,
+   "ar": "فَتُخۡرِجُوهُ",
+   "ml": "എന്നിട്ടത് നിങ്ങൾ വെളിവാക്കി (പുറത്തു)കൊണ്ടുവരുവാൻ, വെളിപ്പെടുത്തുമാറ്",
+   "en": "for you then to bring it (out) making it plain, so as to disclose"
+  },
+  {
+   "verse": 148,
+   "ar": "لَنَآ",
+   "ml": "ഞങ്ങൾക്ക്",
+   "en": "to us"
+  },
+  {
+   "verse": 148,
+   "ar": "إِن تَتَّبِعُونَ",
+   "ml": "നിങ്ങൾ പിൻപറ്റുന്നില്ല",
+   "en": "you do not follow"
+  },
+  {
+   "verse": 148,
+   "ar": "إِلَّا ٱلظَّنَّ",
+   "ml": "ഊഹത്തെയല്ലാതെ",
+   "en": "except conjecture"
+  },
+  {
+   "verse": 148,
+   "ar": "وَإِنۡ أَنتُمۡ",
+   "ml": "നിങ്ങളല്ല താനും",
+   "en": "and you are not"
+  },
+  {
+   "verse": 148,
+   "ar": "إِلَّا تَخۡرُصُونَ",
+   "ml": "നിങ്ങൾ മതിപ്പിടുക(മട്ടം പറയുക)യല്ലാതെ",
+   "en": "except that you estimate (speak by guess)"
+  },
+  {
+   "verse": 149,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 149,
+   "ar": "فَلِلَّهِ",
+   "ml": "അപ്പോൾ അല്ലാഹുവിനാണ് (ഉള്ളത്)",
+   "en": "then it is Allah who (has)"
+  },
+  {
+   "verse": 149,
+   "ar": "ٱلۡحُجَّةُ",
+   "ml": "ന്യായം, തെളിവ്",
+   "en": "the argument, the proof"
+  },
+  {
+   "verse": 149,
+   "ar": "ٱلۡبَٰلِغَةُ",
+   "ml": "തികഞ്ഞതായ",
+   "en": "complete"
+  },
+  {
+   "verse": 149,
+   "ar": "فَلَوۡ شَآءَ",
+   "ml": "എന്നാൽ (അപ്പോൾ) അവൻ ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "but (then) had He willed"
+  },
+  {
+   "verse": 149,
+   "ar": "لَهَدَىٰكُمۡ",
+   "ml": "അവൻ നിങ്ങളെ നേർമാർഗത്തിലാക്കുകതന്നെ ചെയ്തിരുന്നു",
+   "en": "He would indeed have put you on the right way"
+  },
+  {
+   "verse": 149,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "മുഴുവൻ, എല്ലാവരെയും.",
+   "en": "all, everyone."
+  }
+ ]
+}
