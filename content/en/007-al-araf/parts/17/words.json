@@ -1,0 +1,766 @@
+{
+ "words": [
+  {
+   "verse": 175,
+   "ar": "وَٱتۡلُ عَلَيۡهِمۡ",
+   "ml": "അവർക്ക് നീ ഓതിക്കൊടുക്കുക (ഓതിക്കേൾപ്പിക്കുക)",
+   "en": "recite to them (recite for them to hear)"
+  },
+  {
+   "verse": 175,
+   "ar": "نَبَأَ ٱلَّذِيٓ",
+   "ml": "യാതൊരുവന്റെ വൃത്താന്തം (വർത്തമാനം)",
+   "en": "the account (news) of the one who"
+  },
+  {
+   "verse": 175,
+   "ar": "ءَاتَيۡنَٰهُ",
+   "ml": "അവനു നാം നൽകി",
+   "en": "We gave him"
+  },
+  {
+   "verse": 175,
+   "ar": "ءَايَٰتِنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "Our signs"
+  },
+  {
+   "verse": 175,
+   "ar": "فَٱنسَلَخَ",
+   "ml": "എന്നിട്ടവൻ ഊരിപ്പോയി, കഴിച്ചലായി",
+   "en": "then he slipped off, got clear *[DOUBT: കഴിച്ചലായി is an uncommon word; \"got clear (got free, escaped)\" is the likely sense. Please confirm.]*"
+  },
+  {
+   "verse": 175,
+   "ar": "مِنۡهَا",
+   "ml": "അവയിൽ നിന്ന്",
+   "en": "from them"
+  },
+  {
+   "verse": 175,
+   "ar": "فَأَتۡبَعَهُ",
+   "ml": "അപ്പോൾ അവനു പിന്നാലെകൂടി",
+   "en": "then followed behind him"
+  },
+  {
+   "verse": 175,
+   "ar": "ٱلشَّيۡطَٰنُ",
+   "ml": "പിശാച്",
+   "en": "Satan"
+  },
+  {
+   "verse": 175,
+   "ar": "فَكَانَ",
+   "ml": "അങ്ങനെ അവനായി",
+   "en": "thus he became"
+  },
+  {
+   "verse": 175,
+   "ar": "مِنَ ٱلۡغَاوِينَ",
+   "ml": "ദുർമാർഗികളിൽപെട്ട (വൻ)",
+   "en": "(one) among the misguided"
+  },
+  {
+   "verse": 176,
+   "ar": "وَلَوۡ شِئۡنَا",
+   "ml": "നാം ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "if We had willed"
+  },
+  {
+   "verse": 176,
+   "ar": "لَرَفَعۡنَٰهُ",
+   "ml": "അവനെ നാം ഉയർത്തുകതന്നെ ചെയ്തിരുന്നു",
+   "en": "We would indeed have raised him"
+  },
+  {
+   "verse": 176,
+   "ar": "بِهَا",
+   "ml": "അവ മൂലം",
+   "en": "by means of them"
+  },
+  {
+   "verse": 176,
+   "ar": "وَلَٰكِنَّهُۥٓ",
+   "ml": "എങ്കിലും അവൻ",
+   "en": "but he"
+  },
+  {
+   "verse": 176,
+   "ar": "أَخۡلَدَ",
+   "ml": "ശാശ്വതത്വം നടിച്ചു (ശാശ്വതനെന്നപോലെയായി)",
+   "en": "feigned permanence (became as though one everlasting)"
+  },
+  {
+   "verse": 176,
+   "ar": "إِلَى ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലേക്ക്",
+   "en": "to the earth"
+  },
+  {
+   "verse": 176,
+   "ar": "وَٱتَّبَعَ",
+   "ml": "പിൻപറ്റുകയും ചെയ്തു",
+   "en": "and followed"
+  },
+  {
+   "verse": 176,
+   "ar": "هَوَىٰهُ",
+   "ml": "തന്റെ ഇച്ഛയെ",
+   "en": "his own desire"
+  },
+  {
+   "verse": 176,
+   "ar": "فَمَثَلُهُۥ",
+   "ml": "അപ്പോൾ അവന്റെ ഉപമ, മാതൃക, ഉദാഹരണം",
+   "en": "so his parable, model, example"
+  },
+  {
+   "verse": 176,
+   "ar": "كَمَثَلِ",
+   "ml": "ഉപമപോലെ(മാതിരി)യാണ്",
+   "en": "is like the parable (likeness)"
+  },
+  {
+   "verse": 176,
+   "ar": "ٱلۡكَلۡبِ",
+   "ml": "നായയുടെ",
+   "en": "of the dog"
+  },
+  {
+   "verse": 176,
+   "ar": "إِن تَحۡمِلۡ",
+   "ml": "നീ തിരക്കിയാൽ (എതിർത്താൽ)",
+   "en": "if you press (oppose)"
+  },
+  {
+   "verse": 176,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിനോട്, അതിനെതിരെ",
+   "en": "at it, against it"
+  },
+  {
+   "verse": 176,
+   "ar": "يَلۡهَثۡ",
+   "ml": "അത് (കിതച്ചു)നാവു തൂക്കിയിടും (വാ പിളർന്ന് നാക്കുനീട്ടും)",
+   "en": "it will (pant and) hang out the tongue (will open the mouth wide and stretch out the tongue)"
+  },
+  {
+   "verse": 176,
+   "ar": "أَوۡ تَتۡرُكۡهُ",
+   "ml": "അല്ലെങ്കിൽ നീ അതിനെ വിട്ടുകളഞ്ഞാലും",
+   "en": "or even if you leave it alone"
+  },
+  {
+   "verse": 176,
+   "ar": "يَلۡهَث",
+   "ml": "അത് നാവ് തൂക്കിയിടും",
+   "en": "it will hang out the tongue"
+  },
+  {
+   "verse": 176,
+   "ar": "ذَّـٰلِكَ مَثَلُ",
+   "ml": "അതു ഉപമ (മാതൃക)യാണ്",
+   "en": "that is the parable (model)"
+  },
+  {
+   "verse": 176,
+   "ar": "ٱلۡقَوۡمِ ٱلَّذِينَ",
+   "ml": "യാതൊരു ജനങ്ങളുടെ",
+   "en": "of the people who"
+  },
+  {
+   "verse": 176,
+   "ar": "كَذَّبُواْ",
+   "ml": "അവർ വ്യാജമാക്കി",
+   "en": "they made out to be false"
+  },
+  {
+   "verse": 176,
+   "ar": "بِـَٔايَٰتِنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "Our signs"
+  },
+  {
+   "verse": 176,
+   "ar": "فَٱقۡصُصِ",
+   "ml": "അതിനാൽ നീ കഥ പറയുക (വിവരിച്ചു കൊടുക്കുക)",
+   "en": "therefore tell the story (relate it)"
+  },
+  {
+   "verse": 176,
+   "ar": "ٱلۡقَصَصَ",
+   "ml": "(ഈ) കഥ, കഥനം",
+   "en": "(this) story, narrative"
+  },
+  {
+   "verse": 176,
+   "ar": "لَعَلَّهُمۡ",
+   "ml": "അവരാകുവാൻ, ആയേക്കാം",
+   "en": "so that they may be, they may be"
+  },
+  {
+   "verse": 176,
+   "ar": "يَتَفَكَّرُونَ",
+   "ml": "അവർ ചിന്തിക്കും",
+   "en": "they will reflect"
+  },
+  {
+   "verse": 177,
+   "ar": "سَآءَ",
+   "ml": "വളരെ (എത്രയോ)ചീത്ത, ദുഷിച്ചത്",
+   "en": "very (how) bad, evil"
+  },
+  {
+   "verse": 177,
+   "ar": "مَثَلًا",
+   "ml": "ഉപമയാൽ, മാതൃകയാൽ, ഉദാഹരണം",
+   "en": "in parable, in model, example"
+  },
+  {
+   "verse": 177,
+   "ar": "ٱلۡقَوۡمُ",
+   "ml": "ജനത, ജനങ്ങൾ",
+   "en": "the people, the peoples"
+  },
+  {
+   "verse": 177,
+   "ar": "ٱلَّذِينَ كَذَّبُواْ",
+   "ml": "വ്യാജമാക്കിയവരായ",
+   "en": "who made out to be false"
+  },
+  {
+   "verse": 177,
+   "ar": "بِـَٔايَٰتِنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "Our signs"
+  },
+  {
+   "verse": 177,
+   "ar": "وَأَنفُسَهُمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങളെത്തന്നെ",
+   "en": "their own selves indeed"
+  },
+  {
+   "verse": 177,
+   "ar": "كَانُواْ",
+   "ml": "അവരായിരുന്നു, ആയിക്കൊണ്ടിരുന്നു",
+   "en": "they were, they kept being"
+  },
+  {
+   "verse": 177,
+   "ar": "يَظۡلِمُونَ",
+   "ml": "അവർ അക്രമം ചെയ്യുക",
+   "en": "they do wrong"
+  },
+  {
+   "verse": 178,
+   "ar": "مَن",
+   "ml": "ആർ, ഏതൊരുവൻ",
+   "en": "whoever, whichever one"
+  },
+  {
+   "verse": 178,
+   "ar": "يَهۡدِ",
+   "ml": "നേർമാർഗത്തിലാക്കുന്നുവോ",
+   "en": "puts on the right path"
+  },
+  {
+   "verse": 178,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 178,
+   "ar": "فَهُوَ",
+   "ml": "എന്നാലവനത്രെ",
+   "en": "then it is he alone"
+  },
+  {
+   "verse": 178,
+   "ar": "ٱلۡمُهۡتَدِي",
+   "ml": "നേർമാർഗം പ്രാപിക്കുന്നവൻ",
+   "en": "one who attains the right path"
+  },
+  {
+   "verse": 178,
+   "ar": "وَمَن",
+   "ml": "ആർ, ഏതൊരാൾ",
+   "en": "whoever, whichever person"
+  },
+  {
+   "verse": 178,
+   "ar": "يُضۡلِلۡ",
+   "ml": "അവൻ വഴിപിഴവിലാക്കുന്നുവോ",
+   "en": "He puts into error"
+  },
+  {
+   "verse": 178,
+   "ar": "فَأُوْلَـٰٓئِكَ",
+   "ml": "എന്നാൽ അക്കൂട്ടർ",
+   "en": "then those people"
+  },
+  {
+   "verse": 178,
+   "ar": "هُمُ",
+   "ml": "അവരത്രെ",
+   "en": "it is they alone"
+  },
+  {
+   "verse": 178,
+   "ar": "ٱلۡخَٰسِرُونَ",
+   "ml": "നഷ്ടപ്പെട്ടവർ",
+   "en": "ones who have lost"
+  },
+  {
+   "verse": 179,
+   "ar": "وَلَقَدۡ",
+   "ml": "തീർച്ചയായും ഉണ്ട്",
+   "en": "certainly there is"
+  },
+  {
+   "verse": 179,
+   "ar": "ذَرَأۡنَا",
+   "ml": "നാം സൃഷ്ടിച്ചുണ്ടാക്കി",
+   "en": "We have created and brought into being"
+  },
+  {
+   "verse": 179,
+   "ar": "لِجَهَنَّمَ",
+   "ml": "ജഹന്നമിന് വേണ്ടി",
+   "en": "for Jahannam"
+  },
+  {
+   "verse": 179,
+   "ar": "كَثِيرٗا",
+   "ml": "വളരെ (ആളുകളെ)",
+   "en": "very many (people)"
+  },
+  {
+   "verse": 179,
+   "ar": "مِّنَ ٱلۡجِنِّ",
+   "ml": "ജിന്നിൽനിന്നും",
+   "en": "from the jinn"
+  },
+  {
+   "verse": 179,
+   "ar": "وَٱلۡإِنسِ",
+   "ml": "മനുഷ്യരിൽ നിന്നും",
+   "en": "and from men"
+  },
+  {
+   "verse": 179,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുണ്ട്, ഉണ്ടായിരിക്കും",
+   "en": "they have, they will have"
+  },
+  {
+   "verse": 179,
+   "ar": "قُلُوبٞ",
+   "ml": "ഹൃദയങ്ങൾ, മനസ്സുകൾ",
+   "en": "hearts, minds"
+  },
+  {
+   "verse": 179,
+   "ar": "لَّا يَفۡقَهُونَ",
+   "ml": "അവർ ഗ്രഹിക്കുകയില്ല",
+   "en": "they will not understand"
+  },
+  {
+   "verse": 179,
+   "ar": "بِهَا",
+   "ml": "അവ കൊണ്ട്, അവയാൽ",
+   "en": "with them, by them"
+  },
+  {
+   "verse": 179,
+   "ar": "وَلَهُمۡ",
+   "ml": "അവർക്കുണ്ട്",
+   "en": "they have"
+  },
+  {
+   "verse": 179,
+   "ar": "أَعۡيُنٞ",
+   "ml": "കണ്ണുക(ളും)ൾ",
+   "en": "eyes (too)"
+  },
+  {
+   "verse": 179,
+   "ar": "لَّا يُبۡصِرُونَ بِهَا",
+   "ml": "അതുകൊണ്ട് അവർ കാണുകയില്ല",
+   "en": "they will not see with it"
+  },
+  {
+   "verse": 179,
+   "ar": "وَلَهُمۡ ءَاذَانٞ",
+   "ml": "അവർക്ക് കാതുകളുമുണ്ട്",
+   "en": "they have ears too"
+  },
+  {
+   "verse": 179,
+   "ar": "لَّا يَسۡمَعُونَ بِهَآ",
+   "ml": "അതുകൊണ്ട് അവർ കേൾക്കുകയില്ല",
+   "en": "they will not hear with it"
+  },
+  {
+   "verse": 179,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ",
+   "en": "those people"
+  },
+  {
+   "verse": 179,
+   "ar": "كَٱلۡأَنۡعَٰمِ",
+   "ml": "കാലികളെ (ആടുമാടു ഒട്ടകങ്ങളെ)പ്പോലെയാണ്",
+   "en": "are like cattle (sheep, cows and camels)"
+  },
+  {
+   "verse": 179,
+   "ar": "بَلۡ",
+   "ml": "എങ്കിലും, പക്ഷേ, എന്നല്ല",
+   "en": "but, however, nay"
+  },
+  {
+   "verse": 179,
+   "ar": "هُمۡ",
+   "ml": "അവർ",
+   "en": "they"
+  },
+  {
+   "verse": 179,
+   "ar": "أَضَلُّ",
+   "ml": "കൂടുതൽ വഴിപിഴച്ചവരാണ്",
+   "en": "are more astray"
+  },
+  {
+   "verse": 179,
+   "ar": "أُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർ തന്നെ",
+   "en": "those people indeed"
+  },
+  {
+   "verse": 179,
+   "ar": "ٱلۡغَٰفِلُونَ",
+   "ml": "അശ്രദ്ധർ, ബോധരഹിതർ",
+   "en": "the heedless, the unaware"
+  },
+  {
+   "verse": 180,
+   "ar": "وَلِلَّهِ",
+   "ml": "അല്ലാഹുവിനുണ്ട്",
+   "en": "Allah has"
+  },
+  {
+   "verse": 180,
+   "ar": "ٱلۡأَسۡمَآءُ",
+   "ml": "നാമങ്ങൾ, പേരുകൾ",
+   "en": "names, appellations"
+  },
+  {
+   "verse": 180,
+   "ar": "ٱلۡحُسۡنَىٰ",
+   "ml": "ഏറ്റവും നല്ല, അത്യുൽകൃഷ്ടമായ",
+   "en": "most good, most excellent"
+  },
+  {
+   "verse": 180,
+   "ar": "فَٱدۡعُوهُ",
+   "ml": "അതിനാൽ അവനെ നിങ്ങൾ വിളിക്കു (പ്രാർത്ഥിക്കു)വിൻ",
+   "en": "therefore call upon (pray to) Him"
+  },
+  {
+   "verse": 180,
+   "ar": "بِهَا",
+   "ml": "അവകൊണ്ട്, അവയാൽ",
+   "en": "with them, by them"
+  },
+  {
+   "verse": 180,
+   "ar": "وَذَرُواْ",
+   "ml": "നിങ്ങൾ വിട്ടുകളയുകയും ചെയ്യുവിൻ",
+   "en": "and leave alone"
+  },
+  {
+   "verse": 180,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടരെ",
+   "en": "those who"
+  },
+  {
+   "verse": 180,
+   "ar": "يُلۡحِدُونَ",
+   "ml": "അവർ ക്രമക്കേട് കാണിക്കുന്നു, തെറ്റിപ്പോകുന്നു, വക്രത കാണിക്കുന്നു",
+   "en": "they show irregularity, they go astray, they show crookedness"
+  },
+  {
+   "verse": 180,
+   "ar": "فِيٓ أَسۡمَـٰٓئِهِۦ",
+   "ml": "അവന്റെ നാമങ്ങളിൽ",
+   "en": "in His names"
+  },
+  {
+   "verse": 180,
+   "ar": "سَيُجۡزَوۡنَ",
+   "ml": "അവർക്ക് വഴിയെ പ്രതിഫലം നൽകപ്പെടും",
+   "en": "they will be given recompense in due course"
+  },
+  {
+   "verse": 180,
+   "ar": "مَا كَانُواْ",
+   "ml": "അവരായിരുന്നതിന്",
+   "en": "for what they were"
+  },
+  {
+   "verse": 180,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും",
+   "en": "they do"
+  },
+  {
+   "verse": 181,
+   "ar": "وَمِمَّنۡ خَلَقۡنَآ",
+   "ml": "നാം സൃഷ്ടിച്ചവരിലുണ്ട്, സൃഷ്ടിച്ചവരിൽപെട്ടതാണ്",
+   "en": "there are among those whom We created, is among those whom We created"
+  },
+  {
+   "verse": 181,
+   "ar": "أُمَّةٞ",
+   "ml": "ഒരു സമൂഹം, ഒരു കൂട്ടക്കാർ",
+   "en": "a body, a company"
+  },
+  {
+   "verse": 181,
+   "ar": "يَهۡدُونَ",
+   "ml": "അവർ മാർഗദർശനം നൽകുന്നു, വഴികാട്ടുന്നു",
+   "en": "they give guidance, they show the way"
+  },
+  {
+   "verse": 181,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥമനുസരിച്ച്, യഥാർത്ഥവുമായി",
+   "en": "in accordance with the real, with the real"
+  },
+  {
+   "verse": 181,
+   "ar": "وَبِهِۦ",
+   "ml": "അതുകൊണ്ട് തന്നെ",
+   "en": "by it indeed"
+  },
+  {
+   "verse": 181,
+   "ar": "يَعۡدِلُونَ",
+   "ml": "അവർ നീതി പാലി(പ്രവർത്തി)ക്കുന്നു",
+   "en": "they observe (do) justice"
+  },
+  {
+   "verse": 182,
+   "ar": "وَٱلَّذِينَ كَذَّبُواْ",
+   "ml": "വ്യാജമാക്കിയവരാകട്ടെ",
+   "en": "as for those who made out to be false"
+  },
+  {
+   "verse": 182,
+   "ar": "بِـَٔايَٰتِنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "Our signs"
+  },
+  {
+   "verse": 182,
+   "ar": "سَنَسۡتَدۡرِجُهُم",
+   "ml": "നാം അവരെ പടിപടിയായിക്കൊണ്ടുവരും, പതുക്കെ കൊണ്ടുവരും",
+   "en": "We will bring them on step by step, will bring them on slowly"
+  },
+  {
+   "verse": 182,
+   "ar": "مِّنۡ حَيۡثُ",
+   "ml": "വിധത്തിലൂടെ",
+   "en": "by a way"
+  },
+  {
+   "verse": 182,
+   "ar": "لَا يَعۡلَمُونَ",
+   "ml": "അവർ അറിയാത്ത",
+   "en": "that they do not know"
+  },
+  {
+   "verse": 183,
+   "ar": "وَأُمۡلِي",
+   "ml": "നാം താമസം (അയവ്)നൽകും, നീട്ടിയിട്ടുകൊടുക്കും",
+   "en": "We will give delay (slack), will let out the rope"
+  },
+  {
+   "verse": 183,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 183,
+   "ar": "إِنَّ كَيۡدِي",
+   "ml": "നിശ്ചയമായും എന്റെ തന്ത്രം, ഉപായം",
+   "en": "surely My stratagem, My device"
+  },
+  {
+   "verse": 183,
+   "ar": "مَتِينٌ",
+   "ml": "ശക്തിമത്താണ്, ബലവത്താണ്.",
+   "en": "is mighty, is firm."
+  },
+  {
+   "verse": 184,
+   "ar": "أَوَلَمۡ يَتَفَكَّرُواْ",
+   "ml": "അവർ ചിന്തിക്കുന്നില്ലേ",
+   "en": "do they not reflect"
+  },
+  {
+   "verse": 184,
+   "ar": "مَا بِصَاحِبِهِم",
+   "ml": "അവരുടെ ചങ്ങാതിയിൽ (ആൾക്ക്-കൂട്ടുകാരന്)ഇല്ല",
+   "en": "there is not in their comrade (in the man-in the companion)"
+  },
+  {
+   "verse": 184,
+   "ar": "مِّن جِنَّةٍ",
+   "ml": "ഒരു ഭ്രാന്തും, ഭ്രാന്തായിട്ട് (ഒന്നും)",
+   "en": "any madness, (anything) by way of madness"
+  },
+  {
+   "verse": 184,
+   "ar": "إِنۡ هُوَ",
+   "ml": "അദ്ദേഹമല്ല",
+   "en": "he is not"
+  },
+  {
+   "verse": 184,
+   "ar": "إِلَّا نَذِيرٞ",
+   "ml": "ഒരു താക്കീതുകാരൻ (മുന്നറിയിപ്പുകാരൻ)അല്ലാതെ",
+   "en": "other than a warner (one who gives forewarning)"
+  },
+  {
+   "verse": 184,
+   "ar": "مُّبِينٌ",
+   "ml": "സ്പഷ്ടമായ (തനി) വ്യക്തമായ",
+   "en": "plain (pure) clear"
+  },
+  {
+   "verse": 185,
+   "ar": "أَوَلَمۡ يَنظُرُواْ",
+   "ml": "അവർ നോക്കുന്നില്ലേ (ആലോചി-ചിന്തി)ക്കുന്നില്ലേ",
+   "en": "do they not look, do they not (consider-reflect)"
+  },
+  {
+   "verse": 185,
+   "ar": "فِي مَلَكُوتِ",
+   "ml": "രാജാധിപത്യത്തിൽ",
+   "en": "into the sovereign dominion"
+  },
+  {
+   "verse": 185,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളുടെ",
+   "en": "of the heavens"
+  },
+  {
+   "verse": 185,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയുടെയും",
+   "en": "and of the earth"
+  },
+  {
+   "verse": 185,
+   "ar": "وَمَا خَلَقَ ٱللَّهُ",
+   "ml": "അല്ലാഹു സൃഷ്ടിച്ചതിലും, യാതൊന്നും സൃഷ്ടിച്ചുവോ അതിലും",
+   "en": "and into what Allah has created, and into whatever He has created"
+  },
+  {
+   "verse": 185,
+   "ar": "مِن شَيۡءٖ",
+   "ml": "ഒരു വസ്തുവായിട്ട്, ഏതൊരു വസ്തുവും",
+   "en": "by way of a thing, whatever thing"
+  },
+  {
+   "verse": 185,
+   "ar": "وَأَنۡ عَسَىٰٓ",
+   "ml": "ആയേക്കാമെന്നതിലും",
+   "en": "and into its being possible"
+  },
+  {
+   "verse": 185,
+   "ar": "أَن يَكُونَ",
+   "ml": "ഉണ്ടായിരിക്കുക, ആയിരിക്കുക",
+   "en": "that there will be, that it will be"
+  },
+  {
+   "verse": 185,
+   "ar": "قَدِ ٱقۡتَرَبَ",
+   "ml": "അടുത്തു കൂടിയിട്ടുണ്ട്",
+   "en": "has drawn near"
+  },
+  {
+   "verse": 185,
+   "ar": "أَجَلُهُمۡ",
+   "ml": "അവരുടെ അവധി",
+   "en": "their term"
+  },
+  {
+   "verse": 185,
+   "ar": "فَبِأَيِّ حَدِيثِۭ",
+   "ml": "എനി ഏതൊരു വിഷയത്തിലാണ്, വർത്തമാനംകൊണ്ടാണ്",
+   "en": "then in which matter is it, by which news is it"
+  },
+  {
+   "verse": 185,
+   "ar": "بَعۡدَهُۥ",
+   "ml": "ഇതിന് (അതിന്)ശേഷം",
+   "en": "after this (that)"
+  },
+  {
+   "verse": 185,
+   "ar": "يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നു.",
+   "en": "they believe."
+  },
+  {
+   "verse": 186,
+   "ar": "مَن يُضۡلِلِ",
+   "ml": "എതൊരുവനെ (ആരെ) വഴിപിഴവിലാക്കുന്നുവോ",
+   "en": "whichever one (whomever) puts into error"
+  },
+  {
+   "verse": 186,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 186,
+   "ar": "فَلَا هَادِيَ",
+   "ml": "എന്നാൽ നേർമാർഗത്തിലാക്കുന്ന (വഴി കാട്ടുന്ന)വനില്ല",
+   "en": "then there is no one who puts on the right path (who shows the way)"
+  },
+  {
+   "verse": 186,
+   "ar": "لَهُۥ",
+   "ml": "അവന്",
+   "en": "for him"
+  },
+  {
+   "verse": 186,
+   "ar": "وَيَذَرُهُمۡ",
+   "ml": "അവരെ അവൻ വിടുകയും ചെയ്യും",
+   "en": "and He will leave them"
+  },
+  {
+   "verse": 186,
+   "ar": "فِي طُغۡيَٰنِهِمۡ",
+   "ml": "അവരുടെ അതിരു കവിച്ചലിൽ, ധിക്കാരത്തിൽ",
+   "en": "in their overstepping of the limits, in their insolence"
+  },
+  {
+   "verse": 186,
+   "ar": "يَعۡمَهُونَ",
+   "ml": "അവർ അലയുന്നതായി, (അന്തംവിട്ട്-അന്ധാളിച്ച്-പരിഭ്രമിച്ച്) നടക്കുമാറ്",
+   "en": "wandering, so as to go about (bewildered-dazed-confused)"
+  }
+ ]
+}
