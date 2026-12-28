@@ -1,0 +1,886 @@
+{
+ "words": [
+  {
+   "verse": 90,
+   "ar": "وَقَالَ",
+   "ml": "പറയുകയും ചെയ്തു",
+   "en": "and said"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلۡمَلَأُ",
+   "ml": "പ്രധാനികൾ",
+   "en": "the chiefs"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ച",
+   "en": "who disbelieved"
+  },
+  {
+   "verse": 90,
+   "ar": "مِن قَوۡمِهِۦ",
+   "ml": "അദ്ദേഹത്തിന്റെ ജനങ്ങളിൽ നിന്ന്",
+   "en": "from among his people"
+  },
+  {
+   "verse": 90,
+   "ar": "لَئِنِ ٱتَّبَعۡتُمۡ",
+   "ml": "നിങ്ങൾ പിൻപറ്റിയെങ്കിൽ",
+   "en": "if you follow"
+  },
+  {
+   "verse": 90,
+   "ar": "شُعَيۡبًا",
+   "ml": "ശുഅയ്ബിനെ",
+   "en": "Shu'aib"
+  },
+  {
+   "verse": 90,
+   "ar": "إِنَّكُمۡ إِذٗا",
+   "ml": "എന്നാൽ (അപ്പോൾ) നിശ്ചയമായും നിങ്ങൾ",
+   "en": "then (at that time) surely you"
+  },
+  {
+   "verse": 90,
+   "ar": "لَّخَٰسِرُونَ",
+   "ml": "നഷ്ടപ്പെട്ടവർ തന്നെ",
+   "en": "are indeed ones who have lost"
+  },
+  {
+   "verse": 91,
+   "ar": "فَأَخَذَتۡهُمُ",
+   "ml": "അപ്പോൾ അവരെ പിടികൂടി, അവർക്ക് പിടിപെട്ടു",
+   "en": "then … seized them, … caught them"
+  },
+  {
+   "verse": 91,
+   "ar": "ٱلرَّجۡفَةُ",
+   "ml": "കഠിന കമ്പനം, കിടുകിടുക്കം, പ്രകമ്പനം",
+   "en": "a severe quake, a trembling, a convulsion"
+  },
+  {
+   "verse": 91,
+   "ar": "فَأَصۡبَحُواْ",
+   "ml": "അങ്ങനെ അവർ (കാലത്ത്)ആയി",
+   "en": "so they became (in the morning)"
+  },
+  {
+   "verse": 91,
+   "ar": "فِي دَارِهِمۡ",
+   "ml": "അവരുടെ വസതിയിൽ, ഭവനത്തിൽ",
+   "en": "in their dwelling, in their home"
+  },
+  {
+   "verse": 91,
+   "ar": "جَٰثِمِينَ",
+   "ml": "കമിഴ്ന്ന് (മറിഞ്ഞു) വീണവർ",
+   "en": "ones fallen face down (overturned)"
+  },
+  {
+   "verse": 92,
+   "ar": "ٱلَّذِينَ كَذَّبُواْ",
+   "ml": "വ്യാജമാക്കിയവർ",
+   "en": "those who made out to be false"
+  },
+  {
+   "verse": 92,
+   "ar": "شُعَيۡبٗا",
+   "ml": "ശുഅയ്ബിനെ",
+   "en": "Shu'aib"
+  },
+  {
+   "verse": 92,
+   "ar": "كَأَن لَّمۡ يَغۡنَوۡاْ",
+   "ml": "അവർ താമസിച്ചിട്ടില്ലാത്തപോലെ, ധന്യമായിരുന്നില്ലാത്തമാതിരി",
+   "en": "as though they had not dwelt, as if they had not been prosperous"
+  },
+  {
+   "verse": 92,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ, അവിടത്തിൽ",
+   "en": "in it, in that place"
+  },
+  {
+   "verse": 92,
+   "ar": "ٱلَّذِينَ كَذَّبُواْ شُعَيۡبٗا",
+   "ml": "ശുഅയ്ബിനെ വ്യാജമാക്കിയവർ",
+   "en": "those who made Shu'aib out to be false"
+  },
+  {
+   "verse": 92,
+   "ar": "كَانُواْ هُمُ",
+   "ml": "അവർ തന്നെയായിരുന്നു",
+   "en": "they indeed were"
+  },
+  {
+   "verse": 92,
+   "ar": "ٱلۡخَٰسِرِينَ",
+   "ml": "നഷ്ടപ്പെട്ടവർ",
+   "en": "ones who have lost"
+  },
+  {
+   "verse": 93,
+   "ar": "فَتَوَلَّىٰ",
+   "ml": "അങ്ങനെ അദ്ദേഹം മാറി, തിരിഞ്ഞു",
+   "en": "so he moved away, turned"
+  },
+  {
+   "verse": 93,
+   "ar": "عَنۡهُمۡ",
+   "ml": "അവരെ വിട്ട്, അവരിൽ നിന്ന്",
+   "en": "leaving them, from them"
+  },
+  {
+   "verse": 93,
+   "ar": "وَقَالَ",
+   "ml": "അദ്ദേഹം പറയുകയും ചെയ്തു",
+   "en": "and he said"
+  },
+  {
+   "verse": 93,
+   "ar": "يَٰقَوۡمِ",
+   "ml": "എന്റെ ജനങ്ങളേ",
+   "en": "O my people"
+  },
+  {
+   "verse": 93,
+   "ar": "لَقَدۡ أَبۡلَغۡتُكُمۡ",
+   "ml": "തീർച്ചയായും ഞാൻ നിങ്ങൾക്ക് എത്തിച്ചിട്ടുണ്ട്",
+   "en": "certainly I have conveyed to you"
+  },
+  {
+   "verse": 93,
+   "ar": "رِسَٰلَٰتِ",
+   "ml": "ദൗത്യങ്ങളെ",
+   "en": "the missions"
+  },
+  {
+   "verse": 93,
+   "ar": "رَبِّي",
+   "ml": "എന്റെ റബ്ബിന്റെ",
+   "en": "of my Rabb"
+  },
+  {
+   "verse": 93,
+   "ar": "وَنَصَحۡتُ لَكُمۡ",
+   "ml": "ഞാൻ നിങ്ങൾക്ക് ഗുണം കാംക്ഷിക്കുകയും (ഉപദേശിക്കുകയും) ചെയ്തു",
+   "en": "and I wished good for you (and counselled you)"
+  },
+  {
+   "verse": 93,
+   "ar": "فَكَيۡفَ",
+   "ml": "അപ്പോൾ എങ്ങിനെ",
+   "en": "then how"
+  },
+  {
+   "verse": 93,
+   "ar": "ءَاسَىٰ",
+   "ml": "ഞാൻ സങ്കടപ്പെടും, വ്യസനപ്പെടും",
+   "en": "shall I grieve, shall I be sorrowful"
+  },
+  {
+   "verse": 93,
+   "ar": "عَلَىٰ قَوۡمٖ",
+   "ml": "ഒരു ജനതയുടെ മേൽ",
+   "en": "over a people"
+  },
+  {
+   "verse": 93,
+   "ar": "كَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളായ",
+   "en": "who are disbelievers"
+  },
+  {
+   "verse": 94,
+   "ar": "وَمَآ أَرۡسَلۡنَا",
+   "ml": "നാം അയച്ചിട്ടില്ല",
+   "en": "We have not sent"
+  },
+  {
+   "verse": 94,
+   "ar": "فِي قَرۡيَةٖ",
+   "ml": "ഒരു രാജ്യത്തും",
+   "en": "in any land"
+  },
+  {
+   "verse": 94,
+   "ar": "مِّن نَّبِيٍّ",
+   "ml": "ഒരു നബിയെയും",
+   "en": "any prophet"
+  },
+  {
+   "verse": 94,
+   "ar": "إِلَّآ أَخَذۡنَآ",
+   "ml": "നാം പിടിക്കാതെ",
+   "en": "without Our seizing"
+  },
+  {
+   "verse": 94,
+   "ar": "أَهۡلَهَا",
+   "ml": "അതിന്റെ ആൾക്കാരെ",
+   "en": "its folk"
+  },
+  {
+   "verse": 94,
+   "ar": "بِٱلۡبَأۡسَآءِ",
+   "ml": "ദുരിതംകൊണ്ട്",
+   "en": "with misery"
+  },
+  {
+   "verse": 94,
+   "ar": "وَٱلضَّرَّآءِ",
+   "ml": "കഷ്ടപ്പാടും",
+   "en": "and hardship"
+  },
+  {
+   "verse": 94,
+   "ar": "لَعَلَّهُمۡ",
+   "ml": "അവരാകുവാൻ വേണ്ടി, ആയേക്കാം",
+   "en": "in order that they be, they may be"
+  },
+  {
+   "verse": 94,
+   "ar": "يَضَّرَّعُونَ",
+   "ml": "അവർ താഴ്മ കാണിക്കും, വിനയപ്പെടും",
+   "en": "they will show humility, they will be humble"
+  },
+  {
+   "verse": 95,
+   "ar": "ثُمَّ بَدَّلۡنَا",
+   "ml": "പിന്നെ നാം പകരമാക്കി",
+   "en": "then We substituted"
+  },
+  {
+   "verse": 95,
+   "ar": "مَكَانَ",
+   "ml": "സ്ഥാനത്ത്",
+   "en": "in the place"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱلسَّيِّئَةِ",
+   "ml": "തിന്മയുടെ",
+   "en": "of evil"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱلۡحَسَنَةَ",
+   "ml": "നന്മയെ",
+   "en": "good"
+  },
+  {
+   "verse": 95,
+   "ar": "حَتَّىٰ عَفَواْ",
+   "ml": "അങ്ങനെ അവർ അഭിവൃദ്ധിപ്പെട്ടു, അവർ വളർച്ച പ്രാപിക്കുന്നതുവരെ",
+   "en": "so they prospered, until they attained growth"
+  },
+  {
+   "verse": 95,
+   "ar": "وَّقَالُواْ",
+   "ml": "അവർ പറയുകയും ചെയ്തു",
+   "en": "and they said"
+  },
+  {
+   "verse": 95,
+   "ar": "قَدۡ مَسَّ",
+   "ml": "ബാധിച്ചിട്ടുണ്ട്",
+   "en": "has befallen"
+  },
+  {
+   "verse": 95,
+   "ar": "ءَابَآءَنَا",
+   "ml": "നമ്മുടെ (ഞങ്ങളുടെ) പിതാക്കളെ",
+   "en": "our (our) fathers"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱلضَّرَّآءُ",
+   "ml": "കഷ്ടപ്പാട് (കഷ്ടാവസ്ഥ)",
+   "en": "hardship (the state of hardship)"
+  },
+  {
+   "verse": 95,
+   "ar": "وَٱلسَّرَّآءُ",
+   "ml": "സന്തോഷവും (സന്തോഷാവസ്ഥയും)",
+   "en": "and happiness (and the state of happiness)"
+  },
+  {
+   "verse": 95,
+   "ar": "فَأَخَذۡنَٰهُم",
+   "ml": "അപ്പോൾ നാമവരെ പിടിച്ചു (ശിക്ഷിച്ചു)",
+   "en": "then We seized them (punished)"
+  },
+  {
+   "verse": 95,
+   "ar": "بَغۡتَةٗ",
+   "ml": "പെട്ടെന്ന്",
+   "en": "suddenly"
+  },
+  {
+   "verse": 95,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ, അവരായിരിക്കെ",
+   "en": "and they, while they"
+  },
+  {
+   "verse": 95,
+   "ar": "لَا يَشۡعُرُونَ",
+   "ml": "അവർ അറിയുന്നില്ല",
+   "en": "they do not know"
+  },
+  {
+   "verse": 96,
+   "ar": "وَلَوۡ أَنَّ",
+   "ml": "ആയിരുന്നെങ്കിൽ",
+   "en": "if it had been that"
+  },
+  {
+   "verse": 96,
+   "ar": "أَهۡلَ ٱلۡقُرَىٰٓ",
+   "ml": "(ആ) രാജ്യക്കാർ",
+   "en": "the people of (those) lands"
+  },
+  {
+   "verse": 96,
+   "ar": "ءَامَنُواْ",
+   "ml": "അവർ വിശ്വസിച്ചു",
+   "en": "they believed"
+  },
+  {
+   "verse": 96,
+   "ar": "وَٱتَّقَوۡاْ",
+   "ml": "അവർ സൂക്ഷിക്കുകയും ചെയ്തു(വെങ്കിൽ)",
+   "en": "and they were careful (if)"
+  },
+  {
+   "verse": 96,
+   "ar": "لَفَتَحۡنَا",
+   "ml": "നാം തുറക്കുകതന്നെ ചെയ്യും",
+   "en": "We would indeed open"
+  },
+  {
+   "verse": 96,
+   "ar": "عَلَيۡهِم",
+   "ml": "അവർക്ക്, അവരിൽ",
+   "en": "for them, upon them"
+  },
+  {
+   "verse": 96,
+   "ar": "بَرَكَٰتٖ",
+   "ml": "അനുഗ്രഹങ്ങളെ, അഭിവൃദ്ധികളെ, വളർച്ചകളെ",
+   "en": "blessings, increases, growths"
+  },
+  {
+   "verse": 96,
+   "ar": "مِّنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്തു നിന്ന്",
+   "en": "from the sky"
+  },
+  {
+   "verse": 96,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽനിന്നും",
+   "en": "and from the earth"
+  },
+  {
+   "verse": 96,
+   "ar": "وَلَٰكِن كَذَّبُواْ",
+   "ml": "എങ്കിലും അവർ വ്യാജമാക്കി",
+   "en": "but they made out to be false"
+  },
+  {
+   "verse": 96,
+   "ar": "فَأَخَذۡنَٰهُم",
+   "ml": "അപ്പോൾ നാമവരെ പിടിച്ചു",
+   "en": "then We seized them"
+  },
+  {
+   "verse": 96,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവർ ആയിരുന്നത്കൊണ്ട്",
+   "en": "because of what they had been"
+  },
+  {
+   "verse": 96,
+   "ar": "يَكۡسِبُونَ",
+   "ml": "അവർ സമ്പാദിക്കും, പ്രവർത്തിച്ചുവെക്കും",
+   "en": "they earn, they work and lay up"
+  },
+  {
+   "verse": 97,
+   "ar": "أَفَأَمِنَ",
+   "ml": "അപ്പോൾ സമാധാനപ്പെട്ടിരിക്കയോ, നിർഭയമായോ",
+   "en": "then are … at peace, have … become secure"
+  },
+  {
+   "verse": 97,
+   "ar": "أَهۡلُ ٱلۡقُرَىٰٓ",
+   "ml": "രാജ്യക്കാർ",
+   "en": "the people of the lands"
+  },
+  {
+   "verse": 97,
+   "ar": "أَن يَأۡتِيَهُم",
+   "ml": "അവർക്ക് വരുന്നതിനെക്കുറിച്ച്, വന്നെത്തുന്നത്",
+   "en": "about … coming to them, … reaching (them)"
+  },
+  {
+   "verse": 97,
+   "ar": "بَأۡسُنَا",
+   "ml": "നമ്മുടെ ഗൗരവം, ശൗര്യം, ഊക്ക്, ശിക്ഷ",
+   "en": "Our severity, fierceness, might, punishment"
+  },
+  {
+   "verse": 97,
+   "ar": "بَيَٰتٗا",
+   "ml": "രാത്രി വേളയിൽ, രാത്രിയിലെ ആക്രമണമായിട്ട്",
+   "en": "in the night-time, as an attack by night"
+  },
+  {
+   "verse": 97,
+   "ar": "وَهُمۡ",
+   "ml": "അവരായിരിക്കെ",
+   "en": "while they are"
+  },
+  {
+   "verse": 97,
+   "ar": "نَآئِمُونَ",
+   "ml": "ഉറങ്ങുന്നവർ",
+   "en": "ones sleeping"
+  },
+  {
+   "verse": 98,
+   "ar": "أَوَأَمِنَ",
+   "ml": "സമാധാനപ്പെടുകയും ചെയ്തുവോ (ചെയ്യുകയാണോ)",
+   "en": "and have … become at peace (are … at peace)"
+  },
+  {
+   "verse": 98,
+   "ar": "أَهۡلُ ٱلۡقُرَىٰٓ",
+   "ml": "രാജ്യക്കാർ",
+   "en": "the people of the lands"
+  },
+  {
+   "verse": 98,
+   "ar": "أَن يَأۡتِيَهُم",
+   "ml": "അവർക്ക് വരുന്നതിനെ",
+   "en": "about … coming to them"
+  },
+  {
+   "verse": 98,
+   "ar": "بَأۡسُنَا",
+   "ml": "നമ്മുടെ ശിക്ഷ",
+   "en": "Our punishment"
+  },
+  {
+   "verse": 98,
+   "ar": "ضُحٗى",
+   "ml": "പൂർവ്വാഹ്നത്തിൽ, ഇളയുച്ചക്ക്",
+   "en": "in the forenoon, in the late morning"
+  },
+  {
+   "verse": 98,
+   "ar": "وَهُمۡ",
+   "ml": "അവരായിരിക്കെ",
+   "en": "while they"
+  },
+  {
+   "verse": 98,
+   "ar": "يَلۡعَبُونَ",
+   "ml": "അവർ കളിച്ചുകൊണ്ടിരിക്കും",
+   "en": "are playing"
+  },
+  {
+   "verse": 99,
+   "ar": "أَفَأَمِنُواْ",
+   "ml": "അപ്പോൾ അവർ സമാധാനപ്പെട്ടുവോ, നിർഭയരായിരിക്കയോ",
+   "en": "then have they become at peace, are they free of fear"
+  },
+  {
+   "verse": 99,
+   "ar": "مَكۡرَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ തന്ത്രത്തെ(ക്കുറിച്ച്)",
+   "en": "(about) Allah's stratagem"
+  },
+  {
+   "verse": 99,
+   "ar": "فَلَا يَأۡمَنُ",
+   "ml": "എന്നാൽ സമാധാനപ്പെടുക(ഭയപ്പെടാതിരിക്ക)യില്ല",
+   "en": "but … will not be at peace (be without fear)"
+  },
+  {
+   "verse": 99,
+   "ar": "مَكۡرَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ തന്ത്രത്തെ",
+   "en": "Allah's stratagem"
+  },
+  {
+   "verse": 99,
+   "ar": "إِلَّا ٱلۡقَوۡمُ",
+   "ml": "ജനങ്ങളല്ലാതെ",
+   "en": "except the people"
+  },
+  {
+   "verse": 99,
+   "ar": "ٱلۡخَٰسِرُونَ",
+   "ml": "നഷ്ടപ്പെട്ട, നഷ്ടക്കാരായ",
+   "en": "who have lost, who are losers"
+  },
+  {
+   "verse": 100,
+   "ar": "أَوَلَمۡ يَهۡدِ",
+   "ml": "മാർഗദർശകവുമാകുന്നില്ലേ, വ്യക്തമാകുന്നുമില്ലേ",
+   "en": "does it not even become a guide, does it not even become clear"
+  },
+  {
+   "verse": 100,
+   "ar": "لِلَّذِينَ يَرِثُونَ",
+   "ml": "അനന്തരമെടുക്കുന്നവർക്ക്, അനന്തരാവകാശികളായി വരുന്ന(കൈകാര്യം ചെയ്യുന്ന)വർക്ക്",
+   "en": "to those who take the inheritance, to those who come as heirs (who manage)"
+  },
+  {
+   "verse": 100,
+   "ar": "ٱلۡأَرۡضَ",
+   "ml": "ഭൂമിയെ",
+   "en": "the earth"
+  },
+  {
+   "verse": 100,
+   "ar": "مِنۢ بَعۡدِ",
+   "ml": "ശേഷം, ശേഷമായി",
+   "en": "after, subsequent to"
+  },
+  {
+   "verse": 100,
+   "ar": "أَهۡلِهَآ",
+   "ml": "അതിന്റെ ആൾക്കാരുടെ",
+   "en": "its folk"
+  },
+  {
+   "verse": 100,
+   "ar": "أَن لَّوۡ نَشَآءُ",
+   "ml": "നാം ഉദ്ദേശിക്കുന്ന പക്ഷം",
+   "en": "that if We will"
+  },
+  {
+   "verse": 100,
+   "ar": "أَصَبۡنَٰهُم",
+   "ml": "അവർക്ക് നാം (ആപത്ത്) ബാധിപ്പിക്കും എന്ന്",
+   "en": "that We will make (calamity) befall them"
+  },
+  {
+   "verse": 100,
+   "ar": "بِذُنُوبِهِمۡ",
+   "ml": "അവരുടെ പാപങ്ങൾ നിമിത്തം",
+   "en": "because of their sins"
+  },
+  {
+   "verse": 100,
+   "ar": "وَنَطۡبَعُ",
+   "ml": "നാം മുദ്രവെക്കുകയും ചെയ്യും (ചെയ്യുന്നു)",
+   "en": "and We will set a seal (We set a seal)"
+  },
+  {
+   "verse": 100,
+   "ar": "عَلَىٰ قُلُوبِهِمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾക്ക്, ഹൃദയങ്ങളുടെ മേൽ",
+   "en": "on their hearts, upon the hearts"
+  },
+  {
+   "verse": 100,
+   "ar": "فَهُمۡ",
+   "ml": "അപ്പോൾ അവർ, അങ്ങനെ അവർ",
+   "en": "then they, so they"
+  },
+  {
+   "verse": 100,
+   "ar": "لَا يَسۡمَعُونَ",
+   "ml": "കേൾക്കുകയില്ല (കേൾക്കുന്നില്ല)",
+   "en": "will not hear (do not hear)"
+  },
+  {
+   "verse": 101,
+   "ar": "تِلۡكَ ٱلۡقُرَىٰ",
+   "ml": "ആ രാജ്യങ്ങൾ",
+   "en": "those lands"
+  },
+  {
+   "verse": 101,
+   "ar": "نَقُصُّ عَلَيۡكَ",
+   "ml": "നിനക്ക് നാം (കഥ) വിവരിച്ചു തരുന്നു",
+   "en": "We narrate (the story) to you"
+  },
+  {
+   "verse": 101,
+   "ar": "مِنۡ أَنۢبَآئِهَا",
+   "ml": "അതിന്റെ വൃത്താന്ത(വർത്തമാന)ങ്ങളിൽ നിന്ന്",
+   "en": "from its tidings (news)"
+  },
+  {
+   "verse": 101,
+   "ar": "وَلَقَدۡ جَآءَتۡهُمۡ",
+   "ml": "തീർച്ചയായും അവർക്ക് വന്നിട്ടുണ്ട്, ചെല്ലുകയുണ്ടായി",
+   "en": "and certainly … have come to them, … did come"
+  },
+  {
+   "verse": 101,
+   "ar": "رُسُلُهُم",
+   "ml": "അവരുടെ റസൂലുകൾ",
+   "en": "their Rasuls"
+  },
+  {
+   "verse": 101,
+   "ar": "بِٱلۡبَيِّنَٰتِ",
+   "ml": "തെളിവുകളുമായി",
+   "en": "with proofs"
+  },
+  {
+   "verse": 101,
+   "ar": "فَمَا كَانُواْ",
+   "ml": "എന്നിട്ട് അവർ (തയ്യാർ) ആയില്ല",
+   "en": "yet they were not (ready)"
+  },
+  {
+   "verse": 101,
+   "ar": "لِيُؤۡمِنُواْ",
+   "ml": "അവർ വിശ്വസിക്കുവാൻ",
+   "en": "to believe"
+  },
+  {
+   "verse": 101,
+   "ar": "بِمَا كَذَّبُواْ",
+   "ml": "അവർ വ്യാജമാക്കിയതിൽ, വ്യാജമാക്കിയതുകൊണ്ട്",
+   "en": "in what they made out to be false, because they made out to be false"
+  },
+  {
+   "verse": 101,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പ്, മുമ്പേ",
+   "en": "before, beforehand"
+  },
+  {
+   "verse": 101,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "thus"
+  },
+  {
+   "verse": 101,
+   "ar": "يَطۡبَعُ ٱللَّهُ",
+   "ml": "അല്ലാഹു മുദ്രവെക്കുന്നു (വെക്കും)",
+   "en": "Allah sets a seal (will set)"
+  },
+  {
+   "verse": 101,
+   "ar": "عَلَىٰ قُلُوبِ",
+   "ml": "ഹൃദയങ്ങൾക്ക്",
+   "en": "on the hearts"
+  },
+  {
+   "verse": 101,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ",
+   "en": "of the disbelievers"
+  },
+  {
+   "verse": 102,
+   "ar": "وَمَا وَجَدۡنَا",
+   "ml": "നാം കണ്ടെത്തിയില്ല",
+   "en": "We did not find"
+  },
+  {
+   "verse": 102,
+   "ar": "لِأَكۡثَرِهِم",
+   "ml": "അവരിൽ അധികമാൾക്കും",
+   "en": "for most of them"
+  },
+  {
+   "verse": 102,
+   "ar": "مِّنۡ عَهۡدٖ",
+   "ml": "ഒരു കരാറും, പ്രതിജ്ഞയും",
+   "en": "any covenant, any pledge"
+  },
+  {
+   "verse": 102,
+   "ar": "وَإِن وَجَدۡنَآ",
+   "ml": "നിശ്ചയമായും നാം കണ്ടെത്തുകയും ചെയ്തു",
+   "en": "and surely We found"
+  },
+  {
+   "verse": 102,
+   "ar": "أَكۡثَرَهُمۡ",
+   "ml": "അവരിൽ അധികത്തെയും",
+   "en": "most of them"
+  },
+  {
+   "verse": 102,
+   "ar": "لَفَٰسِقِينَ",
+   "ml": "തോന്നിയവാസികളായി തന്നെ",
+   "en": "to be indeed wayward ones"
+  },
+  {
+   "verse": 103,
+   "ar": "ثُمَّ بَعَثۡنَا",
+   "ml": "പിന്നെ നാം അയച്ചു, എഴുന്നേല്പിച്ചു (നിയോഗിച്ചു)",
+   "en": "then We sent, raised up (commissioned)"
+  },
+  {
+   "verse": 103,
+   "ar": "مِنۢ بَعۡدِهِم",
+   "ml": "അവരുടെ ശേഷം",
+   "en": "after them"
+  },
+  {
+   "verse": 103,
+   "ar": "مُّوسَىٰ",
+   "ml": "മൂസായെ",
+   "en": "Musa"
+  },
+  {
+   "verse": 103,
+   "ar": "بِـَٔايَٰتِنَآ",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളുമായി",
+   "en": "with Our signs"
+  },
+  {
+   "verse": 103,
+   "ar": "إِلَىٰ فِرۡعَوۡنَ",
+   "ml": "ഫിർഔന്റെ അടുത്തേക്ക്",
+   "en": "to Fir'aun"
+  },
+  {
+   "verse": 103,
+   "ar": "وَمَلَإِيْهِۦ",
+   "ml": "അവന്റെ സംഘക്കാരിലേക്കും, പ്രധാനികളിലേക്കും",
+   "en": "and to his men of the group, and to his chiefs"
+  },
+  {
+   "verse": 103,
+   "ar": "فَظَلَمُواْ",
+   "ml": "എന്നിട്ട് അവർ അക്രമം പ്രവർത്തിച്ചു",
+   "en": "then they did wrong"
+  },
+  {
+   "verse": 103,
+   "ar": "بِهَا",
+   "ml": "അവയിൽ, അവകൊണ്ട്",
+   "en": "in them, with them"
+  },
+  {
+   "verse": 103,
+   "ar": "فَٱنظُرۡ",
+   "ml": "അപ്പോൾ നീ നോക്കുക",
+   "en": "then look"
+  },
+  {
+   "verse": 103,
+   "ar": "كَيۡفَ كَانَ",
+   "ml": "എങ്ങിനെ ആയി (ഉണ്ടായി)",
+   "en": "how … became (came about)"
+  },
+  {
+   "verse": 103,
+   "ar": "عَٰقِبَةُ",
+   "ml": "പര്യവസാനം, കലാശം",
+   "en": "the end, the outcome"
+  },
+  {
+   "verse": 103,
+   "ar": "ٱلۡمُفۡسِدِينَ",
+   "ml": "നാശം (കുഴപ്പം) പ്രവർത്തിക്കുന്നവരുടെ",
+   "en": "of those who work ruin (mischief)"
+  },
+  {
+   "verse": 104,
+   "ar": "وَقَالَ مُوسَىٰ",
+   "ml": "മൂസാ പറയുകയും ചെയ്തു",
+   "en": "and Musa said"
+  },
+  {
+   "verse": 104,
+   "ar": "يَٰفِرۡعَوۡنُ",
+   "ml": "ഫിർഔനേ",
+   "en": "O Fir'aun"
+  },
+  {
+   "verse": 104,
+   "ar": "إِنِّي رَسُولٞ",
+   "ml": "ഞാൻ ഒരു ദൂതനാണ്",
+   "en": "I am a messenger"
+  },
+  {
+   "verse": 104,
+   "ar": "مِّن رَّبِّ",
+   "ml": "രക്ഷിതാവിങ്കൽ നിന്ന്",
+   "en": "from the Lord"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱلۡعَٰلَمِينَ",
+   "ml": "ലോകരുടെ",
+   "en": "of the worlds"
+  },
+  {
+   "verse": 105,
+   "ar": "حَقِيقٌ",
+   "ml": "അവകാശപ്പെട്ട (കടമപ്പെട്ട)വനാണ്",
+   "en": "am one rightfully bound (obliged)"
+  },
+  {
+   "verse": 105,
+   "ar": "عَلَىٰٓ أَن لَّآ أَقُولَ",
+   "ml": "ഞാൻ പറയാതിരിക്കുവാൻ",
+   "en": "not to say"
+  },
+  {
+   "verse": 105,
+   "ar": "عَلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ പേരിൽ",
+   "en": "in the name of Allah"
+  },
+  {
+   "verse": 105,
+   "ar": "إِلَّا ٱلۡحَقَّ",
+   "ml": "യഥാർത്ഥമല്ലാതെ, സത്യമൊഴികെ",
+   "en": "other than what is true, except the truth"
+  },
+  {
+   "verse": 105,
+   "ar": "قَدۡ جِئۡتُكُم",
+   "ml": "ഞാൻ നിങ്ങൾക്ക് വന്നിട്ടുണ്ട്",
+   "en": "I have come to you"
+  },
+  {
+   "verse": 105,
+   "ar": "بِبَيِّنَةٖ",
+   "ml": "തെളിവുംകൊണ്ട്",
+   "en": "with a proof"
+  },
+  {
+   "verse": 105,
+   "ar": "مِّن رَّبِّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 105,
+   "ar": "فَأَرۡسِلۡ",
+   "ml": "അതിനാൽ അയച്ചു തരുക",
+   "en": "therefore send"
+  },
+  {
+   "verse": 105,
+   "ar": "مَعِيَ",
+   "ml": "എന്റെകൂടെ",
+   "en": "with me"
+  },
+  {
+   "verse": 105,
+   "ar": "بَنِيٓ إِسۡرَـٰٓءِيلَ",
+   "ml": "ഇസ്റാഈൽ സന്തതികളെ",
+   "en": "the Children of Isra'il"
+  }
+ ]
+}
