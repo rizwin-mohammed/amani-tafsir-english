@@ -24,7 +24,7 @@ The sentence وَأُشۡرِبُواْ فِي قُلُوبِهِمُ - الخ (
 
 Among the Christians too there are these claims (see 2:80, 2:111, 5:20) Allah refutes this claim from its root and establishes that it is a lie. Allah does not stop at saying that, if it is truly and with sincerity that they put forward this claim, let them just long to die. He has also said firmly that they will not become ready for it at any time. Not only that; He has also made clear that what they have is the wish to live more than all men – even more than the mushriks, who do not believe in the Hereafter –, and that, even if perhaps a life of a thousand years were obtained by any of them, he is not going to obtain through it any exemption at all from punishment.
 
-The purport of having said فَتَمَنَّوُاْ ٱلۡمَوۡتَ (long to die) cannot possibly be that they yearn with their minds. Because, if they say ‘we yearn’ indeed without any yearning at all in the mind, it is, surely, difficult to establish that it is a lie. Therefore the Quran commentators have explained in two ways the gist of having said **تَمَنَّوُا** (long).
+The purport of having said فَتَمَنَّوُاْ ٱلۡمَوۡتَ (long to die) cannot possibly be that they yearn with their minds. Because, if they say ‘we yearn’ indeed without any yearning at all in the mind, it is, surely, difficult to establish that it is a lie. Therefore the Quran commentators have explained in two ways the gist of having said **تَمَنَّوُا** (long).
 
 (1) What is intended is that they say with the mouth: it would be good if we died. What Imam Razi (r) says is that it is this that agrees more with the word of the Quran, and that it is to this that preference must be given.
 
