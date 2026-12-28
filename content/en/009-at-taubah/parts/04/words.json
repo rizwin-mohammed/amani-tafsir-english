@@ -1,0 +1,436 @@
+{
+ "words": [
+  {
+   "verse": 25,
+   "ar": "لَقَدۡ",
+   "ml": "തീർച്ചയായും ഉണ്ട്",
+   "en": "surely there is"
+  },
+  {
+   "verse": 25,
+   "ar": "نَصَرَكُمُ ٱللَّهُ",
+   "ml": "അല്ലാഹു നിങ്ങളെ സഹായിച്ചു",
+   "en": "Allah helped you"
+  },
+  {
+   "verse": 25,
+   "ar": "فِي مَوَاطِنَ",
+   "ml": "(യുദ്ധ) രംഗങ്ങളിൽ",
+   "en": "in (battle) fields"
+  },
+  {
+   "verse": 25,
+   "ar": "كَثِيرَةٖ",
+   "ml": "വളരെ",
+   "en": "many"
+  },
+  {
+   "verse": 25,
+   "ar": "وَيَوۡمَ حُنَيۡنٍ",
+   "ml": "ഹുനൈൻ ദിവസവും",
+   "en": "and on the day of Hunain"
+  },
+  {
+   "verse": 25,
+   "ar": "إِذۡ أَعۡجَبَتۡكُمۡ",
+   "ml": "നിങ്ങളെ സംതൃപ്തി (അത്ഭുത)പ്പെടുത്തിയപ്പോൾ",
+   "en": "when it pleased (amazed) you"
+  },
+  {
+   "verse": 25,
+   "ar": "كَثۡرَتُكُمۡ",
+   "ml": "നിങ്ങളുടെ പെരുപ്പം, ആധിക്യം",
+   "en": "your great number, abundance"
+  },
+  {
+   "verse": 25,
+   "ar": "فَلَمۡ تُغۡنِ",
+   "ml": "എന്നിട്ടത് ധന്യമാക്കിയില്ല, പര്യാപ്തമാക്കിയില്ല, ഉപകരിച്ചില്ല,",
+   "en": "and then it did not enrich, did not suffice, did not avail,"
+  },
+  {
+   "verse": 25,
+   "ar": "عَنكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "you"
+  },
+  {
+   "verse": 25,
+   "ar": "شَيۡـٔٗا",
+   "ml": "യാതൊന്നും",
+   "en": "anything at all"
+  },
+  {
+   "verse": 25,
+   "ar": "وَضَاقَتۡ",
+   "ml": "ഇടുങ്ങുക (കുടുസ്സായിരിക്കുക)യും ചെയ്തു",
+   "en": "and became narrow (was cramped)"
+  },
+  {
+   "verse": 25,
+   "ar": "عَلَيۡكُمُ",
+   "ml": "നിങ്ങൾക്ക്, നിങ്ങളുടെമേൽ",
+   "en": "for you, upon you"
+  },
+  {
+   "verse": 25,
+   "ar": "ٱلۡأَرۡضُ",
+   "ml": "ഭൂമി",
+   "en": "the earth"
+  },
+  {
+   "verse": 25,
+   "ar": "بِمَا رَحُبَتۡ",
+   "ml": "അതു വിശാലമായതോടെ",
+   "en": "with its being spacious"
+  },
+  {
+   "verse": 25,
+   "ar": "ثُمَّ وَلَّيۡتُم",
+   "ml": "പിന്നെ നിങ്ങൾ തിരിഞ്ഞുപോന്നു",
+   "en": "then you turned away"
+  },
+  {
+   "verse": 25,
+   "ar": "مُّدۡبِرِينَ",
+   "ml": "പിൻതിരിഞ്ഞവരായി (പിന്നോക്കം)",
+   "en": "as ones who turned back (backwards)"
+  },
+  {
+   "verse": 26,
+   "ar": "ثُمَّ أَنزَلَ",
+   "ml": "പിന്നെ ഇറക്കി",
+   "en": "then sent down"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 26,
+   "ar": "سَكِينَتَهُۥ",
+   "ml": "അവന്റെ ശാന്തത, സമാധാനം, അടക്കം",
+   "en": "His tranquillity, peace, calm"
+  },
+  {
+   "verse": 26,
+   "ar": "عَلَىٰ رَسُولِهِۦ",
+   "ml": "തന്റെ റസൂലിന്റെമേൽ",
+   "en": "upon His Rasul"
+  },
+  {
+   "verse": 26,
+   "ar": "وَعَلَى ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളുടെ മേലും",
+   "en": "and upon the believers"
+  },
+  {
+   "verse": 26,
+   "ar": "وَأَنزَلَ",
+   "ml": "അവൻ ഇറക്കുകയും ചെയ്തു",
+   "en": "and He sent down"
+  },
+  {
+   "verse": 26,
+   "ar": "جُنُودٗا",
+   "ml": "ചില സൈന്യങ്ങളെ",
+   "en": "some armies"
+  },
+  {
+   "verse": 26,
+   "ar": "لَّمۡ تَرَوۡهَا",
+   "ml": "നിങ്ങളതു കണ്ടിട്ടില്ല, കാണാത്ത",
+   "en": "you have not seen them, that you did not see"
+  },
+  {
+   "verse": 26,
+   "ar": "وَعَذَّبَ",
+   "ml": "അവൻ ശിക്ഷിക്കുകയും ചെയ്തു",
+   "en": "and He punished"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവരെ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 26,
+   "ar": "وَذَٰلِكَ",
+   "ml": "അത്, അതത്രെ",
+   "en": "that, that is indeed"
+  },
+  {
+   "verse": 26,
+   "ar": "جَزَآءُ",
+   "ml": "പ്രതിഫലമത്രെ, പ്രതിഫലം",
+   "en": "is indeed the recompense, the recompense"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ",
+   "en": "of the disbelievers"
+  },
+  {
+   "verse": 27,
+   "ar": "ثُمَّ يَتُوبُ",
+   "ml": "പിന്നെ പശ്ചാത്താപം (മടക്കം) സ്വീകരിക്കും.",
+   "en": "then will accept repentance (return)."
+  },
+  {
+   "verse": 27,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 27,
+   "ar": "مِنۢ بَعۡدِ ذَٰلِكَ",
+   "ml": "അതിന്റെ ശേഷം",
+   "en": "after that"
+  },
+  {
+   "verse": 27,
+   "ar": "عَلَىٰ مَن يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവരുടെ",
+   "en": "of those whom He wills"
+  },
+  {
+   "verse": 27,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 27,
+   "ar": "غَفُورٞ",
+   "ml": "(വളരെ) പൊറുക്കുന്നവനാകുന്നു",
+   "en": "is One who forgives (much)"
+  },
+  {
+   "verse": 27,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധിയാണ്.",
+   "en": "is Ever-Merciful."
+  },
+  {
+   "verse": 28,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "ഹേ, വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنَّمَا",
+   "ml": "നിശ്ചയമായും (തന്നെ-മാത്രം)",
+   "en": "surely (indeed-only)"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱلۡمُشۡرِكُونَ",
+   "ml": "മുശ്‌രിക്കുകൾ",
+   "en": "the mushriks"
+  },
+  {
+   "verse": 28,
+   "ar": "نَجَسٞ",
+   "ml": "മലിനം, വൃത്തികേട്, (അശുദ്ധർ-വൃത്തികെട്ടവർ-മ്ലേച്ഛർ) തന്നെ (മാത്രമാണ്)",
+   "en": "filth, uncleanness, (impure ones-unclean ones-abominable ones) indeed (only are)"
+  },
+  {
+   "verse": 28,
+   "ar": "فَلَا يَقۡرَبُواْ",
+   "ml": "അതിനാൽ അവർ സമീപിക്കരുത്",
+   "en": "therefore they must not approach"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱلۡمَسۡجِدَ ٱلۡحَرَامَ",
+   "ml": "മസ്ജിദുൽ ഹറാമിനെ",
+   "en": "al-Masjid al-Haram"
+  },
+  {
+   "verse": 28,
+   "ar": "بَعۡدَ",
+   "ml": "ശേഷം, പിറകെ",
+   "en": "after, following"
+  },
+  {
+   "verse": 28,
+   "ar": "عَامِهِمۡ هَٰذَا",
+   "ml": "അവരുടെ ഈ കൊല്ലത്തിന്റെ",
+   "en": "this year of theirs"
+  },
+  {
+   "verse": 28,
+   "ar": "وَإِنۡ خِفۡتُمۡ",
+   "ml": "നിങ്ങൾ ഭയപ്പെടുന്നപക്ഷം, പേടിച്ചെങ്കിൽ",
+   "en": "in case you fear, if you are afraid"
+  },
+  {
+   "verse": 28,
+   "ar": "عَيۡلَةٗ",
+   "ml": "വല്ല ഞെരുക്കവും, ദാരിദ്ര്യവും",
+   "en": "any distress, and poverty"
+  },
+  {
+   "verse": 28,
+   "ar": "فَسَوۡفَ",
+   "ml": "എന്നാൽ വഴിയെ, പിറകെ",
+   "en": "then in due course, later"
+  },
+  {
+   "verse": 28,
+   "ar": "يُغۡنِيكُمُ",
+   "ml": "നിങ്ങളെ ധന്യമാക്കും, നിങ്ങൾക്ക് ധന്യത നൽകും",
+   "en": "will make you rich, will give you richness"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "مِن فَضۡلِهِۦٓ",
+   "ml": "അവന്റെ അനുഗ്രഹത്താൽ, ദയവിനാൽ",
+   "en": "by His favour, by His kindness"
+  },
+  {
+   "verse": 28,
+   "ar": "إِن شَآءَ",
+   "ml": "അവൻ ഉദ്ദേശിച്ചെങ്കിൽ",
+   "en": "if He wills"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is One who knows"
+  },
+  {
+   "verse": 28,
+   "ar": "حَكِيمٞ",
+   "ml": "അഗാധജ്ഞനാണ്.",
+   "en": "is Profoundly Knowing."
+  },
+  {
+   "verse": 29,
+   "ar": "قَٰتِلُواْ",
+   "ml": "നിങ്ങൾ യുദ്ധം ചെയ്തുകൊള്ളുവിൻ",
+   "en": "fight"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവരോട്",
+   "en": "those who"
+  },
+  {
+   "verse": 29,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നില്ല, വിശ്വസിക്കാത്ത",
+   "en": "they do not believe, who do not believe"
+  },
+  {
+   "verse": 29,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 29,
+   "ar": "وَلَا بِٱلۡيَوۡمِ",
+   "ml": "ദിവസത്തിലുമില്ല (ഇല്ലാത്ത)",
+   "en": "nor in the Day (who do not)"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلۡأٓخِرِ",
+   "ml": "അവസാന, അന്ത്യ",
+   "en": "Last, Final"
+  },
+  {
+   "verse": 29,
+   "ar": "وَلَا يُحَرِّمُونَ",
+   "ml": "അവർ നിഷിദ്ധമാക്കുന്നുമില്ല, നിഷിദ്ധവുമാക്കാത്ത",
+   "en": "and they do not make unlawful, and who do not make unlawful"
+  },
+  {
+   "verse": 29,
+   "ar": "مَا حَرَّمَ",
+   "ml": "നിഷിദ്ധമാക്കിയതിനെ",
+   "en": "what has made unlawful"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱللَّهُ وَرَسُولُهُۥ",
+   "ml": "അല്ലാഹുവും അവന്റെ റസൂലും",
+   "en": "Allah and His Rasul"
+  },
+  {
+   "verse": 29,
+   "ar": "وَلَا يَدِينُونَ",
+   "ml": "അവർ ആചരിക്കുന്നുമില്ല, മതമായി സ്വീകരിക്കുന്നുമില്ലാത്ത",
+   "en": "and they do not practise, and who do not accept as religion"
+  },
+  {
+   "verse": 29,
+   "ar": "دِينَ ٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥ മതത്തെ, സത്യമതാചാരം",
+   "en": "the true religion, the practice of the religion of truth"
+  },
+  {
+   "verse": 29,
+   "ar": "مِنَ ٱلَّذِينَ",
+   "ml": "യാതൊരുവരിൽനിന്ന്",
+   "en": "from among those who"
+  },
+  {
+   "verse": 29,
+   "ar": "أُوتُواْ ٱلۡكِتَٰبَ",
+   "ml": "(വേദ) ഗ്രന്ഥം നൽകപ്പെട്ട",
+   "en": "were given the (scripture) book"
+  },
+  {
+   "verse": 29,
+   "ar": "حَتَّىٰ يُعۡطُواْ",
+   "ml": "അവർ കൊടുക്കുന്നതുവരെ",
+   "en": "until they pay"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلۡجِزۡيَةَ",
+   "ml": "കപ്പം, ഭരണനികുതി",
+   "en": "tribute, administrative tax"
+  },
+  {
+   "verse": 29,
+   "ar": "عَن يَدٖ",
+   "ml": "കയ്യോടെ, കൈക്ക്, കഴിവോടെ, കഴിവനുസരിച്ച്",
+   "en": "with the hand, by hand, with ability, according to ability"
+  },
+  {
+   "verse": 29,
+   "ar": "وَهُمۡ",
+   "ml": "അവർ ആയിരിക്കെ",
+   "en": "while they are"
+  },
+  {
+   "verse": 29,
+   "ar": "صَٰغِرُونَ",
+   "ml": "ചെറുതായവർ, നിസ്സാരന്മാർ, നിന്ദ്യർ",
+   "en": "small ones, lowly ones, despicable ones"
+  }
+ ]
+}
