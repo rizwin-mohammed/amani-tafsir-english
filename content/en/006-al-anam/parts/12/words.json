@@ -1,0 +1,904 @@
+{
+ "words": [
+  {
+   "verse": 126,
+   "ar": "وَهَٰذَا",
+   "ml": "ഇതാ, ഇത്",
+   "en": "here, this"
+  },
+  {
+   "verse": 126,
+   "ar": "صِرَٰطُ",
+   "ml": "പാത, പാതയാണ്",
+   "en": "path, is the path"
+  },
+  {
+   "verse": 126,
+   "ar": "رَبِّكَ",
+   "ml": "നിന്റെ റബ്ബിന്റെ",
+   "en": "of your Rabb"
+  },
+  {
+   "verse": 126,
+   "ar": "مُسۡتَقِيمٗا",
+   "ml": "നേർക്ക്നേരെയുള്ള (ചൊവ്വായ) നിലയിൽ",
+   "en": "in a direct (straight) state"
+  },
+  {
+   "verse": 126,
+   "ar": "قَدۡ فَصَّلۡنَا",
+   "ml": "നാം വിശദീകരിച്ചിട്ടുണ്ട്",
+   "en": "We have explained"
+  },
+  {
+   "verse": 126,
+   "ar": "ٱلۡأٓيَٰتِ",
+   "ml": "ആയത്ത് (ദൃഷ്ടാന്തം-ലക്ഷ്യം)കളെ",
+   "en": "the ayah (sign - evidence)s"
+  },
+  {
+   "verse": 126,
+   "ar": "لِقَوۡمٖ",
+   "ml": "ഒരു ജനതക്ക്, ജനങ്ങൾക്കുവേണ്ടി",
+   "en": "to a people, for people"
+  },
+  {
+   "verse": 126,
+   "ar": "يَذَّكَّرُونَ",
+   "ml": "അവർ ഉറ്റാലോചിക്കും",
+   "en": "they will reflect intently"
+  },
+  {
+   "verse": 127,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുണ്ട്, ഉണ്ടായിരിക്കും",
+   "en": "they have, there will be"
+  },
+  {
+   "verse": 127,
+   "ar": "دَارُ ٱلسَّلَٰمِ",
+   "ml": "സമാധാനത്തിന്റെ (ശാന്തിയുടെ) ഭവനം",
+   "en": "the abode of peace (of tranquillity)"
+  },
+  {
+   "verse": 127,
+   "ar": "عِندَ رَبِّهِمۡ",
+   "ml": "അവരുടെ റബ്ബിന്റെ അടുക്കൽ",
+   "en": "with their Rabb"
+  },
+  {
+   "verse": 127,
+   "ar": "وَهُوَ",
+   "ml": "അവൻ, അവനാകട്ടെ",
+   "en": "He, He for His part"
+  },
+  {
+   "verse": 127,
+   "ar": "وَلِيُّهُم",
+   "ml": "അവരുടെ കൈകാര്യക്കാരനാകുന്നു, രക്ഷാധികാരിയാണ്",
+   "en": "is their manager, is guardian"
+  },
+  {
+   "verse": 127,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവരായിരുന്നത് നിമിത്തം",
+   "en": "because of what they have been"
+  },
+  {
+   "verse": 127,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും",
+   "en": "they do"
+  },
+  {
+   "verse": 128,
+   "ar": "وَيَوۡمَ يَحۡشُرُهُمۡ",
+   "ml": "അവൻ അവരെ ഒരുമിച്ചു കൂട്ടുന്ന ദിവസം",
+   "en": "the day when He gathers them together"
+  },
+  {
+   "verse": 128,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും, എല്ലാവരെയും",
+   "en": "all of them, everyone"
+  },
+  {
+   "verse": 128,
+   "ar": "يَٰمَعۡشَرَ",
+   "ml": "സമൂഹമേ",
+   "en": "O community"
+  },
+  {
+   "verse": 128,
+   "ar": "ٱلۡجِنِّ",
+   "ml": "ജിന്നിന്റെ",
+   "en": "of the jinn"
+  },
+  {
+   "verse": 128,
+   "ar": "قَدِ ٱسۡتَكۡثَرۡتُم",
+   "ml": "നിങ്ങൾ അധികരിപ്പിച്ചിട്ടുണ്ട്, തീർച്ചയായും പെരുപ്പിച്ചു",
+   "en": "you have increased, you have surely multiplied"
+  },
+  {
+   "verse": 128,
+   "ar": "مِّنَ ٱلۡإِنسِ",
+   "ml": "മനുഷ്യരിൽ നിന്ന്",
+   "en": "from among mankind"
+  },
+  {
+   "verse": 128,
+   "ar": "وَقَالَ",
+   "ml": "പറയും",
+   "en": "will say"
+  },
+  {
+   "verse": 128,
+   "ar": "أَوۡلِيَآؤُهُم",
+   "ml": "അവരുടെ മിത്രങ്ങൾ (ആൾക്കാർ)",
+   "en": "their friends (people)"
+  },
+  {
+   "verse": 128,
+   "ar": "مِّنَ ٱلۡإِنسِ",
+   "ml": "മനുഷ്യരിൽനിന്നുള്ള",
+   "en": "who are from among mankind"
+  },
+  {
+   "verse": 128,
+   "ar": "رَبَّنَا",
+   "ml": "ഞങ്ങളുടെ റബ്ബേ",
+   "en": "our Rabb"
+  },
+  {
+   "verse": 128,
+   "ar": "ٱسۡتَمۡتَعَ",
+   "ml": "ഉപയോഗപ്പെടുത്തി, ഉപയോഗമെടുത്തു",
+   "en": "made use of, took use"
+  },
+  {
+   "verse": 128,
+   "ar": "بَعۡضُنَا",
+   "ml": "ഞങ്ങളിൽ ചിലർ",
+   "en": "some of us"
+  },
+  {
+   "verse": 128,
+   "ar": "بِبَعۡضٖ",
+   "ml": "ചിലരെ, ചിലരെക്കൊണ്ട്",
+   "en": "others, by means of others"
+  },
+  {
+   "verse": 128,
+   "ar": "وَبَلَغۡنَآ",
+   "ml": "ഞങ്ങൾ പ്രാപിക്കുകയും ചെയ്തു",
+   "en": "and we reached"
+  },
+  {
+   "verse": 128,
+   "ar": "أَجَلَنَا",
+   "ml": "ഞങ്ങളുടെ അവധി",
+   "en": "our term"
+  },
+  {
+   "verse": 128,
+   "ar": "ٱلَّذِيٓ أَجَّلۡتَ",
+   "ml": "നീ അവധിവെച്ച (നിശ്ചയിച്ച)",
+   "en": "that You set as term (fixed)"
+  },
+  {
+   "verse": 128,
+   "ar": "لَنَا",
+   "ml": "ഞങ്ങൾക്ക്",
+   "en": "for us"
+  },
+  {
+   "verse": 128,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറയും",
+   "en": "He will say"
+  },
+  {
+   "verse": 128,
+   "ar": "ٱلنَّارُ",
+   "ml": "നരകം",
+   "en": "Hell"
+  },
+  {
+   "verse": 128,
+   "ar": "مَثۡوَىٰكُمۡ",
+   "ml": "നിങ്ങളുടെ പാർപ്പിട(വാസസ്ഥല)മാണ്",
+   "en": "is your dwelling-place (place of residence)"
+  },
+  {
+   "verse": 128,
+   "ar": "خَٰلِدِينَ",
+   "ml": "സ്ഥിരവാസികളായിക്കൊണ്ട്",
+   "en": "being permanent residents"
+  },
+  {
+   "verse": 128,
+   "ar": "فِيهَآ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 128,
+   "ar": "إِلَّا مَا شَآءَ",
+   "ml": "ഉദ്ദേശിച്ചതൊഴികെ",
+   "en": "except what has willed"
+  },
+  {
+   "verse": 128,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 128,
+   "ar": "إِنَّ رَبَّكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 128,
+   "ar": "حَكِيمٌ",
+   "ml": "അഗാധജ്ഞനാണ്, യുക്തിമാനാകുന്നു",
+   "en": "is Profoundly Knowing, is Sagacious"
+  },
+  {
+   "verse": 128,
+   "ar": "عَلِيمٞ",
+   "ml": "സർവ്വജ്ഞനാണ്.",
+   "en": "is All-Knowing."
+  },
+  {
+   "verse": 129,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അതുപോലെ",
+   "en": "like that"
+  },
+  {
+   "verse": 129,
+   "ar": "نُوَلِّي",
+   "ml": "നാം മൈത്രി (മിത്രബന്ധം) ഉണ്ടാക്കുന്നു",
+   "en": "We make friendship (a bond of friendship)"
+  },
+  {
+   "verse": 129,
+   "ar": "بَعۡضَ ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളിൽ ചിലർക്ക്",
+   "en": "for some among the wrongdoers"
+  },
+  {
+   "verse": 129,
+   "ar": "بَعۡضَۢا",
+   "ml": "ചിലരോട്",
+   "en": "with others"
+  },
+  {
+   "verse": 129,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവരായിരുന്നത് നിമിത്തം",
+   "en": "because of what they have been"
+  },
+  {
+   "verse": 129,
+   "ar": "يَكۡسِبُونَ",
+   "ml": "അവർ സമ്പാദിക്കും (ചെയ്തുകൂട്ടുക).",
+   "en": "they earn (amass by doing)."
+  },
+  {
+   "verse": 130,
+   "ar": "يَٰمَعۡشَرَ",
+   "ml": "സമൂഹമേ, കൂട്ടമേ",
+   "en": "O community, O company"
+  },
+  {
+   "verse": 130,
+   "ar": "ٱلۡجِنِّ وَٱلۡإِنسِ",
+   "ml": "ജിന്നിന്റെയും മനുഷ്യന്റെയും",
+   "en": "of the jinn and of man"
+  },
+  {
+   "verse": 130,
+   "ar": "أَلَمۡ يَأۡتِكُمۡ",
+   "ml": "നിങ്ങൾക്ക് വന്നില്ലേ",
+   "en": "did there not come to you"
+  },
+  {
+   "verse": 130,
+   "ar": "رُسُلٞ",
+   "ml": "റസൂലുകൾ, ദൂതന്മാർ",
+   "en": "Rasuls, messengers"
+  },
+  {
+   "verse": 130,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്, നിങ്ങളിൽപെട്ട",
+   "en": "from you, from among you"
+  },
+  {
+   "verse": 130,
+   "ar": "يَقُصُّونَ",
+   "ml": "അവർ വിവരിച്ചുകൊണ്ട്",
+   "en": "they explaining"
+  },
+  {
+   "verse": 130,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 130,
+   "ar": "ءَايَٰتِي",
+   "ml": "എന്റെ ആയത്തുകളെ",
+   "en": "My ayat"
+  },
+  {
+   "verse": 130,
+   "ar": "وَيُنذِرُونَكُمۡ",
+   "ml": "നിങ്ങളെ അവർ താക്കീത് നൽകിക്കൊണ്ടും, മുന്നറിയിച്ചുകൊണ്ടും",
+   "en": "and they giving you warning, forewarning"
+  },
+  {
+   "verse": 130,
+   "ar": "لِقَآءَ",
+   "ml": "കണ്ടുമുട്ടുന്നതിനെ",
+   "en": "about meeting"
+  },
+  {
+   "verse": 130,
+   "ar": "يَوۡمِكُمۡ هَٰذَا",
+   "ml": "നിങ്ങളുടെ ഈ ദിവസത്തെ",
+   "en": "this day of yours"
+  },
+  {
+   "verse": 130,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 130,
+   "ar": "شَهِدۡنَا",
+   "ml": "ഞങ്ങൾ സാക്ഷ്യം വഹിച്ചു",
+   "en": "we bore witness"
+  },
+  {
+   "verse": 130,
+   "ar": "عَلَىٰٓ أَنفُسِنَا",
+   "ml": "ഞങ്ങളുടെ സ്വന്തങ്ങളുടെ മേൽ (ഞങ്ങൾക്കുതന്നെ എതിരായി)",
+   "en": "upon our own selves (against ourselves)"
+  },
+  {
+   "verse": 130,
+   "ar": "وَغَرَّتۡهُمُ",
+   "ml": "അവരെ വഞ്ചിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and has deceived them"
+  },
+  {
+   "verse": 130,
+   "ar": "ٱلۡحَيَوٰةُ ٱلدُّنۡيَا",
+   "ml": "ഐഹിക ജീവിതം",
+   "en": "the worldly life"
+  },
+  {
+   "verse": 130,
+   "ar": "وَشَهِدُواْ",
+   "ml": "അവർ സാക്ഷ്യം വഹിക്കുക, (പറയുക)യും ചെയ്തു",
+   "en": "and they bore witness, (said)"
+  },
+  {
+   "verse": 130,
+   "ar": "عَلَىٰٓ أَنفُسِهِمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങൾക്കെതിരിൽ",
+   "en": "against their own selves"
+  },
+  {
+   "verse": 130,
+   "ar": "أَنَّهُمۡ كَانُواْ",
+   "ml": "അവരായിരുന്നുവെന്ന്",
+   "en": "that they had been"
+  },
+  {
+   "verse": 130,
+   "ar": "كَٰفِرِينَ",
+   "ml": "അവിശ്വാസികൾ",
+   "en": "disbelievers"
+  },
+  {
+   "verse": 131,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 131,
+   "ar": "أَن لَّمۡ يَكُن",
+   "ml": "അല്ലാത്ത (ആയിരിക്കാത്ത)തിനാലാണ്",
+   "en": "is because of not being (not having been)"
+  },
+  {
+   "verse": 131,
+   "ar": "رَّبُّكَ",
+   "ml": "നിന്റെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 131,
+   "ar": "مُهۡلِكَ",
+   "ml": "നശിപ്പിക്കുന്നവൻ",
+   "en": "one who destroys"
+  },
+  {
+   "verse": 131,
+   "ar": "ٱلۡقُرَىٰ",
+   "ml": "രാജ്യങ്ങളെ",
+   "en": "lands"
+  },
+  {
+   "verse": 131,
+   "ar": "بِظُلۡمٖ",
+   "ml": "വല്ല അക്രമംകൊണ്ടും, അനീതിയായിട്ട്",
+   "en": "because of some wrongdoing, unjustly"
+  },
+  {
+   "verse": 131,
+   "ar": "وَأَهۡلُهَا",
+   "ml": "അതിലെ ആൾക്കാർ (ആയിരിക്കെ)",
+   "en": "while its people (are)"
+  },
+  {
+   "verse": 131,
+   "ar": "غَٰفِلُونَ",
+   "ml": "അശ്രദ്ധർ (ബോധമില്ലാത്തവർ)",
+   "en": "heedless (unaware ones)"
+  },
+  {
+   "verse": 132,
+   "ar": "وَلِكُلّٖ",
+   "ml": "എല്ലാവർക്കുമുണ്ട്",
+   "en": "and for everyone there are"
+  },
+  {
+   "verse": 132,
+   "ar": "دَرَجَٰتٞ",
+   "ml": "ചിലപദവികൾ",
+   "en": "some ranks"
+  },
+  {
+   "verse": 132,
+   "ar": "مِّمَّا عَمِلُواْ",
+   "ml": "അവർ പ്രവർത്തിച്ചതുമൂലം, പ്രവർത്തിച്ചത് സംബന്ധിച്ച്",
+   "en": "because of what they have done, regarding what they have done"
+  },
+  {
+   "verse": 132,
+   "ar": "وَمَا رَبُّكَ",
+   "ml": "നിന്റെ റബ്ബ് അല്ല",
+   "en": "your Rabb is not"
+  },
+  {
+   "verse": 132,
+   "ar": "بِغَٰفِلٍ",
+   "ml": "അശ്രദ്ധനേ",
+   "en": "at all heedless"
+  },
+  {
+   "verse": 132,
+   "ar": "عَمَّا يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കുന്നതിനെപറ്റി",
+   "en": "about what they do"
+  },
+  {
+   "verse": 133,
+   "ar": "وَرَبُّكَ",
+   "ml": "നിന്റെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 133,
+   "ar": "ٱلۡغَنِيُّ",
+   "ml": "ധന്യനത്രെ",
+   "en": "indeed is the Self-Sufficient"
+  },
+  {
+   "verse": 133,
+   "ar": "ذُو ٱلرَّحۡمَةِ",
+   "ml": "കാരുണ്യശാലി, കരുണയുള്ളവനായ",
+   "en": "full of mercy, who has mercy"
+  },
+  {
+   "verse": 133,
+   "ar": "إِن يَشَأۡ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്ന പക്ഷം",
+   "en": "if He wills"
+  },
+  {
+   "verse": 133,
+   "ar": "يُذۡهِبۡكُمۡ",
+   "ml": "നിങ്ങളെ അവൻ പോക്കി (നശിപ്പിച്ചു)കളയും",
+   "en": "He will remove (destroy) you"
+  },
+  {
+   "verse": 133,
+   "ar": "وَيَسۡتَخۡلِفۡ",
+   "ml": "അവൻ പിന്നാലെ കൊണ്ടുവരുകയും ചെയ്യും, പകരവുമാക്കും",
+   "en": "and He will bring in succession, and will make as a replacement"
+  },
+  {
+   "verse": 133,
+   "ar": "مِنۢ بَعۡدِكُم",
+   "ml": "നിങ്ങളുടെ ശേഷം",
+   "en": "after you"
+  },
+  {
+   "verse": 133,
+   "ar": "مَّا يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നത്",
+   "en": "what He wills"
+  },
+  {
+   "verse": 133,
+   "ar": "كَمَآ أَنشَأَكُم",
+   "ml": "അവൻ നിങ്ങളെ ഉണ്ടാക്കിയതുപോലെ",
+   "en": "just as He produced you"
+  },
+  {
+   "verse": 133,
+   "ar": "مِّن ذُرِّيَّةِ",
+   "ml": "സന്തതികളിൽനിന്ന്",
+   "en": "from the offspring"
+  },
+  {
+   "verse": 133,
+   "ar": "قَوۡمٍ",
+   "ml": "ജനതയുടെ",
+   "en": "of a people"
+  },
+  {
+   "verse": 133,
+   "ar": "ءَاخَرِينَ",
+   "ml": "വേറെ",
+   "en": "other"
+  },
+  {
+   "verse": 134,
+   "ar": "إِنَّ مَا تُوعَدُونَ",
+   "ml": "നിശ്ചയമായും നിങ്ങളോട് വാഗ്ദത്തം ചെയ്യപ്പെടുന്നത്",
+   "en": "surely what is promised to you"
+  },
+  {
+   "verse": 134,
+   "ar": "لَأٓتٖ",
+   "ml": "വരുന്നത്തന്നെ",
+   "en": "is indeed coming"
+  },
+  {
+   "verse": 134,
+   "ar": "وَمَآ أَنتُم",
+   "ml": "നിങ്ങളല്ലതാനും",
+   "en": "and you are not, moreover"
+  },
+  {
+   "verse": 134,
+   "ar": "بِمُعۡجِزِينَ",
+   "ml": "അസാധ്യമാക്കുന്ന (പരാജയപ്പെടുത്തുന്ന)വർ.",
+   "en": "ones who frustrate (who defeat)."
+  },
+  {
+   "verse": 135,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 135,
+   "ar": "يَٰقَوۡمِ",
+   "ml": "എന്റെ ജനങ്ങളേ",
+   "en": "my people"
+  },
+  {
+   "verse": 135,
+   "ar": "ٱعۡمَلُواْ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കുവിൻ",
+   "en": "you act"
+  },
+  {
+   "verse": 135,
+   "ar": "عَلَىٰ مَكَانَتِكُمۡ",
+   "ml": "നിങ്ങളുടെ സ്ഥാനപ്രകാരം (നിലപാടനുസരിച്ച്)",
+   "en": "according to your position (according to your stand)"
+  },
+  {
+   "verse": 135,
+   "ar": "إِنِّي",
+   "ml": "നിശ്ചയമായും ഞാൻ",
+   "en": "surely I"
+  },
+  {
+   "verse": 135,
+   "ar": "عَامِلٞ",
+   "ml": "പ്രവർത്തിക്കുന്നവനാണ്",
+   "en": "am one who acts"
+  },
+  {
+   "verse": 135,
+   "ar": "فَسَوۡفَ",
+   "ml": "എന്നാൽ (അപ്പോൾ), പിറകെ (വഴിയെ)",
+   "en": "then (at that time), later (in due course)"
+  },
+  {
+   "verse": 135,
+   "ar": "تَعۡلَمُونَ",
+   "ml": "നിങ്ങളറിയും, നിങ്ങൾക്കറിയാം",
+   "en": "you will know, you can know"
+  },
+  {
+   "verse": 135,
+   "ar": "مَن",
+   "ml": "ആരാണ്",
+   "en": "who it is"
+  },
+  {
+   "verse": 135,
+   "ar": "تَكُونُ لَهُۥ",
+   "ml": "അവന്നായിരിക്കുക, ഉണ്ടാകുക",
+   "en": "to whom will be, will come about"
+  },
+  {
+   "verse": 135,
+   "ar": "عَٰقِبَةُ",
+   "ml": "അന്ത്യം, പര്യവസാനം, അവസാനഫലം",
+   "en": "the end, the outcome, the final result"
+  },
+  {
+   "verse": 135,
+   "ar": "ٱلدَّارِ",
+   "ml": "(ഈ) ഭവനത്തിന്റെ വീടിന്റെ",
+   "en": "of (this) abode, of the home"
+  },
+  {
+   "verse": 135,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അത് (കാര്യം)",
+   "en": "surely it (the matter)"
+  },
+  {
+   "verse": 135,
+   "ar": "لَا يُفۡلِحُ",
+   "ml": "വിജയിക്കുകയില്ല",
+   "en": "will not succeed"
+  },
+  {
+   "verse": 135,
+   "ar": "ٱلظَّـٰلِمُونَ",
+   "ml": "അക്രമികൾ",
+   "en": "the wrongdoers"
+  },
+  {
+   "verse": 136,
+   "ar": "وَجَعَلُواْ",
+   "ml": "അവർ ആക്കി(വെച്ചു), ഏർപെടുത്തി",
+   "en": "they made (set aside), established"
+  },
+  {
+   "verse": 136,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിന്ന്",
+   "en": "for Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "مِمَّا ذَرَأَ",
+   "ml": "അവൻ സൃഷ്ടിച്ചുണ്ടാക്കിയതിൽ നിന്ന്",
+   "en": "from what He has created and made"
+  },
+  {
+   "verse": 136,
+   "ar": "مِنَ ٱلۡحَرۡثِ",
+   "ml": "വിള (കൃഷി)യിൽ നിന്ന്, വിളയായിട്ട്",
+   "en": "from the crops (cultivation), as crops"
+  },
+  {
+   "verse": 136,
+   "ar": "وَٱلۡأَنۡعَٰمِ",
+   "ml": "കാലികളിലും",
+   "en": "and in the cattle"
+  },
+  {
+   "verse": 136,
+   "ar": "نَصِيبٗا",
+   "ml": "ഒരു പങ്ക്, ഓഹരി",
+   "en": "a portion, share"
+  },
+  {
+   "verse": 136,
+   "ar": "فَقَالُواْ",
+   "ml": "എന്നിട്ട് അവർ പറഞ്ഞു, പറയുകയാണ്",
+   "en": "then they said, they are saying"
+  },
+  {
+   "verse": 136,
+   "ar": "هَٰذَا لِلَّهِ",
+   "ml": "ഇത് അല്ലാഹുവിനാണ്",
+   "en": "this is for Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "بِزَعۡمِهِمۡ",
+   "ml": "അവരുടെ ജൽപനമനുസരിച്ച്, ജൽപനത്തിൽ",
+   "en": "according to their babble, in their babble"
+  },
+  {
+   "verse": 136,
+   "ar": "وَهَٰذَا",
+   "ml": "ഇത്",
+   "en": "this"
+  },
+  {
+   "verse": 136,
+   "ar": "لِشُرَكَآئِنَا",
+   "ml": "നമ്മുടെ പങ്കാളികൾക്കാണ്",
+   "en": "is for our partners"
+  },
+  {
+   "verse": 136,
+   "ar": "فَمَا كَانَ",
+   "ml": "എന്നിട്ട് (എന്നാൽ) ആയിത്തീർന്നത്",
+   "en": "then (but) what has become"
+  },
+  {
+   "verse": 136,
+   "ar": "لِشُرَكَآئِهِمۡ",
+   "ml": "അവരുടെ പങ്കാളികൾക്ക്",
+   "en": "for their partners"
+  },
+  {
+   "verse": 136,
+   "ar": "فَلَا يَصِلُ",
+   "ml": "അത് (എത്തി)ചേരുകയില്ല",
+   "en": "it does not (arrive and) reach"
+  },
+  {
+   "verse": 136,
+   "ar": "إِلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിലേക്ക്",
+   "en": "to Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "وَمَا كَانَ",
+   "ml": "ആയിത്തീർന്നതോ",
+   "en": "and what has become"
+  },
+  {
+   "verse": 136,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിന്",
+   "en": "for Allah"
+  },
+  {
+   "verse": 136,
+   "ar": "فَهُوَ يَصِلُ",
+   "ml": "അത്ചേരുന്നു, ചേരും",
+   "en": "it reaches, will reach"
+  },
+  {
+   "verse": 136,
+   "ar": "إِلَىٰ شُرَكَآئِهِمۡ",
+   "ml": "അവരുടെ പങ്കാളികളിലേക്ക്",
+   "en": "to their partners"
+  },
+  {
+   "verse": 136,
+   "ar": "سَآءَ",
+   "ml": "വളരെ ചീത്ത, മോശം",
+   "en": "very evil, bad"
+  },
+  {
+   "verse": 136,
+   "ar": "مَا يَحۡكُمُونَ",
+   "ml": "അവർ വിധിക്കുന്നത്.",
+   "en": "what they judge."
+  },
+  {
+   "verse": 137,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അതുപോലെ",
+   "en": "like that"
+  },
+  {
+   "verse": 137,
+   "ar": "زَيَّنَ",
+   "ml": "ഭംഗിയാക്കി (അലങ്കാരമാക്കി)ക്കാട്ടിയിരിക്കുന്നു",
+   "en": "have shown as beautiful (as an adornment)"
+  },
+  {
+   "verse": 137,
+   "ar": "لِكَثِيرٖ",
+   "ml": "പലർക്കും, വളരെ ആൾക്ക്",
+   "en": "to many, to a great many people"
+  },
+  {
+   "verse": 137,
+   "ar": "مِّنَ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളിൽ നിന്ന്",
+   "en": "from among the mushriks"
+  },
+  {
+   "verse": 137,
+   "ar": "قَتۡلَ",
+   "ml": "കൊലയെ, വിധിക്കുന്നതിനെ",
+   "en": "the killing, the slaying"
+  },
+  {
+   "verse": 137,
+   "ar": "أَوۡلَٰدِهِمۡ",
+   "ml": "തങ്ങളുടെ സന്താനങ്ങളെ",
+   "en": "of their own offspring"
+  },
+  {
+   "verse": 137,
+   "ar": "شُرَكَآؤُهُمۡ",
+   "ml": "അവരുടെ പങ്കാളികൾ",
+   "en": "their partners"
+  },
+  {
+   "verse": 137,
+   "ar": "لِيُرۡدُوهُمۡ",
+   "ml": "അവരെ അവർ നാശത്തിൽ പതിപ്പിക്കുവാൻ",
+   "en": "in order that they may make them fall into ruin"
+  },
+  {
+   "verse": 137,
+   "ar": "وَلِيَلۡبِسُواْ",
+   "ml": "അവർ കൂട്ടിക്കലർത്തുവാനും",
+   "en": "and in order that they may mix up"
+  },
+  {
+   "verse": 137,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ, അവർക്ക്",
+   "en": "upon them, for them"
+  },
+  {
+   "verse": 137,
+   "ar": "دِينَهُمۡ",
+   "ml": "അവരുടെ മതത്തെ, മതനടപടിയെ",
+   "en": "their religion, religious practice"
+  },
+  {
+   "verse": 137,
+   "ar": "وَلَوۡ شَآءَ",
+   "ml": "ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "if had willed"
+  },
+  {
+   "verse": 137,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 137,
+   "ar": "مَا فَعَلُوهُ",
+   "ml": "അതവർ ചെയ്യുകയില്ലായിരുന്നു",
+   "en": "they would not have done it"
+  },
+  {
+   "verse": 137,
+   "ar": "فَذَرۡهُمۡ",
+   "ml": "അതിനാൽ അവരെ നീ വിട്ടേക്കുക",
+   "en": "therefore you leave them"
+  },
+  {
+   "verse": 137,
+   "ar": "وَمَا يَفۡتَرُونَ",
+   "ml": "അവർ കെട്ടിയുണ്ടാക്കുന്നതിനെയും",
+   "en": "and what they fabricate"
+  }
+ ]
+}
