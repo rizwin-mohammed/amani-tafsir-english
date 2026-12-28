@@ -1,0 +1,748 @@
+{
+ "words": [
+  {
+   "verse": 81,
+   "ar": "فَرِحَ",
+   "ml": "സന്തോഷം കൊണ്ടു, ആഹ്ലാദിച്ചു",
+   "en": "felt happiness, rejoiced"
+  },
+  {
+   "verse": 81,
+   "ar": "ٱلۡمُخَلَّفُونَ",
+   "ml": "പിന്നോക്കം നിറുത്തപ്പെട്ടവർ(പിന്തിനിന്നവർ)",
+   "en": "those who were made to stay behind(those who stayed behind)"
+  },
+  {
+   "verse": 81,
+   "ar": "بِمَقۡعَدِهِمۡ",
+   "ml": "അവരുടെ ഇരിപ്പുകൊണ്ട്, ഇരിപ്പിടത്തിൽ",
+   "en": "with their sitting, in their sitting-place"
+  },
+  {
+   "verse": 81,
+   "ar": "خِلَٰفَ",
+   "ml": "എതിരിൽ",
+   "en": "against"
+  },
+  {
+   "verse": 81,
+   "ar": "رَسُولِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ റസൂലിന്റെ",
+   "en": "of the Rasul of Allah"
+  },
+  {
+   "verse": 81,
+   "ar": "وَكَرِهُوٓاْ",
+   "ml": "അവർ വെറുക്കുകയും ചെയ്തു",
+   "en": "and they disliked"
+  },
+  {
+   "verse": 81,
+   "ar": "أَن يُجَٰهِدُواْ",
+   "ml": "അവർ സമരം ചെയ്യുന്നതിനെ",
+   "en": "their doing struggle"
+  },
+  {
+   "verse": 81,
+   "ar": "بِأَمۡوَٰلِهِمۡ",
+   "ml": "അവരുടെ സ്വത്തുക്കൾ (ധനം) കൊണ്ട്",
+   "en": "with their properties (wealth)"
+  },
+  {
+   "verse": 81,
+   "ar": "وَأَنفُسِهِمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങൾ (ദേഹങ്ങൾ) കൊണ്ടും",
+   "en": "and with their own selves (persons)"
+  },
+  {
+   "verse": 81,
+   "ar": "فِي سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മാർഗത്തിൽ",
+   "en": "in the way of Allah"
+  },
+  {
+   "verse": 81,
+   "ar": "وَقَالُواْ",
+   "ml": "അവർ പറയുകയും ചെയ്തു",
+   "en": "and they said"
+  },
+  {
+   "verse": 81,
+   "ar": "لَا تَنفِرُواْ",
+   "ml": "നിങ്ങൾ (യുദ്ധത്തിന്) പുറപ്പെട്ടു പോകരുത്",
+   "en": "do not go forth (to war)"
+  },
+  {
+   "verse": 81,
+   "ar": "فِي ٱلۡحَرِّ",
+   "ml": "ഉഷ്ണത്തിൽ, ചൂടിൽ",
+   "en": "in the heat, in the hotness"
+  },
+  {
+   "verse": 81,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 81,
+   "ar": "نَارُ جَهَنَّمَ",
+   "ml": "ജഹന്നമിന്റെ അഗ്നി (തീ)",
+   "en": "the fire (blaze) of Jahannam"
+  },
+  {
+   "verse": 81,
+   "ar": "أَشَدُّ",
+   "ml": "ഏറ്റം കഠിനമായത്",
+   "en": "is the most severe"
+  },
+  {
+   "verse": 81,
+   "ar": "حَرّٗا",
+   "ml": "ചൂട്, ഉഷ്ണം",
+   "en": "in hotness, in heat"
+  },
+  {
+   "verse": 81,
+   "ar": "لَّوۡ كَانُواْ",
+   "ml": "അവരായിരുന്നെങ്കിൽ",
+   "en": "if they were"
+  },
+  {
+   "verse": 81,
+   "ar": "يَفۡقَهُونَ",
+   "ml": "(കാര്യം) ഗ്രഹിക്കും.",
+   "en": "will understand (the matter)."
+  },
+  {
+   "verse": 82,
+   "ar": "فَلۡيَضۡحَكُواْ",
+   "ml": "അതിനാൽ അവർ ചിരിച്ചുകൊള്ളട്ടെ",
+   "en": "therefore let them laugh"
+  },
+  {
+   "verse": 82,
+   "ar": "قَلِيلٗا",
+   "ml": "കുറച്ച്, അൽപം",
+   "en": "a little, a bit"
+  },
+  {
+   "verse": 82,
+   "ar": "وَلۡيَبۡكُواْ",
+   "ml": "അവർ കരയുകയും ചെയ്യട്ടെ",
+   "en": "and let them weep"
+  },
+  {
+   "verse": 82,
+   "ar": "كَثِيرٗا",
+   "ml": "വളരെ, അധികം",
+   "en": "very much, much"
+  },
+  {
+   "verse": 82,
+   "ar": "جَزَآءَۢ",
+   "ml": "പ്രതിഫലമായിട്ട്",
+   "en": "as a recompense"
+  },
+  {
+   "verse": 82,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവർ ആയിരുന്നത്",
+   "en": "for what they had been"
+  },
+  {
+   "verse": 82,
+   "ar": "يَكۡسِبُونَ",
+   "ml": "അവർ തൊഴിലാക്കുക (സമ്പാദിക്കുക- പ്രവർത്തിക്കുക. ചെയ്തുവെക്കുക)",
+   "en": "they make (it) an occupation (earn- work. do and lay by)"
+  },
+  {
+   "verse": 83,
+   "ar": "فَإِن رَّجَعَكَ",
+   "ml": "എനി നിന്നെ മടക്കിയെങ്കിൽ, മടക്കുന്നപക്ഷം",
+   "en": "now if He returned you, in case He returns"
+  },
+  {
+   "verse": 83,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 83,
+   "ar": "إِلَىٰ طَآئِفَةٖ",
+   "ml": "ഒരു വിഭാഗത്തിലേക്കും, വല്ല കൂട്ടരിലേക്കും",
+   "en": "to any one section, to any group"
+  },
+  {
+   "verse": 83,
+   "ar": "مِّنۡهُمۡ",
+   "ml": "അവരിൽപെട്ട",
+   "en": "from among them"
+  },
+  {
+   "verse": 83,
+   "ar": "فَٱسۡتَـٔۡذَنُوكَ",
+   "ml": "എന്നിട്ടവർ നിന്നോട് സമ്മതം തേടി(യെങ്കിൽ)",
+   "en": "and then (if) they sought permission from you"
+  },
+  {
+   "verse": 83,
+   "ar": "لِلۡخُرُوجِ",
+   "ml": "പുറപ്പെടുവാൻ",
+   "en": "to go forth"
+  },
+  {
+   "verse": 83,
+   "ar": "فَقُل",
+   "ml": "എന്നാൽ (അപ്പോൾ) നീ പറയുക",
+   "en": "then (at that time) say"
+  },
+  {
+   "verse": 83,
+   "ar": "لَّن تَخۡرُجُواْ",
+   "ml": "നിങ്ങൾ പുറപ്പെട്ടുപോരുകയില്ലതന്നെ",
+   "en": "you will not come forth, indeed"
+  },
+  {
+   "verse": 83,
+   "ar": "مَعِيَ",
+   "ml": "എന്നോടൊപ്പം",
+   "en": "along with me"
+  },
+  {
+   "verse": 83,
+   "ar": "أَبَدٗا",
+   "ml": "ഒരിക്കലും, എക്കാലവും",
+   "en": "ever, for all time"
+  },
+  {
+   "verse": 83,
+   "ar": "وَلَن تُقَٰتِلُواْ",
+   "ml": "നിങ്ങൾ യുദ്ധം ചെയ്യുകയുമില്ല തന്നെ",
+   "en": "nor will you fight, indeed"
+  },
+  {
+   "verse": 83,
+   "ar": "مَعِيَ",
+   "ml": "എന്നോടൊപ്പം",
+   "en": "along with me"
+  },
+  {
+   "verse": 83,
+   "ar": "عَدُوًّا",
+   "ml": "ഒരു ശത്രുവോടും",
+   "en": "any enemy"
+  },
+  {
+   "verse": 83,
+   "ar": "إِنَّكُمۡ رَضِيتُم",
+   "ml": "നിശ്ചയമായും നിങ്ങൾ തൃപ്തിപ്പെട്ടു",
+   "en": "surely you were satisfied"
+  },
+  {
+   "verse": 83,
+   "ar": "بِٱلۡقُعُودِ",
+   "ml": "ഇരുത്തത്തിന്",
+   "en": "with sitting"
+  },
+  {
+   "verse": 83,
+   "ar": "أَوَّلَ مَرَّةٖ",
+   "ml": "ആദ്യത്തെ (ഒന്നാം) പ്രാവശ്യം",
+   "en": "the initial (first) time"
+  },
+  {
+   "verse": 83,
+   "ar": "فَٱقۡعُدُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ ഇരുന്നുകൊള്ളുക",
+   "en": "therefore remain sitting"
+  },
+  {
+   "verse": 83,
+   "ar": "مَعَ ٱلۡخَٰلِفِينَ",
+   "ml": "പിന്തിയവരോടുകൂടി.",
+   "en": "with those who lagged behind."
+  },
+  {
+   "verse": 84,
+   "ar": "وَلَا تُصَلِّ",
+   "ml": "നീ നമസ്കരിക്കുകയും ചെയ്യരുത്",
+   "en": "and do not perform prayer"
+  },
+  {
+   "verse": 84,
+   "ar": "عَلَىٰٓ أَحَدٖ",
+   "ml": "ഒരാളുടെമേലും",
+   "en": "over anyone"
+  },
+  {
+   "verse": 84,
+   "ar": "مِّنۡهُم",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 84,
+   "ar": "مَّاتَ",
+   "ml": "മരണപ്പെട്ട",
+   "en": "who died"
+  },
+  {
+   "verse": 84,
+   "ar": "أَبَدٗا",
+   "ml": "ഒരിക്കലും",
+   "en": "ever"
+  },
+  {
+   "verse": 84,
+   "ar": "وَلَا تَقُمۡ",
+   "ml": "നീ നിൽക്കുകയും അരുത്",
+   "en": "and do not stand"
+  },
+  {
+   "verse": 84,
+   "ar": "عَلَىٰ قَبۡرِهِۦٓ",
+   "ml": "അവന്റെ ക്വബ്റിങ്ങൽ",
+   "en": "at his grave"
+  },
+  {
+   "verse": 84,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 84,
+   "ar": "كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചിരിക്കുന്നു",
+   "en": "have disbelieved"
+  },
+  {
+   "verse": 84,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 84,
+   "ar": "وَرَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിലും",
+   "en": "and in His Rasul"
+  },
+  {
+   "verse": 84,
+   "ar": "وَمَاتُواْ",
+   "ml": "അവർ മരണപ്പെടുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and they have died"
+  },
+  {
+   "verse": 84,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ, അവരായിരിക്കെ",
+   "en": "as for them, while they were"
+  },
+  {
+   "verse": 84,
+   "ar": "فَٰسِقُونَ",
+   "ml": "തോന്നിയവാസികൾ",
+   "en": "wayward ones"
+  },
+  {
+   "verse": 85,
+   "ar": "وَلَا تُعۡجِبۡكَ",
+   "ml": "നിന്നെ ആശ്ചര്യ (അത്ഭുത)പ്പെടുത്തരുത്",
+   "en": "let not cause you wonder (amazement)"
+  },
+  {
+   "verse": 85,
+   "ar": "أَمۡوَٰلُهُمۡ",
+   "ml": "അവരുടെ സ്വത്തുക്കൾ (ധനം)",
+   "en": "their properties (wealth)"
+  },
+  {
+   "verse": 85,
+   "ar": "وَأَوۡلَٰدُهُمۡ",
+   "ml": "അവരുടെ മക്കളും (കുട്ടികളും-സന്താനങ്ങളും)",
+   "en": "and their children (and kids-and offspring)"
+  },
+  {
+   "verse": 85,
+   "ar": "إِنَّمَا يُرِيدُ",
+   "ml": "നിശ്ചയമായും ഉദ്ദേശിക്കുകതന്നെ ചെയ്യുന്നു",
+   "en": "surely indeed intends"
+  },
+  {
+   "verse": 85,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 85,
+   "ar": "أَن يُعَذِّبَهُم",
+   "ml": "അവരെ ശിക്ഷിക്കുവാൻ (തന്നെ)",
+   "en": "to punish them (indeed)"
+  },
+  {
+   "verse": 85,
+   "ar": "بِهَا",
+   "ml": "അവകൊണ്ട് (മൂലം-നിമിത്തം)",
+   "en": "with them (through-because of)"
+  },
+  {
+   "verse": 85,
+   "ar": "فِي ٱلدُّنۡيَا",
+   "ml": "ഇഹത്തിൽ",
+   "en": "in this world"
+  },
+  {
+   "verse": 85,
+   "ar": "وَتَزۡهَقَ",
+   "ml": "പോകു(നശിക്കു)വാനും",
+   "en": "and to go (perish)"
+  },
+  {
+   "verse": 85,
+   "ar": "أَنفُسُهُمۡ",
+   "ml": "അവരുടെ ആത്മാക്കൾ (ദേഹങ്ങൾ -ജീവൻ)",
+   "en": "their souls (selves -life)"
+  },
+  {
+   "verse": 85,
+   "ar": "وَهُمۡ",
+   "ml": "അവരായിക്കൊണ്ട്",
+   "en": "they being"
+  },
+  {
+   "verse": 85,
+   "ar": "كَٰفِرُونَ",
+   "ml": "അവിശ്വാസികൾ.",
+   "en": "disbelievers."
+  },
+  {
+   "verse": 86,
+   "ar": "وَإِذَآ أُنزِلَتۡ",
+   "ml": "അവതരിപ്പിക്കപ്പെട്ടാൽ",
+   "en": "when it is sent down"
+  },
+  {
+   "verse": 86,
+   "ar": "سُورَةٌ",
+   "ml": "വല്ല സൂറത്തും, ഒരു അധ്യായം",
+   "en": "any surah, a chapter"
+  },
+  {
+   "verse": 86,
+   "ar": "أَنۡ ءَامِنُواْ",
+   "ml": "നിങ്ങൾ വിശ്വസിക്കുവിൻ എന്ന്",
+   "en": "that: believe"
+  },
+  {
+   "verse": 86,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 86,
+   "ar": "وَجَٰهِدُواْ",
+   "ml": "നിങ്ങൾ സമരം ചെയ്യുകയും ചെയ്യുവിൻ",
+   "en": "and carry on struggle"
+  },
+  {
+   "verse": 86,
+   "ar": "مَعَ رَسُولِهِ",
+   "ml": "അവന്റെ റസൂലിന്റെ കൂടെ",
+   "en": "along with His Rasul"
+  },
+  {
+   "verse": 86,
+   "ar": "ٱسۡتَـٔۡذَنَكَ",
+   "ml": "നിന്നോട് സമ്മതം (അനുമതി) തേടും, സമ്മതം തേടുകയായി",
+   "en": "will seek permission (leave) from you, have set about seeking permission"
+  },
+  {
+   "verse": 86,
+   "ar": "أُوْلُواْ ٱلطَّوۡلِ",
+   "ml": "കഴിവ് (ശേഷി-ധന്യത-യോഗ്യത) ഉള്ളവർ",
+   "en": "those who have capability (means-affluence-worthiness)"
+  },
+  {
+   "verse": 86,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 86,
+   "ar": "وَقَالُواْ",
+   "ml": "അവർ പറയുകയും ചെയ്യും.",
+   "en": "and they will say."
+  },
+  {
+   "verse": 86,
+   "ar": "ذَرۡنَا",
+   "ml": "ഞങ്ങളെ വിട്ടേക്കുക",
+   "en": "leave us"
+  },
+  {
+   "verse": 86,
+   "ar": "نَكُن",
+   "ml": "ഞങ്ങൾ ആയിക്കൊള്ളാം, ആയിരിക്കട്ടെ",
+   "en": "we will be, let us be"
+  },
+  {
+   "verse": 86,
+   "ar": "مَّعَ ٱلۡقَٰعِدِينَ",
+   "ml": "ഇരിക്കുന്നവരോടൊപ്പം.",
+   "en": "along with those who sit."
+  },
+  {
+   "verse": 87,
+   "ar": "رَضُواْ",
+   "ml": "അവർ തൃപ്തിപ്പെട്ടു",
+   "en": "they were satisfied"
+  },
+  {
+   "verse": 87,
+   "ar": "بِأَن يَكُونُواْ",
+   "ml": "അവരായിരിക്കുന്നതിന്",
+   "en": "with their being"
+  },
+  {
+   "verse": 87,
+   "ar": "مَعَ ٱلۡخَوَالِفِ",
+   "ml": "പിന്തിനിൽക്കുന്ന സ്ത്രീകളുടെ കൂടെ (നൻമയില്ലാത്ത) പിന്നോക്കക്കാരുടെ ഒപ്പം",
+   "en": "with the women who stay behind (without goodness) along with the backward ones"
+  },
+  {
+   "verse": 87,
+   "ar": "وَطُبِعَ",
+   "ml": "മുദ്രകുത്തപ്പെടുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and a seal has been stamped"
+  },
+  {
+   "verse": 87,
+   "ar": "عَلَىٰ قُلُوبِهِمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങളുടെ മേൽ",
+   "en": "upon their hearts"
+  },
+  {
+   "verse": 87,
+   "ar": "فَهُمۡ",
+   "ml": "അതിനാൽ അവർ",
+   "en": "therefore they"
+  },
+  {
+   "verse": 87,
+   "ar": "لَا يَفۡقَهُونَ",
+   "ml": "ഗ്രഹിക്കുകയില്ല, ഗ്രഹിക്കുന്നില്ല.",
+   "en": "will not understand, do not understand."
+  },
+  {
+   "verse": 88,
+   "ar": "لَٰكِنِ",
+   "ml": "പക്ഷേ, എങ്കിലും എന്നാൽ",
+   "en": "but, however yet"
+  },
+  {
+   "verse": 88,
+   "ar": "ٱلرَّسُولُ",
+   "ml": "റസൂൽ",
+   "en": "the Rasul"
+  },
+  {
+   "verse": 88,
+   "ar": "وَٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരും",
+   "en": "and those who believed"
+  },
+  {
+   "verse": 88,
+   "ar": "مَعَهُۥ",
+   "ml": "അദ്ദേഹത്തോടൊപ്പം",
+   "en": "along with him"
+  },
+  {
+   "verse": 88,
+   "ar": "جَٰهَدُواْ",
+   "ml": "അവർ സമരം ചെയ്തു, ചെയ്യുന്നതാണ്",
+   "en": "they carried on struggle, they will carry on"
+  },
+  {
+   "verse": 88,
+   "ar": "بِأَمۡوَٰلِهِمۡ",
+   "ml": "തങ്ങളുടെ സ്വത്തുക്കൾ (ധനം) കൊണ്ട്",
+   "en": "with their properties (wealth)"
+  },
+  {
+   "verse": 88,
+   "ar": "وَأَنفُسِهِمۡ",
+   "ml": "തങ്ങളുടെ തടികൾ (ദേഹം) കൊണ്ടും",
+   "en": "and with their bodies (person)"
+  },
+  {
+   "verse": 88,
+   "ar": "وَأُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ, അക്കൂട്ടരാകട്ടെ",
+   "en": "that group, as for that group"
+  },
+  {
+   "verse": 88,
+   "ar": "لَهُمُ",
+   "ml": "അവർക്കത്രെ, അവർക്കുണ്ട്",
+   "en": "for them indeed, they have"
+  },
+  {
+   "verse": 88,
+   "ar": "ٱلۡخَيۡرَٰتُ",
+   "ml": "നൻമ (ഗുണം) കൾ",
+   "en": "the good things (benefits)"
+  },
+  {
+   "verse": 88,
+   "ar": "وَأُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർതന്നെ",
+   "en": "that group indeed"
+  },
+  {
+   "verse": 88,
+   "ar": "ٱلۡمُفۡلِحُونَ",
+   "ml": "വിജയികൾ, വിജയംപ്രാപിക്കുന്നവരും.",
+   "en": "are the successful, the ones who attain success, too."
+  },
+  {
+   "verse": 89,
+   "ar": "أَعَدَّ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഒരുക്കിയിരിക്കുന്നു",
+   "en": "Allah has prepared"
+  },
+  {
+   "verse": 89,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 89,
+   "ar": "جَنَّـٰتٖ",
+   "ml": "ചില സ്വർഗങ്ങളെ",
+   "en": "some Gardens"
+  },
+  {
+   "verse": 89,
+   "ar": "تَجۡرِي",
+   "ml": "സഞ്ചരിക്കും, നടക്കുന്ന, ഒഴുകുന്ന",
+   "en": "will travel, which run, which flow"
+  },
+  {
+   "verse": 89,
+   "ar": "مِن تَحۡتِهَا",
+   "ml": "അതിന്റെ (അവയുടെ അടിഭാഗത്തിലൂടെ",
+   "en": "through the lower part of it (of them"
+  },
+  {
+   "verse": 89,
+   "ar": "ٱلۡأَنۡهَٰرُ",
+   "ml": "അരുവി (ആറു, നദി-)കൾ",
+   "en": "the stream (brook, river-)s"
+  },
+  {
+   "verse": 89,
+   "ar": "خَٰلِدِينَ",
+   "ml": "നിത്യവാസികളായിട്ട്, ശാശ്വതൻമാരായിട്ട്",
+   "en": "as abiding residents, as everlasting ones"
+  },
+  {
+   "verse": 89,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 89,
+   "ar": "ذَٰلِكَ ٱلۡفَوۡزُ",
+   "ml": "അതത്രെ ഭാഗ്യം, അതു ഭാഗ്യമത്രെ",
+   "en": "that indeed is the good fortune, that is indeed the good fortune"
+  },
+  {
+   "verse": 89,
+   "ar": "ٱلۡعَظِيمُ",
+   "ml": "വമ്പിച്ച, മഹത്തായ,",
+   "en": "huge, great,"
+  },
+  {
+   "verse": 90,
+   "ar": "وَجَآءَ",
+   "ml": "വന്നു,വരുകയും ചെയ്തു",
+   "en": "came,and came"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلۡمُعَذِّرُونَ",
+   "ml": "ഒഴികഴിവ് സമർപ്പിക്കുന്ന (പറയുന്ന)വർ",
+   "en": "those who present (state) excuses"
+  },
+  {
+   "verse": 90,
+   "ar": "مِنَ ٱلۡأَعۡرَابِ",
+   "ml": "അഅ്റാബി (മരുഭൂവാസി)കളിൽ നിന്ന്",
+   "en": "from among the A'rabi (desert dweller)s"
+  },
+  {
+   "verse": 90,
+   "ar": "لِيُؤۡذَنَ",
+   "ml": "സമ്മതം നൽകപ്പെടുവാൻ വേണ്ടി",
+   "en": "so that permission might be given"
+  },
+  {
+   "verse": 90,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്, തങ്ങൾക്ക്",
+   "en": "to them, to themselves"
+  },
+  {
+   "verse": 90,
+   "ar": "وَقَعَدَ",
+   "ml": "ഇരിക്കു (ഇരുപ്പിലാകു) കയും ചെയ്തു",
+   "en": "and sat (stayed sitting)"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلَّذِينَ كَذَبُواْ",
+   "ml": "വ്യാജം പറഞ്ഞവർ",
+   "en": "those who told lies"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱللَّهَ وَرَسُولَهُۥ",
+   "ml": "അല്ലാഹുവിനോടും അവന്റെ റസൂലിനോടും",
+   "en": "to Allah and to His Rasul"
+  },
+  {
+   "verse": 90,
+   "ar": "سَيُصِيبُ",
+   "ml": "വഴിയെ ബാധിക്കും",
+   "en": "will befall in due course"
+  },
+  {
+   "verse": 90,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർക്ക്",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 90,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 90,
+   "ar": "عَذَابٌ أَلِيمٞ",
+   "ml": "വേദനയേറിയ ശിക്ഷ.",
+   "en": "a painful punishment."
+  }
+ ]
+}
