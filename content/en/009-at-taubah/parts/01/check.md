@@ -77,3 +77,28 @@ Checked on 2026-12-28 by an independent checker session, following TRANSLATING.m
 | പൗരാവകാശങ്ങൾ | — | civic rights |
 | ചെറിയ ഹജ്ജ് | al-hajj al-asghar | the small Hajj |
 | കപ്പം | — | tribute |
+
+## Terminology fix (2026-12-28)
+
+Aligned with the settled practice of earlier parts and the At-Tawbah part 02 check (corrections 1–2): കരാർ "pact", ഉടമ്പടി "covenant", സന്ധി "truce", നിശ്ചയം "settlement". Each Malayalam word checked on the page images (PDF pp. 2–10) and in the verses/words `ml`. Nothing else changed. intro.md has no such word (its "treated" is an unrelated verb) and needs no change.
+
+- v. 1 verse (കരാറു നടത്തിയിട്ടുള്ളവരോട്): "made a treaty" → "made a pact".
+- v. 4 verse (കരാറ് നടത്തിയിട്ടുള്ളവരൊഴികെ; അവരുടെ കരാറ്): "made a treaty" → "made a pact"; "fulfil their treaty" → "fulfil their pact".
+- v. 1 table عَٰهَدتُّم (കരാർ (ഉടമ്പടി) ചെയ്തവരോട്): "made an agreement (a treaty)" → "made a pact (a covenant)".
+- v. 4 table ٱلَّذِينَ عَٰهَدتُّم (കരാർ നടത്തിയിട്ടുള്ളവർ): "made a treaty" → "made a pact"; عَهۡدَهُمۡ (അവരുടെ കരാർ): "their treaty" → "their pact".
+- p. 1897 (സന്ധികൾ നടത്തി): "made treaties with them" → "made truces with them".
+- p. 1897 (പ്രസിദ്ധമായ ഹുദൈബിയാ സന്ധി): "the famous treaty of Hudaibiyyah" → "the famous Hudaibiyah truce" (spelling as part 02).
+- p. 1897 (ആ സന്ധി ×2; സന്ധി ലംഘനം): "That treaty" → "That truce"; "that treaty paved the way" → "that truce paved the way"; "a violation of the treaty" → "a violation of the truce".
+- p. 1897 (കരാറു ലംഘനങ്ങൾ): "violations of agreements" → "violations of pacts".
+- p. 1897 (കരാറു വ്യവസ്ഥകൾക്കും സന്ധിനിശ്ചയങ്ങൾക്കും): "agreement terms and treaty decisions" → "pact terms and truce settlements".
+- p. 1898 (സന്ധി നടത്തി അടങ്ങിയിരിക്കുവാനും): "to make a treaty and stay quiet" → "to make a truce and stay quiet".
+- p. 1899 (കരാറുകാർക്ക്): "the parties to agreements" → "the parties to pacts".
+- p. 1901 point (1) (കരാർ വ്യവസ്ഥകൾ): "The treaty terms" → "The pact terms".
+- p. 1901 point (3) (വല്ല കരാറും; കരാറിൽ): "some treaty in existence" → "some pact in existence"; "the term fixed in the treaty" → "the term fixed in the pact".
+- p. 1902 (1) (കരാർ നിലവിലില്ലാത്ത): "no treaty existed before" → "no pact existed before".
+- p. 1902 (2) (അവരുടെ കരാറു പൂർത്തിയാക്കിക്കൊടുക്കുക): "complete their treaty for them" → "complete their pact for them".
+- p. 1903 (കരാറു പ്രകാരം): "according to the treaty" → "according to the pact".
+- p. 1904 (കരാറുകളൊന്നും): "no treaties at all" → "no pacts at all".
+- p. 1905 (വല്ല കരാറും ആവശ്യപ്പെട്ടുകൊണ്ടോ): "requesting some treaty" → "requesting some pact".
+
+This closes part 02 check point 1 (part 01 alignment). `npm run check` passes.
