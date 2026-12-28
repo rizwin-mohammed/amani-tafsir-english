@@ -1,0 +1,712 @@
+{
+ "words": [
+  {
+   "verse": 7,
+   "ar": "كَيۡفَ يَكُونُ",
+   "ml": "എങ്ങിനെ ഉണ്ടായിരിക്കും, ഉണ്ടാകും",
+   "en": "how will there be, how will there come to be"
+  },
+  {
+   "verse": 7,
+   "ar": "لِلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകൾക്ക്",
+   "en": "for the mushriks"
+  },
+  {
+   "verse": 7,
+   "ar": "عَهۡدٌ",
+   "ml": "ഒരു കരാർ, വല്ല ഉടമ്പടിയും",
+   "en": "a pact, any covenant at all"
+  },
+  {
+   "verse": 7,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അടുക്കൽ",
+   "en": "with Allah"
+  },
+  {
+   "verse": 7,
+   "ar": "وَعِندَ رَسُولِهِۦٓ",
+   "ml": "അവന്റെ റസൂലിന്റെ അടുക്കലും",
+   "en": "and with His Rasul"
+  },
+  {
+   "verse": 7,
+   "ar": "إِلَّا ٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടരൊഴികെ, ഒരു കൂട്ടർക്കല്ലാതെ",
+   "en": "except any party, except for a party"
+  },
+  {
+   "verse": 7,
+   "ar": "عَٰهَدتُّمۡ",
+   "ml": "നിങ്ങൾ കരാർ (സന്ധി) നടത്തിയ",
+   "en": "with whom you made a pact (a truce)"
+  },
+  {
+   "verse": 7,
+   "ar": "عِندَ ٱلۡمَسۡجِدِ ٱلۡحَرَامِ",
+   "ml": "മസ്ജിദുൽ ഹറാമിന്റെ അടുക്കൽവെച്ചു",
+   "en": "at al-Masjid al-Haram"
+  },
+  {
+   "verse": 7,
+   "ar": "فَمَا ٱسۡتَقَٰمُواْ",
+   "ml": "എന്നാൽ അവർ ചൊവ്വിനു (നേർക്കുനേരെ) നിലകൊള്ളുമ്പോൾ",
+   "en": "but when they stand upright (straightforwardly)"
+  },
+  {
+   "verse": 7,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങളോട്",
+   "en": "towards you"
+  },
+  {
+   "verse": 7,
+   "ar": "فَٱسۡتَقِيمُواْ",
+   "ml": "നിങ്ങൾ (നിങ്ങളും) ചൊവ്വിനു നിലകൊള്ളുവിൻ",
+   "en": "stand upright (you too)"
+  },
+  {
+   "verse": 7,
+   "ar": "لَهُمۡ",
+   "ml": "അവരോട്",
+   "en": "towards them"
+  },
+  {
+   "verse": 7,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 7,
+   "ar": "يُحِبُّ",
+   "ml": "ഇഷ്ടപ്പെടുന്നു; സ്നേഹിക്കും",
+   "en": "loves; will love"
+  },
+  {
+   "verse": 7,
+   "ar": "ٱلۡمُتَّقِينَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവരെ.",
+   "en": "those who observe caution."
+  },
+  {
+   "verse": 8,
+   "ar": "كَيۡفَ",
+   "ml": "എങ്ങിനെയാണ്",
+   "en": "how is it"
+  },
+  {
+   "verse": 8,
+   "ar": "وَإِن يَظۡهَرُواْ",
+   "ml": "അവർ പ്രത്യക്ഷപ്പെടുന്ന (വിജയിക്കുന്ന) പക്ഷം",
+   "en": "in case they appear (win victory)"
+  },
+  {
+   "verse": 8,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ മേൽ, നിങ്ങളോട്",
+   "en": "over you, against you"
+  },
+  {
+   "verse": 8,
+   "ar": "لَا يَرۡقُبُواْ",
+   "ml": "അവർ കാത്തിരിക്കയില്ല, പ്രതീക്ഷിക്കുകയില്ല, കാത്തുസൂക്ഷിക്കുകയില്ല",
+   "en": "they will not wait, will not expect, will not keep"
+  },
+  {
+   "verse": 8,
+   "ar": "فِيكُمۡ",
+   "ml": "നിങ്ങളിൽ, നിങ്ങളെപ്പറ്റി",
+   "en": "in you, concerning you"
+  },
+  {
+   "verse": 8,
+   "ar": "إِلّٗا",
+   "ml": "കുടുംബബന്ധം, സഖ്യബന്ധം",
+   "en": "family bond, alliance bond"
+  },
+  {
+   "verse": 8,
+   "ar": "وَلَا ذِمَّةٗ",
+   "ml": "ബാധ്യതയും (ഉത്തരവാദിത്വവും) ഇല്ല",
+   "en": "nor obligation (nor responsibility)"
+  },
+  {
+   "verse": 8,
+   "ar": "يُرۡضُونَكُم",
+   "ml": "അവർ നിങ്ങളെ തൃപ്തിപ്പെടുത്തും",
+   "en": "they will satisfy you"
+  },
+  {
+   "verse": 8,
+   "ar": "بِأَفۡوَٰهِهِمۡ",
+   "ml": "അവരുടെ വായകൾ കൊണ്ട്",
+   "en": "with their mouths"
+  },
+  {
+   "verse": 8,
+   "ar": "وَتَأۡبَىٰ",
+   "ml": "വെറുക്കുക (വിസമ്മതിക്കുക- പ്രതികൂലിക്കുക) യും ചെയ്യും",
+   "en": "and will hate (refuse- oppose)"
+  },
+  {
+   "verse": 8,
+   "ar": "قُلُوبُهُمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 8,
+   "ar": "وَأَكۡثَرُهُمۡ",
+   "ml": "അവരിൽ അധികപേരും, അധികഭാഗവും",
+   "en": "most of them, the greater part of them"
+  },
+  {
+   "verse": 8,
+   "ar": "فَٰسِقُونَ",
+   "ml": "തോന്നിയവാസി (ധിക്കാരി) കളാണ്.",
+   "en": "are wayward (defiant) ones."
+  },
+  {
+   "verse": 9,
+   "ar": "ٱشۡتَرَوۡاْ",
+   "ml": "അവർ വാങ്ങി (പകരമെടുത്തു)",
+   "en": "they took (took in exchange)"
+  },
+  {
+   "verse": 9,
+   "ar": "بِـَٔايَٰتِ",
+   "ml": "ആയത്തുകൾക്ക്, ലക്ഷ്യദൃഷ്ടാന്തങ്ങൾക്ക് (പകരം)",
+   "en": "for the ayat, for the evidences and signs (in exchange)"
+  },
+  {
+   "verse": 9,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 9,
+   "ar": "ثَمَنٗا",
+   "ml": "വില",
+   "en": "a price"
+  },
+  {
+   "verse": 9,
+   "ar": "قَلِيلٗا",
+   "ml": "അൽപമായ",
+   "en": "small"
+  },
+  {
+   "verse": 9,
+   "ar": "فَصَدُّواْ",
+   "ml": "അങ്ങനെ (അതിനാൽ) അവർ തടഞ്ഞു",
+   "en": "thus (therefore) they barred"
+  },
+  {
+   "verse": 9,
+   "ar": "عَن سَبِيلِهِۦٓ",
+   "ml": "അവന്റെ മാർഗത്തിൽനിന്ന്",
+   "en": "from His way"
+  },
+  {
+   "verse": 9,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 9,
+   "ar": "سَآءَ",
+   "ml": "വളരെ മോശം, ചീത്ത",
+   "en": "very bad, evil"
+  },
+  {
+   "verse": 9,
+   "ar": "مَا كَانُواْ",
+   "ml": "അവർ ആയിരിക്കുന്നത്",
+   "en": "what they have been"
+  },
+  {
+   "verse": 9,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "പ്രവർത്തിക്കും.",
+   "en": "doing."
+  },
+  {
+   "verse": 10,
+   "ar": "لَا يَرۡقُبُونَ",
+   "ml": "അവർ കാത്തുസൂക്ഷിക്കുകയില്ല",
+   "en": "they will not keep"
+  },
+  {
+   "verse": 10,
+   "ar": "فِي مُؤۡمِنٍ",
+   "ml": "ഒരു സത്യവിശ്വാസിയിലും, സത്യവിശ്വാസിയെപ്പറ്റിയും",
+   "en": "in any believer, concerning any believer"
+  },
+  {
+   "verse": 10,
+   "ar": "إِلّٗا",
+   "ml": "കുടുംബ (സഖ്യ) ബന്ധം",
+   "en": "family (alliance) bond"
+  },
+  {
+   "verse": 10,
+   "ar": "وَلَا ذِمَّةٗ",
+   "ml": "(ഉത്തരവാദിത്വവും) ഇല്ല",
+   "en": "(nor responsibility)"
+  },
+  {
+   "verse": 10,
+   "ar": "وَأُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർ തന്നെ",
+   "en": "those people indeed"
+  },
+  {
+   "verse": 10,
+   "ar": "ٱلۡمُعۡتَدُونَ",
+   "ml": "അതിക്രമികൾ, അതിരുവിട്ടവർ.",
+   "en": "transgressors, those who have overstepped the limit."
+  },
+  {
+   "verse": 11,
+   "ar": "فَإِن تَابُواْ",
+   "ml": "എന്നാൽ (എനി) അവർ പശ്ചാത്തപിക്കുന്നപക്ഷം",
+   "en": "but (now) in case they repent"
+  },
+  {
+   "verse": 11,
+   "ar": "وَأَقَامُواْ",
+   "ml": "അവർ നിലനിറുത്തുകയും",
+   "en": "and they establish"
+  },
+  {
+   "verse": 11,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരം",
+   "en": "the prayer"
+  },
+  {
+   "verse": 11,
+   "ar": "وَءَاتَوُاْ",
+   "ml": "അവർ കൊടുക്കുക (നൽകുക) യും",
+   "en": "and they give (grant)"
+  },
+  {
+   "verse": 11,
+   "ar": "ٱلزَّكَوٰةَ",
+   "ml": "സക്കാത്ത്",
+   "en": "the zakat"
+  },
+  {
+   "verse": 11,
+   "ar": "فَإِخۡوَٰنُكُمۡ",
+   "ml": "എന്നാൽ നിങ്ങളുടെ സഹോദരങ്ങളാണ്",
+   "en": "then they are your brothers"
+  },
+  {
+   "verse": 11,
+   "ar": "فِي ٱلدِّينِ",
+   "ml": "മതത്തിൽ",
+   "en": "in religion"
+  },
+  {
+   "verse": 11,
+   "ar": "وَنُفَصِّلُ",
+   "ml": "നാം വിശദീകരിക്കുന്നു, വിവരിക്കുകയാണ്",
+   "en": "We explain in detail, We are describing"
+  },
+  {
+   "verse": 11,
+   "ar": "ٱلۡأٓيَٰتِ",
+   "ml": "ആയത്തുകളെ, ലക്ഷ്യ ദൃഷ്ടാന്തങ്ങൾ",
+   "en": "the ayat, the evidences and signs"
+  },
+  {
+   "verse": 11,
+   "ar": "لِقَوۡمٖ",
+   "ml": "ജനങ്ങൾക്കുവേണ്ടി",
+   "en": "for a people"
+  },
+  {
+   "verse": 11,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അവർ അറിയുന്നു.",
+   "en": "they know."
+  },
+  {
+   "verse": 12,
+   "ar": "وَإِن نَّكَثُوٓاْ",
+   "ml": "അവർ ലംഘിച്ചുവെങ്കിലോ",
+   "en": "and if they violated"
+  },
+  {
+   "verse": 12,
+   "ar": "أَيۡمَٰنَهُم",
+   "ml": "അവരുടെ സത്യ (ശപഥ)ങ്ങളെ",
+   "en": "their oaths (solemn oaths)"
+  },
+  {
+   "verse": 12,
+   "ar": "مِّنۢ بَعۡدِ",
+   "ml": "ശേഷമായി, പിന്നീട്",
+   "en": "after, later"
+  },
+  {
+   "verse": 12,
+   "ar": "عَهۡدِهِمۡ",
+   "ml": "അവരുടെ കരാറിന്റെ, ഉടമ്പടിയുടെ",
+   "en": "of their pact, of their covenant"
+  },
+  {
+   "verse": 12,
+   "ar": "وَطَعَنُواْ",
+   "ml": "അവർ കുത്തുക (കുത്തിപ്പറയുക) യും, കുറ്റം പറയുകയും",
+   "en": "and they stab (taunt), and find fault"
+  },
+  {
+   "verse": 12,
+   "ar": "فِي دِينِكُمۡ",
+   "ml": "നിങ്ങളുടെ മതത്തിൽ",
+   "en": "in your religion"
+  },
+  {
+   "verse": 12,
+   "ar": "فَقَٰتِلُوٓاْ",
+   "ml": "എന്നാൽ യുദ്ധം നടത്തുവിൻ",
+   "en": "then wage war"
+  },
+  {
+   "verse": 12,
+   "ar": "أَئِمَّةَ",
+   "ml": "നേതാക്കളോട്",
+   "en": "against the leaders"
+  },
+  {
+   "verse": 12,
+   "ar": "ٱلۡكُفۡرِ",
+   "ml": "അവിശ്വാസത്തിന്റെ",
+   "en": "of disbelief"
+  },
+  {
+   "verse": 12,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 12,
+   "ar": "لَآ أَيۡمَٰنَ",
+   "ml": "സത്യ (ശപഥ)ങ്ങൾ ഇല്ല",
+   "en": "there are no oaths (solemn oaths)"
+  },
+  {
+   "verse": 12,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 12,
+   "ar": "لَعَلَّهُمۡ",
+   "ml": "അവരായേക്കാം",
+   "en": "they may be"
+  },
+  {
+   "verse": 12,
+   "ar": "يَنتَهُونَ",
+   "ml": "വിരമിക്കും",
+   "en": "will desist"
+  },
+  {
+   "verse": 13,
+   "ar": "أَلَا تُقَٰتِلُونَ",
+   "ml": "നിങ്ങൾ യുദ്ധം ചെയ്യുന്നില്ലേ, ചെയ്തുകൂടേ",
+   "en": "will you not fight, can you not fight"
+  },
+  {
+   "verse": 13,
+   "ar": "قَوۡمٗا",
+   "ml": "ഒരു ജനതയോട്",
+   "en": "a people"
+  },
+  {
+   "verse": 13,
+   "ar": "نَّكَثُوٓاْ",
+   "ml": "അവർ ലംഘിച്ചു",
+   "en": "they violated"
+  },
+  {
+   "verse": 13,
+   "ar": "أَيۡمَٰنَهُمۡ",
+   "ml": "അവരുടെ ശപഥ (സത്യ)ങ്ങളെ",
+   "en": "their solemn oaths (oaths)"
+  },
+  {
+   "verse": 13,
+   "ar": "وَهَمُّواْ",
+   "ml": "അവർ ഉദ്ദേശിക്കുക (ശ്രമിക്കുക) യും ചെയ്തു",
+   "en": "and they intended (tried)"
+  },
+  {
+   "verse": 13,
+   "ar": "بِإِخۡرَاجِ",
+   "ml": "പുറത്താക്കുന്നതിന്",
+   "en": "to expel"
+  },
+  {
+   "verse": 13,
+   "ar": "ٱلرَّسُولِ",
+   "ml": "റസൂലിനെ",
+   "en": "the Rasul"
+  },
+  {
+   "verse": 13,
+   "ar": "وَهُم",
+   "ml": "അവരാകട്ടെ, അവരാണ്",
+   "en": "and they, it is they"
+  },
+  {
+   "verse": 13,
+   "ar": "بَدَءُوكُمۡ",
+   "ml": "നിങ്ങളോട് തുടങ്ങിയിരിക്കുന്നു, ആരംഭിച്ചത്",
+   "en": "have begun with you, who started"
+  },
+  {
+   "verse": 13,
+   "ar": "أَوَّلَ مَرَّةٍ",
+   "ml": "ഒന്നാം (ആദ്യ) പ്രാവശ്യം (ആദ്യംതന്നെ)",
+   "en": "the first (the earliest) time (at the very first)"
+  },
+  {
+   "verse": 13,
+   "ar": "أَتَخۡشَوۡنَهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ ഭയപ്പെടുകയാണോ, ഭയപ്പെടുന്നോ",
+   "en": "are you afraid of them, do you fear them"
+  },
+  {
+   "verse": 13,
+   "ar": "فَٱللَّهُ",
+   "ml": "എന്നാൽ അല്ലാഹു",
+   "en": "but Allah"
+  },
+  {
+   "verse": 13,
+   "ar": "أَحَقُّ",
+   "ml": "ഏറ്റം അർഹൻ",
+   "en": "is the most deserving"
+  },
+  {
+   "verse": 13,
+   "ar": "أَن تَخۡشَوۡهُ",
+   "ml": "അവനെ നിങ്ങൾ ഭയപ്പെടുവാൻ",
+   "en": "that you should fear Him"
+  },
+  {
+   "verse": 13,
+   "ar": "إِن كُنتُم",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 13,
+   "ar": "مُّؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾ",
+   "en": "believers"
+  },
+  {
+   "verse": 14,
+   "ar": "قَٰتِلُوهُمۡ",
+   "ml": "അവരോട് നിങ്ങൾ യുദ്ധം ചെയ്യുവിൻ",
+   "en": "fight them"
+  },
+  {
+   "verse": 14,
+   "ar": "يُعَذِّبۡهُمُ",
+   "ml": "അവരെ ശിക്ഷിക്കും",
+   "en": "will punish them"
+  },
+  {
+   "verse": 14,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 14,
+   "ar": "بِأَيۡدِيكُمۡ",
+   "ml": "നിങ്ങളുടെ കരങ്ങളാൽ",
+   "en": "by your hands"
+  },
+  {
+   "verse": 14,
+   "ar": "وَيُخۡزِهِمۡ",
+   "ml": "അവരെ അപമാനിക്കുക (വഷളാക്കുക) യും ചെയ്യും",
+   "en": "and will disgrace (humiliate) them"
+  },
+  {
+   "verse": 14,
+   "ar": "وَيَنصُرۡكُمۡ",
+   "ml": "നിങ്ങളെ അവൻ സഹായിക്കുകയും ചെയ്യും",
+   "en": "and He will help you"
+  },
+  {
+   "verse": 14,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ (എതിരിൽ)",
+   "en": "over (against) them"
+  },
+  {
+   "verse": 14,
+   "ar": "وَيَشۡفِ",
+   "ml": "അവൻ ശമനം നൽകുകയും ചെയ്യും",
+   "en": "and He will give relief"
+  },
+  {
+   "verse": 14,
+   "ar": "صُدُورَ",
+   "ml": "നെഞ്ചു (ഹൃദയം) കൾക്ക്",
+   "en": "to the breasts (hearts)"
+  },
+  {
+   "verse": 14,
+   "ar": "قَوۡمٖ مُّؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളായ ജനങ്ങളുടെ",
+   "en": "of a people who are believers"
+  },
+  {
+   "verse": 15,
+   "ar": "وَيُذۡهِبۡ",
+   "ml": "അവൻ നീക്കി (പോക്കി) കളയുകയും ചെയ്യും",
+   "en": "and He will take (remove) away"
+  },
+  {
+   "verse": 15,
+   "ar": "غَيۡظَ",
+   "ml": "ക്ലേശം, രോഷം, ക്രോധം",
+   "en": "the distress, the rage, the wrath"
+  },
+  {
+   "verse": 15,
+   "ar": "قُلُوبِهِمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങളുടെ",
+   "en": "of their hearts"
+  },
+  {
+   "verse": 15,
+   "ar": "وَيَتُوبُ ٱللَّهُ",
+   "ml": "അല്ലാഹു പശ്ചാത്താപം സ്വീകരിക്കുകയും ചെയ്യും",
+   "en": "and Allah will accept repentance"
+  },
+  {
+   "verse": 15,
+   "ar": "عَلَىٰ مَن يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവരുടെ",
+   "en": "of those whom He wills"
+  },
+  {
+   "verse": 15,
+   "ar": "وَٱللَّهُ عَلِيمٌ",
+   "ml": "അല്ലാഹു അറിയുന്നവനാണ്",
+   "en": "Allah is One who knows"
+  },
+  {
+   "verse": 15,
+   "ar": "حَكِيمٌ",
+   "ml": "അഗാധജ്ഞനാണ്.",
+   "en": "is Profoundly Knowing."
+  },
+  {
+   "verse": 16,
+   "ar": "أَمۡ",
+   "ml": "അതല്ല, അഥവാ, അതോ",
+   "en": "or else, or, or is it"
+  },
+  {
+   "verse": 16,
+   "ar": "حَسِبۡتُمۡ",
+   "ml": "നിങ്ങൾ കണക്കാക്കി (ഗണിച്ചു- കരുതി) യോ",
+   "en": "did you reckon (count- think)"
+  },
+  {
+   "verse": 16,
+   "ar": "أَن تُتۡرَكُواْ",
+   "ml": "നിങ്ങൾ വിടപ്പെടു (ഉപേക്ഷിക്കപ്പെടു) മെന്ന്",
+   "en": "that you will be let go (be left)"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَمَّا يَعۡلَمِ",
+   "ml": "അറിയാത്ത സ്ഥിതിക്ക്, അറിയാതെ",
+   "en": "while not knowing, without knowing"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلَّذِينَ جَٰهَدُواْ",
+   "ml": "സമരം ചെയ്തവരെ",
+   "en": "those who struggled"
+  },
+  {
+   "verse": 16,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَمۡ يَتَّخِذُواْ",
+   "ml": "അവർ ഉണ്ടാക്കിയിട്ടുമില്ല",
+   "en": "and they have not made"
+  },
+  {
+   "verse": 16,
+   "ar": "مِن دُونِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനു പുറമെ, അല്ലാഹുവിനെ കൂടാതെ",
+   "en": "apart from Allah, without Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَا رَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിനും (പുറമെ) ഇല്ല",
+   "en": "nor (apart from) His Rasul"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَا ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾക്കും (പുറമെ) ഇല്ല",
+   "en": "nor (apart from) the believers"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلِيجَةٗ",
+   "ml": "ഒരു രഹസ്യക്കൂട്ടുകെട്ട്, സ്വകാര്യബന്ധുവെ, ഉള്ളുകള്ളിക്കാരെ",
+   "en": "a secret alliance, a private intimate, insiders"
+  },
+  {
+   "verse": 16,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "خَبِيرُۢ",
+   "ml": "സൂക്ഷ്മമായി അറിയുന്നവനാണ്",
+   "en": "is One who knows minutely"
+  },
+  {
+   "verse": 16,
+   "ar": "بِمَا تَعۡمَلُونَ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കുന്നതിനെപ്പറ്റി",
+   "en": "about what you do"
+  }
+ ]
+}
