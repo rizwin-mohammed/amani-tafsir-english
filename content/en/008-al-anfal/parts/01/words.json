@@ -1,0 +1,598 @@
+{
+ "words": [
+  {
+   "verse": 1,
+   "ar": "يَسۡـَٔلُونَكَ",
+   "ml": "അവർ നിന്നോടു ചോദിക്കുന്നു",
+   "en": "they ask you"
+  },
+  {
+   "verse": 1,
+   "ar": "عَنِ ٱلۡأَنفَالِ",
+   "ml": "അൻഫാലിനെ (യുദ്ധ മുതലുകളെ) പ്പറ്റി",
+   "en": "about the Anfal (the spoils of war)"
+  },
+  {
+   "verse": 1,
+   "ar": "قُلِ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 1,
+   "ar": "ٱلۡأَنفَالُ",
+   "ml": "അൻഫാൽ, യുദ്ധ മുതലുകൾ",
+   "en": "the Anfal, the spoils of war"
+  },
+  {
+   "verse": 1,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിനാകുന്നു",
+   "en": "are for Allah"
+  },
+  {
+   "verse": 1,
+   "ar": "وَٱلرَّسُولِ",
+   "ml": "റസൂലിനുമാകുന്നു",
+   "en": "and are for the Rasul"
+  },
+  {
+   "verse": 1,
+   "ar": "فَٱتَّقُواْ ٱللَّهَ",
+   "ml": "അതിനാൽ അല്ലാഹുവിനെ സൂക്ഷിക്കുവിൻ",
+   "en": "therefore guard against Allah"
+  },
+  {
+   "verse": 1,
+   "ar": "وَأَصۡلِحُواْ",
+   "ml": "നന്നാക്കുകയും ചെയ്യുവിൻ, നന്നായിത്തീരുകയും ചെയ്യണം",
+   "en": "and set right, and you must also become good"
+  },
+  {
+   "verse": 1,
+   "ar": "ذَاتَ بَيۡنِكُمۡ",
+   "ml": "നിങ്ങൾക്കിടയിലുള്ളതു, നിങ്ങൾ തമ്മിൽ",
+   "en": "what is between you, between yourselves"
+  },
+  {
+   "verse": 1,
+   "ar": "وَأَطِيعُواْ ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ അനുസരിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and obey Allah"
+  },
+  {
+   "verse": 1,
+   "ar": "وَرَسُولَهُۥٓ",
+   "ml": "അവന്റെ റസൂലിനെയും",
+   "en": "and His Rasul"
+  },
+  {
+   "verse": 1,
+   "ar": "إِن كُنتُم",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 1,
+   "ar": "مُّؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾ",
+   "en": "believers"
+  },
+  {
+   "verse": 2,
+   "ar": "إِنَّمَا ٱلۡمُؤۡمِنُونَ",
+   "ml": "നിശ്ചയമായും സത്യവിശ്വാസികൾ",
+   "en": "surely the believers"
+  },
+  {
+   "verse": 2,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുകൂട്ടർ (തന്നെ - മാത്രം) ആകുന്നു",
+   "en": "are (indeed - only) those who"
+  },
+  {
+   "verse": 2,
+   "ar": "إِذَا ذُكِرَ",
+   "ml": "പറയ (പ്രസ്താവിക്ക - ഓർക്ക) പ്പെട്ടാൽ",
+   "en": "when it is said (stated - remembered)"
+  },
+  {
+   "verse": 2,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു(വിനെക്കുറിച്ചു)",
+   "en": "Allah (about Allah)"
+  },
+  {
+   "verse": 2,
+   "ar": "وَجِلَتۡ",
+   "ml": "നടുങ്ങും, പേടിക്കുന്നതാണു",
+   "en": "will tremble, will fear"
+  },
+  {
+   "verse": 2,
+   "ar": "قُلُوبُهُمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 2,
+   "ar": "وَإِذَا تُلِيَتۡ",
+   "ml": "പാരായണം ചെയ്യ (ഓതിക്കേൾപ്പിക്ക) പ്പെട്ടാൽ",
+   "en": "and when it is recited (recited for hearing)"
+  },
+  {
+   "verse": 2,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവർക്കു, അവരുടെ മേൽ",
+   "en": "to them, upon them"
+  },
+  {
+   "verse": 2,
+   "ar": "ءَايَٰتُهُۥ",
+   "ml": "അവന്റെ ആയത്തു (ലക്‌ഷ്യം - ദൃഷ്ടാന്തം - സൂക്തം) കൾ",
+   "en": "His ayat (evidence - sign - verse)s"
+  },
+  {
+   "verse": 2,
+   "ar": "زَادَتۡهُمۡ",
+   "ml": "അതു (അവ) അവർക്കു വർദ്ധിപ്പിക്കും",
+   "en": "it (they) will increase for them"
+  },
+  {
+   "verse": 2,
+   "ar": "إِيمَٰنٗا",
+   "ml": "വിശ്വാസത്തെ",
+   "en": "faith"
+  },
+  {
+   "verse": 2,
+   "ar": "وَعَلَىٰ رَبِّهِمۡ",
+   "ml": "തങ്ങളുടെ റബ്ബിന്റെ മേൽ",
+   "en": "and upon their Rabb"
+  },
+  {
+   "verse": 2,
+   "ar": "يَتَوَكَّلُونَ",
+   "ml": "അവർ തവക്കലാക്കുന്നതാണ്, ഭരമേൽപ്പിക്കുകയും ചെയ്യും",
+   "en": "they will make tawakkul, and will rely"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلَّذِينَ يُقِيمُونَ",
+   "ml": "നിലനിറുത്തിപ്പോരുന്നവർ",
+   "en": "those who keep up"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരത്തെ",
+   "en": "the prayer"
+  },
+  {
+   "verse": 3,
+   "ar": "وَمِمَّا رَزَقۡنَٰهُمۡ",
+   "ml": "അവർക്കു നാം നൽകിയതിൽനിന്നും",
+   "en": "and from what We have given them"
+  },
+  {
+   "verse": 3,
+   "ar": "يُنفِقُونَ",
+   "ml": "അവർ ചിലവഴിക്കും",
+   "en": "they will spend"
+  },
+  {
+   "verse": 4,
+   "ar": "أُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർ (അവർ) തന്നെ",
+   "en": "those people (they) indeed"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱلۡمُؤۡمِنُونَ",
+   "ml": "സത്യവിശ്വാസികൾ",
+   "en": "the believers"
+  },
+  {
+   "verse": 4,
+   "ar": "حَقّٗا",
+   "ml": "യഥാർത്ഥ, സത്യമായും",
+   "en": "true, in truth"
+  },
+  {
+   "verse": 4,
+   "ar": "لَّهُمۡ",
+   "ml": "അവർക്കുണ്ടു, ഉണ്ടായിരിക്കും",
+   "en": "for them there is, there will be"
+  },
+  {
+   "verse": 4,
+   "ar": "دَرَجَٰتٌ",
+   "ml": "പല പദവികളും",
+   "en": "many ranks"
+  },
+  {
+   "verse": 4,
+   "ar": "عِندَ رَبِّهِمۡ",
+   "ml": "തങ്ങളുടെ റബ്ബിന്റെ അടുക്കൽ",
+   "en": "with their Rabb"
+  },
+  {
+   "verse": 4,
+   "ar": "وَمَغۡفِرَةٞ",
+   "ml": "പാപമോചനവും",
+   "en": "and forgiveness of sins"
+  },
+  {
+   "verse": 4,
+   "ar": "وَرِزۡقٞ",
+   "ml": "ഉപജീവനവും, ആഹാരവും",
+   "en": "and livelihood, and food"
+  },
+  {
+   "verse": 4,
+   "ar": "كَرِيمٞ",
+   "ml": "മാന്യമായ",
+   "en": "honourable"
+  },
+  {
+   "verse": 5,
+   "ar": "كَمَآ أَخۡرَجَكَ",
+   "ml": "നിന്നെ പുറപ്പെടുവിച്ചതുപോലെ",
+   "en": "just as He brought you out"
+  },
+  {
+   "verse": 5,
+   "ar": "رَبُّكَ",
+   "ml": "നിന്റെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 5,
+   "ar": "مِنۢ بَيۡتِكَ",
+   "ml": "നിന്റെ വീട്ടിൽ നിന്നു",
+   "en": "from your house"
+  },
+  {
+   "verse": 5,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "ന്യായത്തോടെ, ന്യായപ്രകാരം, കാര്യസമേതം",
+   "en": "with right, according to right, together with a (rightful) matter"
+  },
+  {
+   "verse": 5,
+   "ar": "وَإِنَّ فَرِيقٗا",
+   "ml": "നിശ്ചയമായും ഒരു കൂട്ടം (സംഘം) ആകട്ടെ (ആയിരിക്കെ)",
+   "en": "and surely a group (band), for its part (while it was)"
+  },
+  {
+   "verse": 5,
+   "ar": "مِّنَ ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളിൽനിന്നു",
+   "en": "from among the believers"
+  },
+  {
+   "verse": 5,
+   "ar": "لَكَٰرِهُونَ",
+   "ml": "അതൃപ്തർ (വെറുക്കുന്നവർ) തന്നെ(യായിരുന്നു)",
+   "en": "ones discontented (ones who dislike) indeed (were)"
+  },
+  {
+   "verse": 6,
+   "ar": "يُجَٰدِلُونَكَ",
+   "ml": "അവർ നിന്നോട് തർക്കം നടത്തിയിരുന്നു, തർക്കിച്ചുകൊണ്ടു, തർക്കിക്കുന്നു",
+   "en": "they were carrying on a dispute with you, disputing, they dispute"
+  },
+  {
+   "verse": 6,
+   "ar": "فِي ٱلۡحَقِّ",
+   "ml": "കാര്യ (ന്യായമായ) ത്തിൽ",
+   "en": "about the (rightful) matter"
+  },
+  {
+   "verse": 6,
+   "ar": "بَعۡدَ",
+   "ml": "ശേഷം",
+   "en": "after"
+  },
+  {
+   "verse": 6,
+   "ar": "مَا تَبَيَّنَ",
+   "ml": "അതു വ്യക്തമായി (വെളിവായി) ത്തീർന്നതിന്റെ",
+   "en": "of its having become clear (manifest)"
+  },
+  {
+   "verse": 6,
+   "ar": "كَأَنَّمَا يُسَاقُونَ",
+   "ml": "അവർ തെളിക്കപ്പെടുന്നുവെന്നപോലെ",
+   "en": "as though they are being driven"
+  },
+  {
+   "verse": 6,
+   "ar": "إِلَى ٱلۡمَوۡتِ",
+   "ml": "മരണത്തിലേക്കു",
+   "en": "to death"
+  },
+  {
+   "verse": 6,
+   "ar": "وَهُمۡ",
+   "ml": "അവർ, അവരായിരിക്കെ",
+   "en": "they, while they are"
+  },
+  {
+   "verse": 6,
+   "ar": "يَنظُرُونَ",
+   "ml": "നോക്കുന്നു (കാണുന്നു)",
+   "en": "are looking (seeing)"
+  },
+  {
+   "verse": 7,
+   "ar": "وَإِذۡ يَعِدُكُمُ",
+   "ml": "നിങ്ങളോടു വാഗ്ദാനം (വാഗ്ദത്തം) ചെയ്യുമ്പോൾ, ചെയ്തിരുന്ന സന്ദർഭം",
+   "en": "when He makes a promise (pledge) to you, the occasion when He was making"
+  },
+  {
+   "verse": 7,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 7,
+   "ar": "إِحۡدَى",
+   "ml": "ഒന്നു",
+   "en": "one"
+  },
+  {
+   "verse": 7,
+   "ar": "ٱلطَّآئِفَتَيۡنِ",
+   "ml": "രണ്ടു സംഘ (കൂട്ടവിഭാഗ) ത്തിൽ",
+   "en": "of the two groups (parties - divisions)"
+  },
+  {
+   "verse": 7,
+   "ar": "أَنَّهَا",
+   "ml": "അതാകുന്നു (ആയിരിക്കും) എന്നു",
+   "en": "that it is (will be)"
+  },
+  {
+   "verse": 7,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്കു",
+   "en": "yours"
+  },
+  {
+   "verse": 7,
+   "ar": "وَتَوَدُّونَ",
+   "ml": "നിങ്ങൾ മോഹിക്കുക (ഇഷ്ടപ്പെടുക - ആഗ്രഹിക്കുക) യും ചെയ്തിരുന്നു (ചെയ്യുന്നു)",
+   "en": "and you were also longing (liking - desiring) (are longing)"
+  },
+  {
+   "verse": 7,
+   "ar": "أَنَّ غَيۡرَ",
+   "ml": "അല്ലാത്തതു എന്നു",
+   "en": "that the one that is not"
+  },
+  {
+   "verse": 7,
+   "ar": "ذَاتِ ٱلشَّوۡكَةِ",
+   "ml": "ശക്തി (ബലം) ഉള്ളതു",
+   "en": "the one possessed of strength (power)"
+  },
+  {
+   "verse": 7,
+   "ar": "تَكُونُ",
+   "ml": "ആയിരിക്കണം (എന്നു)",
+   "en": "should be (that)"
+  },
+  {
+   "verse": 7,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്കു",
+   "en": "yours"
+  },
+  {
+   "verse": 7,
+   "ar": "وَيُرِيدُ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഉദ്ദേശിക്കുകയും ചെയ്തിരുന്നു (ചെയ്യുന്നു)",
+   "en": "and Allah was also intending (is intending)"
+  },
+  {
+   "verse": 7,
+   "ar": "أَن يُحِقَّ",
+   "ml": "യഥാർത്ഥമാക്കു (യഥാർത്ഥവൽക്കരിക്കു) വാൻ",
+   "en": "to make real (to realise)"
+  },
+  {
+   "verse": 7,
+   "ar": "ٱلۡحَقَّ",
+   "ml": "യഥാർത്ഥത്തെ",
+   "en": "the reality"
+  },
+  {
+   "verse": 7,
+   "ar": "بِكَلِمَٰتِهِۦ",
+   "ml": "അവന്റെ വാക്കു (വാക്യം - കൽപന) കൾ മൂലം",
+   "en": "by His word (sentence - command)s"
+  },
+  {
+   "verse": 7,
+   "ar": "وَيَقۡطَعَ",
+   "ml": "മുറിക്കു (അറുക്കു) വാനും",
+   "en": "and to cut (to sever)"
+  },
+  {
+   "verse": 7,
+   "ar": "دَابِرَ",
+   "ml": "മൂടു, പിൻപുറം",
+   "en": "the root, the hind part"
+  },
+  {
+   "verse": 7,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ",
+   "en": "of the disbelievers"
+  },
+  {
+   "verse": 8,
+   "ar": "لِيُحِقَّ",
+   "ml": "യഥാർത്ഥമാക്കുവാൻ (യഥാർത്ഥമായി പുലർത്തുവാൻ വേണ്ടിയാണു",
+   "en": "to make real (it is in order to fulfil as real"
+  },
+  {
+   "verse": 8,
+   "ar": "ٱلۡحَقَّ",
+   "ml": "യഥാർത്ഥ (കാര്യ -സത്യ) ത്തെ",
+   "en": "the reality (matter - truth)"
+  },
+  {
+   "verse": 8,
+   "ar": "وَيُبۡطِلَ",
+   "ml": "അയഥാർത്ഥീകരിക്കുവാനും, വിഫലമാക്കുവാനും",
+   "en": "and to make unreal, and to make vain"
+  },
+  {
+   "verse": 8,
+   "ar": "ٱلۡبَٰطِلَ",
+   "ml": "നിരർത്ഥമായതിനെ, അയഥാർത്ഥ്യം",
+   "en": "that which is meaningless, unreality"
+  },
+  {
+   "verse": 8,
+   "ar": "وَلَوۡ كَرِهَ",
+   "ml": "വെറുത്താലും (അനിഷ്ടപ്പെട്ടാലും) ശരി",
+   "en": "even if they dislike (are displeased)"
+  },
+  {
+   "verse": 8,
+   "ar": "ٱلۡمُجۡرِمُونَ",
+   "ml": "കുറ്റവാളികൾ",
+   "en": "the guilty"
+  },
+  {
+   "verse": 9,
+   "ar": "إِذۡ تَسۡتَغِيثُونَ",
+   "ml": "നിങ്ങൾ സഹായം (ഉതവി) തേടിയിരുന്ന സന്ദർഭം",
+   "en": "the occasion when you were seeking help (aid)"
+  },
+  {
+   "verse": 9,
+   "ar": "رَبَّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിനോടു",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 9,
+   "ar": "فَٱسۡتَجَابَ",
+   "ml": "എന്നിട്ടു (അപ്പോൾ) അവൻ ഉത്തരം നൽകി",
+   "en": "and then (thereupon) He gave answer"
+  },
+  {
+   "verse": 9,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്കു",
+   "en": "to you"
+  },
+  {
+   "verse": 9,
+   "ar": "أَنِّي",
+   "ml": "ഞാൻ എന്നു",
+   "en": "that I"
+  },
+  {
+   "verse": 9,
+   "ar": "مُمِدُّكُم",
+   "ml": "നിങ്ങൾക്കു സഹായം നൽകുന്ന (നിങ്ങളെ പോഷിപ്പിക്കുന്ന) വനാണു",
+   "en": "am One who gives you help (who nourishes you)"
+  },
+  {
+   "verse": 9,
+   "ar": "بِأَلۡفٖ",
+   "ml": "ആയിരം കൊണ്ടു",
+   "en": "with a thousand"
+  },
+  {
+   "verse": 9,
+   "ar": "مِّنَ ٱلۡمَلَـٰٓئِكَةِ",
+   "ml": "മലക്കുകളിൽനിന്നു",
+   "en": "from among the angels"
+  },
+  {
+   "verse": 9,
+   "ar": "مُرۡدِفِينَ",
+   "ml": "തുടരെ (ഒന്നിനു പിന്നാലെ ഒന്നായി) വരുന്നതായ",
+   "en": "that come in succession (one after another)"
+  },
+  {
+   "verse": 10,
+   "ar": "وَمَا جَعَلَهُ",
+   "ml": "അതിനെ ആക്കിയിട്ടില്ല",
+   "en": "and He has not made it"
+  },
+  {
+   "verse": 10,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 10,
+   "ar": "إِلَّا بُشۡرَىٰ",
+   "ml": "സന്തോഷവാർത്തയല്ലാതെ",
+   "en": "except as good news"
+  },
+  {
+   "verse": 10,
+   "ar": "وَلِتَطۡمَئِنَّ",
+   "ml": "സമാധാനമടയുവാൻ വേണ്ടിയുമാണു",
+   "en": "and it is also in order to attain tranquillity"
+  },
+  {
+   "verse": 10,
+   "ar": "بِهِۦ",
+   "ml": "അതുമൂലം, അതിനാൽ",
+   "en": "through it, by it"
+  },
+  {
+   "verse": 10,
+   "ar": "قُلُوبُكُمۡ",
+   "ml": "നിങ്ങളുടെ ഹൃദയങ്ങൾ",
+   "en": "your hearts"
+  },
+  {
+   "verse": 10,
+   "ar": "وَمَا ٱلنَّصۡرُ",
+   "ml": "സഹായം അല്ല (ഇല്ല) താനും",
+   "en": "and help is not (there is not), moreover"
+  },
+  {
+   "verse": 10,
+   "ar": "إِلَّا مِنۡ عِندِ",
+   "ml": "പക്കൽ നിന്നല്ലാതെ",
+   "en": "except from the presence"
+  },
+  {
+   "verse": 10,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 10,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 10,
+   "ar": "عَزِيزٌ",
+   "ml": "പ്രതാപശാലിയാകുന്നു",
+   "en": "is Majestic"
+  },
+  {
+   "verse": 10,
+   "ar": "حَكِيمٌ",
+   "ml": "അഗാധജ്ഞനാണു, യുക്തിമാനായ",
+   "en": "is Profoundly Knowing, Sagacious"
+  }
+ ]
+}
