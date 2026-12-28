@@ -1,0 +1,820 @@
+{
+ "words": [
+  {
+   "verse": 54,
+   "ar": "إِنَّ رَبَّكُمُ",
+   "ml": "നിശ്ചയമായും നിങ്ങളുടെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلَّذِي خَلَقَ",
+   "ml": "സൃഷ്ടിച്ച",
+   "en": "who created"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളെ",
+   "en": "the heavens"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱلۡأَرۡضَ",
+   "ml": "ഭൂമിയെയും",
+   "en": "and the earth"
+  },
+  {
+   "verse": 54,
+   "ar": "فِي سِتَّةِ",
+   "ml": "ആറിലായി",
+   "en": "in six"
+  },
+  {
+   "verse": 54,
+   "ar": "أَيَّامٖ",
+   "ml": "ദിവസങ്ങൾ",
+   "en": "days"
+  },
+  {
+   "verse": 54,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ",
+   "en": "then"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱسۡتَوَىٰ",
+   "ml": "അവൻ ആരോഹണം ചെയ്തു, ആസനസ്ഥനായി",
+   "en": "He ascended, He became seated"
+  },
+  {
+   "verse": 54,
+   "ar": "عَلَى ٱلۡعَرۡشِ",
+   "ml": "അർശിൽ, സിംഹാസനത്തിന്മേൽ",
+   "en": "upon the 'Arsh, upon the throne"
+  },
+  {
+   "verse": 54,
+   "ar": "يُغۡشِي",
+   "ml": "അവൻ മൂടുന്നു, മൂടിയിടുന്നു",
+   "en": "He covers, He puts a covering over"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلَّيۡلَ",
+   "ml": "രാത്രിയെ (രാവിനെക്കൊണ്ട്)",
+   "en": "the night (with the night)"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلنَّهَارَ",
+   "ml": "പകലിന്, പകലിനെ",
+   "en": "over the day, the day"
+  },
+  {
+   "verse": 54,
+   "ar": "يَطۡلُبُهُۥ",
+   "ml": "അത് അതിനെതേടിക്കൊണ്ട്",
+   "en": "it seeking it"
+  },
+  {
+   "verse": 54,
+   "ar": "حَثِيثٗا",
+   "ml": "ദ്രുതഗതിയിൽ, ബദ്ധപ്പെട്ടുകൊണ്ട്, വേഗമായി",
+   "en": "in swift motion, hurrying, quickly"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱلشَّمۡسَ",
+   "ml": "സൂര്യനെയും",
+   "en": "and the sun"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱلۡقَمَرَ",
+   "ml": "ചന്ദ്രനെയും",
+   "en": "and the moon"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱلنُّجُومَ",
+   "ml": "നക്ഷത്രങ്ങളെയും",
+   "en": "and the stars"
+  },
+  {
+   "verse": 54,
+   "ar": "مُسَخَّرَٰتِۭ",
+   "ml": "വിധേയമാക്ക (നിയന്ത്രിക്ക)പ്പെട്ടതായിക്കൊണ്ട്",
+   "en": "being made subject (being controlled)"
+  },
+  {
+   "verse": 54,
+   "ar": "بِأَمۡرِهِۦٓ",
+   "ml": "അവന്റെ കൽപനക്ക്, ആജ്ഞപ്രകാരം",
+   "en": "to His command, by His order"
+  },
+  {
+   "verse": 54,
+   "ar": "أَلَا",
+   "ml": "അല്ലാ-അറിയുക",
+   "en": "nay-know"
+  },
+  {
+   "verse": 54,
+   "ar": "لَهُ",
+   "ml": "അവന്നാണ്, അവന്റേതാണ്",
+   "en": "is for Him, is His"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلۡخَلۡقُ",
+   "ml": "സൃഷ്ടിപ്പ്, സൃഷ്ടി",
+   "en": "creation, creating"
+  },
+  {
+   "verse": 54,
+   "ar": "وَٱلۡأَمۡرُ",
+   "ml": "കൽപനയും",
+   "en": "and command"
+  },
+  {
+   "verse": 54,
+   "ar": "تَبَارَكَ",
+   "ml": "നന്മ (മഹത്വം-മേന്മ-ഗുണം) ഏറിയിരിക്കുന്നു (അധികരിച്ചവനാണ്)",
+   "en": "goodness (majesty-excellence-virtue) is abundant (is one who has increased)"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 54,
+   "ar": "رَبُّ ٱلۡعَٰلَمِينَ",
+   "ml": "ലോകരുടെ (ലോക) രക്ഷിതാവായ",
+   "en": "who is the Lord of the worlds (of the world)"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱدۡعُواْ",
+   "ml": "നിങ്ങൾ വിളിക്കുവിൻ, പ്രാർത്ഥിക്കുവിൻ",
+   "en": "call, pray"
+  },
+  {
+   "verse": 55,
+   "ar": "رَبَّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിനെ",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 55,
+   "ar": "تَضَرُّعٗا",
+   "ml": "താഴ്മ(ഭക്തി) കാട്ടിക്കൊണ്ട്",
+   "en": "showing humility (devotion)"
+  },
+  {
+   "verse": 55,
+   "ar": "وَخُفۡيَةً",
+   "ml": "മറഞ്ഞുകൊണ്ടും, സ്വകാര്യ (രഹസ്യ)മായും",
+   "en": "and hidden, and privately (secretly)"
+  },
+  {
+   "verse": 55,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അവൻ",
+   "en": "surely He"
+  },
+  {
+   "verse": 55,
+   "ar": "لَا يُحِبُّ",
+   "ml": "അവൻ ഇഷ്ടപ്പെടുകയില്ല",
+   "en": "He does not like"
+  },
+  {
+   "verse": 55,
+   "ar": "ٱلۡمُعۡتَدِينَ",
+   "ml": "അതിരുവിടുന്നവരെ",
+   "en": "those who overstep the bounds"
+  },
+  {
+   "verse": 56,
+   "ar": "وَلَا تُفۡسِدُواْ",
+   "ml": "നിങ്ങൾ നാശം (കുഴപ്പം) ഉണ്ടാക്കുകയും അരുത്",
+   "en": "and do not cause corruption (mischief)"
+  },
+  {
+   "verse": 56,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the earth"
+  },
+  {
+   "verse": 56,
+   "ar": "بَعۡدَ إِصۡلَٰحِهَا",
+   "ml": "അതിനെ നന്നാക്കിയതിനു (പരിഷ്കരണത്തിന്) ശേഷം",
+   "en": "after the setting right of it (after its reform)"
+  },
+  {
+   "verse": 56,
+   "ar": "وَٱدۡعُوهُ",
+   "ml": "അവനെ നിങ്ങൾ വിളിക്കുക (പ്രാർത്ഥിക്കുക)യും ചെയ്യുവിൻ",
+   "en": "and call (pray to) Him"
+  },
+  {
+   "verse": 56,
+   "ar": "خَوۡفٗا",
+   "ml": "ഭയപ്പെട്ടുകൊണ്ട്",
+   "en": "fearing"
+  },
+  {
+   "verse": 56,
+   "ar": "وَطَمَعًا",
+   "ml": "മോഹിച്ചുകൊണ്ടും",
+   "en": "and longing"
+  },
+  {
+   "verse": 56,
+   "ar": "إِنَّ رَحۡمَتَ",
+   "ml": "നിശ്ചയമായും കാരുണ്യം",
+   "en": "surely the mercy"
+  },
+  {
+   "verse": 56,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 56,
+   "ar": "قَرِيبٞ",
+   "ml": "അടുത്തതാണ്, സമീപമാകുന്നു",
+   "en": "is near, is close"
+  },
+  {
+   "verse": 56,
+   "ar": "مِّنَ ٱلۡمُحۡسِنِينَ",
+   "ml": "സുകൃതവാന്മാരോട്",
+   "en": "to those who do good"
+  },
+  {
+   "verse": 57,
+   "ar": "وَهُوَ",
+   "ml": "അവനത്രെ",
+   "en": "it is He indeed"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلَّذِي يُرۡسِلُ",
+   "ml": "അയക്കുന്നവൻ",
+   "en": "the one who sends"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلرِّيَٰحَ",
+   "ml": "കാറ്റുകളെ",
+   "en": "the winds"
+  },
+  {
+   "verse": 57,
+   "ar": "بُشۡرَۢا",
+   "ml": "സന്തോഷവാർത്തയായിട്ട്",
+   "en": "as good news"
+  },
+  {
+   "verse": 57,
+   "ar": "بَيۡنَ يَدَيۡ",
+   "ml": "മുമ്പിൽ",
+   "en": "ahead of"
+  },
+  {
+   "verse": 57,
+   "ar": "رَحۡمَتِهِۦ",
+   "ml": "അവന്റെ കാരുണ്യത്തിന്റെ",
+   "en": "His mercy"
+  },
+  {
+   "verse": 57,
+   "ar": "حَتَّىٰٓ",
+   "ml": "വരെ (അങ്ങനെ-ഇതുവരെ)",
+   "en": "until (so-up to this)"
+  },
+  {
+   "verse": 57,
+   "ar": "إِذَآ أَقَلَّتۡ",
+   "ml": "അതു പൊന്തിച്ചാൽ, വഹിച്ചാൽ",
+   "en": "when it lifts up, when it carries"
+  },
+  {
+   "verse": 57,
+   "ar": "سَحَابٗا",
+   "ml": "മേഘത്തെ",
+   "en": "cloud"
+  },
+  {
+   "verse": 57,
+   "ar": "ثِقَالٗا",
+   "ml": "ഘനപ്പെട്ട, ഭാരമുള്ള",
+   "en": "dense, heavy"
+  },
+  {
+   "verse": 57,
+   "ar": "سُقۡنَٰهُ",
+   "ml": "അതിനെ നാം തെളിക്കുന്നു, നയിക്കുകയായി",
+   "en": "We drive it, We led (it)"
+  },
+  {
+   "verse": 57,
+   "ar": "لِبَلَدٖ",
+   "ml": "രാജ്യത്തേക്ക്, നാട്ടിലേക്ക്",
+   "en": "to a country, to a land"
+  },
+  {
+   "verse": 57,
+   "ar": "مَّيِّتٖ",
+   "ml": "ചത്ത (നിർജ്ജീവമായ)",
+   "en": "dead (lifeless)"
+  },
+  {
+   "verse": 57,
+   "ar": "فَأَنزَلۡنَا بِهِ",
+   "ml": "എന്നിട്ട് അതിൽ നാം ഇറക്കും, ഇറക്കുകയായി",
+   "en": "then We send down in it, We sent down"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلۡمَآءَ",
+   "ml": "വെള്ളം, ജലം",
+   "en": "water, water"
+  },
+  {
+   "verse": 57,
+   "ar": "فَأَخۡرَجۡنَا",
+   "ml": "എന്നിട്ട് നാം പുറപ്പെടുവിക്കും (ഉൽപാദിപ്പിക്കും)",
+   "en": "then We bring forth (We produce)"
+  },
+  {
+   "verse": 57,
+   "ar": "بِهِۦ",
+   "ml": "അതുമൂലം, അതുകൊണ്ട്",
+   "en": "by means of it, with it"
+  },
+  {
+   "verse": 57,
+   "ar": "مِن كُلِّ",
+   "ml": "എല്ലാറ്റിൽ നിന്നും",
+   "en": "from all"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلثَّمَرَٰتِ",
+   "ml": "ഫലവർഗങ്ങൾ, കായ്കനികൾ",
+   "en": "kinds of fruit, fruits and produce"
+  },
+  {
+   "verse": 57,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അതുപോലെ, അപ്രകാരം",
+   "en": "like that, in that manner"
+  },
+  {
+   "verse": 57,
+   "ar": "نُخۡرِجُ",
+   "ml": "നാം പുറപ്പെടുവിക്കുന്നു, വെളിക്കു വരുത്തും",
+   "en": "We bring forth, We will bring out"
+  },
+  {
+   "verse": 57,
+   "ar": "ٱلۡمَوۡتَىٰ",
+   "ml": "മരണപ്പെട്ടവരെ, നിർജ്ജീവമായവരെ",
+   "en": "the dead, the lifeless"
+  },
+  {
+   "verse": 57,
+   "ar": "لَعَلَّكُمۡ تَذَكَّرُونَ",
+   "ml": "നിങ്ങൾ ഉറ്റാലോചിച്ചേക്കാം",
+   "en": "you may reflect intently"
+  },
+  {
+   "verse": 58,
+   "ar": "وَٱلۡبَلَدُ",
+   "ml": "രാജ്യം, നാട്",
+   "en": "the country, the land"
+  },
+  {
+   "verse": 58,
+   "ar": "ٱلطَّيِّبُ",
+   "ml": "നല്ല, വിശിഷ്ടമായ, പരിശുദ്ധമായ, മെച്ചപെട്ട",
+   "en": "good, excellent, pure, better"
+  },
+  {
+   "verse": 58,
+   "ar": "يَخۡرُجُ",
+   "ml": "പുറപ്പെടും, വെളിക്കുവരുന്നു",
+   "en": "comes forth, comes out"
+  },
+  {
+   "verse": 58,
+   "ar": "نَبَاتُهُۥ",
+   "ml": "അതിലെ സസ്യം, ചെടികൾ (വിള-കൃഷി)",
+   "en": "its vegetation, plants (crops-cultivation)"
+  },
+  {
+   "verse": 58,
+   "ar": "بِإِذۡنِ",
+   "ml": "ഉത്തരവു (അനുമതി)കൊണ്ട്",
+   "en": "by the order (permission)"
+  },
+  {
+   "verse": 58,
+   "ar": "رَبِّهِۦ",
+   "ml": "അതിന്റെ റബ്ബിന്റെ",
+   "en": "of its Rabb"
+  },
+  {
+   "verse": 58,
+   "ar": "وَٱلَّذِي خَبُثَ",
+   "ml": "ചീത്തയായ (ദുഷിച്ച)താകട്ടെ",
+   "en": "as for that which is bad (corrupted)"
+  },
+  {
+   "verse": 58,
+   "ar": "لَا يَخۡرُجُ",
+   "ml": "പുറത്തുവരികയില്ല",
+   "en": "does not come out"
+  },
+  {
+   "verse": 58,
+   "ar": "إِلَّا نَكِدٗا",
+   "ml": "അൽപമായി (മോശമായി-ഞെരുങ്ങിയതായി)ട്ടല്ലാതെ",
+   "en": "except scantily (poorly-stunted)"
+  },
+  {
+   "verse": 58,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം, ഇതുപോലെ",
+   "en": "thus, like this"
+  },
+  {
+   "verse": 58,
+   "ar": "نُصَرِّفُ",
+   "ml": "നാം വിവിധ രൂപത്തിൽ വിവരിക്കുന്നു",
+   "en": "We describe in various forms"
+  },
+  {
+   "verse": 58,
+   "ar": "ٱلۡأٓيَٰتِ",
+   "ml": "ദൃഷ്ടാന്ത(ലക്ഷ്യ)ങ്ങളെ",
+   "en": "the signs (evidences)"
+  },
+  {
+   "verse": 58,
+   "ar": "لِقَوۡمٖ",
+   "ml": "ജനങ്ങൾക്കുവേണ്ടി",
+   "en": "for people"
+  },
+  {
+   "verse": 58,
+   "ar": "يَشۡكُرُونَ",
+   "ml": "അവർ നന്ദി കാണിക്കുന്നു",
+   "en": "they show thanks"
+  },
+  {
+   "verse": 59,
+   "ar": "لَقَدۡ أَرۡسَلۡنَا",
+   "ml": "നാം അയക്കുകയുണ്ടായി",
+   "en": "We did send"
+  },
+  {
+   "verse": 59,
+   "ar": "نُوحًا",
+   "ml": "നൂഹിനെ",
+   "en": "Nuh"
+  },
+  {
+   "verse": 59,
+   "ar": "إِلَىٰ قَوۡمِهِۦ",
+   "ml": "അദ്ദേഹത്തിന്റെ ജനതയിലേക്ക്",
+   "en": "to his people"
+  },
+  {
+   "verse": 59,
+   "ar": "فَقَالَ",
+   "ml": "എന്നിട്ടദ്ദേഹം പറഞ്ഞു",
+   "en": "then he said"
+  },
+  {
+   "verse": 59,
+   "ar": "يَٰقَوۡمِ",
+   "ml": "എന്റെ ജനങ്ങളേ",
+   "en": "O my people"
+  },
+  {
+   "verse": 59,
+   "ar": "ٱعۡبُدُواْ ٱللَّهَ",
+   "ml": "നിങ്ങൾ അല്ലാഹുവിനെ ആരാധിക്കുവിൻ",
+   "en": "worship Allah"
+  },
+  {
+   "verse": 59,
+   "ar": "مَا لَكُم",
+   "ml": "നിങ്ങൾക്കില്ല",
+   "en": "you have not"
+  },
+  {
+   "verse": 59,
+   "ar": "مِّنۡ إِلَٰهٍ",
+   "ml": "ഒരാരാധ്യനും",
+   "en": "any object of worship"
+  },
+  {
+   "verse": 59,
+   "ar": "غَيۡرُهُۥٓ",
+   "ml": "അവനൊഴികെ",
+   "en": "except Him"
+  },
+  {
+   "verse": 59,
+   "ar": "إِنِّيٓ أَخَافُ",
+   "ml": "നിശ്ചയമായും ഞാൻ ഭയപ്പെടുന്നു",
+   "en": "surely I fear"
+  },
+  {
+   "verse": 59,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെ മേൽ, നിങ്ങൾക്ക്",
+   "en": "upon you, for you"
+  },
+  {
+   "verse": 59,
+   "ar": "عَذَابَ يَوۡمٍ",
+   "ml": "ഒരു ദിവസത്തിലെ ശിക്ഷ",
+   "en": "the punishment of a day"
+  },
+  {
+   "verse": 59,
+   "ar": "عَظِيمٖ",
+   "ml": "വമ്പിച്ച",
+   "en": "huge"
+  },
+  {
+   "verse": 60,
+   "ar": "قَالَ ٱلۡمَلَأُ",
+   "ml": "പ്രധാനി (പ്രമാണി)കൾ (പ്രമുഖസംഘം) പറഞ്ഞു",
+   "en": "the chief (leading) ones (the prominent body) said"
+  },
+  {
+   "verse": 60,
+   "ar": "مِن قَوۡمِهِۦٓ",
+   "ml": "അദ്ദേഹത്തിന്റെ ജനങ്ങളിൽ നിന്ന്",
+   "en": "from among his people"
+  },
+  {
+   "verse": 60,
+   "ar": "إِنَّا",
+   "ml": "നിശ്ചയമായും നാം, ഞങ്ങൾ",
+   "en": "surely we, we"
+  },
+  {
+   "verse": 60,
+   "ar": "لَنَرَىٰكَ",
+   "ml": "നിന്നെ നാം (ഞങ്ങൾ) കാണുകതന്നെ ചെയ്യുന്നു",
+   "en": "we (we) do indeed see you"
+  },
+  {
+   "verse": 60,
+   "ar": "فِي ضَلَٰلٖ",
+   "ml": "വഴിപിഴവിൽ, ദുർമാർഗത്തിൽ",
+   "en": "in error, in misguidance"
+  },
+  {
+   "verse": 60,
+   "ar": "مُّبِينٖ",
+   "ml": "വ്യക്തമായ",
+   "en": "clear"
+  },
+  {
+   "verse": 61,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 61,
+   "ar": "يَٰقَوۡمِ",
+   "ml": "എന്റെ ജനങ്ങളേ",
+   "en": "O my people"
+  },
+  {
+   "verse": 61,
+   "ar": "لَيۡسَ بِي",
+   "ml": "എനിക്കില്ല, എന്നിലില്ല",
+   "en": "I have not, there is not in me"
+  },
+  {
+   "verse": 61,
+   "ar": "ضَلَٰلَةٞ",
+   "ml": "ഒരു വഴിപിഴവും (ദുർമാർഗവും)",
+   "en": "any error (misguidance)"
+  },
+  {
+   "verse": 61,
+   "ar": "وَلَٰكِنِّي",
+   "ml": "എങ്കിലും ഞാൻ",
+   "en": "but I"
+  },
+  {
+   "verse": 61,
+   "ar": "رَسُولٞ",
+   "ml": "ഒരു റസൂലാണ്, ദൂതനാണ്",
+   "en": "am a Rasul, am a messenger"
+  },
+  {
+   "verse": 61,
+   "ar": "مِّن رَّبِّ",
+   "ml": "രക്ഷിതാവി(റബ്ബി)ങ്കൽ നിന്ന്",
+   "en": "from the Lord (the Rabb)"
+  },
+  {
+   "verse": 61,
+   "ar": "ٱلۡعَٰلَمِينَ",
+   "ml": "ലോകരുടെ",
+   "en": "of the worlds"
+  },
+  {
+   "verse": 62,
+   "ar": "أُبَلِّغُكُمۡ",
+   "ml": "ഞാൻ നിങ്ങൾക്ക് എത്തിക്കുന്നു, പ്രബോധനം നൽകുന്നു",
+   "en": "I convey to you, I deliver the message to you"
+  },
+  {
+   "verse": 62,
+   "ar": "رِسَٰلَٰتِ",
+   "ml": "ദൗത്യങ്ങളെ",
+   "en": "the missions"
+  },
+  {
+   "verse": 62,
+   "ar": "رَبِّي",
+   "ml": "എന്റെ റബ്ബിന്റെ",
+   "en": "of my Rabb"
+  },
+  {
+   "verse": 62,
+   "ar": "وَأَنصَحُ",
+   "ml": "ഞാൻ ഗുണം കാംക്ഷിക്കുക (ഉപദേശിക്കുക)യും ചെയ്യുന്നു",
+   "en": "and I wish good (give counsel)"
+  },
+  {
+   "verse": 62,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക്, നിങ്ങളോട്",
+   "en": "for you, to you"
+  },
+  {
+   "verse": 62,
+   "ar": "وَأَعۡلَمُ",
+   "ml": "ഞാനറിയുകയും (എനിക്കറിയുകയും) ചെയ്യാം",
+   "en": "and I know (and I have knowledge)"
+  },
+  {
+   "verse": 62,
+   "ar": "مِنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ നിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 62,
+   "ar": "مَا لَا تَعۡلَمُونَ",
+   "ml": "നിങ്ങൾ(ക്ക്) അറിയാത്തത്",
+   "en": "what you do not know"
+  },
+  {
+   "verse": 63,
+   "ar": "أَوَعَجِبۡتُمۡ",
+   "ml": "നിങ്ങൾ അത്ഭുത (ആശ്ചര്യ)പ്പെടുകയും ചെയ്തുവോ",
+   "en": "and did you wonder (marvel)"
+  },
+  {
+   "verse": 63,
+   "ar": "أَن جَآءَكُمۡ",
+   "ml": "നിങ്ങൾക്ക് വന്നതിനാൽ, വന്നതിന്",
+   "en": "because there came to you, at its coming to you"
+  },
+  {
+   "verse": 63,
+   "ar": "ذِكۡرٞ",
+   "ml": "ഉൽബോധനം, പ്രസ്താവന, സ്മരണ, ഉദ്ദേശ്യം",
+   "en": "an admonition, a mention, a remembrance, a purpose *[DOUBT: ഉദ്ദേശ്യം is printed (\"purpose, intent\"); it may be a slip for ഉപദേശം (\"counsel\").]*"
+  },
+  {
+   "verse": 63,
+   "ar": "مِّن رَّبِّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 63,
+   "ar": "عَلَىٰ رَجُلٖ",
+   "ml": "ഒരു പുരുഷനിലായി (പുരുഷൻ മുഖേന)",
+   "en": "upon a man (through a man)"
+  },
+  {
+   "verse": 63,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 63,
+   "ar": "لِيُنذِرَكُمۡ",
+   "ml": "അവൻ നിങ്ങളെ താക്കീത് (മുന്നറിയിപ്പ്) ചെയ്‌വാൻ",
+   "en": "in order that he may warn (forewarn) you"
+  },
+  {
+   "verse": 63,
+   "ar": "وَلِتَتَّقُواْ",
+   "ml": "നിങ്ങൾ സൂക്ഷിക്കുവാനും",
+   "en": "and in order that you may observe caution"
+  },
+  {
+   "verse": 63,
+   "ar": "وَلَعَلَّكُمۡ",
+   "ml": "നിങ്ങളാകുകയും ചെയ്യാമല്ലോ, ആകുവാനും",
+   "en": "and you may, may you not, be, and in order to be"
+  },
+  {
+   "verse": 63,
+   "ar": "تُرۡحَمُونَ",
+   "ml": "നിങ്ങൾ കരുണ ചെയ്യപ്പെടും",
+   "en": "you will be shown mercy"
+  },
+  {
+   "verse": 64,
+   "ar": "فَكَذَّبُوهُ",
+   "ml": "എന്നാൽ (എന്നിട്ട്) അവർ അദ്ദേഹത്തെ വ്യാജമാക്കി",
+   "en": "but (then) they made him out to be false"
+  },
+  {
+   "verse": 64,
+   "ar": "فَأَنجَيۡنَٰهُ",
+   "ml": "അപ്പോൾ അദ്ദേഹത്തെ നാം രക്ഷപ്പെടുത്തി",
+   "en": "then We saved him"
+  },
+  {
+   "verse": 64,
+   "ar": "وَٱلَّذِينَ مَعَهُۥ",
+   "ml": "അദ്ദേഹത്തിന്റെ കൂടെയുള്ളവരെയും",
+   "en": "and those with him"
+  },
+  {
+   "verse": 64,
+   "ar": "فِي ٱلۡفُلۡكِ",
+   "ml": "കപ്പലിൽ",
+   "en": "in the ship"
+  },
+  {
+   "verse": 64,
+   "ar": "وَأَغۡرَقۡنَا",
+   "ml": "നാം മുക്കുക (മുക്കി നശിപ്പിക്കുക)യും ചെയ്തു",
+   "en": "and We drowned (drowned and destroyed)"
+  },
+  {
+   "verse": 64,
+   "ar": "ٱلَّذِينَ كَذَّبُواْ",
+   "ml": "വ്യാജമാക്കിയവരെ",
+   "en": "those who made out to be false"
+  },
+  {
+   "verse": 64,
+   "ar": "بِـَٔايَٰتِنَآ",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്ത(ലക്ഷ്യ)ങ്ങളെ",
+   "en": "Our signs (evidences)"
+  },
+  {
+   "verse": 64,
+   "ar": "إِنَّهُمۡ كَانُواْ",
+   "ml": "നിശ്ചയമായും അവരായിരുന്നു",
+   "en": "surely they were"
+  },
+  {
+   "verse": 64,
+   "ar": "قَوۡمًا",
+   "ml": "ഒരു ജനത",
+   "en": "a people"
+  },
+  {
+   "verse": 64,
+   "ar": "عَمِينَ",
+   "ml": "അന്ധരായ",
+   "en": "blind"
+  }
+ ]
+}
