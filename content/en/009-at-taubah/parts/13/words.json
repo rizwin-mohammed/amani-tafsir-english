@@ -1,0 +1,658 @@
+{
+ "words": [
+  {
+   "verse": 101,
+   "ar": "وَمِمَّنۡ حَوۡلَكُم",
+   "ml": "നിങ്ങളുടെ ചുറ്റുപാടിലുള്ളവരിലും ഉണ്ട്",
+   "en": "among those who are around you too there are"
+  },
+  {
+   "verse": 101,
+   "ar": "مِّنَ ٱلۡأَعۡرَابِ",
+   "ml": "അഅ്റാബികളിൽനിന്ന്",
+   "en": "from among the A'rabis"
+  },
+  {
+   "verse": 101,
+   "ar": "مُنَٰفِقُونَ",
+   "ml": "കപടവിശ്വാസികൾ",
+   "en": "hypocrites"
+  },
+  {
+   "verse": 101,
+   "ar": "وَمِنۡ أَهۡلِ",
+   "ml": "ആൾക്കാരിലും ഉണ്ട്",
+   "en": "among the people too there are"
+  },
+  {
+   "verse": 101,
+   "ar": "ٱلۡمَدِينَةِ",
+   "ml": "മദീനയിലെ",
+   "en": "of Madinah"
+  },
+  {
+   "verse": 101,
+   "ar": "مَرَدُواْ",
+   "ml": "അവർ മുരടിച്ചിരിക്കുന്നു (പരിചയിച്ചു, ശീലിച്ചു, അതിരുവിട്ടു)",
+   "en": "they have become hardened (become practised, become accustomed, gone beyond bounds)"
+  },
+  {
+   "verse": 101,
+   "ar": "عَلَى ٱلنِّفَاقِ",
+   "ml": "കാപട്യത്തിൽ, കപടതയിലായി",
+   "en": "in hypocrisy, in duplicity"
+  },
+  {
+   "verse": 101,
+   "ar": "لَا تَعۡلَمُهُمۡ",
+   "ml": "നീ അവരെ അറിയുകയില്ല",
+   "en": "you do not know them"
+  },
+  {
+   "verse": 101,
+   "ar": "نَحۡنُ",
+   "ml": "നാം",
+   "en": "We"
+  },
+  {
+   "verse": 101,
+   "ar": "نَعۡلَمُهُمۡ",
+   "ml": "അവരെ അറിയുന്നു, അറിയുന്നതാണ്",
+   "en": "know them, will know"
+  },
+  {
+   "verse": 101,
+   "ar": "سَنُعَذِّبُهُم",
+   "ml": "അവരെ നാം ശിക്ഷിക്കും",
+   "en": "We will punish them"
+  },
+  {
+   "verse": 101,
+   "ar": "مَّرَّتَيۡنِ",
+   "ml": "രണ്ടു പ്രാവശ്യം",
+   "en": "two times"
+  },
+  {
+   "verse": 101,
+   "ar": "ثُمَّ يُرَدُّونَ",
+   "ml": "പിന്നെ അവർ മടക്കപ്പെടും, തള്ളപ്പെടും",
+   "en": "then they will be returned, will be pushed"
+  },
+  {
+   "verse": 101,
+   "ar": "إِلَىٰ عَذَابٍ",
+   "ml": "ഒരു ശിക്ഷയിലേക്ക്",
+   "en": "into a punishment"
+  },
+  {
+   "verse": 101,
+   "ar": "عَظِيمٖ",
+   "ml": "വമ്പിച്ചതായ",
+   "en": "that is great"
+  },
+  {
+   "verse": 102,
+   "ar": "وَءَاخَرُونَ",
+   "ml": "വേറെ ചിലരുമുണ്ട്",
+   "en": "there are some others too"
+  },
+  {
+   "verse": 102,
+   "ar": "ٱعۡتَرَفُواْ",
+   "ml": "അവർ സമ്മതിച്ചിരിക്കുന്നു, ഏറ്റുപറഞ്ഞു",
+   "en": "they have admitted, have confessed"
+  },
+  {
+   "verse": 102,
+   "ar": "بِذُنُوبِهِمۡ",
+   "ml": "തങ്ങളുടെ പാപങ്ങളെപ്പറ്റി",
+   "en": "about their sins"
+  },
+  {
+   "verse": 102,
+   "ar": "خَلَطُواْ",
+   "ml": "അവർ കൂട്ടിക്കലർത്തി",
+   "en": "they mixed together"
+  },
+  {
+   "verse": 102,
+   "ar": "عَمَلٗا صَٰلِحٗا",
+   "ml": "നല്ലതായ (സൽ) ക്കർമത്തെ",
+   "en": "a (good) deed that is good"
+  },
+  {
+   "verse": 102,
+   "ar": "وَءَاخَرَ",
+   "ml": "വേറെയും (കർമം)",
+   "en": "and another (deed)"
+  },
+  {
+   "verse": 102,
+   "ar": "سَيِّئًا",
+   "ml": "ദുഷിച്ച, മോശപ്പെട്ട",
+   "en": "evil, bad"
+  },
+  {
+   "verse": 102,
+   "ar": "عَسَى ٱللَّهُ",
+   "ml": "അല്ലാഹു ആയേക്കാം",
+   "en": "Allah may"
+  },
+  {
+   "verse": 102,
+   "ar": "أَن يَتُوبَ",
+   "ml": "പശ്ചാത്താപം സ്വീകരിക്കുക",
+   "en": "accept repentance"
+  },
+  {
+   "verse": 102,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ",
+   "en": "their"
+  },
+  {
+   "verse": 102,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 102,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is One who forgives much"
+  },
+  {
+   "verse": 102,
+   "ar": "رَّحِيمٌ",
+   "ml": "കരുണാനിധിയാണ്.",
+   "en": "is Ever-Merciful."
+  },
+  {
+   "verse": 103,
+   "ar": "خُذۡ",
+   "ml": "നീ വാങ്ങുക, എടുക്കുക, സ്വീകരിക്കുക",
+   "en": "you collect, take, accept"
+  },
+  {
+   "verse": 103,
+   "ar": "مِنۡ أَمۡوَٰلِهِمۡ",
+   "ml": "അവരുടെ ധനം (സ്വത്തു)ക്കളിൽ നിന്ന്",
+   "en": "from their wealth (propertie)s"
+  },
+  {
+   "verse": 103,
+   "ar": "صَدَقَةٗ",
+   "ml": "ധർമം",
+   "en": "charity"
+  },
+  {
+   "verse": 103,
+   "ar": "تُطَهِّرُهُمۡ",
+   "ml": "നീ അവരെ ശുദ്ധിയാക്കുമാറ്, ശുദ്ധമാക്കുന്ന നിലക്ക്",
+   "en": "so that you purify them, in a manner that makes them pure"
+  },
+  {
+   "verse": 103,
+   "ar": "وَتُزَكِّيهِم",
+   "ml": "അവരെ സംസ്കരിക്കുകയും",
+   "en": "and refine them"
+  },
+  {
+   "verse": 103,
+   "ar": "بِهَا",
+   "ml": "അതുകൊണ്ട്, അതുവഴി, അതു നിമിത്തം",
+   "en": "with it, by way of it, because of it"
+  },
+  {
+   "verse": 103,
+   "ar": "وَصَلِّ",
+   "ml": "പ്രാർഥിക്കുക. (ആശീർവദിക്കുക)യും ചെയ്യുക.",
+   "en": "pray. (bless) too."
+  },
+  {
+   "verse": 103,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവർക്കായി,അവർക്ക്",
+   "en": "for them, for them"
+  },
+  {
+   "verse": 103,
+   "ar": "إِنَّ صَلَوٰتَكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ പ്രാർഥന (ആശീർവാദം)",
+   "en": "surely your prayer (blessing)"
+  },
+  {
+   "verse": 103,
+   "ar": "سَكَنٞ",
+   "ml": "ഒരു സമാധാനമാണ്, ശാന്തതയാണ്",
+   "en": "is a peace, is a tranquillity"
+  },
+  {
+   "verse": 103,
+   "ar": "لَّهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 103,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 103,
+   "ar": "سَمِيعٌ",
+   "ml": "കേൾക്കുന്നവനാണ്",
+   "en": "is One who hears"
+  },
+  {
+   "verse": 103,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is One who knows"
+  },
+  {
+   "verse": 104,
+   "ar": "أَلَمۡ يَعۡلَمُوٓاْ",
+   "ml": "അവർ അറിഞ്ഞിട്ടില്ലേ, അവർക്കറിഞ്ഞുകൂടേ",
+   "en": "have they not known, do they not know"
+  },
+  {
+   "verse": 104,
+   "ar": "أَنَّ ٱللَّهَ هُوَ",
+   "ml": "അല്ലാഹു തന്നെയാണെന്ന്",
+   "en": "that it is Allah Himself"
+  },
+  {
+   "verse": 104,
+   "ar": "يَقۡبَلُ",
+   "ml": "സ്വീകരിക്കുന്നത്",
+   "en": "who accepts"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱلتَّوۡبَةَ",
+   "ml": "പശ്ചാത്താപം",
+   "en": "repentance"
+  },
+  {
+   "verse": 104,
+   "ar": "عَنۡ عِبَادِهِۦ",
+   "ml": "തന്റെ അടിയാൻമാരിൽ നിന്ന് (അടിയാൻമാർക്ക്)",
+   "en": "from His servants (for the servants)"
+  },
+  {
+   "verse": 104,
+   "ar": "وَيَأۡخُذُ",
+   "ml": "എടുക്കുകയും ചെയ്യുന്നത്",
+   "en": "and who takes"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱلصَّدَقَٰتِ",
+   "ml": "ദാനധർമങ്ങളെ, ധർമങ്ങൾ",
+   "en": "almsgivings, charities"
+  },
+  {
+   "verse": 104,
+   "ar": "وَأَنَّ ٱللَّهَ هُوَ",
+   "ml": "അല്ലാഹു തന്നെയാണെന്നും",
+   "en": "and that it is Allah Himself"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱلتَّوَّابُ",
+   "ml": "പശ്ചാത്താപം സ്വീകരിക്കുന്നവൻ",
+   "en": "One who accepts repentance"
+  },
+  {
+   "verse": 104,
+   "ar": "ٱلرَّحِيمُ",
+   "ml": "കരുണാനിധി",
+   "en": "the Ever-Merciful"
+  },
+  {
+   "verse": 105,
+   "ar": "وَقُلِ",
+   "ml": "നീ പറയുകയും ചെയ്യുക.",
+   "en": "and say."
+  },
+  {
+   "verse": 105,
+   "ar": "ٱعۡمَلُواْ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കുവിൻ",
+   "en": "you act"
+  },
+  {
+   "verse": 105,
+   "ar": "فَسَيَرَى",
+   "ml": "എന്നാൽ വഴിയെ കാണും",
+   "en": "then will see in due course"
+  },
+  {
+   "verse": 105,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 105,
+   "ar": "عَمَلَكُمۡ",
+   "ml": "നിങ്ങളുടെ കർമം, പ്രവൃത്തി",
+   "en": "your deed, work"
+  },
+  {
+   "verse": 105,
+   "ar": "وَرَسُولُهُۥ",
+   "ml": "അവന്റെ റസൂലും",
+   "en": "and His Rasul"
+  },
+  {
+   "verse": 105,
+   "ar": "وَٱلۡمُؤۡمِنُونَ",
+   "ml": "സത്യവിശ്വസികളും",
+   "en": "and the true believers"
+  },
+  {
+   "verse": 105,
+   "ar": "وَسَتُرَدُّونَ",
+   "ml": "നിങ്ങൾ മടക്ക(തള്ള)പ്പെടുകയും ചെയ്യും",
+   "en": "and you will be returned (pushed)"
+  },
+  {
+   "verse": 105,
+   "ar": "إِلَىٰ عَٰلِمِ",
+   "ml": "അറിയുന്നവനിലേക്ക്",
+   "en": "to the One who knows"
+  },
+  {
+   "verse": 105,
+   "ar": "ٱلۡغَيۡبِ",
+   "ml": "അദൃശ്യത്തെ, മറഞ്ഞതിനെ",
+   "en": "the unseen, what is hidden"
+  },
+  {
+   "verse": 105,
+   "ar": "وَٱلشَّهَٰدَةِ",
+   "ml": "ദൃശ്യത്തെയും, വെളിവായതും",
+   "en": "and the seen, and what is manifest"
+  },
+  {
+   "verse": 105,
+   "ar": "فَيُنَبِّئُكُم",
+   "ml": "അപ്പോൾ അവൻ നിങ്ങളെ വിവരമറിയിക്കും, ബോധ്യപ്പെടുത്തും",
+   "en": "then He will inform you, will make you realise"
+  },
+  {
+   "verse": 105,
+   "ar": "بِمَا كُنتُمۡ",
+   "ml": "നിങ്ങളായിരുന്നതിനെപ്പറ്റി",
+   "en": "about what you were"
+  },
+  {
+   "verse": 105,
+   "ar": "تَعۡمَلُونَ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കും.",
+   "en": "you do."
+  },
+  {
+   "verse": 106,
+   "ar": "وَءَاخَرُونَ",
+   "ml": "വേറെ ചിലരും ഉണ്ട്",
+   "en": "there are some others too"
+  },
+  {
+   "verse": 106,
+   "ar": "مُرۡجَوۡنَ",
+   "ml": "പിന്തിച്ചു (നിറുത്തി) വെക്കപ്പെട്ടവർ",
+   "en": "who have been put back (held over)"
+  },
+  {
+   "verse": 106,
+   "ar": "لِأَمۡرِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ കൽപനക്കുവേണ്ടി",
+   "en": "for the command of Allah"
+  },
+  {
+   "verse": 106,
+   "ar": "إِمَّا يُعَذِّبُهُمۡ",
+   "ml": "ഒന്നുകിൽ (ഒരുപക്ഷേ) അവൻ അവരെ ശിക്ഷിക്കും",
+   "en": "either (perhaps) He will punish them"
+  },
+  {
+   "verse": 106,
+   "ar": "وَإِمَّا يَتُوبُ",
+   "ml": "ഒന്നുകിൽ അവൻ പശ്ചാത്താപം സ്വീകരിക്കും",
+   "en": "or He will accept repentance"
+  },
+  {
+   "verse": 106,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ",
+   "en": "their"
+  },
+  {
+   "verse": 106,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 106,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is One who knows"
+  },
+  {
+   "verse": 106,
+   "ar": "حَكِيمٞ",
+   "ml": "അഗാധജ്ഞനാണ്.",
+   "en": "is Profoundly Knowing."
+  },
+  {
+   "verse": 107,
+   "ar": "وَٱلَّذِينَ ٱتَّخَذُواْ",
+   "ml": "ഉണ്ടാക്കിയവർ, ഏർപ്പെടുത്തിയവർ",
+   "en": "those who made, who set up"
+  },
+  {
+   "verse": 107,
+   "ar": "مَسۡجِدٗا",
+   "ml": "ഒരു പള്ളി",
+   "en": "a mosque"
+  },
+  {
+   "verse": 107,
+   "ar": "ضِرَارٗا",
+   "ml": "ഉപദ്രവമുണ്ടാക്കുന്നതിനും, ദ്രോഹം ചെയ്‌വാൻ",
+   "en": "for causing harm, to do injury"
+  },
+  {
+   "verse": 107,
+   "ar": "وَكُفۡرٗا",
+   "ml": "അവിശ്വാസത്തിനും",
+   "en": "and for disbelief"
+  },
+  {
+   "verse": 107,
+   "ar": "وَتَفۡرِيقَۢا",
+   "ml": "ഭിന്നിപ്പിക്കുന്നതിനും",
+   "en": "and for dividing"
+  },
+  {
+   "verse": 107,
+   "ar": "بَيۡنَ ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾക്കിടയിൽ",
+   "en": "among the true believers"
+  },
+  {
+   "verse": 107,
+   "ar": "وَإِرۡصَادٗا",
+   "ml": "പതി ഏർപ്പെടുത്തുന്നതിനും, കാത്തിരിക്കുന്നതിനും",
+   "en": "and for setting up an ambush, for lying in wait"
+  },
+  {
+   "verse": 107,
+   "ar": "لِّمَنۡ حَارَبَ",
+   "ml": "യുദ്ധം (പോർ-പട) നടത്തിയവർക്ക്",
+   "en": "for those who waged war (battle-fight)"
+  },
+  {
+   "verse": 107,
+   "ar": "ٱللَّهَ وَرَسُولَهُۥ",
+   "ml": "അല്ലാഹുവിനോടും അവന്റെ റസൂലിനോടും",
+   "en": "against Allah and His Rasul"
+  },
+  {
+   "verse": 107,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പ്, മുമ്പേ",
+   "en": "earlier, before"
+  },
+  {
+   "verse": 107,
+   "ar": "وَلَيَحۡلِفُنَّ",
+   "ml": "അവർ ശപഥം ചെയ്യുകയും തന്നെ ചെയ്യും",
+   "en": "and they will indeed swear"
+  },
+  {
+   "verse": 107,
+   "ar": "إِنۡ أَرَدۡنَآ",
+   "ml": "ഞങ്ങൾ ഉദ്ദേശിച്ചിട്ടില്ല (എന്ന്)",
+   "en": "(that) we did not intend"
+  },
+  {
+   "verse": 107,
+   "ar": "إِلَّا ٱلۡحُسۡنَىٰ",
+   "ml": "വളരെ (ഏറ്റം) നല്ലതല്ലാതെ",
+   "en": "except what is very (most) good"
+  },
+  {
+   "verse": 107,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and as for Allah"
+  },
+  {
+   "verse": 107,
+   "ar": "يَشۡهَدُ",
+   "ml": "അവൻ സാക്ഷ്യപ്പെടുത്തുന്നു.",
+   "en": "He bears witness."
+  },
+  {
+   "verse": 107,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 107,
+   "ar": "لَكَٰذِبُونَ",
+   "ml": "വ്യാജം പറയുന്നവർ തന്നെയാണ്(എന്ന്)",
+   "en": "are indeed ones who tell lies (that)"
+  },
+  {
+   "verse": 108,
+   "ar": "لَا تَقُمۡ",
+   "ml": "നീ (നമസ്കാരത്തിന്) നിൽക്കരുത്",
+   "en": "you must not stand (for prayer)"
+  },
+  {
+   "verse": 108,
+   "ar": "فِيهِ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 108,
+   "ar": "أَبَدٗا",
+   "ml": "എന്നെന്നും, ഒരിക്കലും",
+   "en": "for ever, ever"
+  },
+  {
+   "verse": 108,
+   "ar": "لَّمَسۡجِدٌ",
+   "ml": "ഒരു പള്ളിതന്നെ",
+   "en": "a mosque indeed"
+  },
+  {
+   "verse": 108,
+   "ar": "أُسِّسَ",
+   "ml": "അടിത്തറ (അസ്ഥിവാരം) ഇടപ്പെട്ടു",
+   "en": "whose foundation (base) was laid"
+  },
+  {
+   "verse": 108,
+   "ar": "عَلَى ٱلتَّقۡوَىٰ",
+   "ml": "ഭയഭക്തിയുടെമേൽ",
+   "en": "upon God-fearing reverence"
+  },
+  {
+   "verse": 108,
+   "ar": "مِنۡ أَوَّلِ يَوۡمٍ",
+   "ml": "ആദ്യദിവസം മുതൽ",
+   "en": "from the first day"
+  },
+  {
+   "verse": 108,
+   "ar": "أَحَقُّ",
+   "ml": "അധികം (കൂടുതൽ) അർഹമായത്. അവകാശപ്പെട്ടതാണ്",
+   "en": "is what is more (greater) worthy. is what has more right"
+  },
+  {
+   "verse": 108,
+   "ar": "أَن تَقُومَ",
+   "ml": "നീ നിൽക്കൽ, നിൽക്കുവാൻ",
+   "en": "your standing, for you to stand"
+  },
+  {
+   "verse": 108,
+   "ar": "فِيهِ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 108,
+   "ar": "فِيهِ",
+   "ml": "അതിലുണ്ട്",
+   "en": "in it there are"
+  },
+  {
+   "verse": 108,
+   "ar": "رِجَالٞ",
+   "ml": "ചില പുരുഷൻമാർ",
+   "en": "some men"
+  },
+  {
+   "verse": 108,
+   "ar": "يُحِبُّونَ",
+   "ml": "അവർ ഇഷ്ടപ്പെടുന്നു",
+   "en": "they love"
+  },
+  {
+   "verse": 108,
+   "ar": "أَن يَتَطَهَّرُواْ",
+   "ml": "അവർ ശുദ്ധി പ്രാപിക്കുവാൻ, ശുദ്ധി നേടുന്നതിന്",
+   "en": "to attain purity, to gain purity"
+  },
+  {
+   "verse": 108,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and as for Allah"
+  },
+  {
+   "verse": 108,
+   "ar": "يُحِبُّ",
+   "ml": "അവൻ ഇഷ്ടപ്പെടുന്നു",
+   "en": "He loves"
+  },
+  {
+   "verse": 108,
+   "ar": "ٱلۡمُطَّهِّرِينَ",
+   "ml": "ശുദ്ധി പ്രാപിക്കുന്നവരെ, ശുദ്ധി ലഭിച്ചവരെ",
+   "en": "those who attain purity, those who have obtained purity"
+  }
+ ]
+}
