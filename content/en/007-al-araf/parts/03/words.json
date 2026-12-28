@@ -1,0 +1,640 @@
+{
+ "words": [
+  {
+   "verse": 26,
+   "ar": "يَٰبَنِيٓ",
+   "ml": "സന്തതികളേ, മക്കളേ",
+   "en": "O offspring, O children"
+  },
+  {
+   "verse": 26,
+   "ar": "ءَادَمَ",
+   "ml": "ആദമിന്റെ",
+   "en": "of Adam"
+  },
+  {
+   "verse": 26,
+   "ar": "قَدۡ أَنزَلۡنَا",
+   "ml": "നാം ഇറക്കിയിട്ടുണ്ട്",
+   "en": "We have sent down"
+  },
+  {
+   "verse": 26,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 26,
+   "ar": "لِبَاسٗا",
+   "ml": "വസ്ത്രം",
+   "en": "garment"
+  },
+  {
+   "verse": 26,
+   "ar": "يُوَٰرِي",
+   "ml": "മറക്കുന്ന, മൂടുന്ന",
+   "en": "that conceals, that covers"
+  },
+  {
+   "verse": 26,
+   "ar": "سَوۡءَٰتِكُمۡ",
+   "ml": "നിങ്ങളുടെ നഗ്നത",
+   "en": "your nakedness"
+  },
+  {
+   "verse": 26,
+   "ar": "وَرِيشٗا",
+   "ml": "അലങ്കാര വസ്ത്രവും",
+   "en": "and garment of adornment"
+  },
+  {
+   "verse": 26,
+   "ar": "وَلِبَاسُ ٱلتَّقۡوَىٰ",
+   "ml": "സൂക്ഷ്മത (ഭയഭക്തി)യാകുന്ന വസ്ത്രം",
+   "en": "the garment that is caution (God-fearing reverence)"
+  },
+  {
+   "verse": 26,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 26,
+   "ar": "خَيۡرٞ",
+   "ml": "ഉത്തമമാണ്, കൂടുതൽ നല്ലതാണ്",
+   "en": "is excellent, is better"
+  },
+  {
+   "verse": 26,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 26,
+   "ar": "مِنۡ ءَايَٰتِ",
+   "ml": "ആയത്തു (ദൃഷ്ടാന്തം-ലക്ഷ്യം)കളിൽ പെട്ടതാകുന്നു",
+   "en": "is among the ayat (sign-evidence)s"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 26,
+   "ar": "لَعَلَّهُمۡ",
+   "ml": "അവരായേക്കാം, അവരാകുവാൻവേണ്ടി",
+   "en": "they may be, in order that they may be"
+  },
+  {
+   "verse": 26,
+   "ar": "يَذَّكَّرُونَ",
+   "ml": "അവർ ഉറ്റാലോചിക്കും",
+   "en": "they will reflect intently"
+  },
+  {
+   "verse": 27,
+   "ar": "يَٰبَنِيٓ ءَادَمَ",
+   "ml": "ആദമിന്റെ സന്തതികളേ",
+   "en": "O children of Adam"
+  },
+  {
+   "verse": 27,
+   "ar": "لَا يَفۡتِنَنَّكُمُ",
+   "ml": "നിങ്ങളെ കുഴപ്പത്തിലാക്കരുത്, കുഴപ്പപ്പെടുത്താതിരിക്കട്ടെ",
+   "en": "must not put you into trouble, may not trouble you"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلشَّيۡطَٰنُ",
+   "ml": "പിശാച്",
+   "en": "Satan"
+  },
+  {
+   "verse": 27,
+   "ar": "كَمَآ أَخۡرَجَ",
+   "ml": "അവൻ പുറത്താക്കിയതുപോലെ",
+   "en": "as he expelled"
+  },
+  {
+   "verse": 27,
+   "ar": "أَبَوَيۡكُم",
+   "ml": "നിങ്ങളുടെ മാതാപിതാക്കളെ",
+   "en": "your parents"
+  },
+  {
+   "verse": 27,
+   "ar": "مِّنَ ٱلۡجَنَّةِ",
+   "ml": "സ്വർഗത്തിൽ നിന്ന്",
+   "en": "from Paradise"
+  },
+  {
+   "verse": 27,
+   "ar": "يَنزِعُ",
+   "ml": "നീക്കം ചെയ്തു (ഉരിഞ്ഞു-അഴിച്ചു)കൊണ്ട്",
+   "en": "removing (stripping off - taking off)"
+  },
+  {
+   "verse": 27,
+   "ar": "عَنۡهُمَا",
+   "ml": "അവർ രണ്ടാളിൽ നിന്ന്",
+   "en": "from the two of them"
+  },
+  {
+   "verse": 27,
+   "ar": "لِبَاسَهُمَا",
+   "ml": "അവരുടെ വസ്ത്രം",
+   "en": "their garment"
+  },
+  {
+   "verse": 27,
+   "ar": "لِيُرِيَهُمَا",
+   "ml": "അവൻ അവർക്ക് കാണിക്കു (കാട്ടിക്കൊടുക്കു)വാൻ",
+   "en": "in order that he might show (display) to them"
+  },
+  {
+   "verse": 27,
+   "ar": "سَوۡءَٰتِهِمَآ",
+   "ml": "അവരുടെ നഗ്നത",
+   "en": "their nakedness"
+  },
+  {
+   "verse": 27,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അവൻ",
+   "en": "surely he"
+  },
+  {
+   "verse": 27,
+   "ar": "يَرَىٰكُمۡ هُوَ",
+   "ml": "അവൻ നിങ്ങളെ കാണും",
+   "en": "he will see you"
+  },
+  {
+   "verse": 27,
+   "ar": "وَقَبِيلُهُۥ",
+   "ml": "അവന്റെ കൂട്ടവും, കൂട്ടരും",
+   "en": "and his band, and his company"
+  },
+  {
+   "verse": 27,
+   "ar": "مِنۡ حَيۡثُ",
+   "ml": "വിധേന",
+   "en": "in the manner"
+  },
+  {
+   "verse": 27,
+   "ar": "لَا تَرَوۡنَهُمۡ",
+   "ml": "നിങ്ങളവരെ കാണാത്ത",
+   "en": "that you do not see them"
+  },
+  {
+   "verse": 27,
+   "ar": "إِنَّا جَعَلۡنَا",
+   "ml": "നിശ്ചയമായും നാം ആക്കിയിരിക്കുന്നു",
+   "en": "surely We have made"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلشَّيَٰطِينَ",
+   "ml": "പിശാചുക്കളെ",
+   "en": "the devils"
+  },
+  {
+   "verse": 27,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "ബന്ധുമിത്രങ്ങൾ, കാര്യകർത്താക്കൾ",
+   "en": "kin friends, ones in charge of affairs"
+  },
+  {
+   "verse": 27,
+   "ar": "لِلَّذِينَ لَا يُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കാത്തവർക്ക്",
+   "en": "to those who do not believe"
+  },
+  {
+   "verse": 28,
+   "ar": "وَإِذَا فَعَلُواْ",
+   "ml": "അവർ ചെയ്താൽ",
+   "en": "if they do"
+  },
+  {
+   "verse": 28,
+   "ar": "فَٰحِشَةٗ",
+   "ml": "ഒരു നീചവൃത്തി, വല്ല നീചകൃത്യവും",
+   "en": "a vile conduct, any vile deed"
+  },
+  {
+   "verse": 28,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 28,
+   "ar": "وَجَدۡنَا",
+   "ml": "ഞങ്ങൾ കണ്ടെത്തിയിരിക്കുന്നു",
+   "en": "we have found"
+  },
+  {
+   "verse": 28,
+   "ar": "عَلَيۡهَآ",
+   "ml": "അതിന്മേൽ (അപ്രകാരം)",
+   "en": "upon it (in that way)"
+  },
+  {
+   "verse": 28,
+   "ar": "ءَابَآءَنَا",
+   "ml": "ഞങ്ങളുടെ പിതാക്കളെ (പൂർവ്വികന്മാരെ)",
+   "en": "our fathers (forefathers)"
+  },
+  {
+   "verse": 28,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു, അല്ലാഹുവാകട്ടെ",
+   "en": "Allah, as for Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "أَمَرَنَا",
+   "ml": "ഞങ്ങളോട് കൽപിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and has commanded us"
+  },
+  {
+   "verse": 28,
+   "ar": "بِهَا",
+   "ml": "അതിന്, അതുകൊണ്ട്, അതിനെപറ്റി",
+   "en": "to it, with it, about it"
+  },
+  {
+   "verse": 28,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായം അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "لَا يَأۡمُرُ",
+   "ml": "അവൻ കൽപിക്കയില്ല",
+   "en": "He will not command"
+  },
+  {
+   "verse": 28,
+   "ar": "بِٱلۡفَحۡشَآءِ",
+   "ml": "നീചവൃത്തിക്ക്",
+   "en": "to vile conduct"
+  },
+  {
+   "verse": 28,
+   "ar": "أَتَقُولُونَ",
+   "ml": "നിങ്ങൾ പറയുന്നുവോ, പറയുകയോ",
+   "en": "do you say, are you to say"
+  },
+  {
+   "verse": 28,
+   "ar": "عَلَى ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ പേരിൽ",
+   "en": "in the name of Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "مَا لَا تَعۡلَمُونَ",
+   "ml": "നിങ്ങൾക്കറിയാത്തത്",
+   "en": "what you do not know"
+  },
+  {
+   "verse": 29,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "you say"
+  },
+  {
+   "verse": 29,
+   "ar": "أَمَرَ رَبِّي",
+   "ml": "എന്റെ റബ്ബ് കൽപിച്ചിരിക്കുന്നു",
+   "en": "my Rabb has commanded"
+  },
+  {
+   "verse": 29,
+   "ar": "بِٱلۡقِسۡطِ",
+   "ml": "നീതിമുറക്ക്, നീതിയെപറ്റി",
+   "en": "to the due order of justice, about justice"
+  },
+  {
+   "verse": 29,
+   "ar": "وَأَقِيمُواْ",
+   "ml": "നിങ്ങൾ നിലനിറുത്തുക (ശരിക്ക് നിറുത്തുക)യും ചെയ്യുവിൻ",
+   "en": "and keep up (set properly)"
+  },
+  {
+   "verse": 29,
+   "ar": "وُجُوهَكُمۡ",
+   "ml": "നിങ്ങളുടെ മുഖങ്ങളെ",
+   "en": "your faces"
+  },
+  {
+   "verse": 29,
+   "ar": "عِندَ كُلِّ",
+   "ml": "എല്ലാറ്റിങ്കലും, എല്ലാറ്റിന്റെ അടുത്തും",
+   "en": "at every, near every"
+  },
+  {
+   "verse": 29,
+   "ar": "مَسۡجِدٖ",
+   "ml": "സുജൂദ് (നമസ്കാര)സ്ഥാനം, പള്ളി",
+   "en": "place of sujud (prayer), mosque"
+  },
+  {
+   "verse": 29,
+   "ar": "وَٱدۡعُوهُ",
+   "ml": "അവനെ നിങ്ങൾ വിളിക്കുക (പ്രാർത്ഥിക്കുക)യും ചെയ്യുവിൻ",
+   "en": "and call (pray to) Him"
+  },
+  {
+   "verse": 29,
+   "ar": "مُخۡلِصِينَ",
+   "ml": "നിഷ്കളങ്കരായിക്കൊണ്ട്, തനിച്ചാക്കിയവരായി",
+   "en": "as ones who are sincere, as ones who have made exclusive"
+  },
+  {
+   "verse": 29,
+   "ar": "لَهُ",
+   "ml": "അവന്",
+   "en": "to Him"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلدِّينَ",
+   "ml": "മതം, കീഴ്‌വണക്കം, വഴിപാട്",
+   "en": "religion, submission, worship-offering"
+  },
+  {
+   "verse": 29,
+   "ar": "كَمَا بَدَأَكُمۡ",
+   "ml": "നിങ്ങളെ അവൻ തുടങ്ങിയ (ആദ്യമുണ്ടാക്കിയ)തുപോലെ",
+   "en": "as He began (first made) you"
+  },
+  {
+   "verse": 29,
+   "ar": "تَعُودُونَ",
+   "ml": "നിങ്ങൾ മടങ്ങും (വീണ്ടും ആകും)",
+   "en": "you will return (will become again)"
+  },
+  {
+   "verse": 30,
+   "ar": "فَرِيقًا",
+   "ml": "ഒരു വിഭാഗത്തെ, കൂട്ടരെ",
+   "en": "a section, a party"
+  },
+  {
+   "verse": 30,
+   "ar": "هَدَىٰ",
+   "ml": "അവൻ നേർമാർഗത്തിലാക്കിയിരിക്കുന്നു",
+   "en": "He has put on the right way"
+  },
+  {
+   "verse": 30,
+   "ar": "وَفَرِيقًا",
+   "ml": "ഒരു വിഭാഗത്തെ, കൂട്ടരെ",
+   "en": "and a section, a party"
+  },
+  {
+   "verse": 30,
+   "ar": "حَقَّ عَلَيۡهِمُ",
+   "ml": "അവരിൽ അവകാശപ്പെട്ടിരിക്കുന്നു",
+   "en": "has become due upon them"
+  },
+  {
+   "verse": 30,
+   "ar": "ٱلضَّلَٰلَةُ",
+   "ml": "ദുർമാർഗം, വഴിപിഴവ്",
+   "en": "misguidance, error"
+  },
+  {
+   "verse": 30,
+   "ar": "إِنَّهُمُ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 30,
+   "ar": "ٱتَّخَذُواْ",
+   "ml": "ആക്കിവെച്ചു, സ്വീകരിച്ചു",
+   "en": "set up, adopted"
+  },
+  {
+   "verse": 30,
+   "ar": "ٱلشَّيَٰطِينَ",
+   "ml": "പിശാചുക്കളെ",
+   "en": "the devils"
+  },
+  {
+   "verse": 30,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "ബന്ധുമിത്രങ്ങൾ, കാര്യകർത്താക്കൾ",
+   "en": "kin friends, ones in charge of affairs"
+  },
+  {
+   "verse": 30,
+   "ar": "مِن دُونِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെ കൂടാതെ, പുറമെ",
+   "en": "without Allah, besides"
+  },
+  {
+   "verse": 30,
+   "ar": "وَيَحۡسَبُونَ",
+   "ml": "അവർ കണക്കാക്കുകയും (വിചാരിക്കുകയും) ചെയ്യുന്നു, ഗണിക്കുകയും ചെയ്തിരുന്നു",
+   "en": "and they reckon (think), and they used to count"
+  },
+  {
+   "verse": 30,
+   "ar": "أَنَّهُم",
+   "ml": "അവർ (ആകുന്നു) എന്ന്",
+   "en": "that they (are)"
+  },
+  {
+   "verse": 30,
+   "ar": "مُّهۡتَدُونَ",
+   "ml": "നേർമാർഗം പ്രാപിച്ചവർ.",
+   "en": "ones who have attained the right way."
+  },
+  {
+   "verse": 31,
+   "ar": "يَٰبَنِيٓ ءَادَمَ",
+   "ml": "ആദമിന്റെ സന്തതികളേ (മക്കളേ)",
+   "en": "O offspring of Adam (O children)"
+  },
+  {
+   "verse": 31,
+   "ar": "خُذُواْ",
+   "ml": "നിങ്ങൾ എടുത്തു (ഉപയോഗിച്ചു-സ്വീകരിച്ചു) കൊള്ളുവിൻ",
+   "en": "take (make use of - adopt)"
+  },
+  {
+   "verse": 31,
+   "ar": "زِينَتَكُمۡ",
+   "ml": "നിങ്ങളുടെ ഭംഗി, അലങ്കാരം, അഴക്",
+   "en": "your beauty, adornment, grace"
+  },
+  {
+   "verse": 31,
+   "ar": "عِندَ كُلِّ مَسۡجِدٖ",
+   "ml": "എല്ലാ സുജൂദ് (നമസ്കാര)വേളയിലും, നമസ്കാര സ്ഥലത്തിങ്കലും",
+   "en": "at every time of sujud (prayer), and at the place of prayer"
+  },
+  {
+   "verse": 31,
+   "ar": "وَكُلُواْ",
+   "ml": "നിങ്ങൾ തിന്നുകയും ചെയ്യുവിൻ",
+   "en": "and eat"
+  },
+  {
+   "verse": 31,
+   "ar": "وَٱشۡرَبُواْ",
+   "ml": "നിങ്ങൾ കുടിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and drink"
+  },
+  {
+   "verse": 31,
+   "ar": "وَلَا تُسۡرِفُوٓاْ",
+   "ml": "നിങ്ങൾ അമിതമാക്കുക (അതിരു കടക്കുക)യും ചെയ്യരുത്",
+   "en": "and do not be excessive (go beyond bounds)"
+  },
+  {
+   "verse": 31,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അവൻ",
+   "en": "surely He"
+  },
+  {
+   "verse": 31,
+   "ar": "لَا يُحِبُّ",
+   "ml": "ഇഷ്ടപ്പെടുകയില്ല",
+   "en": "will not like"
+  },
+  {
+   "verse": 31,
+   "ar": "ٱلۡمُسۡرِفِينَ",
+   "ml": "അതിരുവിടുന്നവരെ, അമിതമാക്കുന്നവരെ",
+   "en": "those who overstep bounds, those who are excessive"
+  },
+  {
+   "verse": 32,
+   "ar": "قُلۡ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 32,
+   "ar": "مَنۡ حَرَّمَ",
+   "ml": "നിഷിദ്ധ (ഹറാ)മാക്കിയതാരാണ്",
+   "en": "who is it that has made forbidden (haram)"
+  },
+  {
+   "verse": 32,
+   "ar": "زِينَةَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ ഭംഗിയെ (അലങ്കാരത്തെ)",
+   "en": "the beauty (adornment) of Allah"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱلَّتِيٓ أَخۡرَجَ",
+   "ml": "അവൻ പുറപ്പെടുവിച്ച (ഉല്‌പാദിപ്പിച്ച)തായ",
+   "en": "which He has brought forth (produced)"
+  },
+  {
+   "verse": 32,
+   "ar": "لِعِبَادِهِۦ",
+   "ml": "തന്റെ (അവന്റെ) അടിയാന്മാർക്ക് വേണ്ടി",
+   "en": "for His own (His) servants"
+  },
+  {
+   "verse": 32,
+   "ar": "وَٱلطَّيِّبَٰتِ",
+   "ml": "നല്ല (വിശിഷ്ട) വസ്തുക്കളെയും",
+   "en": "and the good (choice) things"
+  },
+  {
+   "verse": 32,
+   "ar": "مِنَ ٱلرِّزۡقِ",
+   "ml": "ആഹാര (ഉപജീവന)ത്തിൽ നിന്ന്",
+   "en": "from food (livelihood)"
+  },
+  {
+   "verse": 32,
+   "ar": "قُلۡ هِيَ",
+   "ml": "പറയുക അവ",
+   "en": "say, they"
+  },
+  {
+   "verse": 32,
+   "ar": "لِلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവർക്കുള്ളതാണ് (വേണ്ടിയാണ്)",
+   "en": "are for those who have believed (are for the sake of)"
+  },
+  {
+   "verse": 32,
+   "ar": "فِي ٱلۡحَيَوٰةِ",
+   "ml": "ജീവിതത്തിൽ",
+   "en": "in the life"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱلدُّنۡيَا",
+   "ml": "ഇഹലോക, ഐഹിക",
+   "en": "of this world, worldly"
+  },
+  {
+   "verse": 32,
+   "ar": "خَالِصَةٗ",
+   "ml": "മാത്രമായിക്കൊണ്ട്, തനിയേയായിട്ട്",
+   "en": "being only, as exclusive"
+  },
+  {
+   "verse": 32,
+   "ar": "يَوۡمَ ٱلۡقِيَٰمَةِ",
+   "ml": "ക്വിയാമത്ത് നാളിൽ",
+   "en": "on the Day of Qiyamah"
+  },
+  {
+   "verse": 32,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അ(ഇ)പ്രകാരം",
+   "en": "in that (this) way"
+  },
+  {
+   "verse": 32,
+   "ar": "نُفَصِّلُ",
+   "ml": "നാം വിശദീകരിക്കുന്നു",
+   "en": "We explain in detail"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱلۡأٓيَٰتِ",
+   "ml": "ലക്ഷ്യങ്ങളെ, ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "the evidences, the signs"
+  },
+  {
+   "verse": 32,
+   "ar": "لِقَوۡمٖ",
+   "ml": "ജനങ്ങൾക്കുവേണ്ടി",
+   "en": "for the sake of people"
+  },
+  {
+   "verse": 32,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അവർ അറിയുന്നു.",
+   "en": "they know."
+  }
+ ]
+}
