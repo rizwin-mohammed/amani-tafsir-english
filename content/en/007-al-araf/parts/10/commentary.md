@@ -8,11 +8,11 @@
 
 *[p. 1676]* This is what the chiefs among them say among themselves when Musa (a) showed the signs. It can be seen in Su: Shu'ara' (34:35) *[TN: the book prints (34:35); the passage is Ash-Shu'ara' 26:34–35.]* that Fir'aun too said thus, and that he asked the chiefs for advice. Then, it can be understood that it was after everyone consulted together with one another that they decided the policy against the Prophet Musa (a). This one is a very skilful juggler. This is a ruse to stupefy and deceive you by that means and to make you banished ones from here. Therefore this one must not be let off freely. How should that be? This is their deliberation.
 
-That سحر (sihr) is the word that is said for all such things as jugglery, sorcery, conjuring, sleight of hand, that its agent noun is ساحر (sahir), and that this word will be used for all dazzling works whose reality is difficult to understand: remember what we have explained before in the interpretation of Su: Al-Baqarah 102 and elsewhere.
+That سحر (sihr) is the word that is said for all such things as jugglery, sorcery, conjuring, sleight of hand, that its agent noun is ساحر (sahir), and that this word will be used for all sham works whose reality is difficult to understand: remember what we have explained before in the interpretation of Su: Al-Baqarah 102 and elsewhere.
 
 *[Verses 111–112]*
 
-*[p. 1677]* When He appointed the Prophet Musa (a) as a Rasul, because he had difficulty in speaking eloquently, Allah had, according to his request, appointed for him the brother, the Prophet Harun (a), as a helper. It was the two together who approached Fir'aun. It is because of that that they said ‘Let him and his brother go for the time being, giving respite’. As Fir'aun directed, a great many jugglers were gathered.
+*[p. 1677]* When He appointed the Prophet Musa (a) as a Rasul, because he had difficulty in speaking eloquently, Allah had, according to his request, appointed for him his brother, the Prophet Harun (a), as a helper. It was the two together who approached Fir'aun. It is because of that that they said ‘Let him and his brother go for the time being, giving respite’. As Fir'aun directed, a great many jugglers were gathered.
 
 *[Verses 113–114]*
 
@@ -28,7 +28,7 @@ The jugglers had made mighty preparations in order to contend with the Prophet M
 
 *[Verses 120–122]*
 
-*[p. 1680]* But, Fir'aun and his henchmen did not admit defeat. Their arrogance would not allow that, would it. Even if they understood that what Musa (a) showed was not of the class of sihr, how would that fit with their supreme authority and loftiness?! Fir'aun is one who proclaimed that you have no god other than me, and that your greatest Rabb is I myself (28:38; 79:24) that being so, how would he have the goodwill to let the jugglers go free, or to inquire and find out the secret of their having been defeated?! So, he resolved to use indeed the power of authority, and the method of oppression. For that, a crafty accusation, too, upon them!.
+*[p. 1680]* But, Fir'aun and his henchmen did not admit defeat. Their egotism would not allow that, would it. Even if they understood that what Musa (a) showed was not of the class of sihr, how would that fit with their supreme authority and loftiness?! Fir'aun is one who proclaimed that you have no god other than me, and that your greatest Rabb is I myself (28:38; 79:24); that being so, how would he have the goodwill to let the jugglers go free, or to inquire and find out the secret of their having been defeated?! So, he resolved to use indeed the power of authority, and the method of oppression. For that, a crafty accusation, too, upon them!.
 
 *[Verses 123–124]*
 
