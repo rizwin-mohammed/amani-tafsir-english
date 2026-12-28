@@ -1,0 +1,688 @@
+{
+ "words": [
+  {
+   "verse": 17,
+   "ar": "مَا كَانَ",
+   "ml": "ആവുകയില്ല, ആകാവതല്ല, പാടില്ല, നിവൃത്തിയില്ല",
+   "en": "it will not be, it cannot be, it is not permissible, there is no way"
+  },
+  {
+   "verse": 17,
+   "ar": "لِلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകൾക്ക്",
+   "en": "for the mushriks"
+  },
+  {
+   "verse": 17,
+   "ar": "أَن يَعۡمُرُواْ",
+   "ml": "അവർ പരിപാലിക്കു (ശുശ്രൂഷിക്കു-സംരക്ഷിക്കു) വാൻ",
+   "en": "that they maintain (serve-protect)"
+  },
+  {
+   "verse": 17,
+   "ar": "مَسَٰجِدَ",
+   "ml": "പള്ളികളെ",
+   "en": "the mosques"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 17,
+   "ar": "شَٰهِدِينَ",
+   "ml": "സാക്ഷ്യം വഹിക്കുന്നവരായിക്കൊണ്ട്",
+   "en": "while bearing witness"
+  },
+  {
+   "verse": 17,
+   "ar": "عَلَىٰٓ أَنفُسِهِم",
+   "ml": "തങ്ങളുടെ സ്വന്തങ്ങളുടെ (തങ്ങളുടെ തന്നെ) മേൽ",
+   "en": "against their own selves (against themselves)"
+  },
+  {
+   "verse": 17,
+   "ar": "بِٱلۡكُفۡرِ",
+   "ml": "കുഫ്റിന്, അവിശ്വാസത്തെപ്പറ്റി",
+   "en": "to kufr, concerning disbelief"
+  },
+  {
+   "verse": 17,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ",
+   "en": "those people"
+  },
+  {
+   "verse": 17,
+   "ar": "حَبِطَتۡ",
+   "ml": "പൊളിഞ്ഞിരിക്കുന്നു, നിഷ്ഫലമായി",
+   "en": "have collapsed, have become fruitless"
+  },
+  {
+   "verse": 17,
+   "ar": "أَعۡمَٰلُهُمۡ",
+   "ml": "അവരുടെ പ്രവൃത്തി (കർമം) കൾ",
+   "en": "their works (deeds)"
+  },
+  {
+   "verse": 17,
+   "ar": "وَفِي ٱلنَّارِ",
+   "ml": "നരകത്തിൽ",
+   "en": "in the Fire"
+  },
+  {
+   "verse": 17,
+   "ar": "هُمۡ",
+   "ml": "അവർ",
+   "en": "they"
+  },
+  {
+   "verse": 17,
+   "ar": "خَٰلِدُونَ",
+   "ml": "സ്ഥിരവാസികളാണ്",
+   "en": "are permanent residents"
+  },
+  {
+   "verse": 18,
+   "ar": "إِنَّمَا",
+   "ml": "നിശ്ചയമായും തന്നെ (മാത്രം)",
+   "en": "surely indeed (only)"
+  },
+  {
+   "verse": 18,
+   "ar": "يَعۡمُرُ",
+   "ml": "പരിപാലിക്കും, ശുശ്രൂഷിക്കും",
+   "en": "will maintain, will serve"
+  },
+  {
+   "verse": 18,
+   "ar": "مَسَٰجِدَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ പള്ളികളെ",
+   "en": "the mosques of Allah"
+  },
+  {
+   "verse": 18,
+   "ar": "مَنۡ ءَامَنَ",
+   "ml": "വിശ്വസിച്ചവർ (തന്നെ-മാത്രം)",
+   "en": "those who believed (indeed-only)"
+  },
+  {
+   "verse": 18,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിലും",
+   "en": "in Allah"
+  },
+  {
+   "verse": 18,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യദിനത്തിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 18,
+   "ar": "وَأَقَامَ",
+   "ml": "നിലനിറുത്തുകയും ചെയ്തു",
+   "en": "and established"
+  },
+  {
+   "verse": 18,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരം",
+   "en": "the prayer"
+  },
+  {
+   "verse": 18,
+   "ar": "وَءَاتَى ٱلزَّكَوٰةَ",
+   "ml": "സക്കാത്ത് കൊടുക്കുകയും ചെയ്തു",
+   "en": "and gave the zakat"
+  },
+  {
+   "verse": 18,
+   "ar": "وَلَمۡ يَخۡشَ",
+   "ml": "ഭയപ്പെട്ടതുമില്ല",
+   "en": "and did not fear"
+  },
+  {
+   "verse": 18,
+   "ar": "إِلَّا ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെയല്ലാതെ",
+   "en": "except Allah"
+  },
+  {
+   "verse": 18,
+   "ar": "فَعَسَىٰٓ",
+   "ml": "എന്നാൽ (അപ്പോൾ) ആയേക്കാം",
+   "en": "but (then) may be"
+  },
+  {
+   "verse": 18,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ",
+   "en": "those people"
+  },
+  {
+   "verse": 18,
+   "ar": "أَن يَكُونُواْ",
+   "ml": "അവരായിരിക്കുക",
+   "en": "that they be"
+  },
+  {
+   "verse": 18,
+   "ar": "مِنَ ٱلۡمُهۡتَدِينَ",
+   "ml": "സന്മാർഗം പ്രാപിച്ചവരിൽപെട്ട(വർ)",
+   "en": "(ones) among those who have attained the right path"
+  },
+  {
+   "verse": 19,
+   "ar": "أَجَعَلۡتُمۡ",
+   "ml": "നിങ്ങൾ ആക്കിയോ, ആക്കുകയാണോ",
+   "en": "did you make, are you making"
+  },
+  {
+   "verse": 19,
+   "ar": "سِقَايَةَ",
+   "ml": "കുടിക്കാൻ കൊടുക്കൽ, വെള്ളം നൽകൽ",
+   "en": "the giving to drink, the providing of water"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱلۡحَآجِّ",
+   "ml": "ഹജ്ജ് ചെയ്യുന്നവന്, ഹജ്ജിന് വരുന്നവർക്ക്",
+   "en": "to the one who performs the Hajj, to those who come for the Hajj"
+  },
+  {
+   "verse": 19,
+   "ar": "وَعِمَارَةَ",
+   "ml": "പരിപാലനവും ശുശ്രൂഷയും",
+   "en": "and the maintenance and the service"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱلۡمَسۡجِدِ ٱلۡحَرَامِ",
+   "ml": "മസ്ജിദുൽ ഹറാമിന്റെ",
+   "en": "of al-Masjid al-Haram"
+  },
+  {
+   "verse": 19,
+   "ar": "كَمَنۡ",
+   "ml": "ഒരുവനെ (യാതൊരുവരെ)പ്പോലെ",
+   "en": "like one (like those who)"
+  },
+  {
+   "verse": 19,
+   "ar": "ءَامَنَ",
+   "ml": "വിശ്വസിച്ചു",
+   "en": "believed"
+  },
+  {
+   "verse": 19,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 19,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യദിനത്തിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 19,
+   "ar": "وَجَٰهَدَ",
+   "ml": "സമരം ചെയ്യുകയും",
+   "en": "and struggled"
+  },
+  {
+   "verse": 19,
+   "ar": "فِي سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ നേർമാർഗത്തിൽ",
+   "en": "in the straight way of Allah"
+  },
+  {
+   "verse": 19,
+   "ar": "لَا يَسۡتَوُۥنَ",
+   "ml": "അവർ സമമാകുകയില്ല",
+   "en": "they will not be equal"
+  },
+  {
+   "verse": 19,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിങ്കൽ",
+   "en": "with Allah"
+  },
+  {
+   "verse": 19,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah"
+  },
+  {
+   "verse": 19,
+   "ar": "لَا يَهۡدِي",
+   "ml": "നേർമാർഗ (സന്മാർഗ)ത്തിലാക്കുകയില്ല",
+   "en": "will not bring into the straight way (the right path)"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "a people"
+  },
+  {
+   "verse": 19,
+   "ar": "ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളായ",
+   "en": "who are wrongdoers"
+  },
+  {
+   "verse": 20,
+   "ar": "ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവർ",
+   "en": "those who believed"
+  },
+  {
+   "verse": 20,
+   "ar": "وَهَاجَرُواْ",
+   "ml": "ഹിജ്റഃ പോകുകയും ചെയ്തു",
+   "en": "and went on hijrah"
+  },
+  {
+   "verse": 20,
+   "ar": "وَجَٰهَدُواْ",
+   "ml": "സമരം നടത്തുകയും ചെയ്തു",
+   "en": "and waged struggle"
+  },
+  {
+   "verse": 20,
+   "ar": "فِي سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മാർഗത്തിൽ",
+   "en": "in the way of Allah"
+  },
+  {
+   "verse": 20,
+   "ar": "بِأَمۡوَٰلِهِمۡ",
+   "ml": "തങ്ങളുടെ സ്വത്തുക്കൾ (ധനം) കൊണ്ട്",
+   "en": "with their properties (wealth)"
+  },
+  {
+   "verse": 20,
+   "ar": "وَأَنفُسِهِمۡ",
+   "ml": "തങ്ങളുടെ ദേഹങ്ങൾകൊണ്ടും",
+   "en": "and with their selves"
+  },
+  {
+   "verse": 20,
+   "ar": "أَعۡظَمُ",
+   "ml": "വമ്പിച്ചവരാണ്",
+   "en": "are the mightiest"
+  },
+  {
+   "verse": 20,
+   "ar": "دَرَجَةً",
+   "ml": "പദവി, പദവിയിൽ",
+   "en": "rank, in rank"
+  },
+  {
+   "verse": 20,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അടുക്കൽ",
+   "en": "with Allah"
+  },
+  {
+   "verse": 20,
+   "ar": "وَأُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർതന്നെ",
+   "en": "those people indeed"
+  },
+  {
+   "verse": 20,
+   "ar": "ٱلۡفَآئِزُونَ",
+   "ml": "ഭാഗ്യവാന്മാർ, വിജയികൾ",
+   "en": "the fortunate ones, the successful ones"
+  },
+  {
+   "verse": 21,
+   "ar": "يُبَشِّرُهُمۡ",
+   "ml": "അവരെ സന്തോഷമറിയിക്കുന്നു",
+   "en": "gives them good news"
+  },
+  {
+   "verse": 21,
+   "ar": "رَبُّهُم",
+   "ml": "അവരുടെ റബ്ബ്",
+   "en": "their Rabb"
+  },
+  {
+   "verse": 21,
+   "ar": "بِرَحۡمَةٖ",
+   "ml": "ഒരു കാരുണ്യത്തെപ്പറ്റി, കാരുണ്യംകൊണ്ട്",
+   "en": "about a mercy, with a mercy"
+  },
+  {
+   "verse": 21,
+   "ar": "مِّنۡهُ",
+   "ml": "അവനിൽ നിന്നുള്ള",
+   "en": "from Him"
+  },
+  {
+   "verse": 21,
+   "ar": "وَرِضۡوَٰنٖ",
+   "ml": "പ്രീതികൊണ്ടും",
+   "en": "and with good pleasure"
+  },
+  {
+   "verse": 21,
+   "ar": "وَجَنَّـٰتٖ",
+   "ml": "ചില സ്വർഗങ്ങൾ കൊണ്ടും",
+   "en": "and with some Gardens"
+  },
+  {
+   "verse": 21,
+   "ar": "لَّهُمۡ",
+   "ml": "അവർക്കുള്ള, അവരുടേതായ",
+   "en": "for them, theirs"
+  },
+  {
+   "verse": 21,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ (അവയിൽ) ഉണ്ട്",
+   "en": "in it (in them) there is"
+  },
+  {
+   "verse": 21,
+   "ar": "نَعِيمٞ",
+   "ml": "സുഖാനുഭവം, സുഖജീവിതം",
+   "en": "an enjoyment of comfort, a life of comfort"
+  },
+  {
+   "verse": 21,
+   "ar": "مُّقِيمٌ",
+   "ml": "നിലനിൽക്കുന്ന",
+   "en": "that endures"
+  },
+  {
+   "verse": 22,
+   "ar": "خَٰلِدِينَ",
+   "ml": "നിത്യവാസികളായിക്കൊണ്ട്",
+   "en": "being permanent dwellers"
+  },
+  {
+   "verse": 22,
+   "ar": "فِيهَآ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 22,
+   "ar": "أَبَدًا",
+   "ml": "എക്കാലവും, എന്നെന്നും",
+   "en": "for all time, for ever and ever"
+  },
+  {
+   "verse": 22,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 22,
+   "ar": "عِندَهُۥٓ",
+   "ml": "അവന്റെ അടുക്കലുണ്ട്",
+   "en": "with Him there is"
+  },
+  {
+   "verse": 22,
+   "ar": "أَجۡرٌ",
+   "ml": "കൂലി, പ്രതിഫലം",
+   "en": "a wage, a reward"
+  },
+  {
+   "verse": 22,
+   "ar": "عَظِيمٞ",
+   "ml": "വമ്പിച്ച, മഹത്തായ",
+   "en": "mighty, great"
+  },
+  {
+   "verse": 23,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 23,
+   "ar": "لَا تَتَّخِذُوٓاْ",
+   "ml": "നിങ്ങൾ ആക്കരുത്",
+   "en": "do not make"
+  },
+  {
+   "verse": 23,
+   "ar": "ءَابَآءَكُمۡ",
+   "ml": "നിങ്ങളുടെ പിതാക്കളെ",
+   "en": "your fathers"
+  },
+  {
+   "verse": 23,
+   "ar": "وَإِخۡوَٰنَكُمۡ",
+   "ml": "നിങ്ങളുടെ സഹോദരങ്ങളെ (സഹോദന്മാരെ)യും",
+   "en": "and your brothers (brothers)"
+  },
+  {
+   "verse": 23,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "ബന്ധുക്കൾ, കൈകാര്യക്കാർ, ഉടയവർ",
+   "en": "kinsmen, managers of affairs, masters"
+  },
+  {
+   "verse": 23,
+   "ar": "إِنِ ٱسۡتَحَبُّواْ",
+   "ml": "അവർ ഇഷ്ട (തൃപ്തി)പ്പെടുന്നപക്ഷം",
+   "en": "in case they love (are pleased with)"
+  },
+  {
+   "verse": 23,
+   "ar": "ٱلۡكُفۡرَ",
+   "ml": "അവിശ്വാസത്തെ",
+   "en": "disbelief"
+  },
+  {
+   "verse": 23,
+   "ar": "عَلَى ٱلۡإِيمَٰنِ",
+   "ml": "സത്യവിശ്വാസത്തെക്കാൾ, വിശ്വാസത്തിനെതിരെ",
+   "en": "over faith, against belief"
+  },
+  {
+   "verse": 23,
+   "ar": "وَمَن يَتَوَلَّهُم",
+   "ml": "ആരെങ്കിലും (ആർ-വല്ലവനും) അവരോട് മിത്രബന്ധം പുലർത്തിയാൽ, അവർക്ക് കൈകാര്യം നൽകിയാൽ",
+   "en": "if anyone (whoever-anyone at all) maintains a bond of friendship with them, if he gives them the managing of affairs"
+  },
+  {
+   "verse": 23,
+   "ar": "مِّنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 23,
+   "ar": "فَأُوْلَـٰٓئِكَ",
+   "ml": "എന്നാൽ അക്കൂട്ടർ",
+   "en": "then those people"
+  },
+  {
+   "verse": 23,
+   "ar": "هُمُ ٱلظَّـٰلِمُونَ",
+   "ml": "അവർ തന്നെ അക്രമികൾ.",
+   "en": "they indeed are the wrongdoers."
+  },
+  {
+   "verse": 24,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 24,
+   "ar": "إِن كَانَ",
+   "ml": "ആണെങ്കിൽ, ആയിരുന്നാൽ",
+   "en": "if it is, if it were"
+  },
+  {
+   "verse": 24,
+   "ar": "ءَابَآؤُكُمۡ",
+   "ml": "നിങ്ങളുടെ പിതാക്കൾ",
+   "en": "your fathers"
+  },
+  {
+   "verse": 24,
+   "ar": "وَأَبۡنَآؤُكُمۡ",
+   "ml": "നിങ്ങളുടെ പുത്രന്മാരും (മക്കളും)",
+   "en": "and your sons (children)"
+  },
+  {
+   "verse": 24,
+   "ar": "وَإِخۡوَٰنُكُمۡ",
+   "ml": "നിങ്ങളുടെ സഹോദരങ്ങളും",
+   "en": "and your brothers"
+  },
+  {
+   "verse": 24,
+   "ar": "وَأَزۡوَٰجُكُمۡ",
+   "ml": "നിങ്ങളുടെ ഇണകളും (ഭാര്യാഭർത്താക്കളും)",
+   "en": "and your spouses (wives and husbands)"
+  },
+  {
+   "verse": 24,
+   "ar": "وَعَشِيرَتُكُمۡ",
+   "ml": "നിങ്ങളുടെ ബന്ധുകുടുംബവും",
+   "en": "and your kindred family"
+  },
+  {
+   "verse": 24,
+   "ar": "وَأَمۡوَٰلٌ",
+   "ml": "സ്വത്തുക്കളും, ധനവും",
+   "en": "and properties, and wealth"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱقۡتَرَفۡتُمُوهَا",
+   "ml": "നിങ്ങളത് സമ്പാദിച്ചുണ്ടാക്കി, ദണ്ഡിച്ചുണ്ടാക്കിയ",
+   "en": "you earned and amassed it, which you toiled and amassed"
+  },
+  {
+   "verse": 24,
+   "ar": "وَتِجَٰرَةٞ",
+   "ml": "കച്ചവടവും, വ്യാപാരവും",
+   "en": "and trade, and commerce"
+  },
+  {
+   "verse": 24,
+   "ar": "تَخۡشَوۡنَ",
+   "ml": "നിങ്ങൾ ഭയപ്പെടുന്നു",
+   "en": "you fear"
+  },
+  {
+   "verse": 24,
+   "ar": "كَسَادَهَا",
+   "ml": "അതിന്റെ ചിലവഴിയായ്മയെ, വിലയിടിവ്",
+   "en": "its not selling, the fall in price"
+  },
+  {
+   "verse": 24,
+   "ar": "وَمَسَٰكِنُ",
+   "ml": "പാർപ്പിടങ്ങളും",
+   "en": "and dwellings"
+  },
+  {
+   "verse": 24,
+   "ar": "تَرۡضَوۡنَهَآ",
+   "ml": "നിങ്ങളതിനെ ഇഷ്ടപ്പെടുന്നു",
+   "en": "you like them"
+  },
+  {
+   "verse": 24,
+   "ar": "أَحَبَّ",
+   "ml": "അധികം പ്രിയപ്പെട്ടത്, ഇഷ്ടപ്പെട്ടത്",
+   "en": "more dear, more liked"
+  },
+  {
+   "verse": 24,
+   "ar": "إِلَيۡكُم",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 24,
+   "ar": "مِّنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കാൾ",
+   "en": "than Allah"
+  },
+  {
+   "verse": 24,
+   "ar": "وَرَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിനെയും (കാൾ)",
+   "en": "and (than) His Rasul"
+  },
+  {
+   "verse": 24,
+   "ar": "وَجِهَادٖ",
+   "ml": "സമരത്തെയും (കാൾ)",
+   "en": "and (than) struggle"
+  },
+  {
+   "verse": 24,
+   "ar": "فِي سَبِيلِهِۦ",
+   "ml": "അവന്റെ മാർഗത്തിൽ",
+   "en": "in His way"
+  },
+  {
+   "verse": 24,
+   "ar": "فَتَرَبَّصُواْ",
+   "ml": "എന്നാൽ നിങ്ങൾ കാത്തിരിക്കുവിൻ, പ്രതീക്ഷിക്കുവിൻ",
+   "en": "then wait, expect"
+  },
+  {
+   "verse": 24,
+   "ar": "حَتَّىٰ يَأۡتِيَ",
+   "ml": "വരുന്നതുവരെ",
+   "en": "until comes"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 24,
+   "ar": "بِأَمۡرِهِۦ",
+   "ml": "അവന്റെ കൽപനയും കൊണ്ട്",
+   "en": "with His command"
+  },
+  {
+   "verse": 24,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 24,
+   "ar": "لَا يَهۡدِي",
+   "ml": "അവൻ നേർമാർഗത്തിലാക്കുകയില്ല",
+   "en": "He will not bring into the straight way"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനതയെ, ജനങ്ങളെ",
+   "en": "a people, folk"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱلۡفَٰسِقِينَ",
+   "ml": "തോന്നിയവാസികളായ, ദുർന്നടപ്പുകാരായ",
+   "en": "who are wayward ones, who are of evil conduct"
+  }
+ ]
+}
