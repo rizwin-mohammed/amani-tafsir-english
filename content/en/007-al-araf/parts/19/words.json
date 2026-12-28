@@ -1,0 +1,826 @@
+{
+ "words": [
+  {
+   "verse": 191,
+   "ar": "أَيُشۡرِكُونَ",
+   "ml": "അവർ പങ്ക് ചേർക്കുന്നുവോ",
+   "en": "do they associate as partners"
+  },
+  {
+   "verse": 191,
+   "ar": "مَا لَا يَخۡلُقُ",
+   "ml": "സൃഷ്ടിക്കാത്തതിനെ, സൃഷ്ടിക്കാത്തവയെ, പടക്കാത്തവരെ",
+   "en": "what does not create, things that do not create, those who do not fashion"
+  },
+  {
+   "verse": 191,
+   "ar": "شَيۡـٔٗا",
+   "ml": "യാതൊന്നും, ഒരു വസ്തുവും",
+   "en": "anything at all, any thing"
+  },
+  {
+   "verse": 191,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ",
+   "en": "they, for their part"
+  },
+  {
+   "verse": 191,
+   "ar": "يُخۡلَقُونَ",
+   "ml": "സൃഷ്ടിക്കപ്പെടുന്നു(താനും)",
+   "en": "are created (moreover)"
+  },
+  {
+   "verse": 192,
+   "ar": "وَلَا يَسۡتَطِيعُونَ",
+   "ml": "അവർക്ക് സാധ്യമാകുകയില്ല",
+   "en": "it will not be possible for them"
+  },
+  {
+   "verse": 192,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 192,
+   "ar": "نَصۡرٗا",
+   "ml": "ഒരു സഹായത്തിനും, വല്ല സഹായം ചെയ്‌വാനും",
+   "en": "for any help, to do any help"
+  },
+  {
+   "verse": 192,
+   "ar": "وَلَآ أَنفُسَهُمۡ",
+   "ml": "തങ്ങളെത്തന്നെയും(അവരുടെ സ്വന്തങ്ങളെയും)ഇല്ല",
+   "en": "nor themselves indeed (their own selves)"
+  },
+  {
+   "verse": 192,
+   "ar": "يَنصُرُونَ",
+   "ml": "അവർ സഹായിക്കും",
+   "en": "they will help"
+  },
+  {
+   "verse": 193,
+   "ar": "وَإِن تَدۡعُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ ക്ഷണി(വിളി)ക്കുന്ന പക്ഷം, ക്ഷണിച്ചാലാകട്ടെ",
+   "en": "in case you invite (call) them, if you invite"
+  },
+  {
+   "verse": 193,
+   "ar": "إِلَى ٱلۡهُدَىٰ",
+   "ml": "നേർമാർഗ(സന്മാർഗ)ത്തിലേക്ക്",
+   "en": "to the right path (right guidance)"
+  },
+  {
+   "verse": 193,
+   "ar": "لَا يَتَّبِعُوكُمۡ",
+   "ml": "അവർ നിങ്ങളെ പിൻപറ്റുകയില്ല, പിൻതുടരുന്നതുമല്ല",
+   "en": "they will not follow you, nor do they follow after you"
+  },
+  {
+   "verse": 193,
+   "ar": "سَوَآءٌ",
+   "ml": "സമമത്രെ, ഒരുപോലെയാണ്",
+   "en": "is the same indeed, is alike"
+  },
+  {
+   "verse": 193,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "for you"
+  },
+  {
+   "verse": 193,
+   "ar": "أَدَعَوۡتُمُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ വിളിച്ചു (ക്ഷണിച്ചു-പ്രാർത്ഥിച്ചു)വോ",
+   "en": "whether you called (invited-prayed to) them"
+  },
+  {
+   "verse": 193,
+   "ar": "أَمۡ أَنتُمۡ",
+   "ml": "അതല്ല (അല്ലെങ്കിൽ) നിങ്ങൾ",
+   "en": "or else (otherwise) you"
+  },
+  {
+   "verse": 193,
+   "ar": "صَٰمِتُونَ",
+   "ml": "മൗനമവലംബിക്കുന്ന (മിണ്ടാതിരിക്കുന്ന)വരാണ്",
+   "en": "are ones who keep silent (who do not speak)"
+  },
+  {
+   "verse": 194,
+   "ar": "إِنَّ",
+   "ml": "നിശ്ചയമായും",
+   "en": "surely"
+  },
+  {
+   "verse": 194,
+   "ar": "ٱلَّذِينَ تَدۡعُونَ",
+   "ml": "നിങ്ങൾ പ്രാർത്ഥിക്കുന്ന (വിളിക്കുന്ന)വർ",
+   "en": "those whom you pray to (call)"
+  },
+  {
+   "verse": 194,
+   "ar": "مِن دُونِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കൂടാതെ (പുറമെ)",
+   "en": "besides Allah (other than)"
+  },
+  {
+   "verse": 194,
+   "ar": "عِبَادٌ",
+   "ml": "അടിയാൻമാരാണ്, അടിമകളാണ്",
+   "en": "are servants, are slaves"
+  },
+  {
+   "verse": 194,
+   "ar": "أَمۡثَالُكُمۡ",
+   "ml": "നിങ്ങളെപ്പോലുള്ളവരായ",
+   "en": "who are like yourselves"
+  },
+  {
+   "verse": 194,
+   "ar": "فَٱدۡعُوهُمۡ",
+   "ml": "എന്നാൽ നിങ്ങളവരെ വിളിക്കുക, പ്രാർത്ഥിച്ചുകൊള്ളുവിൻ",
+   "en": "so call them, do pray to them"
+  },
+  {
+   "verse": 194,
+   "ar": "فَلۡيَسۡتَجِيبُواْ",
+   "ml": "എന്നിട്ടവർ ഉത്തരം നൽകട്ടെ",
+   "en": "then let them give answer"
+  },
+  {
+   "verse": 194,
+   "ar": "لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 194,
+   "ar": "إِن كُنتُمۡ",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 194,
+   "ar": "صَٰدِقِينَ",
+   "ml": "സത്യം പറയുന്നവർ, സത്യവാൻമാർ",
+   "en": "those who speak the truth, truthful ones"
+  },
+  {
+   "verse": 195,
+   "ar": "أَلَهُمۡ",
+   "ml": "അവർക്കുണ്ടോ",
+   "en": "have they"
+  },
+  {
+   "verse": 195,
+   "ar": "أَرۡجُلٞ",
+   "ml": "കാലുകൾ",
+   "en": "feet"
+  },
+  {
+   "verse": 195,
+   "ar": "يَمۡشُونَ",
+   "ml": "അവർ നടക്കും",
+   "en": "they will walk"
+  },
+  {
+   "verse": 195,
+   "ar": "بِهَآ",
+   "ml": "അവകൊണ്ട്",
+   "en": "with them"
+  },
+  {
+   "verse": 195,
+   "ar": "أَمۡ لَهُمۡ",
+   "ml": "അതല്ല (അതോ-അല്ലെങ്കിൽ)അവർക്കുണ്ടോ",
+   "en": "or (or else-otherwise) have they"
+  },
+  {
+   "verse": 195,
+   "ar": "أَيۡدٖ",
+   "ml": "കൈകൾ",
+   "en": "hands"
+  },
+  {
+   "verse": 195,
+   "ar": "يَبۡطِشُونَ",
+   "ml": "അവർ പിടിക്കും",
+   "en": "they will seize"
+  },
+  {
+   "verse": 195,
+   "ar": "بِهَآ",
+   "ml": "അവകൊണ്ട്",
+   "en": "with them"
+  },
+  {
+   "verse": 195,
+   "ar": "أَمۡ لَهُمۡ",
+   "ml": "അതല്ല അവർക്കുണ്ടോ",
+   "en": "or have they"
+  },
+  {
+   "verse": 195,
+   "ar": "أَعۡيُنٞ",
+   "ml": "കണ്ണുകൾ",
+   "en": "eyes"
+  },
+  {
+   "verse": 195,
+   "ar": "يُبۡصِرُونَ بِهَآ",
+   "ml": "അതുകൊണ്ടവർ കാണും",
+   "en": "with them they will see"
+  },
+  {
+   "verse": 195,
+   "ar": "أَمۡ لَهُمۡ",
+   "ml": "അതല്ല അവർക്കുണ്ടോ",
+   "en": "or have they"
+  },
+  {
+   "verse": 195,
+   "ar": "ءَاذَانٞ",
+   "ml": "കാതുകൾ (ചെവി)കൾ",
+   "en": "ears (ear)s"
+  },
+  {
+   "verse": 195,
+   "ar": "يَسۡمَعُونَ بِهَا",
+   "ml": "അതുകൊണ്ടവർ കേൾക്കും, കേൾക്കുന്ന",
+   "en": "with them they will hear, that hear"
+  },
+  {
+   "verse": 195,
+   "ar": "قُلِ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 195,
+   "ar": "ٱدۡعُواْ",
+   "ml": "നിങ്ങൾ വിളിക്കുവിൻ",
+   "en": "call"
+  },
+  {
+   "verse": 195,
+   "ar": "شُرَكَآءَكُمۡ",
+   "ml": "നിങ്ങളുടെ പങ്കാളികളെ",
+   "en": "your partners"
+  },
+  {
+   "verse": 195,
+   "ar": "ثُمَّ كِيدُونِ",
+   "ml": "പിന്നെ (എന്നിട്ട്) നിങ്ങൾ എന്നോട് തന്ത്രം പ്രയോഗിക്കുക",
+   "en": "then (and then) employ a stratagem against me"
+  },
+  {
+   "verse": 195,
+   "ar": "فَلَا تُنظِرُونِ",
+   "ml": "എന്നിട്ട് നിങ്ങൾ എനിക്ക് ഒഴിവ് നൽകേണ്ട, താമസം നൽകേണ്ട.",
+   "en": "and then you need not give me respite, need not give delay."
+  },
+  {
+   "verse": 196,
+   "ar": "إِنَّ وَلِـِّۧيَ",
+   "ml": "നിശ്ചയമായും എന്റെ രക്ഷാധികാരി, കൈകാര്യക്കാരൻ, ബന്ധു",
+   "en": "surely my guardian, manager, kinsman"
+  },
+  {
+   "verse": 196,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹുവാകുന്നു",
+   "en": "is Allah"
+  },
+  {
+   "verse": 196,
+   "ar": "ٱلَّذِي نَزَّلَ",
+   "ml": "ഇറക്കിയവനായ",
+   "en": "who sent down"
+  },
+  {
+   "verse": 196,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "(വേദ)ഗ്രന്ഥം",
+   "en": "the (Scripture) Book"
+  },
+  {
+   "verse": 196,
+   "ar": "وَهُوَ",
+   "ml": "അവനാകട്ടെ, അവൻ",
+   "en": "and He, for His part, He"
+  },
+  {
+   "verse": 196,
+   "ar": "يَتَوَلَّى",
+   "ml": "ഏറ്റെടുക്കുന്നു, ഏറ്റെടുക്കുക(രക്ഷനൽകുക)യും ചെയ്യും",
+   "en": "takes charge of, will also take charge of (give protection to)"
+  },
+  {
+   "verse": 196,
+   "ar": "ٱلصَّـٰلِحِينَ",
+   "ml": "സദ്‌വൃത്തരെ, സജ്ജനങ്ങളെ",
+   "en": "those of good conduct, the righteous"
+  },
+  {
+   "verse": 197,
+   "ar": "وَٱلَّذِينَ تَدۡعُونَ",
+   "ml": "നിങ്ങൾ വിളിക്കു(പ്രാർത്ഥിക്കു)ന്നവർ",
+   "en": "those whom you call (pray to)"
+  },
+  {
+   "verse": 197,
+   "ar": "مِن دُونِهِۦ",
+   "ml": "അവനു പുറമെ",
+   "en": "other than Him"
+  },
+  {
+   "verse": 197,
+   "ar": "لَا يَسۡتَطِيعُونَ",
+   "ml": "അവർക്ക് സാധ്യമാകയില്ല",
+   "en": "it will not be possible for them"
+  },
+  {
+   "verse": 197,
+   "ar": "نَصۡرَكُمۡ",
+   "ml": "നിങ്ങളെ സഹായിക്കുവാൻ, നിങ്ങളുടെ സഹായത്തിന്",
+   "en": "to help you, for your help"
+  },
+  {
+   "verse": 197,
+   "ar": "وَلَآ أَنفُسَهُمۡ",
+   "ml": "അവരെത്തന്നെയും ഇല്ല",
+   "en": "nor themselves indeed"
+  },
+  {
+   "verse": 197,
+   "ar": "يَنصُرُونَ",
+   "ml": "അവർ സഹായിക്കും",
+   "en": "they will help"
+  },
+  {
+   "verse": 198,
+   "ar": "وَإِن تَدۡعُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ വിളിച്ചാലോ, വിളികേൾക്കുന്ന പക്ഷം",
+   "en": "if you call them, in case of hearing the call *[DOUBT: വിളികേൾക്കുന്ന പക്ഷം is literally “in case of hearing the call”; വിളിക്കുന്ന പക്ഷം “in case of calling” may be meant. Please confirm.]*"
+  },
+  {
+   "verse": 198,
+   "ar": "إِلَى ٱلۡهُدَىٰ",
+   "ml": "നേർ(സൻ)മാർഗത്തിലേക്ക്",
+   "en": "to the right (good) path"
+  },
+  {
+   "verse": 198,
+   "ar": "لَا يَسۡمَعُواْ",
+   "ml": "അവർ കേൾക്കുകയില്ല",
+   "en": "they will not hear"
+  },
+  {
+   "verse": 198,
+   "ar": "وَتَرَىٰهُمۡ",
+   "ml": "അവരെ നീ കാണും, നിനക്കു കാണാം",
+   "en": "you will see them, you can see"
+  },
+  {
+   "verse": 198,
+   "ar": "يَنظُرُونَ",
+   "ml": "അവർ നോക്കുന്നതായി",
+   "en": "as they look"
+  },
+  {
+   "verse": 198,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിന്നിലേക്ക്",
+   "en": "towards you"
+  },
+  {
+   "verse": 198,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ",
+   "en": "they, for their part"
+  },
+  {
+   "verse": 198,
+   "ar": "لَا يُبۡصِرُونَ",
+   "ml": "കാണുകയില്ല, കാണുന്നുമില്ല.",
+   "en": "will not see, do not see either."
+  },
+  {
+   "verse": 199,
+   "ar": "خُذِ",
+   "ml": "നീ എടുക്കുക(സ്വീകരിക്കുക)",
+   "en": "take (accept)"
+  },
+  {
+   "verse": 199,
+   "ar": "ٱلۡعَفۡوَ",
+   "ml": "മാപ്പ്",
+   "en": "pardon"
+  },
+  {
+   "verse": 199,
+   "ar": "وَأۡمُرۡ",
+   "ml": "നീ കൽപിക്കുക (ഉപദേശിക്കുക)യും ചെയ്യുക",
+   "en": "and command (counsel)"
+  },
+  {
+   "verse": 199,
+   "ar": "بِٱلۡعُرۡفِ",
+   "ml": "സദാചാരം(സൽകാര്യം)കൊണ്ട്",
+   "en": "with good custom (the good thing)"
+  },
+  {
+   "verse": 199,
+   "ar": "وَأَعۡرِضۡ",
+   "ml": "നീ തിരിഞ്ഞുകളയുക, അവഗണിക്കുകയും ചെയ്യുക",
+   "en": "turn away, and disregard"
+  },
+  {
+   "verse": 199,
+   "ar": "عَنِ ٱلۡجَٰهِلِينَ",
+   "ml": "അജ്ഞാനികളെപ്പററി, വിഡ്ഢികളിൽനിന്ന്",
+   "en": "about the ignorant, from the fools"
+  },
+  {
+   "verse": 200,
+   "ar": "وَإِمَّا يَنزَغَنَّكَ",
+   "ml": "നിന്നെ ഇളക്കി(തോണ്ടി)വിടുന്ന പക്ഷം",
+   "en": "in case stirs (prods) you up"
+  },
+  {
+   "verse": 200,
+   "ar": "مِنَ ٱلشَّيۡطَٰنِ",
+   "ml": "പിശാചിൽ നിന്ന്",
+   "en": "from Satan"
+  },
+  {
+   "verse": 200,
+   "ar": "نَزۡغٞ",
+   "ml": "വല്ല ഇളക്കിവിടലും, ഒരു തോണ്ടൽ(ദുഷ്പ്രേരണ)",
+   "en": "any stirring up, a prod (evil prompting)"
+  },
+  {
+   "verse": 200,
+   "ar": "فَٱسۡتَعِذۡ",
+   "ml": "എന്നാൽ നീ ശരണം(കാവൽ)തേടുക",
+   "en": "then seek refuge (protection)"
+  },
+  {
+   "verse": 200,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിനോട്",
+   "en": "with Allah"
+  },
+  {
+   "verse": 200,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അവൻ",
+   "en": "surely He"
+  },
+  {
+   "verse": 200,
+   "ar": "سَمِيعٌ",
+   "ml": "കേൾക്കുന്നവനാണ്",
+   "en": "is One who hears"
+  },
+  {
+   "verse": 200,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്.",
+   "en": "is One who knows."
+  },
+  {
+   "verse": 201,
+   "ar": "إِنَّ",
+   "ml": "നിശ്ചയമായും",
+   "en": "surely"
+  },
+  {
+   "verse": 201,
+   "ar": "ٱلَّذِينَ ٱتَّقَوۡاْ",
+   "ml": "സൂക്ഷ്മത പാലിച്ചവർ",
+   "en": "those who observed caution"
+  },
+  {
+   "verse": 201,
+   "ar": "إِذَا مَسَّهُمۡ",
+   "ml": "അവരെ സ്പർശിച്ചാൽ, ബാധിച്ചാൽ",
+   "en": "if touches them, if afflicts"
+  },
+  {
+   "verse": 201,
+   "ar": "طَـٰٓئِفٞ",
+   "ml": "വല്ല (ഒരു)നിഴലും, ബാധ, ബിംബം, നിഴലാട്ടം (തോന്നൽ)",
+   "en": "any (a) shadow, affliction, image, play of shadows (notion)"
+  },
+  {
+   "verse": 201,
+   "ar": "مِّنَ ٱلشَّيۡطَٰنِ",
+   "ml": "പിശാചിൽ നിന്ന്",
+   "en": "from Satan"
+  },
+  {
+   "verse": 201,
+   "ar": "تَذَكَّرُواْ",
+   "ml": "അവർ ഓർമവെക്കും, അവർക്ക് ഓർമ വരും",
+   "en": "they will keep in memory, remembrance will come to them"
+  },
+  {
+   "verse": 201,
+   "ar": "فَإِذَا هُم",
+   "ml": "എന്നിട്ട് (അപ്പോൾ) അവർ",
+   "en": "then (at that) they"
+  },
+  {
+   "verse": 201,
+   "ar": "مُّبۡصِرُونَ",
+   "ml": "കാണുന്ന (ഉൾകാഴ്ചയുള്ള)വരായിരിക്കും",
+   "en": "will be ones who see (who have inner sight)"
+  },
+  {
+   "verse": 202,
+   "ar": "وَإِخۡوَٰنُهُمۡ",
+   "ml": "അവരുടെ സഹോദരങ്ങളാകട്ടെ",
+   "en": "as for their brothers"
+  },
+  {
+   "verse": 202,
+   "ar": "يَمُدُّونَهُمۡ",
+   "ml": "അവരെ അയച്ചുവിടും, അവർക്ക് സഹായം നൽകിക്കൊണ്ടിരിക്കും",
+   "en": "will let them loose, will keep giving them help"
+  },
+  {
+   "verse": 202,
+   "ar": "فِي ٱلۡغَيِّ",
+   "ml": "ദുർമാർഗത്തിൽ",
+   "en": "in misguidance"
+  },
+  {
+   "verse": 202,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ (അതിന് പുറമെ)",
+   "en": "then (besides that)"
+  },
+  {
+   "verse": 202,
+   "ar": "لَا يُقۡصِرُونَ",
+   "ml": "അവർ കുറവ്(വീഴ്ച) വരുത്തുകയില്ല.",
+   "en": "they will not fall short (lapse)."
+  },
+  {
+   "verse": 203,
+   "ar": "وَإِذَا لَمۡ تَأۡتِهِم",
+   "ml": "നീ അവർക്ക് ചെല്ലുന്നില്ലെങ്കിൽ, ചെല്ലാതിരുന്നാൽ",
+   "en": "if you do not come to them, when you do not come"
+  },
+  {
+   "verse": 203,
+   "ar": "بِـَٔايَةٖ",
+   "ml": "വല്ല ദൃഷ്ടാന്തവും(ലക്ഷ്യവും-സൂക്തവും)കൊണ്ട്",
+   "en": "with some sign (evidence-verse)"
+  },
+  {
+   "verse": 203,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 203,
+   "ar": "لَوۡلَا",
+   "ml": "ആയിക്കൂടെ, എന്തുകൊണ്ടായിക്കൂടാ",
+   "en": "could it not be, why could it not be"
+  },
+  {
+   "verse": 203,
+   "ar": "ٱجۡتَبَيۡتَهَا",
+   "ml": "നീ (താൻ) അതു തിരഞ്ഞെടുക്കുക",
+   "en": "that you (yourself) choose it"
+  },
+  {
+   "verse": 203,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 203,
+   "ar": "إِنَّمَآ أَتَّبِعُ",
+   "ml": "ഞാൻ പിൻപറ്റുക മാത്രമേ ചെയ്യുന്നുള്ളൂ",
+   "en": "I only follow"
+  },
+  {
+   "verse": 203,
+   "ar": "مَا يُوحَىٰٓ",
+   "ml": "വഹ്‌യ് (സന്ദേശം) നൽകപ്പെടുന്നതിനെ",
+   "en": "what is given as wahy (message)"
+  },
+  {
+   "verse": 203,
+   "ar": "إِلَيَّ",
+   "ml": "എനിക്ക്, എന്നിലേക്ക്",
+   "en": "to me, towards me"
+  },
+  {
+   "verse": 203,
+   "ar": "مِن رَّبِّي",
+   "ml": "എന്റെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from my Rabb"
+  },
+  {
+   "verse": 203,
+   "ar": "هَٰذَا",
+   "ml": "ഇത്",
+   "en": "this"
+  },
+  {
+   "verse": 203,
+   "ar": "بَصَآئِرُ",
+   "ml": "ചില ഉൾക്കാഴ്ചകളാകുന്നു, തെളിവുകളാകുന്നു",
+   "en": "is some inner sights, is proofs"
+  },
+  {
+   "verse": 203,
+   "ar": "مِن رَّبِّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബിങ്കൽ നിന്ന്",
+   "en": "from your Rabb"
+  },
+  {
+   "verse": 203,
+   "ar": "وَهُدٗى",
+   "ml": "മാർഗദർശനവും",
+   "en": "and guidance"
+  },
+  {
+   "verse": 203,
+   "ar": "وَرَحۡمَةٞ",
+   "ml": "കാരുണ്യവും",
+   "en": "and mercy"
+  },
+  {
+   "verse": 203,
+   "ar": "لِّقَوۡمٖ",
+   "ml": "ഒരു ജനതക്ക്",
+   "en": "for a people"
+  },
+  {
+   "verse": 203,
+   "ar": "يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നു.",
+   "en": "they believe."
+  },
+  {
+   "verse": 204,
+   "ar": "وَإِذَا قُرِئَ",
+   "ml": "ഓതപ്പെട്ടാൽ",
+   "en": "if is recited"
+  },
+  {
+   "verse": 204,
+   "ar": "ٱلۡقُرۡءَانُ",
+   "ml": "ക്വുർആൻ",
+   "en": "the Quran"
+  },
+  {
+   "verse": 204,
+   "ar": "فَٱسۡتَمِعُواْ",
+   "ml": "നിങ്ങൾ കേൾവി(ചെവി)കൊടുക്കുവിൻ, ശ്രദ്ധിച്ചുകേൾക്കുവിൻ",
+   "en": "give hearing (ear), listen attentively"
+  },
+  {
+   "verse": 204,
+   "ar": "لَهُۥ",
+   "ml": "അതിലേക്ക്, അതിനെ",
+   "en": "to it, it"
+  },
+  {
+   "verse": 204,
+   "ar": "وَأَنصِتُواْ",
+   "ml": "അടങ്ങുകയും(മൗനമായിരിക്കയും) ചെയ്‌വിൻ",
+   "en": "and keep quiet (stay silent)"
+  },
+  {
+   "verse": 204,
+   "ar": "لَعَلَّكُمۡ",
+   "ml": "നിങ്ങളായേക്കാം, ആകുവാൻവേണ്ടി",
+   "en": "you may be, in order to be"
+  },
+  {
+   "verse": 204,
+   "ar": "تُرۡحَمُونَ",
+   "ml": "നിങ്ങൾക്ക് കരുണ ചെയ്യപ്പെടും.",
+   "en": "mercy will be shown to you."
+  },
+  {
+   "verse": 205,
+   "ar": "وَٱذۡكُر",
+   "ml": "നീ ഓർക്കുക, സ്മരിക്കുക, കീർത്തനം ചെയ്യുക, പ്രസ്താവിക്കുക,",
+   "en": "remember, call to mind, sing praise, state,"
+  },
+  {
+   "verse": 205,
+   "ar": "رَّبَّكَ",
+   "ml": "നിന്റെ റബ്ബിനെ",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 205,
+   "ar": "فِي نَفۡسِكَ",
+   "ml": "നിന്റെ സ്വന്തത്തിൽ (മനസ്സിൽ-സ്വയം)",
+   "en": "in your own self (in the mind-yourself)"
+  },
+  {
+   "verse": 205,
+   "ar": "تَضَرُّعٗا",
+   "ml": "വിനയപ്പെട്ടു(ഭക്തി താഴ്മകാട്ടി)കൊണ്ട്",
+   "en": "humbling yourself (showing devout humility)"
+  },
+  {
+   "verse": 205,
+   "ar": "وَخِيفَةٗ",
+   "ml": "ഭയപ്പെട്ടു കൊണ്ടും, പേടിച്ചും",
+   "en": "and fearing, and being afraid"
+  },
+  {
+   "verse": 205,
+   "ar": "وَدُونَ ٱلۡجَهۡرِ",
+   "ml": "ഉച്ചത്തിലല്ലാതെയും",
+   "en": "and without loudness"
+  },
+  {
+   "verse": 205,
+   "ar": "مِنَ ٱلۡقَوۡلِ",
+   "ml": "വാക്കിൽ നിന്നും",
+   "en": "in speech"
+  },
+  {
+   "verse": 205,
+   "ar": "بِٱلۡغُدُوِّ",
+   "ml": "രാവിലെ",
+   "en": "in the morning"
+  },
+  {
+   "verse": 205,
+   "ar": "وَٱلۡأٓصَالِ",
+   "ml": "വൈകുന്നേരങ്ങളിലും",
+   "en": "and in the evenings"
+  },
+  {
+   "verse": 205,
+   "ar": "وَلَا تَكُن",
+   "ml": "നീ ആയിരിക്കയും ചെയ്യരുത്",
+   "en": "and do not be"
+  },
+  {
+   "verse": 205,
+   "ar": "مِّنَ ٱلۡغَٰفِلِينَ",
+   "ml": "അശ്രദ്ധൻമാരുടെ കൂട്ടത്തിൽ",
+   "en": "in the company of the heedless"
+  },
+  {
+   "verse": 206,
+   "ar": "إِنَّ",
+   "ml": "നിശ്ചയമായും",
+   "en": "surely"
+  },
+  {
+   "verse": 206,
+   "ar": "ٱلَّذِينَ عِندَ رَبِّكَ",
+   "ml": "നിന്റെ റബ്ബിന്റെ അടുക്കലുള്ളവർ",
+   "en": "those who are with your Rabb"
+  },
+  {
+   "verse": 206,
+   "ar": "لَا يَسۡتَكۡبِرُونَ",
+   "ml": "അവർ അഹംഭാവം (ഗർവ്വു) നടിക്കുകയില്ല",
+   "en": "do not show arrogance (pride)"
+  },
+  {
+   "verse": 206,
+   "ar": "عَنۡ عِبَادَتِهِۦ",
+   "ml": "അവനെ ആരാധിക്കുന്നതിനെക്കുറിച്ച്",
+   "en": "about worshipping Him"
+  },
+  {
+   "verse": 206,
+   "ar": "وَيُسَبِّحُونَهُۥ",
+   "ml": "അവർ അവന് തസ്ബീഹും ചെയ്യും, സ്തോത്രകീർത്തനം നടത്തുകയും ചെയ്യും",
+   "en": "and they will do tasbih to Him, and will carry out singing of praise"
+  },
+  {
+   "verse": 206,
+   "ar": "وَلَهُۥ",
+   "ml": "അവന്ന്",
+   "en": "to Him"
+  },
+  {
+   "verse": 206,
+   "ar": "يَسۡجُدُونَ",
+   "ml": "അവർ സുജൂദും (സാഷ്ടാംഗം നമസ്ക്കരിക്കയും)ചെയ്യും.",
+   "en": "they will also do sujud (pray in full prostration)."
+  }
+ ]
+}
