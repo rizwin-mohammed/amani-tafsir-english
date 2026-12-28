@@ -1,0 +1,544 @@
+{
+ "words": [
+  {
+   "verse": 1,
+   "ar": "بَرَآءَةٞ",
+   "ml": "ഒരു ഒഴിവാണ്, ഒഴിവു പ്രഖ്യാപനമാകുന്നു.",
+   "en": "is a release, is a proclamation of release."
+  },
+  {
+   "verse": 1,
+   "ar": "مِّنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽനിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 1,
+   "ar": "وَرَسُولِهِۦٓ",
+   "ml": "അവന്റെ റസൂലിൽ നിന്നും",
+   "en": "and from His Rasul"
+  },
+  {
+   "verse": 1,
+   "ar": "إِلَى ٱلَّذِينَ عَٰهَدتُّم",
+   "ml": "യാതൊരു കൂട്ടരോട് നിങ്ങൾ കരാർ (ഉടമ്പടി) ചെയ്തവരോട്",
+   "en": "to any party with whom you made an agreement (a treaty), to those"
+  },
+  {
+   "verse": 1,
+   "ar": "مِّنَ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളിൽ നിന്ന്",
+   "en": "of the mushriks"
+  },
+  {
+   "verse": 2,
+   "ar": "فَسِيحُواْ",
+   "ml": "അതിനാൽ (എനി) നിങ്ങൾ സഞ്ചരിക്കുവിൻ",
+   "en": "therefore (now) travel"
+  },
+  {
+   "verse": 2,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the earth"
+  },
+  {
+   "verse": 2,
+   "ar": "أَرۡبَعَةَ",
+   "ml": "നാല്",
+   "en": "four"
+  },
+  {
+   "verse": 2,
+   "ar": "أَشۡهُرٖ",
+   "ml": "മാസങ്ങൾ",
+   "en": "months"
+  },
+  {
+   "verse": 2,
+   "ar": "وَٱعۡلَمُوٓاْ",
+   "ml": "നിങ്ങൾ അറിയുകയും ചെയ്യുവിൻ",
+   "en": "and know"
+  },
+  {
+   "verse": 2,
+   "ar": "أَنَّكُمۡ",
+   "ml": "നിങ്ങൾ (ആകുന്നു) എന്ന്",
+   "en": "that you (are)"
+  },
+  {
+   "verse": 2,
+   "ar": "غَيۡرُ",
+   "ml": "അല്ലാത്ത (വർ)",
+   "en": "not (ones)"
+  },
+  {
+   "verse": 2,
+   "ar": "مُعۡجِزِي",
+   "ml": "കഴിയാതാക്കുന്നവർ, അശക്തമാക്കുന്നവർ",
+   "en": "ones who make unable, ones who make powerless"
+  },
+  {
+   "verse": 2,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 2,
+   "ar": "وَأَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) എന്നും",
+   "en": "and that Allah (is)"
+  },
+  {
+   "verse": 2,
+   "ar": "مُخۡزِي",
+   "ml": "അപമാനിക്കുന്നവൻ, നിന്ദിക്കുന്നവൻ",
+   "en": "One who disgraces, One who humiliates"
+  },
+  {
+   "verse": 2,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളെ.",
+   "en": "the disbelievers."
+  },
+  {
+   "verse": 3,
+   "ar": "وَأَذَٰنٞ",
+   "ml": "ഒരു അറിയിപ്പു (പ്രഖ്യാപനവു) മാണ്",
+   "en": "is also an announcement (a proclamation)"
+  },
+  {
+   "verse": 3,
+   "ar": "مِّنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽനിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 3,
+   "ar": "وَرَسُولِهِۦٓ",
+   "ml": "അവന്റെ റസൂലിൽനിന്നും",
+   "en": "and from His Rasul"
+  },
+  {
+   "verse": 3,
+   "ar": "إِلَى ٱلنَّاسِ",
+   "ml": "മനുഷ്യരിലേക്ക്, ജനങ്ങളോട്",
+   "en": "to men, to the people"
+  },
+  {
+   "verse": 3,
+   "ar": "يَوۡمَ ٱلۡحَجِّ",
+   "ml": "ഹജ്ജിന്റെ ദിവസം",
+   "en": "on the day of the Hajj"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡأَكۡبَرِ",
+   "ml": "വലിയതായ (മഹത്തായ)",
+   "en": "the big (the great)"
+  },
+  {
+   "verse": 3,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആണ്) എന്ന്",
+   "en": "that Allah (is)"
+  },
+  {
+   "verse": 3,
+   "ar": "بَرِيٓءٞ",
+   "ml": "ഒഴിവായവനാണ് (എന്ന്)",
+   "en": "is free (that)"
+  },
+  {
+   "verse": 3,
+   "ar": "مِّنَ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളിൽനിന്ന്",
+   "en": "from the mushriks"
+  },
+  {
+   "verse": 3,
+   "ar": "وَرَسُولُهُۥ",
+   "ml": "അവന്റെ റസൂലും",
+   "en": "and His Rasul"
+  },
+  {
+   "verse": 3,
+   "ar": "فَإِن تُبۡتُمۡ",
+   "ml": "എന്നാൽ നിങ്ങൾ പശ്ചാത്തപിക്കുന്നപക്ഷം",
+   "en": "but in case you repent"
+  },
+  {
+   "verse": 3,
+   "ar": "فَهُوَ",
+   "ml": "അപ്പോൾ അത്",
+   "en": "then it"
+  },
+  {
+   "verse": 3,
+   "ar": "خَيۡرٞ لَّكُمۡ",
+   "ml": "നിങ്ങൾക്ക് ഉത്തമമാകുന്നു",
+   "en": "is best for you"
+  },
+  {
+   "verse": 3,
+   "ar": "وَإِن تَوَلَّيۡتُمۡ",
+   "ml": "നിങ്ങൾ തിരിഞ്ഞുകളയുന്നപക്ഷം",
+   "en": "in case you turn away"
+  },
+  {
+   "verse": 3,
+   "ar": "فَٱعۡلَمُوٓاْ",
+   "ml": "നിങ്ങൾ അറിഞ്ഞുകൊള്ളുവിൻ",
+   "en": "know"
+  },
+  {
+   "verse": 3,
+   "ar": "أَنَّكُمۡ",
+   "ml": "നിങ്ങൾ (ആകുന്നു) എന്ന്",
+   "en": "that you (are)"
+  },
+  {
+   "verse": 3,
+   "ar": "غَيۡرُ مُعۡجِزِي",
+   "ml": "അസാദ്ധ്യമാക്കാത്തവർ, അശക്തമാക്കുന്നവരല്ല (എന്ന്)",
+   "en": "ones who do not make impossible, not ones who make powerless (that)"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 3,
+   "ar": "وَبَشِّرِ",
+   "ml": "സന്തോഷമറിയിക്കുകയും ചെയ്യുക",
+   "en": "and announce good news"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവരോട്",
+   "en": "to those who disbelieved"
+  },
+  {
+   "verse": 3,
+   "ar": "بِعَذَابٍ",
+   "ml": "ശിക്ഷയെപ്പറ്റി",
+   "en": "of a punishment"
+  },
+  {
+   "verse": 3,
+   "ar": "أَلِيمٍ",
+   "ml": "വേദനപ്പെട്ട (വേദനയേറിയ)",
+   "en": "painful (full of pain)"
+  },
+  {
+   "verse": 4,
+   "ar": "إِلَّا",
+   "ml": "ഒഴികെ",
+   "en": "except"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱلَّذِينَ عَٰهَدتُّم",
+   "ml": "നിങ്ങൾ കരാർ നടത്തിയിട്ടുള്ളവർ",
+   "en": "those with whom you have made a treaty"
+  },
+  {
+   "verse": 4,
+   "ar": "مِّنَ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളിൽ നിന്ന്",
+   "en": "of the mushriks"
+  },
+  {
+   "verse": 4,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നീട്",
+   "en": "then"
+  },
+  {
+   "verse": 4,
+   "ar": "لَمۡ يَنقُصُوكُمۡ",
+   "ml": "അവർ നിങ്ങൾക്ക് ചുരുക്കി (നിങ്ങളോട് കുറവുവരുത്തി)യിട്ടില്ല",
+   "en": "they have not curtailed for you (have not caused shortfall towards you)"
+  },
+  {
+   "verse": 4,
+   "ar": "شَيۡـٔٗا",
+   "ml": "യാതൊന്നും",
+   "en": "anything at all"
+  },
+  {
+   "verse": 4,
+   "ar": "وَلَمۡ يُظَٰهِرُواْ",
+   "ml": "അവർ പിന്തുണ നൽകിയിട്ടുമില്ല",
+   "en": "and they have not given support"
+  },
+  {
+   "verse": 4,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങൾക്കെതിരിൽ",
+   "en": "against you"
+  },
+  {
+   "verse": 4,
+   "ar": "أَحَدٗا",
+   "ml": "ഒരാൾക്കും",
+   "en": "to anyone"
+  },
+  {
+   "verse": 4,
+   "ar": "فَأَتِمُّوٓاْ",
+   "ml": "എന്നാൽ (അപ്പോൾ) നിങ്ങൾ പൂർത്തിയാക്കുവിൻ",
+   "en": "then (in that case) fulfil"
+  },
+  {
+   "verse": 4,
+   "ar": "إِلَيۡهِمۡ",
+   "ml": "അവരിലേക്ക്, അവരോട്",
+   "en": "to them, towards them"
+  },
+  {
+   "verse": 4,
+   "ar": "عَهۡدَهُمۡ",
+   "ml": "അവരുടെ കരാർ",
+   "en": "their treaty"
+  },
+  {
+   "verse": 4,
+   "ar": "إِلَىٰ مُدَّتِهِمۡ",
+   "ml": "അവരുടെ കാലംവരെ",
+   "en": "up to their time"
+  },
+  {
+   "verse": 4,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 4,
+   "ar": "يُحِبُّ",
+   "ml": "ഇഷ്ടപ്പെടുന്നു, സ്നേഹിക്കും",
+   "en": "loves, will love"
+  },
+  {
+   "verse": 4,
+   "ar": "ٱلۡمُتَّقِينَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവരെ.",
+   "en": "those who observe caution."
+  },
+  {
+   "verse": 5,
+   "ar": "فَإِذَا ٱنسَلَخَ",
+   "ml": "അങ്ങിനെ കഴിഞ്ഞാൽ",
+   "en": "thus when have passed"
+  },
+  {
+   "verse": 5,
+   "ar": "ٱلۡأَشۡهُرُ",
+   "ml": "(ആ) മാസങ്ങൾ",
+   "en": "(those) months"
+  },
+  {
+   "verse": 5,
+   "ar": "ٱلۡحُرُمُ",
+   "ml": "നിഷിദ്ധമായ, പരിപാവനമായ",
+   "en": "forbidden, sacred"
+  },
+  {
+   "verse": 5,
+   "ar": "فَٱقۡتُلُواْ",
+   "ml": "നിങ്ങൾ വധിക്കുവിൻ, കൊല്ലുവിൻ",
+   "en": "slay, kill"
+  },
+  {
+   "verse": 5,
+   "ar": "ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളെ",
+   "en": "the mushriks"
+  },
+  {
+   "verse": 5,
+   "ar": "حَيۡثُ",
+   "ml": "ഇടത്തിൽ, വിധത്തിൽ",
+   "en": "in the place, in the manner"
+  },
+  {
+   "verse": 5,
+   "ar": "وَجَدتُّمُوهُمۡ",
+   "ml": "നിങ്ങൾക്ക് അവരെ കിട്ടിയ, നിങ്ങൾ കണ്ടെത്തിയ",
+   "en": "in which you got them, in which you found them"
+  },
+  {
+   "verse": 5,
+   "ar": "وَخُذُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ പിടിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and seize them"
+  },
+  {
+   "verse": 5,
+   "ar": "وَٱحۡصُرُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ ഉപരോധിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and besiege them"
+  },
+  {
+   "verse": 5,
+   "ar": "وَٱقۡعُدُواْ",
+   "ml": "നിങ്ങൾ ഇരിക്കുകയും ചെയ്യുവിൻ",
+   "en": "and sit"
+  },
+  {
+   "verse": 5,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കായി",
+   "en": "for them"
+  },
+  {
+   "verse": 5,
+   "ar": "كُلَّ مَرۡصَدٖ",
+   "ml": "എല്ലാ പതിസ്ഥലത്തും, നിരീക്ഷണ സ്ഥാനത്തും",
+   "en": "in every place of ambush, in every place of watching"
+  },
+  {
+   "verse": 5,
+   "ar": "فَإِن تَابُواْ",
+   "ml": "എനി (എന്നാൽ) അവർ പശ്ചാത്തപിച്ചെങ്കിൽ",
+   "en": "now (but) if they repented"
+  },
+  {
+   "verse": 5,
+   "ar": "وَأَقَامُواْ",
+   "ml": "അവർ നിലനിറുത്തുകയും",
+   "en": "and they established"
+  },
+  {
+   "verse": 5,
+   "ar": "ٱلصَّلَوٰةَ",
+   "ml": "നമസ്കാരം",
+   "en": "the prayer"
+  },
+  {
+   "verse": 5,
+   "ar": "وَءَاتَوُاْ",
+   "ml": "അവർ കൊടുക്കുകയും",
+   "en": "and they gave"
+  },
+  {
+   "verse": 5,
+   "ar": "ٱلزَّكَوٰةَ",
+   "ml": "സക്കാത്ത്",
+   "en": "the zakat"
+  },
+  {
+   "verse": 5,
+   "ar": "فَخَلُّواْ",
+   "ml": "എന്നാൽ നിങ്ങൾ ഒഴിവാക്കുവിൻ",
+   "en": "then clear"
+  },
+  {
+   "verse": 5,
+   "ar": "سَبِيلَهُمۡ",
+   "ml": "അവരുടെ വഴി, മാർഗം",
+   "en": "their way, their path"
+  },
+  {
+   "verse": 5,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 5,
+   "ar": "غَفُورٞ",
+   "ml": "വളരെ പൊറുക്കുന്നവനാണ്",
+   "en": "is One who forgives much"
+  },
+  {
+   "verse": 5,
+   "ar": "رَّحِيمٞ",
+   "ml": "കരുണാനിധിയാണ്.",
+   "en": "is Ever-Merciful."
+  },
+  {
+   "verse": 6,
+   "ar": "وَإِنۡ أَحَدٞ",
+   "ml": "വല്ല ഒരുവനും (ഏതെങ്കിലും ഒരാൾ) എങ്കിൽ",
+   "en": "if some one (any one)"
+  },
+  {
+   "verse": 6,
+   "ar": "مِّنَ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകളിൽ നിന്ന്",
+   "en": "of the mushriks"
+  },
+  {
+   "verse": 6,
+   "ar": "ٱسۡتَجَارَكَ",
+   "ml": "നിന്നോട് രക്ഷ (അഭയം-കാവൽ) തേടി (യെങ്കിൽ)",
+   "en": "sought protection (refuge-guard) from you (if he has)"
+  },
+  {
+   "verse": 6,
+   "ar": "فَأَجِرۡهُ",
+   "ml": "എന്നാലവന് രക്ഷ (അഭയം-കാവൽ) നൽകുക",
+   "en": "then give him protection (refuge-guard)"
+  },
+  {
+   "verse": 6,
+   "ar": "حَتَّىٰ يَسۡمَعَ",
+   "ml": "അവൻ കേൾക്കുവാൻ വേണ്ടി, കേൾക്കുന്നതുവരെ",
+   "en": "in order that he may hear, until he hears"
+  },
+  {
+   "verse": 6,
+   "ar": "كَلَٰمَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ വചനം",
+   "en": "the word of Allah"
+  },
+  {
+   "verse": 6,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നീട്",
+   "en": "then"
+  },
+  {
+   "verse": 6,
+   "ar": "أَبۡلِغۡهُ",
+   "ml": "അവനെ എത്തിച്ചുകൊടുക്കുക",
+   "en": "convey him"
+  },
+  {
+   "verse": 6,
+   "ar": "مَأۡمَنَهُۥ",
+   "ml": "അവന്റെ അഭയ (സമാധാന) സ്ഥാനത്ത്",
+   "en": "to his place of refuge (of peace)"
+  },
+  {
+   "verse": 6,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത് (കാരണം)",
+   "en": "that (is the reason)"
+  },
+  {
+   "verse": 6,
+   "ar": "بِأَنَّهُمۡ",
+   "ml": "അവർ (ആണ്) എന്നുള്ളതുകൊണ്ടാണ്",
+   "en": "is because they (are)"
+  },
+  {
+   "verse": 6,
+   "ar": "قَوۡمٞ",
+   "ml": "ഒരു ജനതയാണ് (എന്നുള്ളത്)",
+   "en": "(that they) are a people"
+  },
+  {
+   "verse": 6,
+   "ar": "لَّا يَعۡلَمُونَ",
+   "ml": "അവർക്കറിഞ്ഞുകൂടാ.",
+   "en": "they do not know."
+  }
+ ]
+}
