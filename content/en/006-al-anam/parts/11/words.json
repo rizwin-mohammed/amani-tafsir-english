@@ -1,0 +1,712 @@
+{
+ "words": [
+  {
+   "verse": 118,
+   "ar": "فَكُلُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ തിന്നു(ഭക്ഷിക്കു)വിൻ",
+   "en": "therefore you eat (consume)"
+  },
+  {
+   "verse": 118,
+   "ar": "مِمَّا ذُكِرَ",
+   "ml": "പറയ(ഉച്ചരിക്ക)പ്പെട്ടതിൽനിന്ന്",
+   "en": "from what has been said (pronounced)"
+  },
+  {
+   "verse": 118,
+   "ar": "ٱسۡمُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ നാമം",
+   "en": "the name of Allah"
+  },
+  {
+   "verse": 118,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിന്റെമേൽ",
+   "en": "upon it"
+  },
+  {
+   "verse": 118,
+   "ar": "إِن كُنتُم",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 118,
+   "ar": "بِـَٔايَٰتِهِۦ",
+   "ml": "അവന്റെ ആയത്ത് (ദൃഷ്ടാന്തം-ലക്ഷ്യം-വചനം)കളിൽ",
+   "en": "in His ayah (sign - evidence - word)s"
+  },
+  {
+   "verse": 118,
+   "ar": "مُؤۡمِنِينَ",
+   "ml": "വിശ്വസിക്കുന്നവർ",
+   "en": "ones who believe"
+  },
+  {
+   "verse": 119,
+   "ar": "وَمَا لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക് എന്താണ്",
+   "en": "what is it for you"
+  },
+  {
+   "verse": 119,
+   "ar": "أَلَّا تَأۡكُلُواْ",
+   "ml": "നിങ്ങൾ തിന്നാതിരിക്കുവാൻ, തിന്നാതിരിക്കുമാറ്",
+   "en": "that you do not eat, so that you do not eat"
+  },
+  {
+   "verse": 119,
+   "ar": "مِمَّا ذُكِرَ",
+   "ml": "പറയപ്പെട്ടതിൽനിന്ന്",
+   "en": "from what has been said"
+  },
+  {
+   "verse": 119,
+   "ar": "ٱسۡمُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ നാമം",
+   "en": "the name of Allah"
+  },
+  {
+   "verse": 119,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിന്റെ മേൽ",
+   "en": "upon it"
+  },
+  {
+   "verse": 119,
+   "ar": "وَقَدۡ فَصَّلَ",
+   "ml": "അവൻ വിശദീകരിച്ചിട്ടുമുണ്ട്, വിശദീകരിച്ചിരിക്കെ",
+   "en": "and He has explained in detail, while He has explained in detail"
+  },
+  {
+   "verse": 119,
+   "ar": "لَكُم",
+   "ml": "നിങ്ങൾക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 119,
+   "ar": "مَّا حَرَّمَ",
+   "ml": "അവൻ ഹറാമാ(നിഷിദ്ധമാ)ക്കിയതിനെ",
+   "en": "what He has made haram (forbidden)"
+  },
+  {
+   "verse": 119,
+   "ar": "عَلَيۡكُمۡ",
+   "ml": "നിങ്ങളുടെമേൽ",
+   "en": "upon you"
+  },
+  {
+   "verse": 119,
+   "ar": "إِلَّا مَا",
+   "ml": "യാതൊന്നൊഴികെ",
+   "en": "except that which"
+  },
+  {
+   "verse": 119,
+   "ar": "ٱضۡطُرِرۡتُمۡ",
+   "ml": "നിങ്ങൾ നിർബന്ധിതരാക്കപ്പെട്ടു",
+   "en": "you have been compelled"
+  },
+  {
+   "verse": 119,
+   "ar": "إِلَيۡهِۗ",
+   "ml": "അതിലേക്ക്, അതിന്",
+   "en": "to it, for it"
+  },
+  {
+   "verse": 119,
+   "ar": "وَإِنَّ كَثِيرٗا",
+   "ml": "നിശ്ചയമായും പലരും, വളരെ ആളുകൾ",
+   "en": "and surely many, a great many people"
+  },
+  {
+   "verse": 119,
+   "ar": "لَّيُضِلُّونَ",
+   "ml": "അവർ വഴിപിഴപ്പിക്കുകതന്നെ ചെയ്യുന്നു",
+   "en": "they indeed lead astray"
+  },
+  {
+   "verse": 119,
+   "ar": "بِأَهۡوَآئِهِم",
+   "ml": "അവരുടെ ഇച്ഛകൾക്കനുസരിച്ച്, തന്നിഷ്ടങ്ങൾ കൊണ്ട്",
+   "en": "according to their desires, by their whims"
+  },
+  {
+   "verse": 119,
+   "ar": "بِغَيۡرِ عِلۡمٍۚ",
+   "ml": "ഒരു വിവരവുമില്ലാതെ, അറിവ് കൂടാതെ",
+   "en": "without any knowledge, without knowing"
+  },
+  {
+   "verse": 119,
+   "ar": "إِنَّ رَبَّكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 119,
+   "ar": "هُوَ أَعۡلَمُ",
+   "ml": "അവൻ ഏറ്റം (നല്ലവണ്ണം) അറിയുന്നവനാണ്",
+   "en": "He is the One who knows best (well)"
+  },
+  {
+   "verse": 119,
+   "ar": "بِٱلۡمُعۡتَدِينَ",
+   "ml": "അതിരുവിടുന്നവരെപറ്റി",
+   "en": "about those who overstep the limits"
+  },
+  {
+   "verse": 120,
+   "ar": "وَذَرُواْ",
+   "ml": "നിങ്ങൾ വിടുക (ഉപേക്ഷിക്കുക)",
+   "en": "you leave (abandon)"
+  },
+  {
+   "verse": 120,
+   "ar": "ظَٰهِرَ",
+   "ml": "പ്രത്യക്ഷ (ബാഹ്യ-വ്യക്ത)മായതിനെ",
+   "en": "what is manifest (outward - clear)"
+  },
+  {
+   "verse": 120,
+   "ar": "ٱلۡإِثۡمِ",
+   "ml": "പാപത്തിൽ, കുറ്റത്തിൽ",
+   "en": "in sin, in crime"
+  },
+  {
+   "verse": 120,
+   "ar": "وَبَاطِنَهُۥٓۚ",
+   "ml": "അതിൽ പരോക്ഷ(അവ്യക്ത)മായതും, മറഞ്ഞതും",
+   "en": "and what is hidden (unclear) in it, and what is concealed"
+  },
+  {
+   "verse": 120,
+   "ar": "إِنَّ",
+   "ml": "നിശ്ചയമായും",
+   "en": "surely"
+  },
+  {
+   "verse": 120,
+   "ar": "ٱلَّذِينَ يَكۡسِبُونَ",
+   "ml": "സമ്പാദിക്കുന്നവർ",
+   "en": "those who earn"
+  },
+  {
+   "verse": 120,
+   "ar": "ٱلۡإِثۡمَ",
+   "ml": "കുറ്റം, പാപം",
+   "en": "crime, sin"
+  },
+  {
+   "verse": 120,
+   "ar": "سَيُجۡزَوۡنَ",
+   "ml": "അവർക്ക് പ്രതിഫലം നൽകപ്പെടും",
+   "en": "they will be given recompense"
+  },
+  {
+   "verse": 120,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവരായിരുന്നതിന്",
+   "en": "for what they have been"
+  },
+  {
+   "verse": 120,
+   "ar": "يَقۡتَرِفُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും, ചെയ്തുണ്ടാക്കും.",
+   "en": "they do, they produce by deeds."
+  },
+  {
+   "verse": 121,
+   "ar": "وَلَا تَأۡكُلُواْ",
+   "ml": "നിങ്ങൾ തിന്നരുത്",
+   "en": "you must not eat"
+  },
+  {
+   "verse": 121,
+   "ar": "مِمَّا لَمۡ يُذۡكَرِ",
+   "ml": "പറയ(ഉച്ചരിക്ക)പ്പെടാത്തതിൽ നിന്ന്",
+   "en": "from what has not been said (pronounced)"
+  },
+  {
+   "verse": 121,
+   "ar": "ٱسۡمُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ നാമം",
+   "en": "the name of Allah"
+  },
+  {
+   "verse": 121,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിന്മേൽ",
+   "en": "upon it"
+  },
+  {
+   "verse": 121,
+   "ar": "وَإِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അത്",
+   "en": "and surely it"
+  },
+  {
+   "verse": 121,
+   "ar": "لَفِسۡقٞۗ",
+   "ml": "തോന്നിയവാസം തന്നെയാണ്",
+   "en": "is indeed licentiousness"
+  },
+  {
+   "verse": 121,
+   "ar": "وَإِنَّ ٱلشَّيَٰطِينَ",
+   "ml": "നിശ്ചയമായും പിശാചുക്കൾ",
+   "en": "and surely the devils"
+  },
+  {
+   "verse": 121,
+   "ar": "لَيُوحُونَ",
+   "ml": "അവർ സ്വകാര്യബോധനം നൽകുന്നു",
+   "en": "they give private instruction"
+  },
+  {
+   "verse": 121,
+   "ar": "إِلَىٰٓ أَوۡلِيَآئِهِمۡ",
+   "ml": "അവരുടെ (ബന്ധു) മിത്രങ്ങൾക്ക്",
+   "en": "to their (kin) friends"
+  },
+  {
+   "verse": 121,
+   "ar": "لِيُجَٰدِلُوكُمۡۖ",
+   "ml": "അവർ നിങ്ങളോട് തർക്കം നടത്തുവാൻവേണ്ടി",
+   "en": "in order that they may dispute with you"
+  },
+  {
+   "verse": 121,
+   "ar": "وَإِنۡ أَطَعۡتُمُوهُمۡ",
+   "ml": "അവരെ നിങ്ങൾ അനുസരിക്കുന്ന പക്ഷം",
+   "en": "if you obey them"
+  },
+  {
+   "verse": 121,
+   "ar": "إِنَّكُمۡ",
+   "ml": "നിശ്ചയമായും നിങ്ങൾ",
+   "en": "surely you"
+  },
+  {
+   "verse": 121,
+   "ar": "لَمُشۡرِكُونَ",
+   "ml": "മുശ്‌രിക്കുകൾ തന്നെയാണ്",
+   "en": "are indeed mushriks"
+  },
+  {
+   "verse": 122,
+   "ar": "أَوَمَن",
+   "ml": "യാതൊരുവനോ",
+   "en": "is one who"
+  },
+  {
+   "verse": 122,
+   "ar": "كَانَ",
+   "ml": "അവനായിരുന്നു",
+   "en": "he was"
+  },
+  {
+   "verse": 122,
+   "ar": "مَيۡتٗا",
+   "ml": "നിർജ്ജീവൻ (ശവം)",
+   "en": "lifeless (a corpse)"
+  },
+  {
+   "verse": 122,
+   "ar": "فَأَحۡيَيۡنَٰهُ",
+   "ml": "എന്നിട്ട് നാമവനെ ജീവിപ്പിച്ചു",
+   "en": "then We brought him to life"
+  },
+  {
+   "verse": 122,
+   "ar": "وَجَعَلۡنَا لَهُۥ",
+   "ml": "അവന് നാം ആക്കുക (ഏർപ്പെടുത്തുക-ഉണ്ടാക്കുക)യും ചെയ്തു",
+   "en": "and We made (appointed - produced) for him"
+  },
+  {
+   "verse": 122,
+   "ar": "نُورٗا",
+   "ml": "ഒരു പ്രകാശം, വെളിച്ചം",
+   "en": "a light, a brightness"
+  },
+  {
+   "verse": 122,
+   "ar": "يَمۡشِي بِهِۦ",
+   "ml": "അതുംകൊണ്ട് (അതുമായി) അവന് നടക്കാം, നടക്കുമാറ്",
+   "en": "he can walk with it (along with it), so that he walks"
+  },
+  {
+   "verse": 122,
+   "ar": "فِي ٱلنَّاسِ",
+   "ml": "മനുഷ്യരിൽ, ജനങ്ങളിലൂടെ",
+   "en": "among mankind, through the people"
+  },
+  {
+   "verse": 122,
+   "ar": "كَمَن",
+   "ml": "യാതൊരുവനെപ്പോലെ(യോ)",
+   "en": "(is he) like one who"
+  },
+  {
+   "verse": 122,
+   "ar": "مَّثَلُهُۥ",
+   "ml": "അവന്റെ മാതിരി, ഉപമ",
+   "en": "his likeness, his parable"
+  },
+  {
+   "verse": 122,
+   "ar": "فِي ٱلظُّلُمَٰتِ",
+   "ml": "അന്ധകാരങ്ങളിലാണ്",
+   "en": "is in darknesses"
+  },
+  {
+   "verse": 122,
+   "ar": "لَيۡسَ",
+   "ml": "അവനല്ല",
+   "en": "he is not"
+  },
+  {
+   "verse": 122,
+   "ar": "بِخَارِجٖ",
+   "ml": "പുറത്തുപോകുന്ന (കടക്കുന്ന)വനേ",
+   "en": "at all one who goes (gets) out"
+  },
+  {
+   "verse": 122,
+   "ar": "مِّنۡهَاۚ",
+   "ml": "അതിൽ (അവയിൽ) നിന്ന്",
+   "en": "from it (from them)"
+  },
+  {
+   "verse": 122,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അതുപോലെ, അപ്രകാരം",
+   "en": "like that, in this way"
+  },
+  {
+   "verse": 122,
+   "ar": "زُيِّنَ",
+   "ml": "ഭംഗിയായി(അലങ്കാരമായി) കാണിക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "has been shown as beautiful (as an adornment)"
+  },
+  {
+   "verse": 122,
+   "ar": "لِلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികൾക്ക്",
+   "en": "to the disbelievers"
+  },
+  {
+   "verse": 122,
+   "ar": "مَا كَانُواْ",
+   "ml": "അവരായിരിക്കുന്നത്",
+   "en": "what they have been"
+  },
+  {
+   "verse": 122,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും",
+   "en": "they do"
+  },
+  {
+   "verse": 123,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അതുപോലെ, അപ്രകാരം",
+   "en": "like that, in this way"
+  },
+  {
+   "verse": 123,
+   "ar": "جَعَلۡنَا",
+   "ml": "നാം ആക്കി(ഏർപ്പെടുത്തി)യിരിക്കുന്നു",
+   "en": "We have made (appointed)"
+  },
+  {
+   "verse": 123,
+   "ar": "فِي كُلِّ قَرۡيَةٍ",
+   "ml": "എല്ലാ രാജ്യത്തിലും",
+   "en": "in every land"
+  },
+  {
+   "verse": 123,
+   "ar": "أَكَٰبِرَ",
+   "ml": "വലിയവന്മാരെ (മൂപ്പന്മാരെ)",
+   "en": "the big ones (the chiefs)"
+  },
+  {
+   "verse": 123,
+   "ar": "مُجۡرِمِيهَا",
+   "ml": "അതിലെ കുറ്റവാളികളിലെ",
+   "en": "among its guilty ones"
+  },
+  {
+   "verse": 123,
+   "ar": "لِيَمۡكُرُواْ",
+   "ml": "അവർ തന്ത്രം പ്രവർത്തിക്കുവാൻ വേണ്ടി, ചതി പ്രയോഗിക്കുവാൻ",
+   "en": "in order that they may work stratagems, to employ deceit"
+  },
+  {
+   "verse": 123,
+   "ar": "فِيهَاۖ",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 123,
+   "ar": "وَمَا يَمۡكُرُونَ",
+   "ml": "അവർ തന്ത്രം പ്രവർത്തിക്കുന്നുമില്ല",
+   "en": "and they do not work stratagems"
+  },
+  {
+   "verse": 123,
+   "ar": "إِلَّا بِأَنفُسِهِمۡ",
+   "ml": "അവരുടെ സ്വന്തങ്ങളിൽ (തങ്ങളോടുതന്നെ) അല്ലാതെ",
+   "en": "except against their own selves (against themselves)"
+  },
+  {
+   "verse": 123,
+   "ar": "وَمَا يَشۡعُرُونَ",
+   "ml": "അവർ അറിയുന്നില്ലതാനും, അവർക്കുബോധം വരുന്നുമില്ല.",
+   "en": "and they do not know, moreover; and they do not come to awareness."
+  },
+  {
+   "verse": 124,
+   "ar": "وَإِذَا جَآءَتۡهُمۡ",
+   "ml": "അവർക്ക് വന്നാൽ",
+   "en": "when there comes to them"
+  },
+  {
+   "verse": 124,
+   "ar": "ءَايَةٞ",
+   "ml": "വല്ല ആയത്തും (ദൃഷ്ടാന്തം-ലക്ഷ്യം-വചനം)",
+   "en": "some ayah (sign - evidence - word)"
+  },
+  {
+   "verse": 124,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും, പറയുകയായി",
+   "en": "they will say, they set about saying"
+  },
+  {
+   "verse": 124,
+   "ar": "لَن نُّؤۡمِنَ",
+   "ml": "ഞങ്ങൾ വിശ്വസിക്കുകയില്ല തന്നെ",
+   "en": "we will indeed not believe"
+  },
+  {
+   "verse": 124,
+   "ar": "حَتَّىٰ نُؤۡتَىٰ",
+   "ml": "ഞങ്ങൾക്ക് നൽകപ്പെടുന്നതുവരേക്കും (നൽകപ്പെടാതെ)",
+   "en": "until we are given (without being given)"
+  },
+  {
+   "verse": 124,
+   "ar": "مِثۡلَ مَآ",
+   "ml": "യാതൊന്നുപോലെ",
+   "en": "like that which"
+  },
+  {
+   "verse": 124,
+   "ar": "أُوتِيَ",
+   "ml": "നൽകപ്പെട്ടു",
+   "en": "was given"
+  },
+  {
+   "verse": 124,
+   "ar": "رُسُلُ ٱللَّهِۘ",
+   "ml": "അല്ലാഹുവിന്റെ റസൂലുകൾ (ദൂതന്മാർ)ക്ക്",
+   "en": "to the Rasuls (messengers) of Allah"
+  },
+  {
+   "verse": 124,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 124,
+   "ar": "أَعۡلَمُ",
+   "ml": "നല്ലവണ്ണം (ഏറ്റം) അറിയുന്നവനാണ്",
+   "en": "is the One who knows well (best)"
+  },
+  {
+   "verse": 124,
+   "ar": "حَيۡثُ يَجۡعَلُ",
+   "ml": "അവൻ ആക്കുന്നേടം, ഏർപ്പെടുത്തുന്ന ഇടം",
+   "en": "where He places, the place where He establishes"
+  },
+  {
+   "verse": 124,
+   "ar": "رِسَالَتَهُۥۗ",
+   "ml": "അവന്റെ ദൗത്യം",
+   "en": "His mission"
+  },
+  {
+   "verse": 124,
+   "ar": "سَيُصِيبُ",
+   "ml": "ബാധിക്കും, വഴിയെ എത്തും",
+   "en": "will befall, will reach in due course"
+  },
+  {
+   "verse": 124,
+   "ar": "ٱلَّذِينَ أَجۡرَمُواْ",
+   "ml": "കുറ്റം പ്രവർത്തിച്ചവർക്ക്",
+   "en": "those who have committed crime"
+  },
+  {
+   "verse": 124,
+   "ar": "صَغَارٌ",
+   "ml": "എളിമത്വം, നിന്ദ്യത, അൽപത",
+   "en": "lowliness, disgrace, pettiness"
+  },
+  {
+   "verse": 124,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ അടുക്കൽ",
+   "en": "with Allah"
+  },
+  {
+   "verse": 124,
+   "ar": "وَعَذَابٞ",
+   "ml": "ശിക്ഷയും",
+   "en": "and a punishment"
+  },
+  {
+   "verse": 124,
+   "ar": "شَدِيدُۢ",
+   "ml": "കഠിനമായ",
+   "en": "severe"
+  },
+  {
+   "verse": 124,
+   "ar": "بِمَا كَانُواْ",
+   "ml": "അവരായിരുന്നത് നിമിത്തം",
+   "en": "because of what they have been"
+  },
+  {
+   "verse": 124,
+   "ar": "يَمۡكُرُونَ",
+   "ml": "തന്ത്രം പ്രയോഗിക്കും",
+   "en": "employ stratagems"
+  },
+  {
+   "verse": 125,
+   "ar": "فَمَن",
+   "ml": "എന്നാൽ ആർ, ഏതൊരുവൻ",
+   "en": "then whoever, whichever one"
+  },
+  {
+   "verse": 125,
+   "ar": "يُرِدِ ٱللَّهُ",
+   "ml": "അല്ലാഹു ഉദ്ദേശിക്കുന്നു(വോ)",
+   "en": "Allah wills (if)"
+  },
+  {
+   "verse": 125,
+   "ar": "أَن يَهۡدِيَهُۥ",
+   "ml": "അവനെ സന്മാർഗത്തിലാക്കുവാൻ, വഴി ചേർക്കുവാൻ",
+   "en": "to put him on the right path, to bring him to the way"
+  },
+  {
+   "verse": 125,
+   "ar": "يَشۡرَحۡ",
+   "ml": "അവൻ വികാസം നൽകുന്നു, വിശാലപ്പെടുത്തും",
+   "en": "He gives expansion, will make spacious"
+  },
+  {
+   "verse": 125,
+   "ar": "صَدۡرَهُۥ",
+   "ml": "അവന്റെ നെഞ്ചിനെ, ഹൃദയത്തെ",
+   "en": "his breast, his heart"
+  },
+  {
+   "verse": 125,
+   "ar": "لِلۡإِسۡلَٰمِۖ",
+   "ml": "ഇസ്‌ലാമിലേക്ക്",
+   "en": "towards Islam"
+  },
+  {
+   "verse": 125,
+   "ar": "وَمَن",
+   "ml": "വല്ലവനും, ആരെങ്കിലും",
+   "en": "and anyone, whoever"
+  },
+  {
+   "verse": 125,
+   "ar": "يُرِدۡ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നു(വോ)",
+   "en": "He wills (if)"
+  },
+  {
+   "verse": 125,
+   "ar": "أَن يُضِلَّهُۥ",
+   "ml": "അവനെ വഴിപിഴവിലാക്കുവാൻ, വഴിതെറ്റിക്കുവാൻ",
+   "en": "to put him into error, to make him lose the way"
+  },
+  {
+   "verse": 125,
+   "ar": "يَجۡعَلۡ",
+   "ml": "അവൻ ആക്കുന്നു",
+   "en": "He makes"
+  },
+  {
+   "verse": 125,
+   "ar": "صَدۡرَهُۥ",
+   "ml": "അവന്റെ നെഞ്ച്, ഹൃദയം",
+   "en": "his breast, his heart"
+  },
+  {
+   "verse": 125,
+   "ar": "ضَيِّقًا",
+   "ml": "ഇടുങ്ങിയത്, കുടുസ്സായത്",
+   "en": "narrow, cramped"
+  },
+  {
+   "verse": 125,
+   "ar": "حَرَجٗا",
+   "ml": "ഞെരുങ്ങിയ, വിഷമകരമായ",
+   "en": "constricted, distressed"
+  },
+  {
+   "verse": 125,
+   "ar": "كَأَنَّمَا يَصَّعَّدُ",
+   "ml": "അവൻ കയറിപ്പോകുന്നത്(പ്രയാസപ്പെട്ടു കയറുന്നതു)പോലെ",
+   "en": "as though he is going up (climbing with difficulty)"
+  },
+  {
+   "verse": 125,
+   "ar": "فِي ٱلسَّمَآءِۚ",
+   "ml": "ആകാശത്തിൽ",
+   "en": "in the sky"
+  },
+  {
+   "verse": 125,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം, അതുപോലെ",
+   "en": "in this way, like that"
+  },
+  {
+   "verse": 125,
+   "ar": "يَجۡعَلُ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആക്കുന്നു, ഏർപ്പെടുത്തുന്നു",
+   "en": "Allah makes, imposes"
+  },
+  {
+   "verse": 125,
+   "ar": "ٱلرِّجۡسَ",
+   "ml": "മ്ലേച്ഛത (ശിക്ഷ)",
+   "en": "filth (punishment)"
+  },
+  {
+   "verse": 125,
+   "ar": "عَلَى ٱلَّذِينَ",
+   "ml": "യാതൊരുവരുടെ മേൽ",
+   "en": "upon those who"
+  },
+  {
+   "verse": 125,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കാത്ത.",
+   "en": "do not believe."
+  }
+ ]
+}
