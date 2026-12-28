@@ -1,0 +1,736 @@
+{
+ "words": [
+  {
+   "verse": 27,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُواْ",
+   "ml": "ഹേ, വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 27,
+   "ar": "لَا تَخُونُواْ",
+   "ml": "നിങ്ങൾ വഞ്ചി (ചതി) ക്കരുത്",
+   "en": "do not betray (cheat)"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെയും",
+   "en": "Allah"
+  },
+  {
+   "verse": 27,
+   "ar": "وَٱلرَّسُولَ",
+   "ml": "റസൂലിനെയും",
+   "en": "and the Rasul"
+  },
+  {
+   "verse": 27,
+   "ar": "وَتَخُونُوٓاْ",
+   "ml": "വഞ്ചിക്കുകയും (അരുതു) നിങ്ങളുടെ",
+   "en": "and (do not) betray, your *[TN: the site's table sets നിങ്ങളുടെ (\"your\"), which belongs to the next entry, at the end of this gloss.]*"
+  },
+  {
+   "verse": 27,
+   "ar": "أَمَٰنَٰتِكُمۡ",
+   "ml": "അമാനത്തുകളെ, വിശ്വസ്ഥതകളെ",
+   "en": "the amanahs, the trusts"
+  },
+  {
+   "verse": 27,
+   "ar": "وَأَنتُمۡ",
+   "ml": "നിങ്ങൾ (ആയിരിക്കെ)",
+   "en": "while you (are)"
+  },
+  {
+   "verse": 27,
+   "ar": "تَعۡلَمُونَ",
+   "ml": "നിങ്ങൾ അറിയു(മായിരിക്കെ), അറിഞ്ഞും കൊണ്ടു",
+   "en": "while you know(ing), knowingly"
+  },
+  {
+   "verse": 28,
+   "ar": "وَٱعۡلَمُوٓاْ",
+   "ml": "അറിയുകയും ചെയ്യുവിൻ",
+   "en": "and know"
+  },
+  {
+   "verse": 28,
+   "ar": "أَنَّمَآ أَمۡوَٰلُكُمۡ",
+   "ml": "നിങ്ങളുടെ സ്വത്തുക്കളാണെന്നു",
+   "en": "that your properties are"
+  },
+  {
+   "verse": 28,
+   "ar": "وَأَوۡلَٰدُكُمۡ",
+   "ml": "നിങ്ങളുടെ സന്താനങ്ങളും, മക്കളും",
+   "en": "and your children, and your offspring"
+  },
+  {
+   "verse": 28,
+   "ar": "فِتۡنَةٞ",
+   "ml": "ഒരു പരീക്ഷണം (മാത്രം തന്നെ)",
+   "en": "a trial (only, indeed)"
+  },
+  {
+   "verse": 28,
+   "ar": "وَأَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹുവാണെന്നും",
+   "en": "and that Allah is"
+  },
+  {
+   "verse": 28,
+   "ar": "عِندَهُۥٓ",
+   "ml": "അവന്റെ അടുക്കലുണ്ടു (എന്നും)",
+   "en": "there is with Him (and that)"
+  },
+  {
+   "verse": 28,
+   "ar": "أَجۡرٌ",
+   "ml": "പ്രതിഫലം, കൂലി",
+   "en": "a reward, a wage"
+  },
+  {
+   "verse": 28,
+   "ar": "عَظِيمٞ",
+   "ml": "വമ്പിച്ച, മഹത്തായ",
+   "en": "great, mighty"
+  },
+  {
+   "verse": 29,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "ഹേ വിശ്വസിച്ചവരേ",
+   "en": "O you who have believed"
+  },
+  {
+   "verse": 29,
+   "ar": "إِن تَتَّقُواْ",
+   "ml": "നിങ്ങൾ സൂക്ഷിക്കുന്നപക്ഷം",
+   "en": "in case you guard against"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 29,
+   "ar": "يَجۡعَل",
+   "ml": "അവൻ ആക്കി (ഏർപ്പെടുത്തി) ത്തരും",
+   "en": "He will make (set up) for you"
+  },
+  {
+   "verse": 29,
+   "ar": "لَّكُمۡ",
+   "ml": "നിങ്ങൾക്കു",
+   "en": "for you"
+  },
+  {
+   "verse": 29,
+   "ar": "فُرۡقَانٗا",
+   "ml": "വിവേചനം",
+   "en": "a discrimination"
+  },
+  {
+   "verse": 29,
+   "ar": "وَيُكَفِّرۡ",
+   "ml": "മൂടി (മറച്ചു) വെക്കുകയും ചെയ്യും",
+   "en": "and He will also cover (conceal) up"
+  },
+  {
+   "verse": 29,
+   "ar": "عَنكُمۡ",
+   "ml": "നിങ്ങൾക്കു, നിങ്ങളിൽ നിന്നു",
+   "en": "for you, from you"
+  },
+  {
+   "verse": 29,
+   "ar": "سَيِّـَٔاتِكُمۡ",
+   "ml": "നിങ്ങളുടെ തിന്മകളെ",
+   "en": "your evil deeds"
+  },
+  {
+   "verse": 29,
+   "ar": "وَيَغۡفِرۡ لَكُمۡ",
+   "ml": "നിങ്ങൾക്കു പൊറുത്തു തരുകയും ചെയ്യും",
+   "en": "and He will forgive you"
+  },
+  {
+   "verse": 29,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, for His part"
+  },
+  {
+   "verse": 29,
+   "ar": "ذُو ٱلۡفَضۡلِ",
+   "ml": "അനുഗ്രഹം (ഔദാര്യം - ദയവു) ഉള്ളവനാണു",
+   "en": "is One who has favour (generosity - kindness)"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلۡعَظِيمِ",
+   "ml": "മഹത്തായ, വമ്പിച്ച",
+   "en": "mighty, great"
+  },
+  {
+   "verse": 30,
+   "ar": "وَإِذۡ يَمۡكُرُ",
+   "ml": "(ഗൂഢ) തന്ത്രം പ്രയോഗിച്ചിരുന്ന സന്ദർഭം",
+   "en": "the occasion when they were employing a (secret) stratagem"
+  },
+  {
+   "verse": 30,
+   "ar": "بِكَ",
+   "ml": "നിന്നെപ്പറ്റി, നിന്നെക്കൊണ്ടു",
+   "en": "concerning you, with you"
+  },
+  {
+   "verse": 30,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 30,
+   "ar": "لِيُثۡبِتُوكَ",
+   "ml": "അവർ നിന്നെ ബന്ധിക്കുവാൻ വേണ്ടി",
+   "en": "in order that they might bind you"
+  },
+  {
+   "verse": 30,
+   "ar": "أَوۡ يَقۡتُلُوكَ",
+   "ml": "അല്ലെങ്കിൽ നിന്നെ കൊല്ലു (വധിക്കു) വാൻ",
+   "en": "or else to kill (slay) you"
+  },
+  {
+   "verse": 30,
+   "ar": "أَوۡ يُخۡرِجُوكَ",
+   "ml": "അല്ലെങ്കിൽ നിന്നെ പുറത്താക്കുവാൻ",
+   "en": "or else to expel you"
+  },
+  {
+   "verse": 30,
+   "ar": "وَيَمۡكُرُونَ",
+   "ml": "അവർ (ഗൂഢ) തന്ത്രം പ്രയോഗിക്കുന്നു",
+   "en": "they employ a (secret) stratagem"
+  },
+  {
+   "verse": 30,
+   "ar": "وَيَمۡكُرُ ٱللَّهُ",
+   "ml": "അല്ലാഹുവും തന്ത്രം പ്രയോഗിക്കുന്നു",
+   "en": "and Allah too employs a stratagem"
+  },
+  {
+   "verse": 30,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and Allah, for His part"
+  },
+  {
+   "verse": 30,
+   "ar": "خَيۡرُ ٱلۡمَٰكِرِينَ",
+   "ml": "തന്ത്രം പ്രയോഗിക്കുന്നവരിൽ ഉത്തമനാകുന്നു",
+   "en": "is the best among those who employ stratagems"
+  },
+  {
+   "verse": 31,
+   "ar": "وَإِذَا تُتۡلَىٰ",
+   "ml": "ഓതിക്കൊടുക്കപ്പെടുന്നതായാൽ",
+   "en": "if it is recited"
+  },
+  {
+   "verse": 31,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ, അവർക്കു",
+   "en": "upon them, to them"
+  },
+  {
+   "verse": 31,
+   "ar": "ءَايَٰتُنَا",
+   "ml": "നമ്മുടെ ആയത്തുകൾ",
+   "en": "Our ayat"
+  },
+  {
+   "verse": 31,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറയും, പറയുകയായി",
+   "en": "they will say, they said"
+  },
+  {
+   "verse": 31,
+   "ar": "قَدۡ سَمِعۡنَا",
+   "ml": "ഞങ്ങൾ കേട്ടിട്ടുണ്ടു, കേട്ടുകഴിഞ്ഞു",
+   "en": "we have heard, we have heard already"
+  },
+  {
+   "verse": 31,
+   "ar": "لَوۡ نَشَآءُ",
+   "ml": "ഞങ്ങൾ ഉദ്ദേശിക്കുന്നതായാൽ",
+   "en": "if we wish"
+  },
+  {
+   "verse": 31,
+   "ar": "لَقُلۡنَا",
+   "ml": "ഞങ്ങൾ പറയുകതന്നെ ചെയ്തിരുന്നു",
+   "en": "we would indeed have said"
+  },
+  {
+   "verse": 31,
+   "ar": "مِثۡلَ هَٰذَآ",
+   "ml": "ഇതുപോലെ",
+   "en": "the like of this"
+  },
+  {
+   "verse": 31,
+   "ar": "إِنۡ هَٰذَآ",
+   "ml": "ഇതല്ല",
+   "en": "this is not"
+  },
+  {
+   "verse": 31,
+   "ar": "إِلَّآ أَسَٰطِيرُ",
+   "ml": "പുരാണകഥകൾ (ഐതിഹ്യങ്ങൾ) അല്ലാതെ",
+   "en": "except ancient tales (legends)"
+  },
+  {
+   "verse": 31,
+   "ar": "ٱلۡأَوَّلِينَ",
+   "ml": "പൂർവ്വികൻമാരുടെ",
+   "en": "of the forebears"
+  },
+  {
+   "verse": 32,
+   "ar": "وَإِذۡ قَالُواْ",
+   "ml": "അവർ പറഞ്ഞ സന്ദർഭവും",
+   "en": "and the occasion when they said"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱللَّهُمَّ",
+   "ml": "അല്ലാഹുവേ ഇതാണെങ്കിൽ",
+   "en": "O Allah, if this is *[TN: in the site's table the glosses run one place ahead of the Arabic here: ഇതാണെങ്കിൽ (\"if this is\") belongs to the next entry, ഇതുതന്നെ (\"this itself\") to the one after it, which also carries യഥാർത്ഥം (\"the truth\").]*"
+  },
+  {
+   "verse": 32,
+   "ar": "إِن كَانَ هَٰذَا",
+   "ml": "ഇതുതന്നെ",
+   "en": "this itself"
+  },
+  {
+   "verse": 32,
+   "ar": "هُوَ ٱلۡحَقَّ",
+   "ml": "യഥാർത്ഥം (എങ്കിൽ)",
+   "en": "the truth (if)"
+  },
+  {
+   "verse": 32,
+   "ar": "مِنۡ عِندِكَ",
+   "ml": "നിന്റെ പക്കൽ നിന്നുള്ള",
+   "en": "from Your presence"
+  },
+  {
+   "verse": 32,
+   "ar": "فَأَمۡطِرۡ",
+   "ml": "എന്നാൽ (മഴ) വർഷിപ്പിക്കുക",
+   "en": "then rain down (as rain)"
+  },
+  {
+   "verse": 32,
+   "ar": "عَلَيۡنَا",
+   "ml": "ഞങ്ങളിൽ, ഞങ്ങൾക്കു",
+   "en": "upon us, on us"
+  },
+  {
+   "verse": 32,
+   "ar": "حِجَارَةٗ",
+   "ml": "ഒരു കല്ലു (മഴ)",
+   "en": "a stone (rain)"
+  },
+  {
+   "verse": 32,
+   "ar": "مِّنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്തു നിന്നു",
+   "en": "from the sky"
+  },
+  {
+   "verse": 32,
+   "ar": "أَوِ ٱئۡتِنَا",
+   "ml": "അല്ലെങ്കിൽ ഞങ്ങൾക്കു വാ, തരുക",
+   "en": "or else come to us, give"
+  },
+  {
+   "verse": 32,
+   "ar": "بِعَذَابٍ",
+   "ml": "വല്ല ശിക്ഷയും കൊണ്ടു",
+   "en": "with some punishment"
+  },
+  {
+   "verse": 32,
+   "ar": "أَلِيمٖ",
+   "ml": "വേദനയേറിയ",
+   "en": "painful"
+  },
+  {
+   "verse": 33,
+   "ar": "وَمَا كَانَ ٱللَّهُ",
+   "ml": "അല്ലാഹു (ഒരുക്കം - തയ്യാർ) ഇല്ല",
+   "en": "Allah is not (prepared - ready)"
+  },
+  {
+   "verse": 33,
+   "ar": "لِيُعَذِّبَهُمۡ",
+   "ml": "അവരെ ശിക്ഷിക്കുവാൻ",
+   "en": "to punish them"
+  },
+  {
+   "verse": 33,
+   "ar": "وَأَنتَ",
+   "ml": "നീ",
+   "en": "you"
+  },
+  {
+   "verse": 33,
+   "ar": "فِيهِمۡ",
+   "ml": "അവരിൽ (ഉണ്ടായിരിക്കെ)",
+   "en": "among them (while being)"
+  },
+  {
+   "verse": 33,
+   "ar": "وَمَا كَانَ ٱللَّهُ",
+   "ml": "അല്ലാഹു അല്ലതാനും,ആയിരിക്കുകയുമില്ല, ആകുന്നതല്ല",
+   "en": "and Allah is not, besides, will not be either, is not one to be"
+  },
+  {
+   "verse": 33,
+   "ar": "مُعَذِّبَهُمۡ",
+   "ml": "അവരെ ശിക്ഷിക്കുന്നവൻ",
+   "en": "One who punishes them"
+  },
+  {
+   "verse": 33,
+   "ar": "وَهُمۡ",
+   "ml": "അവർ (ആയിരിക്കെ)",
+   "en": "while they (are)"
+  },
+  {
+   "verse": 33,
+   "ar": "يَسۡتَغۡفِرُونَ",
+   "ml": "അവർ പാപമോചനം (പൊറുതി) തേടിക്കൊണ്ടിരിക്കുന്നു",
+   "en": "they are seeking forgiveness of sins (pardon)"
+  },
+  {
+   "verse": 34,
+   "ar": "وَمَا لَهُمۡ",
+   "ml": "അവർക്കെന്താണു",
+   "en": "what is there for them"
+  },
+  {
+   "verse": 34,
+   "ar": "أَلَّا يُعَذِّبَهُمُ",
+   "ml": "അവരെ ശിക്ഷിക്കുകയില്ലെന്നു, ശിക്ഷിക്കാതിരിക്കുവാൻ",
+   "en": "that He will not punish them, that He should not punish"
+  },
+  {
+   "verse": 34,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 34,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ",
+   "en": "and they, for their part"
+  },
+  {
+   "verse": 34,
+   "ar": "يَصُدُّونَ",
+   "ml": "തടയുന്നു, തടുക്കുന്നു",
+   "en": "hinder, block"
+  },
+  {
+   "verse": 34,
+   "ar": "عَنِ ٱلۡمَسۡجِدِ",
+   "ml": "പള്ളിയിൽനിന്നു",
+   "en": "from the mosque"
+  },
+  {
+   "verse": 34,
+   "ar": "ٱلۡحَرَامِ",
+   "ml": "അലംഘനീയമായ, പരിപാവനമായ",
+   "en": "inviolable, most holy"
+  },
+  {
+   "verse": 34,
+   "ar": "وَمَا كَانُوٓاْ",
+   "ml": "അവരായിട്ടുമില്ല, അല്ലതാനും",
+   "en": "and they have not been, are not besides"
+  },
+  {
+   "verse": 34,
+   "ar": "أَوۡلِيَآءَهُۥٓ",
+   "ml": "അതിന്റെ കൈകാര്യകർത്താക്കൾ, രക്ഷാധികാരികൾ, ബന്ധുക്കൾ",
+   "en": "its managers of affairs, guardians, kinsmen"
+  },
+  {
+   "verse": 34,
+   "ar": "إِنۡ أَوۡلِيَآؤُهُۥٓ",
+   "ml": "അതിന്റെ കൈകാര്യകർത്തക്കളല്ല",
+   "en": "its managers of affairs are not"
+  },
+  {
+   "verse": 34,
+   "ar": "إِلَّا ٱلۡمُتَّقُونَ",
+   "ml": "സൂക്ഷിക്കുന്നവ (സൂക്ഷ്മത പാലിക്കുന്ന) വരൊഴികെ",
+   "en": "except those who guard against (who observe wariness)"
+  },
+  {
+   "verse": 34,
+   "ar": "وَلَٰكِنَّ",
+   "ml": "എങ്കിലും, പക്ഷേ",
+   "en": "but, however"
+  },
+  {
+   "verse": 34,
+   "ar": "أَكۡثَرَهُمۡ",
+   "ml": "അവരിലധികവും",
+   "en": "most of them"
+  },
+  {
+   "verse": 34,
+   "ar": "لَا يَعۡلَمُونَ",
+   "ml": "അറിയുന്നില്ല, അവർക്കറിഞ്ഞുകൂടാ",
+   "en": "do not know, they do not know"
+  },
+  {
+   "verse": 35,
+   "ar": "وَمَا كَانَ",
+   "ml": "ആയിട്ടുമില്ല, അല്ലതാനും",
+   "en": "and it has not been, is not besides"
+  },
+  {
+   "verse": 35,
+   "ar": "صَلَاتُهُمۡ",
+   "ml": "അവരുടെ നമസ്കാരം, പ്രാർത്ഥന",
+   "en": "their prayer, supplication"
+  },
+  {
+   "verse": 35,
+   "ar": "عِندَ ٱلۡبَيۡتِ",
+   "ml": "ആ വീട്ടിനടുക്കൽ",
+   "en": "at that House"
+  },
+  {
+   "verse": 35,
+   "ar": "إِلَّا مُكَآءٗ",
+   "ml": "ചൂളംവിളിയും",
+   "en": "whistling and"
+  },
+  {
+   "verse": 35,
+   "ar": "وَتَصۡدِيَةٗ",
+   "ml": "കൈകൊട്ടും, കൈമുട്ടും",
+   "en": "and clapping of hands, striking of hands"
+  },
+  {
+   "verse": 35,
+   "ar": "فَذُوقُواْ",
+   "ml": "ആകയാൽ ആസ്വദി (അനുഭവി) ക്കുവിൻ",
+   "en": "therefore taste (experience)"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡعَذَابَ",
+   "ml": "ശിക്ഷയെ",
+   "en": "the punishment"
+  },
+  {
+   "verse": 35,
+   "ar": "بِمَا كُنتُمۡ",
+   "ml": "നിങ്ങളായിരിക്കുന്നതുകൊണ്ടു",
+   "en": "because of your being"
+  },
+  {
+   "verse": 35,
+   "ar": "تَكۡفُرُونَ",
+   "ml": "നിങ്ങൾ അവിശ്വസിക്കും",
+   "en": "you disbelieve"
+  },
+  {
+   "verse": 36,
+   "ar": "إِنَّ",
+   "ml": "നിശ്ചയമായും",
+   "en": "surely"
+  },
+  {
+   "verse": 36,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 36,
+   "ar": "يُنفِقُونَ",
+   "ml": "അവർ ചിലവഴിക്കുന്നു",
+   "en": "they spend"
+  },
+  {
+   "verse": 36,
+   "ar": "أَمۡوَٰلَهُمۡ",
+   "ml": "അവരുടെ സ്വത്തുക്കളെ, ധനത്തെ",
+   "en": "their properties, their wealth"
+  },
+  {
+   "verse": 36,
+   "ar": "لِيَصُدُّواْ",
+   "ml": "അവർ തടയുവാൻ വേണ്ടി, തട്ടിക്കളയുവാൻ",
+   "en": "in order that they may hinder, may push away"
+  },
+  {
+   "verse": 36,
+   "ar": "عَن سَبِيلِ",
+   "ml": "മാർഗ്ഗത്തിൽ നിന്നു",
+   "en": "from the path"
+  },
+  {
+   "verse": 36,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 36,
+   "ar": "فَسَيُنفِقُونَهَا",
+   "ml": "എന്നാൽ, അവർ അതിനെ ചിലവഴിക്കും",
+   "en": "but they will spend it"
+  },
+  {
+   "verse": 36,
+   "ar": "ثُمَّ تَكُونُ",
+   "ml": "പിന്നെ അതായിരിക്കും, ആയിത്തീരും",
+   "en": "then it will be, will become"
+  },
+  {
+   "verse": 36,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 36,
+   "ar": "حَسۡرَةٗ",
+   "ml": "ഖേദം, സങ്കടം",
+   "en": "a regret, a grief"
+  },
+  {
+   "verse": 36,
+   "ar": "ثُمَّ يُغۡلَبُونَ",
+   "ml": "പിന്നെ അവർ ജയിച്ചടക്കപ്പെടും, പരാജയപ്പെടും",
+   "en": "then they will be overcome, will be defeated"
+  },
+  {
+   "verse": 36,
+   "ar": "وَٱلَّذِينَ كَفَرُوٓاْ",
+   "ml": "അവിശ്വസിച്ചവരാകട്ടെ",
+   "en": "and those who disbelieved, for their part"
+  },
+  {
+   "verse": 36,
+   "ar": "إِلَىٰ جَهَنَّمَ",
+   "ml": "ജഹന്നമി(നരകത്തി)ലേക്കു",
+   "en": "to Jahannam (Hell)"
+  },
+  {
+   "verse": 36,
+   "ar": "يُحۡشَرُونَ",
+   "ml": "അവർ ഒരുമിച്ചു (ശേഖരിച്ചു) കൂട്ടപ്പെടും",
+   "en": "they will be gathered together (collected)"
+  },
+  {
+   "verse": 37,
+   "ar": "لِيَمِيزَ",
+   "ml": "വേർതിരിക്കുവാൻ വേണ്ടി",
+   "en": "in order to separate"
+  },
+  {
+   "verse": 37,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 37,
+   "ar": "ٱلۡخَبِيثَ",
+   "ml": "ചീത്തയെ, ദുഷിച്ചതിനെ",
+   "en": "the bad, the corrupt"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنَ ٱلطَّيِّبِ",
+   "ml": "നല്ലതിൽ നിന്നു, പരിശുദ്ധമായതിൽനിന്നു",
+   "en": "from the good, from the pure"
+  },
+  {
+   "verse": 37,
+   "ar": "وَيَجۡعَلَ",
+   "ml": "അവൻ ആക്കുവാനും",
+   "en": "and that He may put"
+  },
+  {
+   "verse": 37,
+   "ar": "ٱلۡخَبِيثَ",
+   "ml": "ചീത്തയെ",
+   "en": "the bad"
+  },
+  {
+   "verse": 37,
+   "ar": "بَعۡضَهُۥ",
+   "ml": "അതിൽ ചിലതിനെ",
+   "en": "some of it"
+  },
+  {
+   "verse": 37,
+   "ar": "عَلَىٰ بَعۡضٖ",
+   "ml": "ചിലതിന്റെ മേൽ",
+   "en": "above some"
+  },
+  {
+   "verse": 37,
+   "ar": "فَيَرۡكُمَهُۥ",
+   "ml": "എന്നിട്ടതിനെ അട്ടിയാക്കുവാൻ, മേൽക്കുമേൽ ഇടുവാൻ",
+   "en": "and then to heap it up, to throw one upon another"
+  },
+  {
+   "verse": 37,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവൻ, എല്ലാവരെയും",
+   "en": "all, all of them"
+  },
+  {
+   "verse": 37,
+   "ar": "فَيَجۡعَلَهُۥ",
+   "ml": "എന്നിട്ടതിനെ ആക്കുവാനും",
+   "en": "and then to put it"
+  },
+  {
+   "verse": 37,
+   "ar": "فِي جَهَنَّمَ",
+   "ml": "ജഹന്നമിൽ, നരകത്തിൽ",
+   "en": "in Jahannam, in Hell"
+  },
+  {
+   "verse": 37,
+   "ar": "أُوْلَـٰٓئِكَ هُمُ",
+   "ml": "അക്കൂട്ടർ തന്നെ",
+   "en": "those people indeed"
+  },
+  {
+   "verse": 37,
+   "ar": "ٱلۡخَٰسِرُونَ",
+   "ml": "നഷ്‌ടപ്പെട്ടവർ",
+   "en": "are those who have lost"
+  }
+ ]
+}
