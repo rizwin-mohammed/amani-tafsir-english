@@ -1,0 +1,652 @@
+{
+ "words": [
+  {
+   "verse": 73,
+   "ar": "يَـٰٓأَيُّهَا ٱلنَّبِيُّ",
+   "ml": "ഹേ, നബിയേ",
+   "en": "O, Prophet"
+  },
+  {
+   "verse": 73,
+   "ar": "جَٰهِدِ",
+   "ml": "നീ ജിഹാദ് (സമരം) ചെയ്യുക",
+   "en": "do jihad (struggle)"
+  },
+  {
+   "verse": 73,
+   "ar": "ٱلۡكُفَّارَ",
+   "ml": "അവിശ്വാസികളോട്",
+   "en": "against the disbelievers"
+  },
+  {
+   "verse": 73,
+   "ar": "وَٱلۡمُنَٰفِقِينَ",
+   "ml": "കപടവിശ്വാസികളോടും",
+   "en": "and against the hypocrites"
+  },
+  {
+   "verse": 73,
+   "ar": "وَٱغۡلُظۡ",
+   "ml": "നീ പരുഷത (കാഠിന്യം-ഊക്ക്-നിർദ്ദയത) കാണിക്കുകയും ചെയ്യുക",
+   "en": "and show harshness (severity-vehemence-mercilessness)"
+  },
+  {
+   "verse": 73,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരോട്, അവർക്കെതിരിൽ",
+   "en": "towards them, against them"
+  },
+  {
+   "verse": 73,
+   "ar": "وَمَأۡوَىٰهُمۡ",
+   "ml": "അവരുടെ സങ്കേത - അഭയസ്ഥാനം",
+   "en": "their resort - place of refuge"
+  },
+  {
+   "verse": 73,
+   "ar": "جَهَنَّمُ",
+   "ml": "ജഹന്നമാകുന്നു",
+   "en": "is Jahannam"
+  },
+  {
+   "verse": 73,
+   "ar": "وَبِئۡسَ",
+   "ml": "വളരെ (എത്രയോ) ചീത്ത (മോശം)",
+   "en": "very (how very) evil (bad)"
+  },
+  {
+   "verse": 73,
+   "ar": "ٱلۡمَصِيرُ",
+   "ml": "തിരിച്ചെത്തുന്ന (മടക്ക) സ്ഥാനം",
+   "en": "the place of arrival (of return)"
+  },
+  {
+   "verse": 74,
+   "ar": "يَحۡلِفُونَ",
+   "ml": "അവർ ശപഥം ചെയ്യുന്നു, സത്യം ചെയ്തു പറയും",
+   "en": "they take an oath, they will say swearing"
+  },
+  {
+   "verse": 74,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കൊണ്ട്",
+   "en": "by Allah"
+  },
+  {
+   "verse": 74,
+   "ar": "مَا قَالُواْ",
+   "ml": "അവർ പറഞ്ഞിട്ടില്ല എന്ന്",
+   "en": "that they have not said"
+  },
+  {
+   "verse": 74,
+   "ar": "وَلَقَدۡ",
+   "ml": "തീർച്ചയായും ഉണ്ട്",
+   "en": "certainly have"
+  },
+  {
+   "verse": 74,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 74,
+   "ar": "كَلِمَةَ",
+   "ml": "വാക്ക്, വാക്യം",
+   "en": "the word, the sentence"
+  },
+  {
+   "verse": 74,
+   "ar": "ٱلۡكُفۡرِ",
+   "ml": "അവിശ്വാസത്തിന്റെ",
+   "en": "of disbelief"
+  },
+  {
+   "verse": 74,
+   "ar": "وَكَفَرُواْ",
+   "ml": "അവർ അവിശ്വസിക്കുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and they have disbelieved"
+  },
+  {
+   "verse": 74,
+   "ar": "بَعۡدَ",
+   "ml": "ശേഷം, പിറകെ",
+   "en": "after, following"
+  },
+  {
+   "verse": 74,
+   "ar": "إِسۡلَٰمِهِمۡ",
+   "ml": "അവരുടെ ഇസ്‌ലാമിന്റെ",
+   "en": "their Islam"
+  },
+  {
+   "verse": 74,
+   "ar": "وَهَمُّواْ",
+   "ml": "അവർ ഉദ്ദേശിക്കുക (കരുതുക) യും ചെയ്തു",
+   "en": "and they intended (purposed)"
+  },
+  {
+   "verse": 74,
+   "ar": "بِمَا لَمۡ يَنَالُواْ",
+   "ml": "അവർ പ്രാപിക്കാത്തതിന്, അവർ നേടിയിട്ടില്ലാത്തതിനെപ്പറ്റി",
+   "en": "for what they did not attain, about what they have not achieved"
+  },
+  {
+   "verse": 74,
+   "ar": "وَمَا نَقَمُوٓاْ",
+   "ml": "അവർ ആക്ഷേപിച്ചിട്ടില്ല, കുറ്റപ്പെടുത്തിയിട്ടുമില്ല",
+   "en": "they have not reproached, nor have they found fault"
+  },
+  {
+   "verse": 74,
+   "ar": "إِلَّآ",
+   "ml": "അല്ലാതെ, ഒഴികെ",
+   "en": "except, but"
+  },
+  {
+   "verse": 74,
+   "ar": "أَنۡ أَغۡنَىٰهُمُ",
+   "ml": "അവരെ ഐശ്വര്യ (ധന്യ) മാക്കിയതിനാൽ",
+   "en": "because of having made them prosperous (self-sufficient)"
+  },
+  {
+   "verse": 74,
+   "ar": "ٱللَّهُ وَرَسُولُهُۥ",
+   "ml": "അല്ലാഹുവും അവന്റെ റസൂലും",
+   "en": "Allah and His Rasul"
+  },
+  {
+   "verse": 74,
+   "ar": "مِن فَضۡلِهِۦ",
+   "ml": "അവന്റെ അനുഗ്രഹത്തി (ദയവി) നാൽ",
+   "en": "by His favour (kindness)"
+  },
+  {
+   "verse": 74,
+   "ar": "فَإِن يَتُوبُواْ",
+   "ml": "എന്നാൽ (ആകയാൽ) അവർ പശ്ചാത്തപിക്കുന്നപക്ഷം",
+   "en": "then (therefore) in case they repent"
+  },
+  {
+   "verse": 74,
+   "ar": "يَكُ",
+   "ml": "അതായിരിക്കും, ആയിത്തീരും",
+   "en": "it will be, it will become"
+  },
+  {
+   "verse": 74,
+   "ar": "خَيۡرٗا",
+   "ml": "ഉത്തമം, ഗുണം",
+   "en": "best, good"
+  },
+  {
+   "verse": 74,
+   "ar": "لَّهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 74,
+   "ar": "وَإِن يَتَوَلَّوۡاْ",
+   "ml": "അവർ തിരിഞ്ഞുകളയുന്നുവെങ്കിലാകട്ടെ",
+   "en": "and if they turn away"
+  },
+  {
+   "verse": 74,
+   "ar": "يُعَذِّبۡهُمُ ٱللَّهُ",
+   "ml": "അല്ലാഹു അവരെ ശിക്ഷിക്കും",
+   "en": "Allah will punish them"
+  },
+  {
+   "verse": 74,
+   "ar": "عَذَابًا",
+   "ml": "ഒരു ശിക്ഷ",
+   "en": "a punishment"
+  },
+  {
+   "verse": 74,
+   "ar": "أَلِيمٗا",
+   "ml": "വേദനയേറിയ",
+   "en": "painful"
+  },
+  {
+   "verse": 74,
+   "ar": "فِي ٱلدُّنۡيَا",
+   "ml": "ഇഹത്തിൽ",
+   "en": "in this world"
+  },
+  {
+   "verse": 74,
+   "ar": "وَٱلۡأٓخِرَةِ",
+   "ml": "പരത്തിലും",
+   "en": "and in the Hereafter"
+  },
+  {
+   "verse": 74,
+   "ar": "وَمَا لَهُمۡ",
+   "ml": "അവർക്കില്ലതാനും",
+   "en": "and they do not have, moreover"
+  },
+  {
+   "verse": 74,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "on the earth"
+  },
+  {
+   "verse": 74,
+   "ar": "مِن وَلِيّٖ",
+   "ml": "ഒരു ബന്ധുവും, മിത്രവും",
+   "en": "any kinsman, or friend"
+  },
+  {
+   "verse": 74,
+   "ar": "وَلَا نَصِيرٖ",
+   "ml": "ഒരു സഹായിയും ഇല്ല.",
+   "en": "nor any helper."
+  },
+  {
+   "verse": 75,
+   "ar": "وَمِنۡهُم",
+   "ml": "അവരിലുണ്ട്, അവരിൽ പെട്ടതാണ്",
+   "en": "among them there are, it is of them"
+  },
+  {
+   "verse": 75,
+   "ar": "مَّنۡ عَٰهَدَ",
+   "ml": "കരാർ ചെയ്ത ചിലർ, ഉടമ്പടി നടത്തിയവർ",
+   "en": "some who made a pact, those who made a covenant"
+  },
+  {
+   "verse": 75,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവുമായി, അല്ലാഹുവിനോട്",
+   "en": "with Allah, to Allah"
+  },
+  {
+   "verse": 75,
+   "ar": "لَئِنۡ ءَاتَىٰنَا",
+   "ml": "തീർച്ചയായും (സത്യമായും) അവൻ നമുക്ക് തന്നെങ്കിൽ, നൽകുന്ന പക്ഷം",
+   "en": "certainly (truly) if He gave us, in case He gives"
+  },
+  {
+   "verse": 75,
+   "ar": "مِن فَضۡلِهِۦ",
+   "ml": "അവന്റെ അനുഗ്രഹത്തിൽ (ദയവിൽ) നിന്ന്",
+   "en": "from His favour (kindness)"
+  },
+  {
+   "verse": 75,
+   "ar": "لَنَصَّدَّقَنَّ",
+   "ml": "നിശ്ചയമായും നാം ദാനധർമം ചെയ്കതന്നെ ചെയ്യും",
+   "en": "surely we will indeed give alms"
+  },
+  {
+   "verse": 75,
+   "ar": "وَلَنَكُونَنَّ",
+   "ml": "നിശ്ചയമായും നാമായിരിക്കുകയും ചെയ്യും",
+   "en": "and surely we will be"
+  },
+  {
+   "verse": 75,
+   "ar": "مِنَ ٱلصَّـٰلِحِينَ",
+   "ml": "സജ്ജനങ്ങളിൽ, സദ്വൃത്തരിൽപെട്ട (വർ)",
+   "en": "(ones) among the righteous, among those of good conduct"
+  },
+  {
+   "verse": 76,
+   "ar": "فَلَمَّآ ءَاتَىٰهُم",
+   "ml": "എന്നിട്ട് അവൻ അവർക്ക് നൽകിയപ്പോൾ",
+   "en": "then when He gave them"
+  },
+  {
+   "verse": 76,
+   "ar": "مِّن فَضۡلِهِۦ",
+   "ml": "തന്റെ അനുഗ്രഹത്തിൽനിന്ന് (ദയവിനാൽ)",
+   "en": "from His favour (by His kindness)"
+  },
+  {
+   "verse": 76,
+   "ar": "بَخِلُواْ بِهِۦ",
+   "ml": "അതിനാൽ (അതിനെപ്പറ്റി) അവർ ലുബ്ധ് (പിശുക്ക്) കാണിച്ചു",
+   "en": "with it (about it) they showed miserliness (stinginess)"
+  },
+  {
+   "verse": 76,
+   "ar": "وَتَوَلَّواْ",
+   "ml": "അവർ തിരിഞ്ഞുകളയുകയും ചെയ്തു",
+   "en": "and they turned away"
+  },
+  {
+   "verse": 76,
+   "ar": "وَّهُم",
+   "ml": "അവരായിക്കൊണ്ട്",
+   "en": "they being"
+  },
+  {
+   "verse": 76,
+   "ar": "مُّعۡرِضُونَ",
+   "ml": "തിരിഞ്ഞുപോകുന്ന (അവഗണിക്കുന്ന) വർ.",
+   "en": "ones who turn aside (who disregard)."
+  },
+  {
+   "verse": 77,
+   "ar": "فَأَعۡقَبَهُمۡ",
+   "ml": "അതിനാൽ അവൻ (അല്ലാഹു) കലാശിപ്പിച്ചു (പകരം നൽകി), അത് (ലുബ്ധ്) ഉണ്ടാക്കിത്തീർത്തു",
+   "en": "therefore He (Allah) caused to culminate (gave in return), it (miserliness) brought about"
+  },
+  {
+   "verse": 77,
+   "ar": "نِفَاقٗا",
+   "ml": "കാപട്യം",
+   "en": "hypocrisy"
+  },
+  {
+   "verse": 77,
+   "ar": "فِي قُلُوبِهِمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങളിൽ",
+   "en": "in their hearts"
+  },
+  {
+   "verse": 77,
+   "ar": "إِلَىٰ يَوۡمِ",
+   "ml": "ദിവസം വരെ",
+   "en": "until the day"
+  },
+  {
+   "verse": 77,
+   "ar": "يَلۡقَوۡنَهُۥ",
+   "ml": "അവർ അവനെ കണ്ടുമുട്ടും",
+   "en": "they will meet Him"
+  },
+  {
+   "verse": 77,
+   "ar": "بِمَآ أَخۡلَفُواْ",
+   "ml": "അവർ എതിരുകാണിച്ച (ലംഘിച്ച) തു നിമിത്തം",
+   "en": "on account of their having gone against (having broken)"
+  },
+  {
+   "verse": 77,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനോട്",
+   "en": "to Allah"
+  },
+  {
+   "verse": 77,
+   "ar": "مَا وَعَدُوهُ",
+   "ml": "അവർ അവനോട് വാഗ്ദാനം ചെയ്തതിനെ",
+   "en": "what they promised Him"
+  },
+  {
+   "verse": 77,
+   "ar": "وَبِمَا كَانُواْ",
+   "ml": "അവർ ആയിരുന്നതുകൊണ്ടും",
+   "en": "and because they were"
+  },
+  {
+   "verse": 77,
+   "ar": "يَكۡذِبُونَ",
+   "ml": "അവർ വ്യാജം (കളവ്) പറയുക.",
+   "en": "they telling falsehood (lies)."
+  },
+  {
+   "verse": 78,
+   "ar": "أَلَمۡ يَعۡلَمُوٓاْ",
+   "ml": "അവർക്കറിഞ്ഞുകൂടേ, അവരറിഞ്ഞിട്ടില്ലേ",
+   "en": "do they not know, have they not known"
+  },
+  {
+   "verse": 78,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു)",
+   "en": "Allah (is)"
+  },
+  {
+   "verse": 78,
+   "ar": "يَعۡلَمُ",
+   "ml": "അവൻ അറിയും (എന്ന്)",
+   "en": "(that) He knows"
+  },
+  {
+   "verse": 78,
+   "ar": "سِرَّهُمۡ",
+   "ml": "അവരുടെ രഹസ്യം, സ്വകാര്യം",
+   "en": "their secret, private matter"
+  },
+  {
+   "verse": 78,
+   "ar": "وَنَجۡوَىٰهُمۡ",
+   "ml": "അവരുടെ ഗൂഢ സംസാരവും, മന്ത്രവും",
+   "en": "and their secret talk, and whispering"
+  },
+  {
+   "verse": 78,
+   "ar": "وَأَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) എന്നും",
+   "en": "and that Allah (is)"
+  },
+  {
+   "verse": 78,
+   "ar": "عَلَّـٰمُ",
+   "ml": "വളരെ (നല്ലവണ്ണം) അറിയുന്നവൻ",
+   "en": "One who knows much (well)"
+  },
+  {
+   "verse": 78,
+   "ar": "ٱلۡغُيُوبِ",
+   "ml": "അദൃശ്യകാര്യങ്ങളെ.",
+   "en": "the unseen matters."
+  },
+  {
+   "verse": 79,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടർ",
+   "en": "the group who"
+  },
+  {
+   "verse": 79,
+   "ar": "يَلۡمِزُونَ",
+   "ml": "അവർ കുറവാക്കുന്നു, അവർ കുറ്റപ്പെടുത്തുന്നു",
+   "en": "they belittle, they find fault with"
+  },
+  {
+   "verse": 79,
+   "ar": "ٱلۡمُطَّوِّعِينَ",
+   "ml": "സ്വമേധയാ ചെയ്യുന്നവരെ, പുണ്യം ചെയ്യുന്നവരെ",
+   "en": "those who do voluntarily, those who do virtue"
+  },
+  {
+   "verse": 79,
+   "ar": "مِنَ ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളിൽ നിന്ന്",
+   "en": "from among the true believers"
+  },
+  {
+   "verse": 79,
+   "ar": "فِي ٱلصَّدَقَٰتِ",
+   "ml": "ദാന ധർമങ്ങളിൽ (ധർമങ്ങളുടെ കാര്യത്തിൽ)",
+   "en": "in the almsgivings (in the matter of the charities)"
+  },
+  {
+   "verse": 79,
+   "ar": "وَٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടരെയും",
+   "en": "and the group who"
+  },
+  {
+   "verse": 79,
+   "ar": "لَا يَجِدُونَ",
+   "ml": "അവർക്ക്ലഭിക്കയില്ല, അവർ കണ്ടെത്തുന്നില്ല",
+   "en": "they do not obtain, they do not find"
+  },
+  {
+   "verse": 79,
+   "ar": "إِلَّا جُهۡدَهُمۡ",
+   "ml": "അവരുടെ അദ്ധ്വാനം (അദ്ധ്വാനിച്ചു കിട്ടിയത്) അല്ലാതെ, ഞെരുക്കം (ഞെരുങ്ങി സാധിച്ചത്) ഒഴികെ",
+   "en": "except their toil (what they got by toiling), but for straitened means (what they achieved under strain)"
+  },
+  {
+   "verse": 79,
+   "ar": "فَيَسۡخَرُونَ",
+   "ml": "അങ്ങനെ അവർ പരിഹസിക്കും. പരിഹസിക്കുന്നു",
+   "en": "thus they will mock. They mock"
+  },
+  {
+   "verse": 79,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരെക്കുറിച്ച്",
+   "en": "at them"
+  },
+  {
+   "verse": 79,
+   "ar": "سَخِرَ ٱللَّهُ",
+   "ml": "അല്ലാഹു പരിഹസിച്ചിരിക്കുന്നു",
+   "en": "Allah has mocked"
+  },
+  {
+   "verse": 79,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരെക്കുറിച്ച്",
+   "en": "at them"
+  },
+  {
+   "verse": 79,
+   "ar": "وَلَهُمۡ",
+   "ml": "അവർക്കുണ്ട്താനും",
+   "en": "and for them there is, too"
+  },
+  {
+   "verse": 79,
+   "ar": "عَذَابٌ",
+   "ml": "ശിക്ഷ",
+   "en": "a punishment"
+  },
+  {
+   "verse": 79,
+   "ar": "أَلِيمٌ",
+   "ml": "വേദനയേറിയ.",
+   "en": "painful."
+  },
+  {
+   "verse": 80,
+   "ar": "ٱسۡتَغۡفِرۡ",
+   "ml": "നീ പാപമോചനം തേടുക",
+   "en": "seek forgiveness of sins"
+  },
+  {
+   "verse": 80,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുവേണ്ടി",
+   "en": "for them"
+  },
+  {
+   "verse": 80,
+   "ar": "أَوۡ لَا تَسۡتَغۡفِرۡ",
+   "ml": "അല്ലെങ്കിൽ നീ പാപമോചനം തേടാതിരിക്കുക",
+   "en": "or do not seek forgiveness of sins"
+  },
+  {
+   "verse": 80,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുവേണ്ടി",
+   "en": "for them"
+  },
+  {
+   "verse": 80,
+   "ar": "إِن تَسۡتَغۡفِرۡ",
+   "ml": "നീ പാപമോചനം തേടിയെങ്കിൽ (തേടിയാലും)",
+   "en": "if you seek forgiveness of sins (even if you seek)"
+  },
+  {
+   "verse": 80,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുവേണ്ടി",
+   "en": "for them"
+  },
+  {
+   "verse": 80,
+   "ar": "سَبۡعِينَ",
+   "ml": "എഴുപത്",
+   "en": "seventy"
+  },
+  {
+   "verse": 80,
+   "ar": "مَرَّةٗ",
+   "ml": "പ്രാവശ്യം",
+   "en": "times"
+  },
+  {
+   "verse": 80,
+   "ar": "فَلَن يَغۡفِرَ",
+   "ml": "എന്നാൽ പൊറുക്കുകയില്ല തന്നെ",
+   "en": "then will not forgive indeed"
+  },
+  {
+   "verse": 80,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 80,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "them"
+  },
+  {
+   "verse": 80,
+   "ar": "ذَٰلِكَ",
+   "ml": "അത് (കാരണം)",
+   "en": "that (the reason)"
+  },
+  {
+   "verse": 80,
+   "ar": "بِأَنَّهُمۡ",
+   "ml": "അവർ (ആകുന്നു) എന്നതുകൊണ്ടാണ്",
+   "en": "is because they (are)"
+  },
+  {
+   "verse": 80,
+   "ar": "كَفَرُواْ",
+   "ml": "അവർ അവിശ്വസിച്ചിരിക്കുന്നു (എന്നത്)",
+   "en": "(that) they have disbelieved"
+  },
+  {
+   "verse": 80,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 80,
+   "ar": "وَرَسُولِهِۦ",
+   "ml": "അവന്റെ റസൂലിലും",
+   "en": "and in His Rasul"
+  },
+  {
+   "verse": 80,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and as for Allah"
+  },
+  {
+   "verse": 80,
+   "ar": "لَا يَهۡدِي",
+   "ml": "അവൻ നേർമാർഗത്തിലാക്കുകയില്ല",
+   "en": "He will not bring into the straight way"
+  },
+  {
+   "verse": 80,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "the people"
+  },
+  {
+   "verse": 80,
+   "ar": "ٱلۡفَٰسِقِينَ",
+   "ml": "തോന്നിയവാസികളായ, ദുർന്നടപ്പുകാരായ",
+   "en": "who are wayward, who are of evil conduct"
+  }
+ ]
+}
