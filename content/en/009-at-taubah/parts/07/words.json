@@ -1,0 +1,922 @@
+{
+ "words": [
+  {
+   "verse": 40,
+   "ar": "إِلَّا تَنصُرُوهُ",
+   "ml": "അദ്ദേഹത്തെ നിങ്ങൾ സഹായിക്കുന്നില്ലെങ്കിൽ",
+   "en": "if you do not help him"
+  },
+  {
+   "verse": 40,
+   "ar": "فَقَدۡ نَصَرَهُ",
+   "ml": "തീർച്ചയായും അദ്ദേഹത്തെ സഹായിച്ചിട്ടുണ്ട്",
+   "en": "has certainly helped him"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "إِذۡ أَخۡرَجَهُ",
+   "ml": "അദ്ദേഹത്തെ പുറത്താക്കിയപ്പോൾ (സന്ദർഭം)",
+   "en": "when (the occasion) they expelled him"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 40,
+   "ar": "ثَانِيَ",
+   "ml": "രണ്ടാമനായിട്ട് (ഒരാളായിക്കൊണ്ട്)",
+   "en": "as the second (being one)"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱثۡنَيۡنِ",
+   "ml": "രണ്ടിൽ, രണ്ടാളുടെ",
+   "en": "of two, of two persons"
+  },
+  {
+   "verse": 40,
+   "ar": "إِذۡ هُمَا",
+   "ml": "അവർ രണ്ടാളുമായിരിക്കെ (ആയിരിക്കുമ്പോൾ)",
+   "en": "while the two of them were (when they were)"
+  },
+  {
+   "verse": 40,
+   "ar": "فِي ٱلۡغَارِ",
+   "ml": "ഗുഹയിൽ, പൊത്തിൽ",
+   "en": "in the cave, in the hollow"
+  },
+  {
+   "verse": 40,
+   "ar": "إِذۡ يَقُولُ",
+   "ml": "അദ്ദേഹം പറയുമ്പോൾ, പറയുന്ന സന്ദർഭം",
+   "en": "when he says, the occasion when he says"
+  },
+  {
+   "verse": 40,
+   "ar": "لِصَٰحِبِهِۦ",
+   "ml": "തന്റെ ചങ്ങാതിയോട്, തോഴനോട്",
+   "en": "to his companion, to his comrade"
+  },
+  {
+   "verse": 40,
+   "ar": "لَا تَحۡزَنۡ",
+   "ml": "നീ വ്യസനിക്കേണ്ടാ",
+   "en": "do not grieve"
+  },
+  {
+   "verse": 40,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "مَعَنَا",
+   "ml": "നമ്മുടെ കൂടെയുണ്ട്",
+   "en": "is with us"
+  },
+  {
+   "verse": 40,
+   "ar": "فَأَنزَلَ ٱللَّهُ",
+   "ml": "അപ്പോൾ അല്ലാഹു ഇറക്കി",
+   "en": "then Allah sent down"
+  },
+  {
+   "verse": 40,
+   "ar": "سَكِينَتَهُۥ",
+   "ml": "അവന്റെ സമാധാനം, ശാന്തത",
+   "en": "His peace, tranquillity"
+  },
+  {
+   "verse": 40,
+   "ar": "عَلَيۡهِ",
+   "ml": "അദ്ദേഹത്തിന്, അദ്ദേഹത്തിന്റെ മേൽ",
+   "en": "to him, upon him"
+  },
+  {
+   "verse": 40,
+   "ar": "وَأَيَّدَهُۥ",
+   "ml": "അദ്ദേഹത്തെ അവൻ ബലപ്പെടുത്തുകയും ചെയ്തിരിക്കുന്നു (ചെയ്തു)",
+   "en": "and He has strengthened him (strengthened)"
+  },
+  {
+   "verse": 40,
+   "ar": "بِجُنُودٖ",
+   "ml": "ചില സൈന്യങ്ങളെക്കൊണ്ട്",
+   "en": "with some armies"
+  },
+  {
+   "verse": 40,
+   "ar": "لَّمۡ تَرَوۡهَا",
+   "ml": "നിങ്ങൾ കണ്ടിട്ടില്ലാത്ത, നിങ്ങളത് കണ്ടിട്ടില്ല",
+   "en": "which you have not seen, you have not seen them"
+  },
+  {
+   "verse": 40,
+   "ar": "وَجَعَلَ",
+   "ml": "അവൻ ആക്കുകയും ചെയ്തു",
+   "en": "and He made"
+  },
+  {
+   "verse": 40,
+   "ar": "كَلِمَةَ",
+   "ml": "വാക്യത്തെ",
+   "en": "the sentence"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവരുടെ",
+   "en": "of those who disbelieved"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلسُّفۡلَىٰ",
+   "ml": "താണത്, ഏറ്റം താഴ്ന്നത്",
+   "en": "the low one, the very lowest"
+  },
+  {
+   "verse": 40,
+   "ar": "وَكَلِمَةُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ വാക്യം",
+   "en": "the sentence of Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "هِيَ",
+   "ml": "അതുതന്നെ",
+   "en": "that itself"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلۡعُلۡيَا",
+   "ml": "അധികം ഉന്നതമായത്",
+   "en": "is the highest"
+  },
+  {
+   "verse": 40,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 40,
+   "ar": "عَزِيزٌ",
+   "ml": "പ്രതാപശാലിയാണ്",
+   "en": "is Majestic"
+  },
+  {
+   "verse": 40,
+   "ar": "حَكِيمٌ",
+   "ml": "അഗാധജ്ഞനാണ്",
+   "en": "is Profoundly Knowing"
+  },
+  {
+   "verse": 41,
+   "ar": "ٱنفِرُواْ",
+   "ml": "നിങ്ങൾ (യുദ്ധത്തിന്) പുറപ്പെട്ടു പോകുവിൻ",
+   "en": "go forth (for war)"
+  },
+  {
+   "verse": 41,
+   "ar": "خِفَافٗا",
+   "ml": "ലഘുവായവരായി, ഭാരം കുറഞ്ഞ (സൗകര്യമുള്ള) വരായി",
+   "en": "being light ones, being ones of little burden (having convenience)"
+  },
+  {
+   "verse": 41,
+   "ar": "وَثِقَالٗا",
+   "ml": "ഭാരമുള്ളവരായും, ഘനംകൂടിയ (അസൗകര്യമുള്ള)വരായും",
+   "en": "and being heavy ones, being ones of greater weight (having inconvenience)"
+  },
+  {
+   "verse": 41,
+   "ar": "وَجَٰهِدُواْ",
+   "ml": "നിങ്ങൾ സമരം ചെയ്യുകയും ചെയ്യുവിൻ",
+   "en": "and struggle"
+  },
+  {
+   "verse": 41,
+   "ar": "بِأَمۡوَٰلِكُمۡ",
+   "ml": "നിങ്ങളുടെ സ്വത്തു (ധനം) കൾ കൊണ്ട്",
+   "en": "with your propert(ies) (wealth)"
+  },
+  {
+   "verse": 41,
+   "ar": "وَأَنفُسِكُمۡ",
+   "ml": "നിങ്ങളുടെ സ്വന്തങ്ങൾ (ദേഹങ്ങൾ) കൊണ്ടും",
+   "en": "and with your own selves (persons)"
+  },
+  {
+   "verse": 41,
+   "ar": "فِي سَبِيلِ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ മാർഗത്തിൽ",
+   "en": "in the way of Allah"
+  },
+  {
+   "verse": 41,
+   "ar": "ذَٰلِكُمۡ",
+   "ml": "അത്",
+   "en": "that"
+  },
+  {
+   "verse": 41,
+   "ar": "خَيۡرٞ لَّكُمۡ",
+   "ml": "നിങ്ങൾക്ക് ഉത്തമമാണ്, വളരെ നല്ലതാണ്",
+   "en": "is excellent for you, is very good"
+  },
+  {
+   "verse": 41,
+   "ar": "إِن كُنتُمۡ",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 41,
+   "ar": "تَعۡلَمُونَ",
+   "ml": "നിങ്ങൾ അറിയുന്നു, നിങ്ങൾക്കറിയാം (എങ്കിൽ)",
+   "en": "you know, you know (if)"
+  },
+  {
+   "verse": 42,
+   "ar": "لَوۡ كَانَ",
+   "ml": "അതായിരുന്നെങ്കിൽ",
+   "en": "if it had been"
+  },
+  {
+   "verse": 42,
+   "ar": "عَرَضٗا",
+   "ml": "ഒരു വിഭവം, സാമഗ്രി",
+   "en": "some goods, material"
+  },
+  {
+   "verse": 42,
+   "ar": "قَرِيبٗا",
+   "ml": "അടുത്തതായ, സമീപത്തുള്ള",
+   "en": "that is near, that is close by"
+  },
+  {
+   "verse": 42,
+   "ar": "وَسَفَرٗا",
+   "ml": "ഒരു യാത്രയും",
+   "en": "and a journey"
+  },
+  {
+   "verse": 42,
+   "ar": "قَاصِدٗا",
+   "ml": "മിതമായ",
+   "en": "moderate"
+  },
+  {
+   "verse": 42,
+   "ar": "لَّٱتَّبَعُوكَ",
+   "ml": "അവർ നിന്നെ പിൻതുടരുക തന്നെ ചെയ്തിരുന്നു",
+   "en": "they would indeed have followed you"
+  },
+  {
+   "verse": 42,
+   "ar": "وَلَٰكِنۢ",
+   "ml": "പക്ഷേ",
+   "en": "but"
+  },
+  {
+   "verse": 42,
+   "ar": "بَعُدَتۡ",
+   "ml": "ദൂരമായി, വിദൂരപ്പെട്ടു",
+   "en": "became far, became distant"
+  },
+  {
+   "verse": 42,
+   "ar": "عَلَيۡهِمُ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 42,
+   "ar": "ٱلشُّقَّةُ",
+   "ml": "വിഷമയാത്ര, ഞെരുക്കമാർഗം, യാത്രാക്ലേശം",
+   "en": "the hard journey, the distressing route, the hardship of travel"
+  },
+  {
+   "verse": 42,
+   "ar": "وَسَيَحۡلِفُونَ",
+   "ml": "അവർ വഴിയെ സത്യം (ശപഥം) ചെയ്യും",
+   "en": "they will swear (take an oath) in due course"
+  },
+  {
+   "verse": 42,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ, അല്ലാഹുവിനെക്കൊണ്ട്",
+   "en": "in Allah, by Allah"
+  },
+  {
+   "verse": 42,
+   "ar": "لَوِ ٱسۡتَطَعۡنَا",
+   "ml": "ഞങ്ങൾക്ക് സാധ്യതയുണ്ടായിരുന്നെങ്കിൽ",
+   "en": "if we had had the means"
+  },
+  {
+   "verse": 42,
+   "ar": "لَخَرَجۡنَا",
+   "ml": "ഞങ്ങൾ പുറപ്പെടുകതന്നെ ചെയ്യും",
+   "en": "we will indeed go forth"
+  },
+  {
+   "verse": 42,
+   "ar": "مَعَكُمۡ",
+   "ml": "നിങ്ങളോടൊപ്പം",
+   "en": "with you"
+  },
+  {
+   "verse": 42,
+   "ar": "يُهۡلِكُونَ",
+   "ml": "അവർ നാശത്തിലാക്കുന്നു",
+   "en": "they bring into destruction"
+  },
+  {
+   "verse": 42,
+   "ar": "أَنفُسَهُمۡ",
+   "ml": "തങ്ങളുടെ സ്വന്തങ്ങളെ, തങ്ങളെത്തന്നെ",
+   "en": "their own selves, themselves"
+  },
+  {
+   "verse": 42,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു (വാകട്ടെ)",
+   "en": "Allah (for His part)"
+  },
+  {
+   "verse": 42,
+   "ar": "يَعۡلَمُ",
+   "ml": "അറിയുന്നു",
+   "en": "knows"
+  },
+  {
+   "verse": 42,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "that surely they"
+  },
+  {
+   "verse": 42,
+   "ar": "لَكَٰذِبُونَ",
+   "ml": "വ്യാജം പറയുന്നവർ തന്നെ (എന്ന്)",
+   "en": "are indeed ones who tell lies (that)"
+  },
+  {
+   "verse": 43,
+   "ar": "عَفَا ٱللَّهُ",
+   "ml": "അല്ലാഹു മാപ്പു ചെയ്തിരിക്കുന്നു",
+   "en": "Allah has pardoned"
+  },
+  {
+   "verse": 43,
+   "ar": "عَنكَ",
+   "ml": "നിനക്ക്, നിന്നെപ്പറ്റി",
+   "en": "to you, concerning you"
+  },
+  {
+   "verse": 43,
+   "ar": "لِمَ",
+   "ml": "എന്തിന്",
+   "en": "why"
+  },
+  {
+   "verse": 43,
+   "ar": "أَذِنتَ",
+   "ml": "നീ സമ്മതംകൊടുത്തു",
+   "en": "did you give permission"
+  },
+  {
+   "verse": 43,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 43,
+   "ar": "حَتَّىٰ يَتَبَيَّنَ",
+   "ml": "വ്യക്തമാകുന്നതുവരെ",
+   "en": "until it becomes clear"
+  },
+  {
+   "verse": 43,
+   "ar": "لَكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 43,
+   "ar": "ٱلَّذِينَ صَدَقُواْ",
+   "ml": "സത്യം പറഞ്ഞവർ",
+   "en": "those who spoke the truth"
+  },
+  {
+   "verse": 43,
+   "ar": "وَتَعۡلَمَ",
+   "ml": "നീ അറിയുകയും (ചെയ്യുന്നതുവരെ)",
+   "en": "and (until) you know"
+  },
+  {
+   "verse": 43,
+   "ar": "ٱلۡكَٰذِبِينَ",
+   "ml": "വ്യാജം പറയുന്നവരെ.",
+   "en": "those who tell lies."
+  },
+  {
+   "verse": 44,
+   "ar": "لَا يَسۡتَـٔۡذِنُكَ",
+   "ml": "നിന്നോട് സമ്മതം തേടുക (ചോദിക്കുക) യില്ല",
+   "en": "will not seek (ask) permission from you"
+  },
+  {
+   "verse": 44,
+   "ar": "ٱلَّذِينَ يُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കുന്നവർ",
+   "en": "those who believe"
+  },
+  {
+   "verse": 44,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 44,
+   "ar": "وَٱلۡيَوۡمِ",
+   "ml": "ദിന (ദിവസ)ത്തിലും",
+   "en": "and in the Day (day)"
+  },
+  {
+   "verse": 44,
+   "ar": "ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യ, അവസാന",
+   "en": "Last, Final"
+  },
+  {
+   "verse": 44,
+   "ar": "أَن يُجَٰهِدُواْ",
+   "ml": "അവർ സമരം ചെയ്യുന്നതിനു (വെറുത്തിട്ട്), സമരം ചെയ്യുന്നതിൽ നിന്ന് (ഒഴിവാകുവാൻ)",
+   "en": "for their struggling (disliking it), from struggling (to be exempted)"
+  },
+  {
+   "verse": 44,
+   "ar": "بِأَمۡوَٰلِهِمۡ",
+   "ml": "തങ്ങളുടെ സ്വത്തുക്കൾ (ധനം) കൊണ്ട്",
+   "en": "with their properties (wealth)"
+  },
+  {
+   "verse": 44,
+   "ar": "وَأَنفُسِهِمۡ",
+   "ml": "തങ്ങളുടെ ദേഹങ്ങൾ കൊണ്ടും",
+   "en": "and with their selves"
+  },
+  {
+   "verse": 44,
+   "ar": "وَٱللَّهُ عَلِيمُۢ",
+   "ml": "അല്ലാഹു അറിയുന്നവനാണ്",
+   "en": "Allah is Knowing"
+  },
+  {
+   "verse": 44,
+   "ar": "بِٱلۡمُتَّقِينَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവരെ (ഭയഭക്തരെ)പ്പറ്റി",
+   "en": "about those who observe caution (the God-fearing)"
+  },
+  {
+   "verse": 45,
+   "ar": "إِنَّمَا",
+   "ml": "നിശ്ചയമായും മാത്രം (തന്നെ)",
+   "en": "surely only (indeed)"
+  },
+  {
+   "verse": 45,
+   "ar": "يَسۡتَـٔۡذِنُكَ",
+   "ml": "നിന്നോട് സമ്മതം തേടുന്നതാണ്",
+   "en": "seek permission from you"
+  },
+  {
+   "verse": 45,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവർ (മാത്രം, തന്നെ)",
+   "en": "those who (only, indeed)"
+  },
+  {
+   "verse": 45,
+   "ar": "لَا يُؤۡمِنُونَ",
+   "ml": "അവർ വിശ്വസിക്കുന്നില്ല",
+   "en": "they do not believe"
+  },
+  {
+   "verse": 45,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ",
+   "en": "in Allah"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱلۡيَوۡمِ ٱلۡأٓخِرِ",
+   "ml": "അന്ത്യദിനത്തിലും",
+   "en": "and in the Last Day"
+  },
+  {
+   "verse": 45,
+   "ar": "وَٱرۡتَابَتۡ",
+   "ml": "സന്ദേഹ (സംശയ) പ്പെടുകയും ചെയ്ത, ആശയക്കുഴപ്പത്തിലുമായിരിക്കുന്നു",
+   "en": "and have fallen into doubt (suspicion), and are in confusion"
+  },
+  {
+   "verse": 45,
+   "ar": "قُلُوبُهُمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 45,
+   "ar": "فَهُمۡ",
+   "ml": "അങ്ങിനെ (അതിനാൽ) അവർ",
+   "en": "so (therefore) they"
+  },
+  {
+   "verse": 45,
+   "ar": "فِي رَيۡبِهِمۡ",
+   "ml": "അവരുടെ സന്ദേഹ (സംശയ) ത്തിൽ",
+   "en": "in their doubt (suspicion)"
+  },
+  {
+   "verse": 45,
+   "ar": "يَتَرَدَّدُونَ",
+   "ml": "അവർ ചഞ്ചലിച്ചു (അസ്ഥിരപ്പെട്ടു-അങ്ങുമിങ്ങുമായി) കൊണ്ടിരിക്കുന്നു.",
+   "en": "they keep wavering (being unsteady-this way and that)."
+  },
+  {
+   "verse": 46,
+   "ar": "وَلَوۡ أَرَادُواْ",
+   "ml": "അവർ ഉദ്ദേശിച്ചിരുന്നെങ്കിൽ",
+   "en": "if they had intended"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱلۡخُرُوجَ",
+   "ml": "പുറപ്പാട്, പുറപ്പെടുന്നതിന്",
+   "en": "the setting out, to go forth"
+  },
+  {
+   "verse": 46,
+   "ar": "لَأَعَدُّواْ",
+   "ml": "അവർ ഒരുങ്ങുക (ഒരുക്കുക) തന്നെചെയ്യുമായിരുന്നു",
+   "en": "they would indeed have got ready (made ready)"
+  },
+  {
+   "verse": 46,
+   "ar": "لَهُۥ",
+   "ml": "അതിന് വേണ്ടി",
+   "en": "for it"
+  },
+  {
+   "verse": 46,
+   "ar": "عُدَّةٗ",
+   "ml": "വല്ല ഒരുക്കവും",
+   "en": "some preparation"
+  },
+  {
+   "verse": 46,
+   "ar": "وَلَٰكِن كَرِهَ",
+   "ml": "എങ്കിലും വെറുത്തു, അനിഷ്ടമായിരിക്കുന്നു",
+   "en": "but disliked, it has been displeasing"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു, അല്ലാഹുവിന്",
+   "en": "Allah, to Allah"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱنۢبِعَاثَهُمۡ",
+   "ml": "അവരുടെ എഴുന്നേൽപ്പ്, പുറപ്പാട്",
+   "en": "their rising up, setting out"
+  },
+  {
+   "verse": 46,
+   "ar": "فَثَبَّطَهُمۡ",
+   "ml": "എന്നിട്ട് (അതിനാൽ-അങ്ങനെ) അവരെ അവൻ തടഞ്ഞു (മുടക്കി-പിന്തിച്ചു) വെച്ചു",
+   "en": "and then (therefore-so) He held them back (hindered-kept behind)"
+  },
+  {
+   "verse": 46,
+   "ar": "وَقِيلَ",
+   "ml": "പറയപ്പെടുകയും ചെയ്തു",
+   "en": "and it was said"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱقۡعُدُواْ",
+   "ml": "നിങ്ങൾ ഇരുന്നുകൊള്ളുവിൻ",
+   "en": "sit"
+  },
+  {
+   "verse": 46,
+   "ar": "مَعَ ٱلۡقَٰعِدِينَ",
+   "ml": "ഇരിക്കുന്നവരുടെ കൂടെ, ഇരിപ്പായവരോടൊപ്പം",
+   "en": "with those who sit, along with those who stay sitting"
+  },
+  {
+   "verse": 47,
+   "ar": "لَوۡ خَرَجُواْ",
+   "ml": "അവർ പുറപ്പെട്ടിരുന്നാൽ",
+   "en": "if they had gone forth"
+  },
+  {
+   "verse": 47,
+   "ar": "فِيكُم",
+   "ml": "നിങ്ങളുടെ കൂട്ടത്തിൽ",
+   "en": "in your company"
+  },
+  {
+   "verse": 47,
+   "ar": "مَّا زَادُوكُمۡ",
+   "ml": "നിങ്ങൾക്കവർ വർധിപ്പിക്കുക (അധികമാക്കുക.) യില്ല",
+   "en": "they would not increase (add.) to you"
+  },
+  {
+   "verse": 47,
+   "ar": "إِلَّا خَبَالٗا",
+   "ml": "കുഴപ്പം (അസ്വാസ്ഥ്യം-കിറുക്ക്-ആപത്ത്) അല്ലാതെ",
+   "en": "except disorder (unrest-derangement-danger)"
+  },
+  {
+   "verse": 47,
+   "ar": "وَلَأَوۡضَعُواْ",
+   "ml": "അവർ ഓടി നടക്കുക (പരക്കം പായുക) യും തന്നെ ചെയ്യും (കിണഞ്ഞു ശ്രമിക്കും)",
+   "en": "and they would indeed run about (rush about) (strive hard)"
+  },
+  {
+   "verse": 47,
+   "ar": "خِلَٰلَكُمۡ",
+   "ml": "നിങ്ങൾക്കിടയിലൂടെ",
+   "en": "through your midst"
+  },
+  {
+   "verse": 47,
+   "ar": "يَبۡغُونَكُمُ",
+   "ml": "നിങ്ങൾക്കുതേടി (അന്വേഷിച്ചു- ആഗ്രഹിച്ചു) കൊണ്ട്",
+   "en": "seeking (searching- wishing) for you"
+  },
+  {
+   "verse": 47,
+   "ar": "ٱلۡفِتۡنَةَ",
+   "ml": "കുഴപ്പം",
+   "en": "disorder"
+  },
+  {
+   "verse": 47,
+   "ar": "وَفِيكُمۡ",
+   "ml": "നിങ്ങളിലുണ്ട്താനും",
+   "en": "there are also among you"
+  },
+  {
+   "verse": 47,
+   "ar": "سَمَّـٰعُونَ",
+   "ml": "കേട്ടുകൊണ്ടിരിക്കുന്ന (ചെവി കൊടുക്കുന്ന)വർ",
+   "en": "ones who keep listening (who give ear)"
+  },
+  {
+   "verse": 47,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക് അവരിലേക്ക്",
+   "en": "to them, towards them"
+  },
+  {
+   "verse": 47,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "Allah, for His part"
+  },
+  {
+   "verse": 47,
+   "ar": "عَلِيمُۢ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is Knowing"
+  },
+  {
+   "verse": 47,
+   "ar": "بِٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളെപ്പറ്റി.",
+   "en": "about the wrongdoers."
+  },
+  {
+   "verse": 48,
+   "ar": "لَقَدِ ٱبۡتَغَوُاْ",
+   "ml": "അവർ തേടുക (ആഗ്രഹിക്കുക) യുണ്ടായിട്ടുണ്ട്",
+   "en": "they have indeed sought (desired)"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱلۡفِتۡنَةَ",
+   "ml": "കുഴപ്പത്തെ",
+   "en": "disorder"
+  },
+  {
+   "verse": 48,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പേ, മുമ്പ് (തന്നെ)",
+   "en": "before, before (indeed)"
+  },
+  {
+   "verse": 48,
+   "ar": "وَقَلَّبُواْ",
+   "ml": "അവർ മറിച്ചിടുക (തിരിച്ചു മറിക്കുക-അവതാളത്തിലാക്കുക-സൂത്രപ്രയോഗം നടത്തുക)യും",
+   "en": "and they overturned (turned upside down-threw into confusion-played tricks)"
+  },
+  {
+   "verse": 48,
+   "ar": "لَكَ",
+   "ml": "നിനക്ക്, നിന്നോട്",
+   "en": "for you, against you"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱلۡأُمُورَ",
+   "ml": "കാര്യങ്ങളെ",
+   "en": "the matters"
+  },
+  {
+   "verse": 48,
+   "ar": "حَتَّىٰ جَآءَ",
+   "ml": "അങ്ങനെ വന്നു, വരുന്നത്‌വരെ",
+   "en": "so came, until came"
+  },
+  {
+   "verse": 48,
+   "ar": "ٱلۡحَقُّ",
+   "ml": "യഥാർഥം",
+   "en": "the truth"
+  },
+  {
+   "verse": 48,
+   "ar": "وَظَهَرَ",
+   "ml": "പ്രത്യക്ഷപ്പെടുക (വിജയിക്കുക) യും ചെയ്തു",
+   "en": "and became manifest (prevailed)"
+  },
+  {
+   "verse": 48,
+   "ar": "أَمۡرُ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ കാര്യം",
+   "en": "the matter of Allah"
+  },
+  {
+   "verse": 48,
+   "ar": "وَهُمۡ",
+   "ml": "അവരാകട്ടെ, അവർ ആയിരിക്കെ",
+   "en": "they, for their part, while they are"
+  },
+  {
+   "verse": 48,
+   "ar": "كَٰرِهُونَ",
+   "ml": "വെറുക്കുന്നവരുമാണ് (അതൃപ്തർ)",
+   "en": "are ones who dislike (discontented ones)"
+  },
+  {
+   "verse": 49,
+   "ar": "وَمِنۡهُم",
+   "ml": "അവരിലുണ്ട്. അവരിൽപെട്ടവരാണ്",
+   "en": "among them there are. are of them"
+  },
+  {
+   "verse": 49,
+   "ar": "مَّن يَقُولُ",
+   "ml": "പറയുന്ന ചിലർ",
+   "en": "some who say"
+  },
+  {
+   "verse": 49,
+   "ar": "ٱئۡذَن لِّي",
+   "ml": "എനിക്കു സമ്മതം നൽകണം",
+   "en": "give me permission"
+  },
+  {
+   "verse": 49,
+   "ar": "وَلَا تَفۡتِنِّيٓ",
+   "ml": "എന്നെ കുഴപ്പത്തിലാക്കുകയും അരുത്",
+   "en": "and do not put me into disorder"
+  },
+  {
+   "verse": 49,
+   "ar": "أَلَا",
+   "ml": "അല്ലാ അറിയുക",
+   "en": "nay, know"
+  },
+  {
+   "verse": 49,
+   "ar": "فِي ٱلۡفِتۡنَةِ",
+   "ml": "കുഴപ്പത്തിൽ (തന്നെ)",
+   "en": "into disorder (itself)"
+  },
+  {
+   "verse": 49,
+   "ar": "سَقَطُواْ",
+   "ml": "അവർ വീണിരിക്കുന്നു, പതിച്ചു",
+   "en": "they have fallen, have dropped"
+  },
+  {
+   "verse": 49,
+   "ar": "وَإِنَّ جَهَنَّمَ",
+   "ml": "നിശ്ചയമായും ജഹന്നമാകട്ടെ",
+   "en": "surely Jahannam, for its part"
+  },
+  {
+   "verse": 49,
+   "ar": "لَمُحِيطَةُۢ",
+   "ml": "വലയം ചെയ്യുന്നത് (ചൂഴ്ന്നു നിൽക്കുന്നത്) തന്നെ",
+   "en": "is indeed encompassing (surrounding)"
+  },
+  {
+   "verse": 49,
+   "ar": "بِٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളെ.",
+   "en": "the disbelievers."
+  },
+  {
+   "verse": 50,
+   "ar": "إِن تُصِبۡكَ",
+   "ml": "നിന്നെ (നിനക്ക്) ബാധിക്കുന്നപക്ഷം",
+   "en": "in case it befalls you (to you)"
+  },
+  {
+   "verse": 50,
+   "ar": "حَسَنَةٞ",
+   "ml": "വല്ല നൻമയും, നല്ല കാര്യവും",
+   "en": "some good, a good thing"
+  },
+  {
+   "verse": 50,
+   "ar": "تَسُؤۡهُمۡ",
+   "ml": "അതവരെ വെറുപ്പിക്കും, അസുഖമുണ്ടാക്കും, മോശപ്പെടുത്തും",
+   "en": "it will cause them aversion, it will cause them discomfort, it will make them feel bad"
+  },
+  {
+   "verse": 50,
+   "ar": "وَإِن تُصِبۡكَ",
+   "ml": "നിനക്കു ബാധിക്കുന്ന (എത്തുന്ന) പക്ഷം",
+   "en": "in case it befalls (reaches) you"
+  },
+  {
+   "verse": 50,
+   "ar": "مُصِيبَةٞ",
+   "ml": "വല്ല ബാധയും, വിപത്തും",
+   "en": "some affliction, calamity"
+  },
+  {
+   "verse": 50,
+   "ar": "يَقُولُواْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 50,
+   "ar": "قَدۡ أَخَذۡنَآ",
+   "ml": "ഞങ്ങൾ എടുത്തി (സ്വീകരിച്ചി)ട്ടുണ്ട്",
+   "en": "we have taken (adopted)"
+  },
+  {
+   "verse": 50,
+   "ar": "أَمۡرَنَا",
+   "ml": "ഞങ്ങളുടെ കാര്യം",
+   "en": "our matter"
+  },
+  {
+   "verse": 50,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പേ",
+   "en": "beforehand"
+  },
+  {
+   "verse": 50,
+   "ar": "وَيَتَوَلَّواْ",
+   "ml": "അവർ തിരിഞ്ഞുപോകയും ചെയ്യും",
+   "en": "and they will turn away"
+  },
+  {
+   "verse": 50,
+   "ar": "وَّهُمۡ",
+   "ml": "അവരായിക്കൊണ്ട്",
+   "en": "they being"
+  },
+  {
+   "verse": 50,
+   "ar": "فَرِحُونَ",
+   "ml": "ആഹ്ലാദിക്കുന്നവർ, സന്തോഷം (പുളകം) കൊള്ളുന്നവർ",
+   "en": "ones who rejoice, ones who feel happiness (thrill)"
+  }
+ ]
+}
