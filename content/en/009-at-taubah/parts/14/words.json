@@ -1,0 +1,778 @@
+{
+ "words": [
+  {
+   "verse": 109,
+   "ar": "أَفَمَنۡ",
+   "ml": "അപ്പോൾ യാതൊരുവനോ",
+   "en": "then, whoever"
+  },
+  {
+   "verse": 109,
+   "ar": "أَسَّسَ",
+   "ml": "അസ്തിവാരം (അടിത്തറ) ഇട്ട, സ്ഥാപിച്ച",
+   "en": "who laid the foundation (base), who set up"
+  },
+  {
+   "verse": 109,
+   "ar": "بُنۡيَٰنَهُۥ",
+   "ml": "തന്റെ കെട്ടിടത്തെ, എടുപ്പിനെ",
+   "en": "his building, his edifice"
+  },
+  {
+   "verse": 109,
+   "ar": "عَلَىٰ تَقۡوَىٰ",
+   "ml": "ഭയഭക്തിയുടെമേൽ, സൂക്ഷ്മതയിൻമേൽ",
+   "en": "upon God-fearing reverence, upon caution"
+  },
+  {
+   "verse": 109,
+   "ar": "مِنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കുറിച്ച്",
+   "en": "concerning Allah"
+  },
+  {
+   "verse": 109,
+   "ar": "وَرِضۡوَٰنٍ",
+   "ml": "പ്രീതിയുടെയും",
+   "en": "and of pleasure"
+  },
+  {
+   "verse": 109,
+   "ar": "خَيۡرٌ",
+   "ml": "ഉത്തമം, ഗുണം",
+   "en": "better, good"
+  },
+  {
+   "verse": 109,
+   "ar": "أَم مَّنۡ",
+   "ml": "അതോ (അതല്ല) യാതൊരുവനോ",
+   "en": "or (or else) whoever"
+  },
+  {
+   "verse": 109,
+   "ar": "أَسَّسَ",
+   "ml": "അവൻ തറയിട്ടു, അസ്തിവാരമുറപ്പിച്ചു",
+   "en": "he laid the base, he made the foundation firm"
+  },
+  {
+   "verse": 109,
+   "ar": "بُنۡيَٰنَهُۥ",
+   "ml": "അവന്റെ കെട്ടിടത്തിനു, എടുപ്പിനെ",
+   "en": "for his building, his edifice"
+  },
+  {
+   "verse": 109,
+   "ar": "عَلَىٰ شَفَا",
+   "ml": "വക്കിൽ, ഓരത്ത്",
+   "en": "on the edge, at the brink"
+  },
+  {
+   "verse": 109,
+   "ar": "جُرُفٍ",
+   "ml": "(പുഴയുടെ) തിണ്ണയുടെ, (പൊട്ടക്കിണറ്റിന്റെ) വക്കിന്റെ",
+   "en": "of a (river's) bank, of the edge (of a derelict well)"
+  },
+  {
+   "verse": 109,
+   "ar": "هَارٖ",
+   "ml": "പൊളിഞ്ഞുവീഴുന്ന (വീഴാറായ)",
+   "en": "collapsing (about to fall)"
+  },
+  {
+   "verse": 109,
+   "ar": "فَٱنۡهَارَ",
+   "ml": "എന്നിട്ടത് പൊളിഞ്ഞുവീണു",
+   "en": "then it collapsed"
+  },
+  {
+   "verse": 109,
+   "ar": "بِهِۦ",
+   "ml": "അവനെയുംകൊണ്ട്",
+   "en": "taking him too"
+  },
+  {
+   "verse": 109,
+   "ar": "فِي نَارِ",
+   "ml": "തീയിൽ, അഗ്നിയിൽ",
+   "en": "in the fire, in the flame"
+  },
+  {
+   "verse": 109,
+   "ar": "جَهَنَّمَ",
+   "ml": "ജഹന്നമിന്റെ",
+   "en": "of Jahannam"
+  },
+  {
+   "verse": 109,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹുവാകട്ടെ",
+   "en": "and as for Allah"
+  },
+  {
+   "verse": 109,
+   "ar": "لَا يَهۡدِي",
+   "ml": "സൻമാർഗത്തിലാക്കുകയില്ല",
+   "en": "will not bring into the right path"
+  },
+  {
+   "verse": 109,
+   "ar": "ٱلۡقَوۡمَ",
+   "ml": "ജനങ്ങളെ",
+   "en": "the people"
+  },
+  {
+   "verse": 109,
+   "ar": "ٱلظَّـٰلِمِينَ",
+   "ml": "അക്രമികളായ",
+   "en": "who are wrongdoers"
+  },
+  {
+   "verse": 110,
+   "ar": "لَا يَزَالُ",
+   "ml": "നീക്കം വരുകയില്ല (ആയിക്കൊണ്ടേയിരിക്കും)",
+   "en": "there will be no removal (it will go on being)"
+  },
+  {
+   "verse": 110,
+   "ar": "بُنۡيَٰنُهُمُ",
+   "ml": "അവരുടെ കെട്ടിടം",
+   "en": "their building"
+  },
+  {
+   "verse": 110,
+   "ar": "ٱلَّذِي",
+   "ml": "യാതൊരു",
+   "en": "which"
+  },
+  {
+   "verse": 110,
+   "ar": "بَنَوۡاْ",
+   "ml": "അവർ സ്ഥാപിച്ച, നിർമിച്ച",
+   "en": "they set up, they constructed"
+  },
+  {
+   "verse": 110,
+   "ar": "رِيبَةٗ",
+   "ml": "ഒരു ആശങ്ക, സന്ദേഹം",
+   "en": "an anxiety, a doubt"
+  },
+  {
+   "verse": 110,
+   "ar": "فِي قُلُوبِهِمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങളിൽ",
+   "en": "in their hearts"
+  },
+  {
+   "verse": 110,
+   "ar": "إِلَّآ أَن تَقَطَّعَ",
+   "ml": "മുറിഞ്ഞു മുറിഞ്ഞു (കഷ്ണം കഷ്ണമായി) പോയാലൊഴികെ",
+   "en": "unless they go breaking and breaking (into piece after piece)"
+  },
+  {
+   "verse": 110,
+   "ar": "قُلُوبُهُمۡ",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 110,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 110,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is One who knows"
+  },
+  {
+   "verse": 110,
+   "ar": "حَكِيمٌ",
+   "ml": "അഗാധജ്ഞനാണ്.",
+   "en": "is Profoundly Knowing."
+  },
+  {
+   "verse": 111,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱشۡتَرَىٰ",
+   "ml": "വാങ്ങിയിരിക്കുന്നു",
+   "en": "has bought"
+  },
+  {
+   "verse": 111,
+   "ar": "مِنَ ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികളിൽ നിന്ന്",
+   "en": "from the true believers"
+  },
+  {
+   "verse": 111,
+   "ar": "أَنفُسَهُمۡ",
+   "ml": "അവരുടെ സ്വന്ത (ദേഹ) ങ്ങളെ",
+   "en": "their own (bodie)s"
+  },
+  {
+   "verse": 111,
+   "ar": "وَأَمۡوَٰلَهُم",
+   "ml": "അവരുടെ സ്വത്തുക്കളെയും",
+   "en": "and their properties"
+  },
+  {
+   "verse": 111,
+   "ar": "بِأَنَّ لَهُمُ",
+   "ml": "അവർക്കുണ്ട് എന്നതിന്",
+   "en": "for that there is for them"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلۡجَنَّةَ",
+   "ml": "സ്വർഗം",
+   "en": "Paradise"
+  },
+  {
+   "verse": 111,
+   "ar": "يُقَٰتِلُونَ",
+   "ml": "അവർ യുദ്ധം ചെയ്യുന്നു, (ചെയ്യണം)",
+   "en": "they fight, (they must)"
+  },
+  {
+   "verse": 111,
+   "ar": "فِي سَبِيلِ",
+   "ml": "മാർഗത്തിൽ",
+   "en": "in the way"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 111,
+   "ar": "فَيَقۡتُلُونَ",
+   "ml": "എന്നിട്ട് (അങ്ങിനെ) അവർ കൊല്ലുന്നു, വധിക്കുന്നു (വധിക്കണം)",
+   "en": "then (thus) they kill, they slay (they must slay)"
+  },
+  {
+   "verse": 111,
+   "ar": "وَيُقۡتَلُونَ",
+   "ml": "അവർ കൊല്ലപ്പെടുകയും ചെയ്യുന്നു (ചെയ്യണം)",
+   "en": "and they are killed (they must be)"
+  },
+  {
+   "verse": 111,
+   "ar": "وَعۡدًا",
+   "ml": "ഒരു വാഗ്‌ദത്തം, വാഗ്‌ദത്തമായിട്ട്",
+   "en": "a promise, as a promise"
+  },
+  {
+   "verse": 111,
+   "ar": "عَلَيۡهِ",
+   "ml": "അവന്റെമേൽ (ബാധ്യതപ്പെട്ട)",
+   "en": "upon Him (binding)"
+  },
+  {
+   "verse": 111,
+   "ar": "حَقّٗا",
+   "ml": "യഥാർഥ (ന്യായ)മായ, കടമപ്പെട്ട",
+   "en": "real (just), obligatory"
+  },
+  {
+   "verse": 111,
+   "ar": "فِي ٱلتَّوۡرَىٰةِ",
+   "ml": "തൗറാത്തിൽ",
+   "en": "in the Tawrat"
+  },
+  {
+   "verse": 111,
+   "ar": "وَٱلۡإِنجِيلِ",
+   "ml": "ഇൻജീലിലും",
+   "en": "and in the Injil"
+  },
+  {
+   "verse": 111,
+   "ar": "وَٱلۡقُرۡءَانِ",
+   "ml": "ക്വുർആനിലും",
+   "en": "and in the Quran"
+  },
+  {
+   "verse": 111,
+   "ar": "وَمَنۡ",
+   "ml": "ആരാണ്, ആരുണ്ട്",
+   "en": "who is, who is there"
+  },
+  {
+   "verse": 111,
+   "ar": "أَوۡفَىٰ",
+   "ml": "അധികം (കൂടുതൽ) നിറവേറ്റുന്നവൻ",
+   "en": "one who fulfils more (to a greater degree)"
+  },
+  {
+   "verse": 111,
+   "ar": "بِعَهۡدِهِۦ",
+   "ml": "തന്റെ കരാറിനെ",
+   "en": "his pact"
+  },
+  {
+   "verse": 111,
+   "ar": "مِنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെക്കാൾ",
+   "en": "than Allah"
+  },
+  {
+   "verse": 111,
+   "ar": "فَٱسۡتَبۡشِرُواْ",
+   "ml": "അതിനാൽ നിങ്ങൾ സന്തോഷമടയുവിൻ",
+   "en": "therefore you rejoice"
+  },
+  {
+   "verse": 111,
+   "ar": "بِبَيۡعِكُمُ",
+   "ml": "നിങ്ങളുടെ വിൽപന (കച്ചവടം) കൊണ്ട്",
+   "en": "in your sale (trade)"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلَّذِي بَايَعۡتُم",
+   "ml": "നിങ്ങൾ വിൽപന (ഇടപാട്) നടത്തിയ",
+   "en": "which you conducted as a sale (transaction)"
+  },
+  {
+   "verse": 111,
+   "ar": "بِهِۦ",
+   "ml": "അതിനെപ്പറ്റി, അതിനെ",
+   "en": "about it, it"
+  },
+  {
+   "verse": 111,
+   "ar": "وَذَٰلِكَ هُوَ",
+   "ml": "അതുതന്നെയാണ്",
+   "en": "that itself is"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلۡفَوۡزُ",
+   "ml": "ഭാഗ്യം, വിജയം",
+   "en": "the fortune, the triumph"
+  },
+  {
+   "verse": 111,
+   "ar": "ٱلۡعَظِيمُ",
+   "ml": "വമ്പിച്ച, മഹാ",
+   "en": "great, mighty"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلتَّـٰٓئِبُونَ",
+   "ml": "(പശ്ചാത്തപിച്ചു) മടങ്ങുന്നവർ",
+   "en": "those who return (in repentance)"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡعَٰبِدُونَ",
+   "ml": "ആരാധകന്മാർ",
+   "en": "worshippers"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡحَٰمِدُونَ",
+   "ml": "സ്തുതിക്കുന്ന (സ്തുതികീർത്തനം ചെയ്യുന്ന) വർ",
+   "en": "those who praise (who do praise-glorification)"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلسَّـٰٓئِحُونَ",
+   "ml": "സഞ്ചരിക്കുന്നവർ, നോമ്പുനോൽക്കുന്നവർ",
+   "en": "those who travel, those who observe fast"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلرَّـٰكِعُونَ",
+   "ml": "കുമ്പിടുന്ന (കുമ്പിട്ടു നമസ്കരിക്കുന്ന)വർ",
+   "en": "those who bow (who bow and perform the prayer)"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلسَّـٰجِدُونَ",
+   "ml": "സുജൂദ് (സാഷ്ടാംഗ നമസ്കാരം) ചെയ്യുന്നവർ",
+   "en": "those who do sujud (prostrate prayer)"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡأٓمِرُونَ",
+   "ml": "കൽപി (ഉപദേശി) ക്കുന്നവർ",
+   "en": "those who command (advise)"
+  },
+  {
+   "verse": 112,
+   "ar": "بِٱلۡمَعۡرُوفِ",
+   "ml": "സദാചാരംകൊണ്ട്",
+   "en": "with good custom"
+  },
+  {
+   "verse": 112,
+   "ar": "وَٱلنَّاهُونَ",
+   "ml": "വിരോധിക്കുന്നവരും",
+   "en": "and those who forbid"
+  },
+  {
+   "verse": 112,
+   "ar": "عَنِ ٱلۡمُنكَرِ",
+   "ml": "ദുരാചാരത്തെപ്പറ്റി",
+   "en": "concerning evil custom"
+  },
+  {
+   "verse": 112,
+   "ar": "وَٱلۡحَٰفِظُونَ",
+   "ml": "കാക്കുന്ന (സൂക്ഷിക്കുന്ന) വരും",
+   "en": "and those who keep (guard)"
+  },
+  {
+   "verse": 112,
+   "ar": "لِحُدُودِ",
+   "ml": "അതിർത്തി (പരിധി-അതിരു) കളെ",
+   "en": "the boundarie (limit-border)s"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 112,
+   "ar": "وَبَشِّرِ",
+   "ml": "നീ സന്തോഷം (സന്തോഷവാർത്ത) അറിയിക്കുകയും ചെയ്യുക",
+   "en": "and announce gladness (good news)"
+  },
+  {
+   "verse": 112,
+   "ar": "ٱلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾക്ക്",
+   "en": "to the true believers"
+  },
+  {
+   "verse": 113,
+   "ar": "مَا كَانَ",
+   "ml": "ആയിക്കൂടാ, ആകാവതല്ല (പാടില്ല)",
+   "en": "it must not be, it is not proper (it is not allowed)"
+  },
+  {
+   "verse": 113,
+   "ar": "لِلنَّبِيِّ",
+   "ml": "നബിക്ക്, പ്രവാചകന്",
+   "en": "for the Prophet, for the prophet"
+  },
+  {
+   "verse": 113,
+   "ar": "وَٱلَّذِينَ ءَامَنُوٓاْ",
+   "ml": "വിശ്വസിച്ചവർക്കും",
+   "en": "and for those who believed"
+  },
+  {
+   "verse": 113,
+   "ar": "أَن يَسۡتَغۡفِرُواْ",
+   "ml": "അവർ പാപമോചനം തേടുവാൻ (തേടൽ)",
+   "en": "that they seek forgiveness of sins (seeking)"
+  },
+  {
+   "verse": 113,
+   "ar": "لِلۡمُشۡرِكِينَ",
+   "ml": "മുശ്‌രിക്കുകൾക്കുവേണ്ടി",
+   "en": "for the mushriks"
+  },
+  {
+   "verse": 113,
+   "ar": "وَلَوۡ كَانُوٓاْ",
+   "ml": "അവർ ആയിരുന്നാലും ശരി",
+   "en": "even if they are"
+  },
+  {
+   "verse": 113,
+   "ar": "أُوْلِي قُرۡبَىٰ",
+   "ml": "അടുത്ത (കുടുംബ) ബന്ധമുള്ളവർ",
+   "en": "ones having close (family) relationship"
+  },
+  {
+   "verse": 113,
+   "ar": "مِنۢ بَعۡدِ",
+   "ml": "ശേഷം",
+   "en": "after"
+  },
+  {
+   "verse": 113,
+   "ar": "مَا تَبَيَّنَ",
+   "ml": "വ്യക്തമായിത്തീർന്നതിന്",
+   "en": "it having become clear"
+  },
+  {
+   "verse": 113,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 113,
+   "ar": "أَنَّهُمۡ",
+   "ml": "അവരാണെന്ന്",
+   "en": "that they are"
+  },
+  {
+   "verse": 113,
+   "ar": "أَصۡحَٰبُ",
+   "ml": "ആൾക്കാർ, ഉടയവർ",
+   "en": "the people, the owners"
+  },
+  {
+   "verse": 113,
+   "ar": "ٱلۡجَحِيمِ",
+   "ml": "ജ്വലിക്കുന്ന അഗ്നിയുടെ",
+   "en": "of the blazing fire"
+  },
+  {
+   "verse": 114,
+   "ar": "وَمَا كَانَ",
+   "ml": "ആയിരുന്നില്ല, അല്ല",
+   "en": "was not, is not"
+  },
+  {
+   "verse": 114,
+   "ar": "ٱسۡتِغۡفَارُ",
+   "ml": "പാപമോചനം തേടൽ",
+   "en": "seeking forgiveness of sins"
+  },
+  {
+   "verse": 114,
+   "ar": "إِبۡرَٰهِيمَ",
+   "ml": "ഇബ്റാഹീമിന്റെ",
+   "en": "Ibrahim's"
+  },
+  {
+   "verse": 114,
+   "ar": "لِأَبِيهِ",
+   "ml": "തന്റെ പിതാവിന്, ബാപ്പക്ക്",
+   "en": "for his father, for his dad"
+  },
+  {
+   "verse": 114,
+   "ar": "إِلَّا",
+   "ml": "അല്ലാതെ, ഒഴികെ",
+   "en": "except, other than"
+  },
+  {
+   "verse": 114,
+   "ar": "عَن مَّوۡعِدَةٖ",
+   "ml": "ഒരു വാഗ്‌ദത്തത്താൽ",
+   "en": "by a promise"
+  },
+  {
+   "verse": 114,
+   "ar": "وَعَدَهَآ",
+   "ml": "അദ്ദേഹമത് വാഗ്‌ദത്തം ചെയ്തു",
+   "en": "he promised it"
+  },
+  {
+   "verse": 114,
+   "ar": "إِيَّاهُ",
+   "ml": "അയാളോട്",
+   "en": "to him"
+  },
+  {
+   "verse": 114,
+   "ar": "فَلَمَّا تَبَيَّنَ",
+   "ml": "എന്നിട്ട് വ്യക്തമായിത്തീർന്നപ്പോൾ",
+   "en": "then when it became clear"
+  },
+  {
+   "verse": 114,
+   "ar": "لَهُۥٓ",
+   "ml": "അദ്ദേഹത്തിന്",
+   "en": "to him"
+  },
+  {
+   "verse": 114,
+   "ar": "أَنَّهُۥ عَدُوّٞ",
+   "ml": "അയാൾ ഒരു ശത്രുവാണെന്ന്",
+   "en": "that he is an enemy"
+  },
+  {
+   "verse": 114,
+   "ar": "لِّلَّهِ",
+   "ml": "അല്ലാഹുവിന് (അല്ലാഹുവിന്റെ)",
+   "en": "to Allah (of Allah)"
+  },
+  {
+   "verse": 114,
+   "ar": "تَبَرَّأَ",
+   "ml": "അദ്ദേഹം വിട്ടുമാറി, ഒഴിഞ്ഞുനിന്നു",
+   "en": "he withdrew, he kept away"
+  },
+  {
+   "verse": 114,
+   "ar": "مِنۡهُ",
+   "ml": "അയാളിൽ നിന്ന്, അതിൽനിന്ന്",
+   "en": "from him, from it"
+  },
+  {
+   "verse": 114,
+   "ar": "إِنَّ إِبۡرَٰهِيمَ",
+   "ml": "നിശ്ചയമായും ഇബ്റാഹീം",
+   "en": "surely Ibrahim"
+  },
+  {
+   "verse": 114,
+   "ar": "لَأَوَّـٰهٌ",
+   "ml": "വളരെ വിനയം (ഭക്തിയും താഴ്മയും) ഉള്ളവൻ തന്നെയാണ്",
+   "en": "is indeed one who has much humility (devotion and lowliness)"
+  },
+  {
+   "verse": 114,
+   "ar": "حَلِيمٞ",
+   "ml": "സഹനശീലനാണ്.",
+   "en": "is forbearing."
+  },
+  {
+   "verse": 115,
+   "ar": "وَمَا كَانَ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആകാവതല്ല, ആകുകയില്ല (പതിവില്ല)",
+   "en": "Allah is not one to, will not be (it is not the practice)"
+  },
+  {
+   "verse": 115,
+   "ar": "لِيُضِلَّ",
+   "ml": "വഴി പിഴവിലാക്കുവാൻ",
+   "en": "to lead astray"
+  },
+  {
+   "verse": 115,
+   "ar": "قَوۡمَۢا",
+   "ml": "ഒരു ജനതയെയും",
+   "en": "any people"
+  },
+  {
+   "verse": 115,
+   "ar": "بَعۡدَ",
+   "ml": "ശേഷം, പിന്നീട്",
+   "en": "after, later"
+  },
+  {
+   "verse": 115,
+   "ar": "إِذۡ هَدَىٰهُمۡ",
+   "ml": "അവർക്കവൻ മാർഗദർശനം നൽകിയതിന്, വഴികാട്ടിയതിന്റെ",
+   "en": "His having given them guidance, of His having shown the way"
+  },
+  {
+   "verse": 115,
+   "ar": "حَتَّىٰ يُبَيِّنَ",
+   "ml": "വ്യക്തമാക്കി (വിവരിച്ചു) കൊടുക്കുന്നതുവരെ",
+   "en": "until He makes clear (explains)"
+  },
+  {
+   "verse": 115,
+   "ar": "لَهُم",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 115,
+   "ar": "مَّا يَتَّقُونَ",
+   "ml": "അവർ സൂക്ഷിക്കേണ്ടത്",
+   "en": "what they must guard against"
+  },
+  {
+   "verse": 115,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 115,
+   "ar": "بِكُلِّ شَيۡءٍ",
+   "ml": "എല്ലാ കാര്യത്തെ (വസ്തുവെ) ക്കുറിച്ചും",
+   "en": "about every matter (thing)"
+  },
+  {
+   "verse": 115,
+   "ar": "عَلِيمٌ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is One who knows"
+  },
+  {
+   "verse": 116,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 116,
+   "ar": "لَهُۥ",
+   "ml": "അവനാണ്, അവന്റെതാണ്",
+   "en": "is His, belongs to Him"
+  },
+  {
+   "verse": 116,
+   "ar": "مُلۡكُ",
+   "ml": "രാജത്വം, രാജാധികാരം",
+   "en": "kingship, sovereignty"
+  },
+  {
+   "verse": 116,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളുടെ",
+   "en": "of the heavens"
+  },
+  {
+   "verse": 116,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയുടെയും",
+   "en": "and of the earth"
+  },
+  {
+   "verse": 116,
+   "ar": "يُحۡيِۦ",
+   "ml": "അവൻ ജീവിപ്പിക്കുന്നു",
+   "en": "He gives life"
+  },
+  {
+   "verse": 116,
+   "ar": "وَيُمِيتُ",
+   "ml": "അവൻ മരിപ്പിക്കുകയും ചെയ്യുന്നു",
+   "en": "and He causes death"
+  },
+  {
+   "verse": 116,
+   "ar": "وَمَا لَكُم",
+   "ml": "നിങ്ങൾക്കില്ലതാനും",
+   "en": "and you do not have, moreover"
+  },
+  {
+   "verse": 116,
+   "ar": "مِّن دُونِ",
+   "ml": "കൂടാതെ, പുറമെ",
+   "en": "without, apart from"
+  },
+  {
+   "verse": 116,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിനെ (ന്ന്)",
+   "en": "Allah (to Allah)"
+  },
+  {
+   "verse": 116,
+   "ar": "مِن وَلِيّٖ",
+   "ml": "ഒരു ബന്ധുവും, കാര്യകർത്താവും, രക്ഷാധികാരിയും",
+   "en": "any kinsman, one in charge of affairs, guardian"
+  },
+  {
+   "verse": 116,
+   "ar": "وَلَا نَصِيرٖ",
+   "ml": "സഹായകനുമില്ല",
+   "en": "nor any helper"
+  }
+ ]
+}
