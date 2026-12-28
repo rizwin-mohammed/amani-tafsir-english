@@ -1,0 +1,430 @@
+{
+ "words": [
+  {
+   "verse": 187,
+   "ar": "يَسۡـَٔلُونَكَ",
+   "ml": "അവർ നിന്നോട് ചോദിക്കുന്നു",
+   "en": "they ask you"
+  },
+  {
+   "verse": 187,
+   "ar": "عَنِ ٱلسَّاعَةِ",
+   "ml": "അന്ത്യസമയത്തെപ്പറ്റി",
+   "en": "about the final Hour"
+  },
+  {
+   "verse": 187,
+   "ar": "أَيَّانَ",
+   "ml": "ഏതു സമയത്താണ്, എന്നേരമാണ്",
+   "en": "at what time is, at which moment is"
+  },
+  {
+   "verse": 187,
+   "ar": "مُرۡسَىٰهَا",
+   "ml": "അതിന്റെ സ്ഥാപനം (സംഭവിക്കൽ), നങ്കൂരമിടൽ",
+   "en": "its establishment (happening), casting anchor"
+  },
+  {
+   "verse": 187,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 187,
+   "ar": "إِنَّمَا عِلۡمُهَا",
+   "ml": "നിശ്ചയമായും അതിന്റെ (അതു സംബന്ധിച്ച)അറിവ്",
+   "en": "surely the knowledge of it (concerning it)"
+  },
+  {
+   "verse": 187,
+   "ar": "عِندَ رَبِّي",
+   "ml": "എന്റെ റബ്ബിന്റെ അടുക്കൽ (മാത്ര)മാകുന്നു",
+   "en": "is with my Rabb (only)"
+  },
+  {
+   "verse": 187,
+   "ar": "لَا يُجَلِّيهَا",
+   "ml": "അതിനെ വെളിപ്പെടുത്തുകയില്ല",
+   "en": "will not reveal it"
+  },
+  {
+   "verse": 187,
+   "ar": "لِوَقۡتِهَآ",
+   "ml": "അതിന്റെ സമയത്തേക്ക് (സമയത്ത്)",
+   "en": "for its time (at its time)"
+  },
+  {
+   "verse": 187,
+   "ar": "إِلَّا هُوَ",
+   "ml": "അവനല്ലാതെ",
+   "en": "other than He"
+  },
+  {
+   "verse": 187,
+   "ar": "ثَقُلَتۡ",
+   "ml": "അത് ഭാരിച്ചതാണ്, ഭാരമായിരിക്കുന്നു",
+   "en": "it is heavy, it has become a burden"
+  },
+  {
+   "verse": 187,
+   "ar": "فِي ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളിൽ",
+   "en": "in the heavens"
+  },
+  {
+   "verse": 187,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലും",
+   "en": "and in the earth"
+  },
+  {
+   "verse": 187,
+   "ar": "لَا تَأۡتِيكُمۡ",
+   "ml": "അത് നിങ്ങൾക്ക് വരുകയില്ല",
+   "en": "it will not come to you"
+  },
+  {
+   "verse": 187,
+   "ar": "إِلَّا بَغۡتَةٗ",
+   "ml": "പെട്ടെന്നല്ലാതെ",
+   "en": "except suddenly"
+  },
+  {
+   "verse": 187,
+   "ar": "يَسۡـَٔلُونَكَ",
+   "ml": "നിന്നോടവർ ചോദിക്കുന്നു",
+   "en": "they ask you"
+  },
+  {
+   "verse": 187,
+   "ar": "كَأَنَّكَ",
+   "ml": "നീ ആണെന്നപോലെ, ആകുന്നുവെന്നോണം",
+   "en": "as though you were, as if you are"
+  },
+  {
+   "verse": 187,
+   "ar": "حَفِيٌّ",
+   "ml": "കിണഞ്ഞന്വേഷിക്കുന്ന (അറിയുന്ന)വൻ",
+   "en": "one who searches hard (and knows)"
+  },
+  {
+   "verse": 187,
+   "ar": "عَنۡهَا",
+   "ml": "അതിനെപ്പറ്റി",
+   "en": "about it"
+  },
+  {
+   "verse": 187,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 187,
+   "ar": "إِنَّمَا عِلۡمُهَا",
+   "ml": "നിശ്ചയമായും അതിന്റെ അറിവ്",
+   "en": "surely the knowledge of it"
+  },
+  {
+   "verse": 187,
+   "ar": "عِندَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിങ്കൽ (മാത്രം)ആകുന്നു",
+   "en": "is with Allah (only)"
+  },
+  {
+   "verse": 187,
+   "ar": "وَلَٰكِنَّ",
+   "ml": "എങ്കിലും, എന്നാൽ, പക്ഷേ",
+   "en": "but, however, yet"
+  },
+  {
+   "verse": 187,
+   "ar": "أَكۡثَرَ ٱلنَّاسِ",
+   "ml": "മനുഷ്യരിൽ അധികവും",
+   "en": "most of mankind"
+  },
+  {
+   "verse": 187,
+   "ar": "لَا يَعۡلَمُونَ",
+   "ml": "അറിയുന്നില്ല, അറിയുകയില്ല.",
+   "en": "do not know, will not know."
+  },
+  {
+   "verse": 188,
+   "ar": "قُل",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 188,
+   "ar": "لَّآ أَمۡلِكُ",
+   "ml": "ഞാൻ ഉടമ (സ്വാധീന)പ്പെടുത്തുന്നില്ല (എനിക്കുകഴിയുകയില്ല)",
+   "en": "I do not hold in possession (in control) (I am not able)"
+  },
+  {
+   "verse": 188,
+   "ar": "لِنَفۡسِي",
+   "ml": "എന്റെ സ്വന്തത്തിന്, എനിക്കുതന്നെ",
+   "en": "for my own self, for me indeed"
+  },
+  {
+   "verse": 188,
+   "ar": "نَفۡعٗا",
+   "ml": "ഒരു ഉപകാരത്തെയും",
+   "en": "any benefit"
+  },
+  {
+   "verse": 188,
+   "ar": "وَلَا ضَرًّا",
+   "ml": "ഉപദ്രവത്തെയുമില്ല",
+   "en": "nor harm"
+  },
+  {
+   "verse": 188,
+   "ar": "إِلَّا مَا شَآءَ",
+   "ml": "ഉദ്ദേശിച്ചതല്ലാതെ",
+   "en": "except what has willed"
+  },
+  {
+   "verse": 188,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 188,
+   "ar": "وَلَوۡ كُنتُ",
+   "ml": "ഞാനായിരുന്നെങ്കിൽ",
+   "en": "and if I had been"
+  },
+  {
+   "verse": 188,
+   "ar": "أَعۡلَمُ",
+   "ml": "ഞാൻ അറിയും",
+   "en": "I know"
+  },
+  {
+   "verse": 188,
+   "ar": "ٱلۡغَيۡبَ",
+   "ml": "അദൃശ്യത്തെ, മറഞ്ഞ കാര്യം",
+   "en": "the unseen, the hidden matter"
+  },
+  {
+   "verse": 188,
+   "ar": "لَٱسۡتَكۡثَرۡتُ",
+   "ml": "ഞാൻ പെരുപ്പി(അധികരിപ്പി-വർദ്ധിപ്പി)ക്കുക തന്നെ ചെയ്യുമായിരുന്നു",
+   "en": "I would indeed have multiplied (made much-increased)"
+  },
+  {
+   "verse": 188,
+   "ar": "مِنَ ٱلۡخَيۡرِ",
+   "ml": "ഗുണത്തിൽ (നല്ലതിൽ) നിന്ന്",
+   "en": "of good (of what is good)"
+  },
+  {
+   "verse": 188,
+   "ar": "وَمَا مَسَّنِيَ",
+   "ml": "എന്നെ സ്പർശിക്കുക(തൊടുക-ബാധിക്കുക)യുമില്ല",
+   "en": "and would not have touched (contacted-afflicted) me"
+  },
+  {
+   "verse": 188,
+   "ar": "ٱلسُّوٓءُ",
+   "ml": "തിന്മ, ദോഷം",
+   "en": "evil, harm"
+  },
+  {
+   "verse": 188,
+   "ar": "إِنۡ أَنَا۠",
+   "ml": "ഞാനല്ല",
+   "en": "I am not"
+  },
+  {
+   "verse": 188,
+   "ar": "إِلَّا نَذِيرٞ",
+   "ml": "ഒരു താക്കീതു (മുന്നറിയിപ്പ്)കാരൻ അല്ലാതെ",
+   "en": "other than a warner (one who gives forewarning)"
+  },
+  {
+   "verse": 188,
+   "ar": "وَبَشِيرٞ",
+   "ml": "ഒരു സന്തോഷമറിയിക്കുന്നവനും",
+   "en": "and a bearer of good news"
+  },
+  {
+   "verse": 188,
+   "ar": "لِّقَوۡمٖ يُؤۡمِنُونَ",
+   "ml": "വിശ്വസിക്കുന്ന ജനങ്ങൾക്ക്.",
+   "en": "to people who believe."
+  },
+  {
+   "verse": 189,
+   "ar": "هُوَ ٱلَّذِي خَلَقَكُم",
+   "ml": "അവനത്രെ നിങ്ങളെ സൃഷ്ടിച്ചവൻ",
+   "en": "it is He indeed who created you"
+  },
+  {
+   "verse": 189,
+   "ar": "مِّن نَّفۡسٖ",
+   "ml": "ഒരു ആത്മാവിൽ (ആളിൽ-വ്യക്തിയിൽ-ദേഹത്തിൽ)നിന്ന്",
+   "en": "from a soul (person-individual-body)"
+  },
+  {
+   "verse": 189,
+   "ar": "وَٰحِدَةٖ",
+   "ml": "ഒരേ,.ഏക",
+   "en": "one,.single"
+  },
+  {
+   "verse": 189,
+   "ar": "وَجَعَلَ مِنۡهَا",
+   "ml": "അതിൽ നിന്ന് ആക്കുക(ഉണ്ടാക്കുക)യും ചെയ്തു",
+   "en": "and made (brought into being) from it"
+  },
+  {
+   "verse": 189,
+   "ar": "زَوۡجَهَا",
+   "ml": "അതിന്റെ ഇണ (ഭാര്യ)യെ",
+   "en": "its mate (wife)"
+  },
+  {
+   "verse": 189,
+   "ar": "لِيَسۡكُنَ",
+   "ml": "അവൻ സമാധാനിക്കു(ഇണങ്ങു)വാൻ വേണ്ടി",
+   "en": "in order that he may attain peace (be in harmony)"
+  },
+  {
+   "verse": 189,
+   "ar": "إِلَيۡهَا",
+   "ml": "അവളിലേക്ക്, അവളുടെ അടുക്കൽ (ചെന്ന്)",
+   "en": "towards her, (going) to her"
+  },
+  {
+   "verse": 189,
+   "ar": "فَلَمَّا تَغَشَّىٰهَا",
+   "ml": "അങ്ങനെ അവൻ അവളിൽ പ്രവേശനമുണ്ടായപ്പോൾ",
+   "en": "thus when he had entry into her"
+  },
+  {
+   "verse": 189,
+   "ar": "حَمَلَتۡ",
+   "ml": "അവൾ വഹിച്ചു (ധരിച്ചു)",
+   "en": "she bore (conceived)"
+  },
+  {
+   "verse": 189,
+   "ar": "حَمۡلًا",
+   "ml": "ഒരു വഹിക്കൽ (ഗർഭം)",
+   "en": "a bearing (pregnancy)"
+  },
+  {
+   "verse": 189,
+   "ar": "خَفِيفٗا",
+   "ml": "ലഘുവായ, നേരിയ",
+   "en": "light, slight"
+  },
+  {
+   "verse": 189,
+   "ar": "فَمَرَّتۡ",
+   "ml": "എന്നിട്ടവൾ നടന്നു",
+   "en": "then she went about"
+  },
+  {
+   "verse": 189,
+   "ar": "بِهِۦ",
+   "ml": "അതുംകൊണ്ട്, അതുമായി",
+   "en": "with it, along with it"
+  },
+  {
+   "verse": 189,
+   "ar": "فَلَمَّآ أَثۡقَلَت",
+   "ml": "അങ്ങനെ അവൾ (ഗർഭം മൂലം) ഭാരപ്പെട്ട (ഭാരംകൂടിയ)പ്പോൾ",
+   "en": "thus when she became heavy (because of the pregnancy) (grew heavier)"
+  },
+  {
+   "verse": 189,
+   "ar": "دَّعَوَا",
+   "ml": "അവർ രണ്ടാളും വിളിച്ചു പ്രാർത്ഥിച്ചു",
+   "en": "the two of them called upon and prayed to"
+  },
+  {
+   "verse": 189,
+   "ar": "ٱللَّهَ رَبَّهُمَا",
+   "ml": "അവരുടെ റബ്ബായ അല്ലാഹുവിനെ",
+   "en": "Allah, their Rabb"
+  },
+  {
+   "verse": 189,
+   "ar": "لَئِنۡ ءَاتَيۡتَنَا",
+   "ml": "നീ ഞങ്ങൾക്ക് നൽകിയെങ്കിൽ",
+   "en": "if You give us"
+  },
+  {
+   "verse": 189,
+   "ar": "صَٰلِحٗا",
+   "ml": "ഒരു നല്ലവനെ (നല്ലകുട്ടിയെ)",
+   "en": "a good one (a good child)"
+  },
+  {
+   "verse": 189,
+   "ar": "لَّنَكُونَنَّ",
+   "ml": "നിശ്ചയമായും ഞങ്ങൾ ആയിത്തീരും",
+   "en": "surely we will become"
+  },
+  {
+   "verse": 189,
+   "ar": "مِنَ ٱلشَّـٰكِرِينَ",
+   "ml": "നന്ദി കാണിക്കുന്നവരിൽ പെട്ട (വർ)",
+   "en": "(ones) among those who show gratitude"
+  },
+  {
+   "verse": 190,
+   "ar": "فَلَمَّآ ءَاتَىٰهُمَا",
+   "ml": "അങ്ങനെ (എന്നിട്ട്) അവൻ അവർക്ക് നൽകിയപ്പോൾ",
+   "en": "thus (then) when He gave them"
+  },
+  {
+   "verse": 190,
+   "ar": "صَٰلِحٗا",
+   "ml": "ഒരു നല്ലവനെ",
+   "en": "a good one"
+  },
+  {
+   "verse": 190,
+   "ar": "جَعَلَا لَهُۥ",
+   "ml": "അവർ (രണ്ടാളും) അവന് ആക്കി, ഉണ്ടാക്കി",
+   "en": "they (the two of them) made for Him, set up for Him"
+  },
+  {
+   "verse": 190,
+   "ar": "شُرَكَآءَ",
+   "ml": "ചില പങ്കാളികളെ, പങ്കുകാരെ",
+   "en": "some partners, sharers"
+  },
+  {
+   "verse": 190,
+   "ar": "فِيمَآ ءَاتَىٰهُمَا",
+   "ml": "അവൻ അവർക്ക് നൽകിയതിൽ",
+   "en": "in what He gave them"
+  },
+  {
+   "verse": 190,
+   "ar": "فَتَعَٰلَى",
+   "ml": "എന്നാൽ വളരെ ഉന്നതനായി (ഉന്നതിപ്പെട്ടി)രിക്കുന്നു.",
+   "en": "but is very exalted (has become exalted)."
+  },
+  {
+   "verse": 190,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 190,
+   "ar": "عَمَّا يُشۡرِكُونَ",
+   "ml": "അവർ പങ്കുചേർക്കുന്നതിൽ നിന്ന്",
+   "en": "above what they associate as partners"
+  }
+ ]
+}
