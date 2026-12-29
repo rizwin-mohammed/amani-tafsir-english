@@ -12,7 +12,7 @@ That what some interested parties are wont to babble, that Allah has only a gene
 
 *[Verse 65]*
 
-From the side of the mushriks, he *[DOUBT: കേട്ടുകൊണ്ടിരിക്കും ("will keep hearing") has no printed subject; "he" (the Prophet ﷺ, named in the next sentence) is supplied from the context. It may also be read generally ("one will keep hearing").]* will keep hearing many words of waywardness in the form of mockery, reproach and threat. When hearing some of them, it is natural, is it not, for the Prophet ﷺ to feel grief. About this Allah says in one place: …..**قَدۡ نَعۡلَمُ إِنَّهُۥ لَيَحۡزُنُكَ ٱلَّذِي يَقُولُونَ** (We do know that what they keep saying does indeed grieve you but, it is not you that they are making out to be false; but, what those wrongdoers do is deny the ayahs of Allah. (6: 33) There is no need to grieve at any such words, nor is there any need to give value to them, nor is anything going to happen because of them, Allah will take the actions needed against it, strength, and majesty, all of it, is His alone, there is no one at all who does not submit to His action: thus and so forth Allah is consoling the Prophet ﷺ. In another place Allah says: ……**كَتَبَ ٱللَّهُ لَأَغۡلِبَنَّ أَنَا۠ وَرُسُلِيٓ** (Allah has recorded that surely I and My Rasuls will indeed prevail. Surely Allah is Strong and Majestic. (58:21)
+From the side of the mushriks, he *[DOUBT: കേട്ടുകൊണ്ടിരിക്കും ("will keep hearing") has no printed subject; "he" (the Prophet, named in the next sentence) is supplied from the context. It may also be read generally ("one will keep hearing").]* will keep hearing many words of waywardness in the form of mockery, reproach and threat. When hearing some of them, it is natural, is it not, for the Prophet ﷺ to feel grief. About this Allah says in one place: …..**قَدۡ نَعۡلَمُ إِنَّهُۥ لَيَحۡزُنُكَ ٱلَّذِي يَقُولُونَ** *[TN: the site types the last word ييَقُولُونَ, with ي twice; 6:33 reads يَقُولُونَ.]* (We do know that what they keep saying does indeed grieve you but, it is not you that they are making out to be false; but, what those wrongdoers do is deny the ayahs of Allah. (6: 33) There is no need to grieve at any such words, nor is there any need to give value to them, nor is anything going to happen because of them, Allah will take the actions needed against it, strength, and majesty, all of it, is His alone, there is no one at all who does not submit to His action: thus and so forth Allah is consoling the Prophet ﷺ. In another place Allah says: ……**كَتَبَ ٱللَّهُ لَأَغۡلِبَنَّ أَنَا۠ وَرُسُلِيٓ** (Allah has recorded that surely I and My Rasuls will indeed prevail. Surely Allah is Strong and Majestic. (58:21)
 
 *[Verse 66]*
 
@@ -36,7 +36,7 @@ After saying how very holy He is, free from having offspring, Allah has also poi
 
 (3) Well, then, is there any record for this claim? No. It has no Scripture, or any intellectual proof, or knowledge, nothing at all indeed.
 
-(4) It is only a claim that is fabricated and made up against Allah, without acceptable proof or knowledge based on a record.
+(4) It is only a claim that is fabricated and made up in the name of Allah, without acceptable proof or knowledge based on a record.
 
 Those who make up and tell so severe a lie are never going to succeed. Though for the time being they will have a comfortable life of a short while in this world, before long they will not fail to come back to Us indeed. Then they will know the bitter fruit of that defiance and denial of the truth: thus at the end Allah warns them.
 
