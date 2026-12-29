@@ -76,7 +76,7 @@
    "verse": 21,
    "ar": "مَكۡرًا",
    "ml": "തന്ത്രം, തന്ത്രത്തിൽ",
-   "en": "in stratagem, in a stratagem"
+   "en": "stratagem, in stratagem"
   },
   {
    "verse": 21,
@@ -352,7 +352,7 @@
    "verse": 23,
    "ar": "ثُمَّ إِلَيۡنَا مَرۡجِعُكُمۡ",
    "ml": "പിന്നെ നമ്മിലേക്കാണ്‌ നിങ്ങളുടെ മടക്കം, മടങ്ങി വരവ്‌",
-   "en": "then to Us is your return, your coming back"
+   "en": "then to Us is your return, your coming back *[DOUBT: the site's Arabic for this entry reads only مَرْجِعُكُمْ; its gloss covers ثُمَّ إِلَيۡنَا مَرۡجِعُكُمۡ, and the table has no other entry for ثُمَّ إِلَيۡنَا, so the three words are given here together.]*"
   },
   {
    "verse": 23,
@@ -724,7 +724,7 @@
    "verse": 27,
    "ar": "وَٱلَّذِينَ كَسَبُواْ",
    "ml": "സമ്പാദിച്ചവർ, ചെയ്‌തുവെച്ചവർ",
-   "en": "those who have earned, those who have done (and stored up)"
+   "en": "those who have earned, those who have done"
   },
   {
    "verse": 27,
@@ -928,7 +928,7 @@
    "verse": 29,
    "ar": "فَكَفَىٰ",
    "ml": "എനി മതി",
-   "en": "now, is sufficient"
+   "en": "now, is sufficient *[DOUBT: the site's verse 28 table ends with these eight entries of verse 29 (فَكَفَىٰ to لَغَافِلِينَ), and its verse 29 table gives them again; this is taken as a copy-paste fault, and they are given once, here, with the wording of the verse 29 table.]*"
   },
   {
    "verse": 29,
