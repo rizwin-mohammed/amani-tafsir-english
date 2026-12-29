@@ -692,15 +692,15 @@
   },
   {
    "verse": 53,
-   "ar": "",
+   "ar": "إِي",
    "ml": "ഓ, അതെ, ഉവ്വ്‌",
    "en": "oh, yes, yes indeed"
   },
   {
    "verse": 53,
-   "ar": "إِي وَرَبِّيٓ",
+   "ar": "وَرَبِّيٓ",
    "ml": "എന്റെ റബ്ബ്‌ തന്നെ സത്യം",
-   "en": "by my Rabb indeed, I swear"
+   "en": "by my Rabb Himself"
   },
   {
    "verse": 53,
@@ -820,7 +820,7 @@
    "verse": 55,
    "ar": "أَلَآ",
    "ml": "അല്ലാ, അല്ലേ (അറിയുക)",
-   "en": "ala, is it not so (know)"
+   "en": "nay, is it not so (know)"
   },
   {
    "verse": 55,
@@ -844,7 +844,7 @@
    "verse": 55,
    "ar": "أَلَآ",
    "ml": "അല്ലാ (അറിയുക)",
-   "en": "ala (know)"
+   "en": "nay (know)"
   },
   {
    "verse": 55,
@@ -1084,7 +1084,7 @@
    "verse": 59,
    "ar": "أَمۡ عَلَى ٱللَّهِ",
    "ml": "അതല്ല അല്ലാഹുവിന്റെ പേരിൽ നിങ്ങൾ",
-   "en": "or else, against Allah, you"
+   "en": "or else, in the name of Allah, you"
   },
   {
    "verse": 59,
