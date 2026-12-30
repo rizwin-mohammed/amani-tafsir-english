@@ -46,7 +46,7 @@
    "verse": 80,
    "ar": "أَنَّ أَبَاكُمۡ",
    "ml": "ഞങ്ങളുടെ പിതാവ് എന്ന്",
-   "en": "that your father"
+   "en": "that our father *[TN: the table prints ഞങ്ങളുടെ പിതാവ് (\"our father\"); the Arabic and the verse panel (നിങ്ങളുടെ പിതാവ്) have \"your father\".]*"
   },
   {
    "verse": 80,
@@ -418,7 +418,7 @@
    "verse": 85,
    "ar": "تَٱللَّهِ",
    "ml": "അല്ലാഹുവിനെത്തന്നെയാണ (സത്യം)",
-   "en": "by Allah Himself (on oath)"
+   "en": "by Allah indeed (I swear)"
   },
   {
    "verse": 85,
@@ -472,13 +472,13 @@
    "verse": 86,
    "ar": "إِنَّمَآ أَشۡكُواْ",
    "ml": "ഞാൻ പരാതിപ്പെടുക (സങ്കടപ്പെടുക) മാത്രം ചെയ്യുന്നു",
-   "en": "I only complain (lament)"
+   "en": "I only complain (grieve)"
   },
   {
    "verse": 86,
    "ar": "بَثِّي",
    "ml": "എന്റെ വേവലാതി",
-   "en": "my anxiety"
+   "en": "my agitation"
   },
   {
    "verse": 86,
@@ -856,7 +856,7 @@
    "verse": 91,
    "ar": "تَٱللَّهِ",
    "ml": "അല്ലാഹുവിനെത്തന്നെയാണ",
-   "en": "by Allah Himself"
+   "en": "by Allah indeed"
   },
   {
    "verse": 91,
