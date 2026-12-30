@@ -1,0 +1,808 @@
+{
+ "words": [
+  {
+   "verse": 1,
+   "ar": "الٓر",
+   "ml": "അലിഫ് -ലാം -റാ",
+   "en": "Alif -Lam -Ra"
+  },
+  {
+   "verse": 1,
+   "ar": "تِلۡكَ",
+   "ml": "അവ( ഇവ)",
+   "en": "those( these)"
+  },
+  {
+   "verse": 1,
+   "ar": "ءَايَٰتُ",
+   "ml": "ആയത്തുകളാകുന്നു",
+   "en": "are the ayahs"
+  },
+  {
+   "verse": 1,
+   "ar": "ٱلۡكِتَٰبِ",
+   "ml": "(വേദ) ഗ്രന്ഥത്തിന്റെ",
+   "en": "of the (Scripture) Book"
+  },
+  {
+   "verse": 1,
+   "ar": "وَقُرۡءَانٖ",
+   "ml": "ഒരു ക്വുർആന്റെയും (പാരായണ ഗ്രന്ഥത്തിന്റെയും)",
+   "en": "and of a Quran (and of a book of recitation)"
+  },
+  {
+   "verse": 1,
+   "ar": "مُّبِينٖ",
+   "ml": "സ്പഷ്ടമായ, സ്പഷ്ടമാക്കുന്ന",
+   "en": "clear, that makes clear"
+  },
+  {
+   "verse": 2,
+   "ar": "رُّبَمَا",
+   "ml": "ചിലപ്പോൾ , ഒരുവേള",
+   "en": "sometimes, at times"
+  },
+  {
+   "verse": 2,
+   "ar": "يَوَدُّ",
+   "ml": "കൊതിക്കും, മോഹിക്കും",
+   "en": "will wish, will desire"
+  },
+  {
+   "verse": 2,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 2,
+   "ar": "لَوۡ كَانُواْ",
+   "ml": "അവരായിരുന്നെങ്കിൽ എന്ന്",
+   "en": "that if they had been"
+  },
+  {
+   "verse": 2,
+   "ar": "مُسۡلِمِينَ",
+   "ml": "മുസ്ലിംകൾ",
+   "en": "Muslims"
+  },
+  {
+   "verse": 3,
+   "ar": "ذَرۡهُمۡ",
+   "ml": "അവരെ വിട്ടേക്കുക",
+   "en": "leave them"
+  },
+  {
+   "verse": 3,
+   "ar": "يَأۡكُلُواْ",
+   "ml": "അവർ തിന്നുകൊണ്ടിരിക്കട്ടെ",
+   "en": "let them keep eating"
+  },
+  {
+   "verse": 3,
+   "ar": "وَيَتَمَتَّعُواْ",
+   "ml": "അവർ സുഖമനുഭവിക്കുകയും ചെയ്യട്ടെ",
+   "en": "and let them enjoy comfort"
+  },
+  {
+   "verse": 3,
+   "ar": "وَيُلۡهِهِمُ",
+   "ml": "അവരെ അശ്രദ്ധയിലാക്കുകയും",
+   "en": "and making them heedless"
+  },
+  {
+   "verse": 3,
+   "ar": "ٱلۡأَمَلُ",
+   "ml": "അതിമോഹം , അത്യാഗ്രഹം",
+   "en": "excessive desire, greed"
+  },
+  {
+   "verse": 3,
+   "ar": "فَسَوۡفَ",
+   "ml": "എന്നാൽ വഴിയെ",
+   "en": "but later"
+  },
+  {
+   "verse": 3,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അവർ അറിയുന്നതാണ്",
+   "en": "they will know"
+  },
+  {
+   "verse": 4,
+   "ar": "وَمَآ أَهۡلَكۡنَا",
+   "ml": "നാം നശിപ്പിച്ചിട്ടില്ല",
+   "en": "We have not destroyed"
+  },
+  {
+   "verse": 4,
+   "ar": "مِن قَرۡيَةٍ",
+   "ml": "ഒരു രാജ്യത്തെയും തന്നെ",
+   "en": "any country at all"
+  },
+  {
+   "verse": 4,
+   "ar": "إِلَّا وَلَهَا",
+   "ml": "അതിന് ( ഉണ്ടായിട്ട്) ഇല്ലാതെ",
+   "en": "without (there being) for it"
+  },
+  {
+   "verse": 4,
+   "ar": "كِتَابٞ",
+   "ml": "ഒരു രേഖ(നിയമം- നിശ്ചയം)",
+   "en": "a record(law- decree)"
+  },
+  {
+   "verse": 4,
+   "ar": "مَّعۡلُومٞ",
+   "ml": "അറിയപ്പെട്ട",
+   "en": "known"
+  },
+  {
+   "verse": 5,
+   "ar": "مَّا تَسۡبِقُ",
+   "ml": "മുൻ കടക്കുകയില്ല",
+   "en": "will not go ahead"
+  },
+  {
+   "verse": 5,
+   "ar": "مِنۡ أُمَّةٍ",
+   "ml": "ഒരു സമുദായവും തന്നെ",
+   "en": "no community at all"
+  },
+  {
+   "verse": 5,
+   "ar": "أَجَلَهَا",
+   "ml": "അതിന്റെ അവധി",
+   "en": "its term"
+  },
+  {
+   "verse": 5,
+   "ar": "وَمَا يَسۡتَـٔۡخِرُونَ",
+   "ml": "അവർ പിന്തിപ്പോകുകയുമില്ല",
+   "en": "nor will they fall behind"
+  },
+  {
+   "verse": 6,
+   "ar": "وَقَالُواْ",
+   "ml": "അവർ പറയുന്നു , പറയുകയാണ്",
+   "en": "they say, are saying"
+  },
+  {
+   "verse": 6,
+   "ar": "يَـٰٓأَيُّهَا ٱلَّذِي",
+   "ml": "ഹേ യാതൊരുവനേ",
+   "en": "O you who"
+  },
+  {
+   "verse": 6,
+   "ar": "نُزِّلَ عَلَيۡهِ",
+   "ml": "അവന്റെ മേൽ ഇറക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "has been sent down upon him"
+  },
+  {
+   "verse": 6,
+   "ar": "ٱلذِّكۡرُ",
+   "ml": "പ്രമാണം, സ്മരണ",
+   "en": "the authority, remembrance"
+  },
+  {
+   "verse": 6,
+   "ar": "إِنَّكَ",
+   "ml": "നിശ്ചയമായും നീ",
+   "en": "surely you"
+  },
+  {
+   "verse": 6,
+   "ar": "لَمَجۡنُونٞ",
+   "ml": "ഒരു ഭ്രാന്തൻ തന്നെ",
+   "en": "are indeed a madman"
+  },
+  {
+   "verse": 7,
+   "ar": "لَّوۡمَا تَأۡتِينَا",
+   "ml": "നീ ഞങ്ങൾക്ക് വന്നുകൂടേ, വരാത്തതെന്ത്",
+   "en": "could you not come to us, why do you not come"
+  },
+  {
+   "verse": 7,
+   "ar": "بِٱلۡمَلَـٰٓئِكَةِ",
+   "ml": "മലക്കുകളെകൊണ്ട്, മലക്കുകളുമായി",
+   "en": "with the angels, together with the angels"
+  },
+  {
+   "verse": 7,
+   "ar": "إِن كُنتَ",
+   "ml": "നീ ആകുന്നുവെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 7,
+   "ar": "مِنَ ٱلصَّـٰدِقِينَ",
+   "ml": "സത്യവാൻമാരിൽ പെട്ട (വൻ)",
+   "en": "(one) of the truthful"
+  },
+  {
+   "verse": 8,
+   "ar": "مَا نُنَزِّلُ",
+   "ml": "നാം ഇറക്കുകയില്ല, ഇറക്കാറില്ല",
+   "en": "We will not send down, We do not send down"
+  },
+  {
+   "verse": 8,
+   "ar": "ٱلۡمَلَـٰٓئِكَةَ",
+   "ml": "മലക്കുകളെ",
+   "en": "the angels"
+  },
+  {
+   "verse": 8,
+   "ar": "إِلَّا بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥ മുറപ്രകാരമല്ലാതെ",
+   "en": "other than according to the true due order"
+  },
+  {
+   "verse": 8,
+   "ar": "وَمَا كَانُوٓاْ",
+   "ml": "അവരായിരിക്കുകയില്ല",
+   "en": "they will not be"
+  },
+  {
+   "verse": 8,
+   "ar": "إِذٗا",
+   "ml": "അപ്പോൾ , അന്നേരം",
+   "en": "then, at that time"
+  },
+  {
+   "verse": 8,
+   "ar": "مُّنظَرِينَ",
+   "ml": "കാത്തുവെക്കപ്പെട്ട (ഒഴിവു നൽകപ്പെട്ട) വർ",
+   "en": "ones kept waiting (ones given respite)"
+  },
+  {
+   "verse": 9,
+   "ar": "إِنَّا نَحۡنُ",
+   "ml": "നിശ്ചയമായും നാം തന്നെ",
+   "en": "surely We indeed"
+  },
+  {
+   "verse": 9,
+   "ar": "نَزَّلۡنَا",
+   "ml": "നാം ഇറക്കിയിരിക്കുന്നു",
+   "en": "We have sent down"
+  },
+  {
+   "verse": 9,
+   "ar": "ٱلذِّكۡرَ",
+   "ml": "പ്രമാണത്തെ, സ്മരണയെ",
+   "en": "the authority, the remembrance"
+  },
+  {
+   "verse": 9,
+   "ar": "وَإِنَّا",
+   "ml": "നിശ്ചയമായും നാം",
+   "en": "surely We"
+  },
+  {
+   "verse": 9,
+   "ar": "لَهُۥ",
+   "ml": "അതിനെ",
+   "en": "it"
+  },
+  {
+   "verse": 9,
+   "ar": "لَحَٰفِظُونَ",
+   "ml": "കാക്കുന്ന (സൂക്ഷിക്കുന്ന)വൻതന്നെയുമാണ്",
+   "en": "are indeed also the One who guards (preserves)"
+  },
+  {
+   "verse": 10,
+   "ar": "وَلَقَدۡ أَرۡسَلۡنَا",
+   "ml": "തീർച്ചയായും നാം അയച്ചിട്ടുണ്ട്",
+   "en": "certainly We have sent"
+  },
+  {
+   "verse": 10,
+   "ar": "مِن قَبۡلِكَ",
+   "ml": "നിന്റെ മുമ്പ്",
+   "en": "before you"
+  },
+  {
+   "verse": 10,
+   "ar": "فِي شِيَعِ",
+   "ml": "കക്ഷി (കൂട്ടം, സംഘം) കളിൽ",
+   "en": "in the parties (groups, bodies)"
+  },
+  {
+   "verse": 10,
+   "ar": "ٱلۡأَوَّلِينَ",
+   "ml": "പൂർവ്വികൻമാരിലെ",
+   "en": "of the ancients"
+  },
+  {
+   "verse": 11,
+   "ar": "وَمَا يَأۡتِيهِم",
+   "ml": "അവർക്ക് ചെന്നിരുന്നില്ല",
+   "en": "had not come to them"
+  },
+  {
+   "verse": 11,
+   "ar": "مِّن رَّسُولٍ",
+   "ml": "ഒരു റസൂലും",
+   "en": "any Rasul"
+  },
+  {
+   "verse": 11,
+   "ar": "إِلَّا كَانُواْ",
+   "ml": "അവരായിരിക്കാതെ",
+   "en": "without their being"
+  },
+  {
+   "verse": 11,
+   "ar": "بِهِۦ",
+   "ml": "അദ്ദേഹത്തെപ്പറ്റി",
+   "en": "about him"
+  },
+  {
+   "verse": 11,
+   "ar": "يَسۡتَهۡزِءُونَ",
+   "ml": "അവർ പരിഹസിക്കും.",
+   "en": "they will mock."
+  },
+  {
+   "verse": 12,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "thus"
+  },
+  {
+   "verse": 12,
+   "ar": "نَسۡلُكُهُۥ",
+   "ml": "നാമതിനെ കടത്തിവിടുന്നു",
+   "en": "We let it pass"
+  },
+  {
+   "verse": 12,
+   "ar": "فِي قُلُوبِ",
+   "ml": "ഹൃദയങ്ങളിൽ",
+   "en": "into the hearts"
+  },
+  {
+   "verse": 12,
+   "ar": "ٱلۡمُجۡرِمِينَ",
+   "ml": "(ഈ) കുറ്റവാളികളുടെ.",
+   "en": "of (these) criminals."
+  },
+  {
+   "verse": 13,
+   "ar": "لَا يُؤۡمِنُونَ بِهِۦ",
+   "ml": "അവർ ഇതിൽ വിശ്വസിക്കുകയില്ല, വിശ്വസിക്കാതെ",
+   "en": "they will not believe in this, without believing"
+  },
+  {
+   "verse": 13,
+   "ar": "وَقَدۡ خَلَتۡ",
+   "ml": "കഴിഞ്ഞുപോയിട്ടുണ്ട്",
+   "en": "has passed"
+  },
+  {
+   "verse": 13,
+   "ar": "سُنَّةُ",
+   "ml": "നടപടിക്രമം",
+   "en": "the procedure"
+  },
+  {
+   "verse": 13,
+   "ar": "ٱلۡأَوَّلِينَ",
+   "ml": "പൂർവ്വികൻമാരുടെ, ആദ്യത്തേവരുടെ",
+   "en": "of the ancients, of the first ones"
+  },
+  {
+   "verse": 14,
+   "ar": "وَلَوۡ فَتَحۡنَا",
+   "ml": "നാം തുറന്നിരുന്നെങ്കിൽ",
+   "en": "if We had opened"
+  },
+  {
+   "verse": 14,
+   "ar": "عَلَيۡهِم",
+   "ml": "അവർക്ക്, അവരുടെ മേൽ",
+   "en": "for them, upon them"
+  },
+  {
+   "verse": 14,
+   "ar": "بَابٗا",
+   "ml": "ഒരു വാതിൽ, കവാടം",
+   "en": "a door, a gateway"
+  },
+  {
+   "verse": 14,
+   "ar": "مِّنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്ത് നിന്നും",
+   "en": "from the sky"
+  },
+  {
+   "verse": 14,
+   "ar": "فَظَلُّواْ فِيهِ",
+   "ml": "എന്നിട്ട് അതിലൂടെ അവരായിത്തീർന്നു",
+   "en": "and then through it they became"
+  },
+  {
+   "verse": 14,
+   "ar": "يَعۡرُجُونَ",
+   "ml": "അവർ കയറിപ്പോകും",
+   "en": "they will go up"
+  },
+  {
+   "verse": 15,
+   "ar": "لَقَالُوٓاْ",
+   "ml": "അവർ പറയുക തന്നെ ചെയ്യും",
+   "en": "they would indeed say"
+  },
+  {
+   "verse": 15,
+   "ar": "إِنَّمَا سُكِّرَتۡ",
+   "ml": "ലഹരി (മത്ത്) ബാധിപ്പിക്കപ്പെട്ടിരിക്കുക മാത്രമാണ്",
+   "en": "intoxication (drunkenness) has only been caused to affect"
+  },
+  {
+   "verse": 15,
+   "ar": "أَبۡصَٰرُنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടികൾക്ക്",
+   "en": "our sights"
+  },
+  {
+   "verse": 15,
+   "ar": "بَلۡ نَحۡنُ",
+   "ml": "എങ്കിലും ഞങ്ങൾ (നാം)",
+   "en": "but we (we)"
+  },
+  {
+   "verse": 15,
+   "ar": "قَوۡمٞ",
+   "ml": "ഒരു ജനതയാണ്",
+   "en": "are a people"
+  },
+  {
+   "verse": 15,
+   "ar": "مَّسۡحُورُونَ",
+   "ml": "മാരണം ചെയ്യപ്പെട്ട, ആഭിചാരം പിടിപെട്ടവരായ",
+   "en": "on whom witchcraft has been worked, who have been seized by sorcery"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَقَدۡ جَعَلۡنَا",
+   "ml": "തീർച്ചയായും നാം ആക്കി ( ഏർപ്പെടുത്തി) യിരിക്കുന്നു.",
+   "en": "certainly We have made ( set up)."
+  },
+  {
+   "verse": 16,
+   "ar": "فِي ٱلسَّمَآءِ",
+   "ml": "ആകാശത്തിൽ",
+   "en": "in the sky"
+  },
+  {
+   "verse": 16,
+   "ar": "بُرُوجٗا",
+   "ml": "രാശികളെ, സഞ്ചാര മണ്ഡലങ്ങളെ",
+   "en": "zodiac signs, spheres of travel"
+  },
+  {
+   "verse": 16,
+   "ar": "وَزَيَّنَّـٰهَا",
+   "ml": "അവയെ നാം അലങ്കരിക്കുകയും ചെയ്തു",
+   "en": "and We adorned them"
+  },
+  {
+   "verse": 16,
+   "ar": "لِلنَّـٰظِرِينَ",
+   "ml": "നോക്കുന്നവർക്ക്",
+   "en": "for those who look"
+  },
+  {
+   "verse": 17,
+   "ar": "وَحَفِظۡنَٰهَا",
+   "ml": "അവയെ നാം കാക്കുകയും ചെയ്തു",
+   "en": "and We guarded them"
+  },
+  {
+   "verse": 17,
+   "ar": "مِن كُلِّ شَيۡطَٰنٖ",
+   "ml": "എല്ലാ പിശാചിൽ നിന്നും",
+   "en": "from every Satan"
+  },
+  {
+   "verse": 17,
+   "ar": "رَّجِيمٍ",
+   "ml": "ആട്ട(ശപിക്ക)പ്പെട്ട",
+   "en": "that is driven away (cursed)"
+  },
+  {
+   "verse": 18,
+   "ar": "إِلَّا مَنِ ٱسۡتَرَقَ",
+   "ml": "കളവ് ശ്രമം നടത്തിയ (മോഷ്ടിക്കാൻ വന്ന) വനൊഴികെ",
+   "en": "except one who made an attempt at theft (who came to steal)"
+  },
+  {
+   "verse": 18,
+   "ar": "ٱلسَّمۡعَ",
+   "ml": "കേൾവിയെ ( കേൾക്കുവാൻ )",
+   "en": "the hearing ( to hear )"
+  },
+  {
+   "verse": 18,
+   "ar": "فَأَتۡبَعَهُۥ",
+   "ml": "അപ്പോൾ അവനെ പിന്തുടരും",
+   "en": "then will follow him"
+  },
+  {
+   "verse": 18,
+   "ar": "شِهَابٞ",
+   "ml": "തീജ്വാല (ഉൽക്ക- ചെങ്കോൽ)",
+   "en": "a flame of fire (meteor- red rod) *[DOUBT: ചെങ്കോൽ usually means \"sceptre\". Beside തീജ്വാല and ഉൽക്ക it seems to be used literally, ചെം + കോൽ \"red rod\", for a fiery shaft; amanithafseer.com has the same word.]*"
+  },
+  {
+   "verse": 18,
+   "ar": "مُّبِينٞ",
+   "ml": "പ്രത്യക്ഷമായ",
+   "en": "manifest"
+  },
+  {
+   "verse": 19,
+   "ar": "وَٱلۡأَرۡضَ",
+   "ml": "ഭൂമിയെ",
+   "en": "the earth"
+  },
+  {
+   "verse": 19,
+   "ar": "مَدَدۡنَٰهَا",
+   "ml": "അതിനെ നാം നീട്ടി ( വിശാലപ്പെടുത്തി)",
+   "en": "We stretched it ( made it wide)"
+  },
+  {
+   "verse": 19,
+   "ar": "وَأَلۡقَيۡنَا",
+   "ml": "നാം ഇടുക(സ്ഥാപിക്കുക)യും ചെയ്തു.",
+   "en": "and We cast (placed)."
+  },
+  {
+   "verse": 19,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 19,
+   "ar": "رَوَٰسِيَ",
+   "ml": "ഉറച്ചു നിൽക്കുന്നവയെ (മലകളെ)",
+   "en": "ones that stand firm (mountains)"
+  },
+  {
+   "verse": 19,
+   "ar": "وَأَنۢبَتۡنَا",
+   "ml": "നാം മുളപ്പിക്കുക( ഉൽപാദിപ്പിക്കുക)യും ചെയ്തു",
+   "en": "and We made to grow( produced)"
+  },
+  {
+   "verse": 19,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 19,
+   "ar": "مِن كُلِّ شَيۡءٖ",
+   "ml": "എല്ലാ വസ്തുവിൽ നിന്നും",
+   "en": "from every thing"
+  },
+  {
+   "verse": 19,
+   "ar": "مَّوۡزُونٖ",
+   "ml": "തൂക്കം(തോത് നിർണയം) ചെയ്യപ്പെട്ട.",
+   "en": "on which weighing(determining of measure) has been done."
+  },
+  {
+   "verse": 20,
+   "ar": "وَجَعَلۡنَا لَكُمۡ",
+   "ml": "നിങ്ങൾക്ക് നാം ഏർപ്പെടുത്തുകയും ചെയ്തു",
+   "en": "and We set up for you"
+  },
+  {
+   "verse": 20,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 20,
+   "ar": "مَعَٰيِشَ",
+   "ml": "പല ജീവിതോപാധികളെ",
+   "en": "many means of livelihood"
+  },
+  {
+   "verse": 20,
+   "ar": "وَمَن",
+   "ml": "യാതൊരുവർക്കും",
+   "en": "and for those who"
+  },
+  {
+   "verse": 20,
+   "ar": "لَّسۡتُمۡ",
+   "ml": "നിങ്ങളല്ല",
+   "en": "you are not"
+  },
+  {
+   "verse": 20,
+   "ar": "لَهُۥ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 20,
+   "ar": "بِرَٰزِقِينَ",
+   "ml": "ആഹാരം നൽകുന്നവർ",
+   "en": "ones who give provision"
+  },
+  {
+   "verse": 21,
+   "ar": "وَإِن مِّن شَيۡءٍ",
+   "ml": "ഒരു വസ്തുവും തന്നെയില്ല",
+   "en": "there is no thing at all"
+  },
+  {
+   "verse": 21,
+   "ar": "إِلَّا عِندَنَا",
+   "ml": "നമ്മുടെ അടുക്കലില്ലാതെ",
+   "en": "without being with Us"
+  },
+  {
+   "verse": 21,
+   "ar": "خَزَآئِنُهُۥ",
+   "ml": "അതിന്റെ ഖജനാക്കൾ",
+   "en": "its treasuries"
+  },
+  {
+   "verse": 21,
+   "ar": "وَمَا نُنَزِّلُهُۥٓ",
+   "ml": "അതിനെ നാം ഇറക്കുന്നതുമല്ല",
+   "en": "nor do We send it down"
+  },
+  {
+   "verse": 21,
+   "ar": "إِلَّا بِقَدَرٖ",
+   "ml": "ഒരു തോതനുസരിച്ചല്ലാതെ",
+   "en": "other than according to a measure"
+  },
+  {
+   "verse": 21,
+   "ar": "مَّعۡلُومٖ",
+   "ml": "അറിയപ്പെട്ട( നിശ്ചിത)",
+   "en": "known( fixed)"
+  },
+  {
+   "verse": 22,
+   "ar": "وَأَرۡسَلۡنَا",
+   "ml": "നാം അയക്കുകയും ചെയ്തു",
+   "en": "and We sent"
+  },
+  {
+   "verse": 22,
+   "ar": "ٱلرِّيَٰحَ",
+   "ml": "കാറ്റുകളെ",
+   "en": "the winds"
+  },
+  {
+   "verse": 22,
+   "ar": "لَوَٰقِحَ",
+   "ml": "വാഹിനികളായി കൊണ്ട്, ഉൽപാദകങ്ങളായിട്ട്",
+   "en": "as carriers, as producers"
+  },
+  {
+   "verse": 22,
+   "ar": "فَأَنزَلۡنَا",
+   "ml": "അങ്ങിനെ (എന്നിട്ട്) ഇറക്കി",
+   "en": "thus (and then) sent down"
+  },
+  {
+   "verse": 22,
+   "ar": "مِنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്ത്നിന്ന്",
+   "en": "from the sky"
+  },
+  {
+   "verse": 22,
+   "ar": "مَآءٗ",
+   "ml": "വെള്ളം",
+   "en": "water"
+  },
+  {
+   "verse": 22,
+   "ar": "فَأَسۡقَيۡنَٰكُمُوهُ",
+   "ml": "എന്നിട്ട് നാം നിങ്ങൾക്കതിനെ കുടിക്കു(നനക്കു)മാറാക്കിത്തന്നു",
+   "en": "and then We gave it to you to drink(to water with)"
+  },
+  {
+   "verse": 22,
+   "ar": "وَمَآ أَنتُمۡ",
+   "ml": "നിങ്ങളല്ലതാനും",
+   "en": "and you are not, moreover"
+  },
+  {
+   "verse": 22,
+   "ar": "لَهُۥ",
+   "ml": "അതിനെ",
+   "en": "it"
+  },
+  {
+   "verse": 22,
+   "ar": "بِخَٰزِنِينَ",
+   "ml": "സൂക്ഷിക്കുന്ന (നിക്ഷേപിക്കുന്ന- സംഭരിക്കുന്ന)വർ",
+   "en": "ones who keep (deposit- store)"
+  },
+  {
+   "verse": 23,
+   "ar": "وَإِنَّا",
+   "ml": "നിശ്ചയമായും നാം",
+   "en": "surely We"
+  },
+  {
+   "verse": 23,
+   "ar": "لَنَحۡنُ",
+   "ml": "നാം തന്നെ",
+   "en": "We indeed"
+  },
+  {
+   "verse": 23,
+   "ar": "نُحۡيِۦ",
+   "ml": "നാം ജീവിപ്പിക്കുന്നു",
+   "en": "We give life"
+  },
+  {
+   "verse": 23,
+   "ar": "وَنُمِيتُ",
+   "ml": "നാം മരിപ്പിക്കുകയും ചെയ്യുന്നു",
+   "en": "and We cause to die"
+  },
+  {
+   "verse": 23,
+   "ar": "وَنَحۡنُ",
+   "ml": "നാം (തന്നെ)",
+   "en": "We (indeed)"
+  },
+  {
+   "verse": 23,
+   "ar": "ٱلۡوَٰرِثُونَ",
+   "ml": "അനന്തരമെടുക്കുന്നവർ, അനന്തരാവകാശികൾ",
+   "en": "the ones who inherit, the inheritors"
+  },
+  {
+   "verse": 24,
+   "ar": "وَلَقَدۡ عَلِمۡنَا",
+   "ml": "തീർച്ചയായും നാം അറിഞ്ഞിട്ടുണ്ട്, നമുക്കറിയാം",
+   "en": "certainly We have known, We know"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱلۡمُسۡتَقۡدِمِينَ",
+   "ml": "മുൻ കടന്നു പോകുന്നവരെ",
+   "en": "those who go ahead"
+  },
+  {
+   "verse": 24,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "of you"
+  },
+  {
+   "verse": 24,
+   "ar": "وَلَقَدۡ عَلِمۡنَا",
+   "ml": "തീർച്ചയായും നാം അറിഞ്ഞിട്ടുണ്ട്",
+   "en": "certainly We have known"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱلۡمُسۡتَـٔۡخِرِينَ",
+   "ml": "പിന്തിനിൽക്കുന്നവരെ, പിന്നിൽ വരുന്നവരെ",
+   "en": "those who stay behind, those who come after"
+  }
+ ]
+}
