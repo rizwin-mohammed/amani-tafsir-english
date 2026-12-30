@@ -1,0 +1,976 @@
+{
+ "words": [
+  {
+   "verse": 32,
+   "ar": "وَلَقَدِ",
+   "ml": "തീർച്ചയായും ഉണ്ട്",
+   "en": "surely there has been"
+  },
+  {
+   "verse": 32,
+   "ar": "ٱسۡتُهۡزِئَ",
+   "ml": "പരിഹസിക്കപ്പെട്ടിട്ടു(ണ്ട്)",
+   "en": "(there has) been mocking"
+  },
+  {
+   "verse": 32,
+   "ar": "بِرُسُلٖ",
+   "ml": "പല റസൂലുകളെപ്പറ്റിയും",
+   "en": "about many Rasuls"
+  },
+  {
+   "verse": 32,
+   "ar": "مِّن قَبۡلِكَ",
+   "ml": "നിന്റെ മുമ്പ്",
+   "en": "before you"
+  },
+  {
+   "verse": 32,
+   "ar": "فَأَمۡلَيۡتُ",
+   "ml": "എന്നിട്ട് ഞാൻ താമസം നൽകി. പിന്തിച്ചുകൊടുത്തു (അയവ് നൽകി)",
+   "en": "then I gave respite. I granted delay (gave slack)"
+  },
+  {
+   "verse": 32,
+   "ar": "لِلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർക്ക്",
+   "en": "to those who disbelieved"
+  },
+  {
+   "verse": 32,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ, പിന്നീട്",
+   "en": "then, afterwards"
+  },
+  {
+   "verse": 32,
+   "ar": "أَخَذۡتُهُمۡ",
+   "ml": "അവരെ ഞാൻ പിടിച്ചു",
+   "en": "I seized them"
+  },
+  {
+   "verse": 32,
+   "ar": "فَكَيۡفَ",
+   "ml": "അപ്പോൾ എങ്ങിനെ",
+   "en": "then how"
+  },
+  {
+   "verse": 32,
+   "ar": "كَانَ",
+   "ml": "ആയിരുന്നു, ഉണ്ടായി",
+   "en": "was, came to be"
+  },
+  {
+   "verse": 32,
+   "ar": "عِقَابِ",
+   "ml": "എന്റെ ശിക്ഷാ നടപടി, പ്രതികാര നടപടി.",
+   "en": "My punitive action, retributive action."
+  },
+  {
+   "verse": 33,
+   "ar": "أَفَمَنۡ",
+   "ml": "അപ്പോൾ യാതൊരുവനോ",
+   "en": "then is the one who"
+  },
+  {
+   "verse": 33,
+   "ar": "هُوَ",
+   "ml": "അവൻ",
+   "en": "he"
+  },
+  {
+   "verse": 33,
+   "ar": "قَآئِمٌ",
+   "ml": "നിലകൊള്ളുന്നവനാണ്",
+   "en": "is one who stands"
+  },
+  {
+   "verse": 33,
+   "ar": "عَلَىٰ كُلِّ نَفۡسِۭ",
+   "ml": "എല്ലാ വ്യക്തിയുടെ (ദേഹത്തിന്റെ-ആളുടെ-ആത്മാവിന്റെ) മേലും",
+   "en": "over every individual (body-person-soul)"
+  },
+  {
+   "verse": 33,
+   "ar": "بِمَا كَسَبَتۡ",
+   "ml": "അത് സമ്പാദിച്ചതിനെപ്പറ്റി",
+   "en": "about what it earned"
+  },
+  {
+   "verse": 33,
+   "ar": "وَجَعَلُواْ",
+   "ml": "അവർ ആക്കിയിരിക്കുന്നു",
+   "en": "they have made"
+  },
+  {
+   "verse": 33,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിന്",
+   "en": "for Allah"
+  },
+  {
+   "verse": 33,
+   "ar": "شُرَكَآءَ",
+   "ml": "പങ്കാളികളെ",
+   "en": "partners"
+  },
+  {
+   "verse": 33,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 33,
+   "ar": "سَمُّوهُمۡ",
+   "ml": "നിങ്ങൾ അവരെ പേരു പറയുവിൻ (നിർണയിച്ചു വിവരിച്ചു തരുക)",
+   "en": "name them (specify and describe to us)"
+  },
+  {
+   "verse": 33,
+   "ar": "أَمۡ تُنَبِّـُٔونَهُۥ",
+   "ml": "അതല്ല (അല്ലാത്തപക്ഷം) നിങ്ങൾ അവന് വിവരം അറിയിക്കുന്നോ, പറഞ്ഞുകൊടുക്കുന്നോ",
+   "en": "or rather (otherwise) do you give Him information, tell Him"
+  },
+  {
+   "verse": 33,
+   "ar": "بِمَا لَا يَعۡلَمُ",
+   "ml": "അവൻ അറിയാത്തതിനെപ്പറ്റി",
+   "en": "about what He does not know"
+  },
+  {
+   "verse": 33,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "on the earth"
+  },
+  {
+   "verse": 33,
+   "ar": "أَم بِظَٰهِرٖ",
+   "ml": "അല്ലെങ്കിൽ വല്ല ബാഹ്യമായ (പുറമെയുള്ള)ത് മൂലമാണോ",
+   "en": "or is it because of some outward thing (on the surface)"
+  },
+  {
+   "verse": 33,
+   "ar": "مِّنَ ٱلۡقَوۡلِ",
+   "ml": "വാക്കിൽ നിന്നുള്ള",
+   "en": "from among speech"
+  },
+  {
+   "verse": 33,
+   "ar": "بَلۡ",
+   "ml": "പക്ഷേ എന്നാൽ",
+   "en": "but however"
+  },
+  {
+   "verse": 33,
+   "ar": "زُيِّنَ",
+   "ml": "അലങ്കരിക്ക (അലങ്കാരമായി കാണിക്ക) പ്പെട്ടിരിക്കുന്നു",
+   "en": "has been made adorned (shown as an adornment)"
+  },
+  {
+   "verse": 33,
+   "ar": "لِلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർക്ക്",
+   "en": "to those who disbelieved"
+  },
+  {
+   "verse": 33,
+   "ar": "مَكۡرُهُمۡ",
+   "ml": "അവരുടെ തന്ത്രം, കുതന്ത്രം, ഉപായം",
+   "en": "their scheme, evil stratagem, device"
+  },
+  {
+   "verse": 33,
+   "ar": "وَصُدُّواْ",
+   "ml": "അവർ തിരിക്ക (തട്ടിവിട) പ്പെടുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and they have been turned (pushed) away"
+  },
+  {
+   "verse": 33,
+   "ar": "عَنِ ٱلسَّبِيلِ",
+   "ml": "മാർഗത്തിൽ നിന്ന്",
+   "en": "from the path"
+  },
+  {
+   "verse": 33,
+   "ar": "وَمَن",
+   "ml": "ആരെ, ഏതൊരുവനെ",
+   "en": "whom, whoever"
+  },
+  {
+   "verse": 33,
+   "ar": "يُضۡلِلِ",
+   "ml": "വഴിപിഴവിലാക്കുന്നുവോ",
+   "en": "puts into error"
+  },
+  {
+   "verse": 33,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 33,
+   "ar": "فَمَا لَهُۥ",
+   "ml": "എന്നാൽ അവന്നില്ല",
+   "en": "then there is not for him"
+  },
+  {
+   "verse": 33,
+   "ar": "مِنۡ هَادٖ",
+   "ml": "ഒരു വഴിചേർക്കുന്നവനും, വഴികാട്ടിയും",
+   "en": "any one who guides to the way, nor one who shows the way"
+  },
+  {
+   "verse": 34,
+   "ar": "لَّهُمۡ",
+   "ml": "അവർക്കുണ്ട്",
+   "en": "for them there is"
+  },
+  {
+   "verse": 34,
+   "ar": "عَذَابٞ",
+   "ml": "ശിക്ഷ",
+   "en": "punishment"
+  },
+  {
+   "verse": 34,
+   "ar": "فِي ٱلۡحَيَوٰةِ",
+   "ml": "ജീവിതത്തിൽ",
+   "en": "in the life"
+  },
+  {
+   "verse": 34,
+   "ar": "ٱلدُّنۡيَا",
+   "ml": "ഐഹിക, ഇഹത്തിലെ",
+   "en": "worldly, of this world"
+  },
+  {
+   "verse": 34,
+   "ar": "وَلَعَذَابُ",
+   "ml": "ശിക്ഷ തന്നെ, ശിക്ഷയാകട്ടെ,",
+   "en": "the punishment indeed, as for the punishment,"
+  },
+  {
+   "verse": 34,
+   "ar": "ٱلۡأٓخِرَةِ",
+   "ml": "പരത്തിലെ",
+   "en": "of the next world"
+  },
+  {
+   "verse": 34,
+   "ar": "أَشَقُّ",
+   "ml": "അധികം ഞെരുക്കമുള്ളത്",
+   "en": "is more oppressive"
+  },
+  {
+   "verse": 34,
+   "ar": "وَمَا لَهُم",
+   "ml": "അവർക്കില്ലതാനും",
+   "en": "and there is not for them"
+  },
+  {
+   "verse": 34,
+   "ar": "مِّنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ നിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 34,
+   "ar": "مِن وَاقٖ",
+   "ml": "ഒരു കാക്കുന്ന (സൂക്ഷിക്കുന്ന)വനും",
+   "en": "any one who protects (who guards)"
+  },
+  {
+   "verse": 35,
+   "ar": "مَّثَلُ",
+   "ml": "ഉപമ, മാതിരി, ഉദാഹരണം",
+   "en": "the likeness, the manner, the example"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡجَنَّةِ",
+   "ml": "സ്വർഗത്തിന്റെ",
+   "en": "of the Paradise"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلَّتِي وُعِدَ",
+   "ml": "വാഗ്ദാനം ചെയ്യപ്പെട്ടതായ",
+   "en": "which has been promised"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡمُتَّقُونَ",
+   "ml": "സൂക്ഷ്മത പാലിക്കുന്നവരോട്, ഭയഭക്തർക്ക്",
+   "en": "to those who observe caution, to the God-fearing"
+  },
+  {
+   "verse": 35,
+   "ar": "تَجۡرِي",
+   "ml": "നടക്കും, ഒഴുകും",
+   "en": "will run, will flow"
+  },
+  {
+   "verse": 35,
+   "ar": "مِن تَحۡتِهَا",
+   "ml": "അതിന്റെ അടിഭാഗത്തിലൂടെ",
+   "en": "through its lower part"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡأَنۡهَٰرُ",
+   "ml": "നദികൾ",
+   "en": "rivers"
+  },
+  {
+   "verse": 35,
+   "ar": "أُكُلُهَا",
+   "ml": "അതിലെ തീറ്റ (ഭോജ്യം)",
+   "en": "its food (fare)"
+  },
+  {
+   "verse": 35,
+   "ar": "دَآئِمٞ",
+   "ml": "നിരന്തരമായതാണ്, പതിവായി നിലനിൽക്കുന്നതാണ്",
+   "en": "is perpetual, is lasting constantly"
+  },
+  {
+   "verse": 35,
+   "ar": "وَظِلُّهَا",
+   "ml": "അതിലെ തണലും",
+   "en": "and its shade"
+  },
+  {
+   "verse": 35,
+   "ar": "تِلۡكَ",
+   "ml": "അത്, അവ",
+   "en": "that, those"
+  },
+  {
+   "verse": 35,
+   "ar": "عُقۡبَى",
+   "ml": "പര്യവസാനമാകുന്നു",
+   "en": "is the final outcome"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلَّذِينَ ٱتَّقَواْ",
+   "ml": "സൂക്ഷ്മത പാലിച്ചവരുടെ",
+   "en": "of those who observed caution"
+  },
+  {
+   "verse": 35,
+   "ar": "وَّعُقۡبَى",
+   "ml": "പര്യവസാനമാകട്ടെ",
+   "en": "as for the final outcome"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ",
+   "en": "of the disbelievers"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلنَّارُ",
+   "ml": "നരകവുമാകുന്നു.",
+   "en": "is Hell."
+  },
+  {
+   "verse": 36,
+   "ar": "وَٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടർ",
+   "en": "those people who"
+  },
+  {
+   "verse": 36,
+   "ar": "ءَاتَيۡنَٰهُمُ",
+   "ml": "അവർക്ക് നാം നൽകിയിരിക്കുന്നു",
+   "en": "We have given them"
+  },
+  {
+   "verse": 36,
+   "ar": "ٱلۡكِتَٰبَ",
+   "ml": "(വേദ) ഗ്രന്ഥം",
+   "en": "the (Scripture) Book"
+  },
+  {
+   "verse": 36,
+   "ar": "يَفۡرَحُونَ",
+   "ml": "അവർ സന്തോഷിക്കും",
+   "en": "they will rejoice"
+  },
+  {
+   "verse": 36,
+   "ar": "بِمَآ أُنزِلَ",
+   "ml": "അവതരിപ്പിക്കപ്പെട്ടതിൽ",
+   "en": "in what has been sent down"
+  },
+  {
+   "verse": 36,
+   "ar": "إِلَيۡكَ",
+   "ml": "നിനക്ക്",
+   "en": "to you"
+  },
+  {
+   "verse": 36,
+   "ar": "وَمِنَ ٱلۡأَحۡزَابِ",
+   "ml": "(ആ) കക്ഷികളിൽ തന്നെയുണ്ട്",
+   "en": "among (those) parties themselves there are"
+  },
+  {
+   "verse": 36,
+   "ar": "مَن يُنكِرُ",
+   "ml": "നിഷേധിക്കന്നവർ",
+   "en": "those who deny"
+  },
+  {
+   "verse": 36,
+   "ar": "بَعۡضَهُۥ",
+   "ml": "അതിൽ ചിലത്",
+   "en": "some of it"
+  },
+  {
+   "verse": 36,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 36,
+   "ar": "إِنَّمَآ أُمِرۡتُ",
+   "ml": "ഞാൻ കൽപിക്കപ്പെടുകമാത്രം ചെയ്തിരിക്കുന്നു",
+   "en": "I have only been commanded"
+  },
+  {
+   "verse": 36,
+   "ar": "أَنۡ أَعۡبُدَ",
+   "ml": "ഞാൻ ആരാധിക്കുവാൻ",
+   "en": "that I worship"
+  },
+  {
+   "verse": 36,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 36,
+   "ar": "وَلَآ أُشۡرِكَ",
+   "ml": "ഞാൻ പങ്കുചേർക്കാതിരിക്കുവാനും",
+   "en": "and that I do not associate partners"
+  },
+  {
+   "verse": 36,
+   "ar": "بِهِۦٓ",
+   "ml": "അവനോട്, അവനിൽ",
+   "en": "with Him, in Him"
+  },
+  {
+   "verse": 36,
+   "ar": "إِلَيۡهِ",
+   "ml": "അവനിലേക്ക് തന്നെ",
+   "en": "to Him indeed"
+  },
+  {
+   "verse": 36,
+   "ar": "أَدۡعُواْ",
+   "ml": "ഞാൻ ക്ഷണിക്കുന്നു",
+   "en": "I invite"
+  },
+  {
+   "verse": 36,
+   "ar": "وَإِلَيۡهِ",
+   "ml": "അവനിലേക്ക് തന്നെ",
+   "en": "to Him indeed"
+  },
+  {
+   "verse": 36,
+   "ar": "مَـَٔابِ",
+   "ml": "എന്റെ മടങ്ങിച്ചെല്ലലും.",
+   "en": "is my going back too."
+  },
+  {
+   "verse": 37,
+   "ar": "وَكَذَٰلِكَ",
+   "ml": "അതുപോലെ",
+   "en": "like that"
+  },
+  {
+   "verse": 37,
+   "ar": "أَنزَلۡنَٰهُ",
+   "ml": "ഇത് നാം അവതരിപ്പിച്ചിരിക്കുന്നു",
+   "en": "We have sent this down"
+  },
+  {
+   "verse": 37,
+   "ar": "حُكۡمًا",
+   "ml": "ഒരു വിധിയായി, നിയമമായി",
+   "en": "as a decree, as a law"
+  },
+  {
+   "verse": 37,
+   "ar": "عَرَبِيّٗا",
+   "ml": "അറബിയിലുള്ളതായ",
+   "en": "which is in Arabic"
+  },
+  {
+   "verse": 37,
+   "ar": "وَلَئِنِ ٱتَّبَعۡتَ",
+   "ml": "നീ പിൻപറ്റിപ്പോയെങ്കിൽ",
+   "en": "if you happened to follow"
+  },
+  {
+   "verse": 37,
+   "ar": "أَهۡوَآءَهُم",
+   "ml": "അവരുടെ ഇച്ഛകളെ, തന്നിഷ്ടങ്ങളെ",
+   "en": "their desires, their whims"
+  },
+  {
+   "verse": 37,
+   "ar": "بَعۡدَ",
+   "ml": "ശേഷം, പിറകെ",
+   "en": "after, following"
+  },
+  {
+   "verse": 37,
+   "ar": "مَا جَآءَكَ",
+   "ml": "നിനക്ക് വന്നതിന്",
+   "en": "what has come to you"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنَ ٱلۡعِلۡمِ",
+   "ml": "അറിവിൽ നിന്ന്",
+   "en": "of knowledge"
+  },
+  {
+   "verse": 37,
+   "ar": "مَا لَكَ",
+   "ml": "നിനക്കില്ല",
+   "en": "there is not for you"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവിൽ നിന്ന്",
+   "en": "from Allah"
+  },
+  {
+   "verse": 37,
+   "ar": "مِن وَلِيّٖ",
+   "ml": "ഒരു ബന്ധുവും, രക്ഷാധികാരിയും",
+   "en": "any friend, nor guardian"
+  },
+  {
+   "verse": 37,
+   "ar": "وَلَا وَاقٖ",
+   "ml": "ഒരു കാക്കുന്ന (സൂക്ഷിക്കുന്ന)വനുമില്ല.",
+   "en": "nor is there any one who protects (who guards)."
+  },
+  {
+   "verse": 38,
+   "ar": "وَلَقَدۡ أَرۡسَلۡنَا",
+   "ml": "തീർച്ചയായും നാം അയച്ചിട്ടുണ്ട്, അയക്കുകയുണ്ടായി.",
+   "en": "surely We have sent, did send."
+  },
+  {
+   "verse": 38,
+   "ar": "رُسُلٗا",
+   "ml": "പല റസൂലുകളെയും",
+   "en": "many Rasuls"
+  },
+  {
+   "verse": 38,
+   "ar": "مِّن قَبۡلِكَ",
+   "ml": "നിന്റെ മുമ്പ്",
+   "en": "before you"
+  },
+  {
+   "verse": 38,
+   "ar": "وَجَعَلۡنَا",
+   "ml": "നാം ഏർപ്പെടുത്തുക (ആക്കുക, ഉണ്ടാക്കുക)യും ചെയ്തിരിക്കുന്നു.",
+   "en": "and We have provided (made, brought about)."
+  },
+  {
+   "verse": 38,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "for them"
+  },
+  {
+   "verse": 38,
+   "ar": "أَزۡوَٰجٗا",
+   "ml": "ഇണകളെ (ഭാര്യമാരെ)",
+   "en": "mates (wives)"
+  },
+  {
+   "verse": 38,
+   "ar": "وَذُرِّيَّةٗ",
+   "ml": "സന്തതികളെയും",
+   "en": "and offspring"
+  },
+  {
+   "verse": 38,
+   "ar": "وَمَا كَانَ",
+   "ml": "ആകാവതല്ല, പാടില്ല",
+   "en": "it is not possible, it is not allowed"
+  },
+  {
+   "verse": 38,
+   "ar": "لِرَسُولٍ",
+   "ml": "ഒരു റസൂലിനും",
+   "en": "for any Rasul"
+  },
+  {
+   "verse": 38,
+   "ar": "أَن يَأۡتِيَ",
+   "ml": "അദ്ദേഹം വരൽ",
+   "en": "his coming"
+  },
+  {
+   "verse": 38,
+   "ar": "بِـَٔايَةٍ",
+   "ml": "വല്ല ദൃഷ്ടാന്തവും കൊണ്ട്",
+   "en": "with any sign"
+  },
+  {
+   "verse": 38,
+   "ar": "إِلَّا بِإِذۡنِ",
+   "ml": "അനുവാദപ്രകാരം (സമ്മതത്തോടെ) അല്ലാതെ",
+   "en": "except by the leave (with the consent)"
+  },
+  {
+   "verse": 38,
+   "ar": "ٱللَّهِ",
+   "ml": "അല്ലാഹുവിന്റെ",
+   "en": "of Allah"
+  },
+  {
+   "verse": 38,
+   "ar": "لِكُلِّ أَجَلٖ",
+   "ml": "എല്ലാ കാലാവധിക്കുമുണ്ട്",
+   "en": "for every term there is"
+  },
+  {
+   "verse": 38,
+   "ar": "كِتَابٞ",
+   "ml": "ഒരു ഗ്രന്ഥം (രേഖ-നിശ്ചയം-നിയമം).",
+   "en": "a book (record-appointment-law)."
+  },
+  {
+   "verse": 39,
+   "ar": "يَمۡحُواْ ٱللَّهُ",
+   "ml": "അല്ലാഹു മായിക്കുന്നു, നീക്കിക്കളയും",
+   "en": "Allah erases, will remove"
+  },
+  {
+   "verse": 39,
+   "ar": "مَا يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നത്",
+   "en": "what He intends"
+  },
+  {
+   "verse": 39,
+   "ar": "وَيُثۡبِتُ",
+   "ml": "സ്ഥിരപ്പെടുത്തുക (ഉറപ്പിച്ചുവെക്കുക)യും ചെയ്യും.",
+   "en": "and will make firm (fix firmly)."
+  },
+  {
+   "verse": 39,
+   "ar": "وَعِندَهُۥٓ",
+   "ml": "അവന്റെ പക്കലുണ്ട്താനും",
+   "en": "and there is with Him"
+  },
+  {
+   "verse": 39,
+   "ar": "أُمُّ ٱلۡكِتَٰبِ",
+   "ml": "മൂലഗ്രന്ഥം, മൂലരേഖ",
+   "en": "the original Book, the original record"
+  },
+  {
+   "verse": 40,
+   "ar": "وَإِن مَّا نُرِيَنَّكَ",
+   "ml": "നാം നിനക്ക് കാണിച്ചുതരുക തന്നെ ചെയ്തെങ്കിലും",
+   "en": "even if We indeed show you"
+  },
+  {
+   "verse": 40,
+   "ar": "بَعۡضَ",
+   "ml": "ചിലത്",
+   "en": "some"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلَّذِي نَعِدُهُمۡ",
+   "ml": "നാമവരോട് വാഗ്ദത്തം (താക്കീത്) ചെയ്യുന്നതിൽ",
+   "en": "of what We promise (warn) them"
+  },
+  {
+   "verse": 40,
+   "ar": "أَوۡ نَتَوَفَّيَنَّكَ",
+   "ml": "അല്ലെങ്കിൽ നിന്നെ നാം പിടിച്ചെടുക്കുന്നതായാലും",
+   "en": "or even if We take you away"
+  },
+  {
+   "verse": 40,
+   "ar": "فَإِنَّمَا عَلَيۡكَ",
+   "ml": "എന്നാൽ നിന്റെ മേൽ (മാത്രമാണ്)",
+   "en": "then upon you (only is)"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلۡبَلَٰغُ",
+   "ml": "എത്തിക്കൽ, പ്രബോധനം",
+   "en": "conveying, propagation"
+  },
+  {
+   "verse": 40,
+   "ar": "وَعَلَيۡنَا",
+   "ml": "നമ്മുടെ മേലാണ്",
+   "en": "upon Us is"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلۡحِسَابُ",
+   "ml": "വിചാരണ, കണക്കുനോക്കൽ",
+   "en": "the reckoning, the taking of account"
+  },
+  {
+   "verse": 41,
+   "ar": "أَوَلَمۡ يَرَوۡاْ",
+   "ml": "അവർ കണ്ടില്ലേ, അവർക്ക് കണ്ടുകൂടേ",
+   "en": "have they not seen, can they not see"
+  },
+  {
+   "verse": 41,
+   "ar": "أَنَّا نَأۡتِي",
+   "ml": "നാം ചെല്ലുന്നുവെന്ന്",
+   "en": "that We come"
+  },
+  {
+   "verse": 41,
+   "ar": "ٱلۡأَرۡضَ",
+   "ml": "(ആ) ഭൂമിയിൽ",
+   "en": "to (that) land"
+  },
+  {
+   "verse": 41,
+   "ar": "نَنقُصُهَا",
+   "ml": "അതിനെ നാം ചുരുക്കിക്കൊണ്ട്",
+   "en": "We diminishing it"
+  },
+  {
+   "verse": 41,
+   "ar": "مِنۡ أَطۡرَافِهَا",
+   "ml": "അതിന്റെ ഭാഗ (ഓര) ങ്ങളിലൂടെ, വശങ്ങളിൽ നിന്ന്",
+   "en": "through its part (edge)s, from its sides"
+  },
+  {
+   "verse": 41,
+   "ar": "وَٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 41,
+   "ar": "يَحۡكُمُ",
+   "ml": "വിധിക്കുന്നു",
+   "en": "judges"
+  },
+  {
+   "verse": 41,
+   "ar": "لَا مُعَقِّبَ",
+   "ml": "പിന്നോക്കം വെപ്പിക്കുന്നവനേ ഇല്ല",
+   "en": "there is no one at all who puts back"
+  },
+  {
+   "verse": 41,
+   "ar": "لِحُكۡمِهِۦ",
+   "ml": "അവന്റെ വിധിയെ",
+   "en": "His judgement"
+  },
+  {
+   "verse": 41,
+   "ar": "وَهُوَ",
+   "ml": "അവനാകട്ടെ",
+   "en": "as for Him"
+  },
+  {
+   "verse": 41,
+   "ar": "سَرِيعُ",
+   "ml": "വേഗതയുള്ളവനാണ്",
+   "en": "is One who is quick"
+  },
+  {
+   "verse": 41,
+   "ar": "ٱلۡحِسَابِ",
+   "ml": "വിചാരണ",
+   "en": "in reckoning"
+  },
+  {
+   "verse": 42,
+   "ar": "وَقَدۡ مَكَرَ",
+   "ml": "തന്ത്രം പ്രയോഗിച്ചിട്ടുണ്ട്",
+   "en": "have employed schemes"
+  },
+  {
+   "verse": 42,
+   "ar": "ٱلَّذِينَ مِن قَبۡلِهِمۡ",
+   "ml": "ഇവരുടെ മുമ്പുള്ളവർ",
+   "en": "those before these"
+  },
+  {
+   "verse": 42,
+   "ar": "فَلِلَّهِ",
+   "ml": "എന്നാൽ അല്ലാഹുവിനാണ്",
+   "en": "but to Allah belongs"
+  },
+  {
+   "verse": 42,
+   "ar": "ٱلۡمَكۡرُ",
+   "ml": "തന്ത്രം (ഉള്ളത്)",
+   "en": "the scheme (that there is)"
+  },
+  {
+   "verse": 42,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും",
+   "en": "entirely"
+  },
+  {
+   "verse": 42,
+   "ar": "يَعۡلَمُ",
+   "ml": "അവൻ അറിയും",
+   "en": "He knows"
+  },
+  {
+   "verse": 42,
+   "ar": "مَا تَكۡسِبُ",
+   "ml": "സമ്പാദിക്കു (പ്രവർത്തിക്കു) ന്നത്",
+   "en": "what earns (does)"
+  },
+  {
+   "verse": 42,
+   "ar": "كُلُّ نَفۡسٖ",
+   "ml": "എല്ലാ വ്യക്തിയും, ആളും, ദേഹവും",
+   "en": "every individual, person, body"
+  },
+  {
+   "verse": 42,
+   "ar": "وَسَيَعۡلَمُ",
+   "ml": "അറിഞ്ഞുകൊള്ളും, വഴിയെ അറിയും",
+   "en": "will come to know, will know later on"
+  },
+  {
+   "verse": 42,
+   "ar": "ٱلۡكُفَّـٰرُ",
+   "ml": "അവിശ്വാസികൾ",
+   "en": "the disbelievers"
+  },
+  {
+   "verse": 42,
+   "ar": "لِمَنۡ",
+   "ml": "ആർക്കാണ് എന്ന്",
+   "en": "for whom is"
+  },
+  {
+   "verse": 42,
+   "ar": "عُقۡبَى",
+   "ml": "പര്യവസാനം",
+   "en": "the final outcome"
+  },
+  {
+   "verse": 42,
+   "ar": "ٱلدَّارِ",
+   "ml": "ഭവനത്തിന്റെ, വസതിയുടെ",
+   "en": "of the abode, of the dwelling"
+  },
+  {
+   "verse": 43,
+   "ar": "وَيَقُولُ",
+   "ml": "പറയുകയും ചെയ്യുന്നു",
+   "en": "and say"
+  },
+  {
+   "verse": 43,
+   "ar": "ٱلَّذِينَ كَفَرُواْ",
+   "ml": "അവിശ്വസിച്ചവർ",
+   "en": "those who disbelieved"
+  },
+  {
+   "verse": 43,
+   "ar": "لَسۡتَ",
+   "ml": "നീ അല്ല എന്ന്",
+   "en": "that you are not"
+  },
+  {
+   "verse": 43,
+   "ar": "مُرۡسَلٗا",
+   "ml": "ഒരു റസൂൽ, അയക്കപ്പെട്ടവൻ, ദൂതൻ",
+   "en": "a Rasul, one who has been sent, a messenger"
+  },
+  {
+   "verse": 43,
+   "ar": "قُلۡ",
+   "ml": "നീ പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 43,
+   "ar": "كَفَىٰ",
+   "ml": "മതി",
+   "en": "is enough"
+  },
+  {
+   "verse": 43,
+   "ar": "بِٱللَّهِ",
+   "ml": "അല്ലാഹു (തന്നെ)",
+   "en": "Allah (indeed)"
+  },
+  {
+   "verse": 43,
+   "ar": "شَهِيدَۢا",
+   "ml": "സാക്ഷിയായിട്ട്",
+   "en": "as a witness"
+  },
+  {
+   "verse": 43,
+   "ar": "بَيۡنِي",
+   "ml": "എനിക്കിടയിൽ",
+   "en": "between me"
+  },
+  {
+   "verse": 43,
+   "ar": "وَبَيۡنَكُمۡ",
+   "ml": "നിങ്ങൾക്കിടയിലും",
+   "en": "and between you"
+  },
+  {
+   "verse": 43,
+   "ar": "وَمَنۡ",
+   "ml": "യാതൊരുവരും (ആരോ അവരും)",
+   "en": "and those who (whoever, they too)"
+  },
+  {
+   "verse": 43,
+   "ar": "عِندَهُۥ",
+   "ml": "അവരുടെ അടുക്കലുണ്ട്",
+   "en": "there is with them"
+  },
+  {
+   "verse": 43,
+   "ar": "عِلۡمُ",
+   "ml": "അറിവ്",
+   "en": "the knowledge"
+  },
+  {
+   "verse": 43,
+   "ar": "ٱلۡكِتَٰبِ",
+   "ml": "(വേദ) ഗ്രന്ഥത്തിന്റെ",
+   "en": "of the (Scripture) Book"
+  }
+ ]
+}
