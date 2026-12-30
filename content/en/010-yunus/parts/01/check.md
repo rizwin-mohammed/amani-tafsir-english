@@ -13,16 +13,16 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
   - v. 12: the site gives كَذَٰلِكَ "അപ്രകാരം" twice in a row. This is a copy-paste fault, so the entry is given once with a DOUBT that says the site repeats it, as site-source.md asks.
   I checked all 285 glosses by sense against their Malayalam, and none needed a change.
 - **Quran Arabic (byte-exact check).** A script (`quran.py`) checked every bold Arabic segment in `intro.md` and `commentary.md` against `data/quran-uthmani.json` with plain `seg in text`, no normalisation. All of these occur byte for byte: the Bismillah (1:1), تِلۡكَ (10:1), 17:94, 41:14, 43:31, قَدَمَ صِدۡقٍ and لَسَٰحِرٞ (10:2), مَا مِن شَفِيعٍ (10:3), 36:39 (to كَٱلۡعُرۡجُونِ), يُفَصِّلُ ٱلۡأٓيَٰتِ لِقَوۡمٖ يَعۡلَمُونَ (10:5), لَأٓيَٰتٖ لِّقَوۡمٖ يَتَّقُونَ (10:6) and 17:11. Every `words.json` `ar` is a byte-exact substring of its verse, and the entries are in verse order. Joined, they equal each verse apart from the dropped pause marks and the ۞ of v. 11, as settled. None needed re-copying. Where the site's hand-typed form differs only in spelling or lacks final vowels (أَبَعَثَ اللهَّ … رَسُولا, لَوْلانُزِّلَ هَذَاالْقُرْآنْ, مَامِنْ شَفِيع, عَاد كَالْعُرْجُون, الإنسَان عَجُولا), the bold text is the data-file form with no TN. This is how Al-Anfal parts 03 and 04 treated hand-typed quotations.
-- **Bold or plain.** Single words that the author quotes as words, in a lemma form without the verse's final vowel or tanwin, are plain and kept as the site's bytes. This is the rule of the At-Tawbah parts 08–11 checks (e.g. خَوَالِف, الأَعْرَاب). The words are حَمِيم (verse حَمِيمٖ), ضِيَاء (ضِيَآءٗ), نُور (نُورٗا), سِرَاج and مُنِير (25:61 سِرَٰجٗا, مُّنِيرٗا), مَنَازِل (مَنَازِلَ) and قَدَم (قَدَمَ). Not Quran, so plain: هذه, يد, لسحر (the other reading), سحر, قرآن, ال, the reference "الاسراء : 11" (kept in Arabic script, as At-Tawbah part 08 kept "الرعد : 11"), and the Razi passage. A script confirmed that every plain Arabic run in the commentary is the site's bytes, except in the notes: the TN gives كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ in the data-file form, and the honorific DOUBT quotes the formula with the bytes of the /10_021-040/ post.
+- **Bold or plain.** Single words that the author quotes as words, in a lemma form without the verse's final vowel or tanwin, are plain and kept as the site's bytes. This is the rule of the At-Tawbah parts 08–11 checks (e.g. خَوَالِف, الأَعْرَاب). The words are حَمِيم (verse حَمِيمٖ), ضِيَاء (ضِيَآءٗ), نُور (نُورٗا), سِرَاج and مُنِير (25:61 سِرَٰجٗا, مُّنِيرٗا), مَنَازِل (مَنَازِلَ) and قَدَم (قَدَمَ). Not Quran, so plain: هذه, يد, لسحر (the other reading), سحر, قرآن, ال, the reference "الاسراء : 11" (kept in Arabic script, as At-Tawbah part 08 kept "الرعد : 11"), and the Razi passage. A script confirmed that every plain Arabic run in the commentary is the site's bytes, except in the notes: the TN gives كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ in the data-file form. (The honorific DOUBT, which quoted the formula with the bytes of the /10_021-040/ post, was removed on 29 Dec; see "Honorifics added".)
 - **Dots before Arabic (v. 3).** The site has "(…..مَامِنْ شَفِيع)", with the dots before the Arabic in the text order. The English keeps that order, as Al-Anfal part 01 kept "…**يَسۡـَٔلُونَكَ عَنِ ٱلۡأَنفَالِ**".
 - **References.** Every verse cited was checked in the data file and fits what the author says: 17:94, 41:14, 43:31, 47:15 (the boiling water cuts their intestines, فَقَطَّعَ أَمۡعَآءَهُمۡ), 25:61 (سِرَٰجٗا … قَمَرٗا مُّنِيرٗا), 36:39, 17:11, 8:32 (the rain of stones), 33:44, 39:73, 56:25–26, 41:31 and 17:90–93. Su: A'raf 54, Furqan 59, Sajdah 4,5, Al-Baqarah 102 and 255 are as on the site. "Su:" renders the site's സൂ: / സൂഃ.
-- **Honorifics.** Counted on the site text: (റ) 6 (Abu Sa'id, Abu Sufyan ×2, Ja'far ibn Abi Talib, Ibn 'Abbas, Bukhari) → (r) 6. (അ) 4 (Yunus in the intro, Nuh, Musa, Salih) → (a) 4. No Arabic honorific formula occurs in this post. After നബി meaning the Prophet Muhammad, the site prints **no** honorific in the commentary (13 places). It leaves a space before a case ending ("നബി യെ", "നബി യോട്‌", "നബി യുടെ", "നബി ക്ക്‌"). The other Yunus posts (/10_021-040/, /10_041-060/, /10_061-082/, /10_083-109/) write നബി (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ), which I checked in the saved texts. In Al-Anfal every honorific "stands where the site has it": the ﷺ count always equals the site's, and no honorific was added or used in a note's own wording. So none is added here (ﷺ 0). One DOUBT, at the first place, states what the site shows. The English has ﷺ 0, (r) 6, (a) 4.
+- **Honorifics.** Counted on the site text: (റ) 6 (Abu Sa'id, Abu Sufyan ×2, Ja'far ibn Abi Talib, Ibn 'Abbas, Bukhari) → (r) 6. (അ) 4 (Yunus in the intro, Nuh, Musa, Salih) → (a) 4. No Arabic honorific formula occurs in this post. After നബി meaning the Prophet Muhammad, the site prints **no** honorific in the commentary (13 places). It leaves a space before a case ending ("നബി യെ", "നബി യോട്‌", "നബി യുടെ", "നബി ക്ക്‌"). The other Yunus posts (/10_021-040/, /10_041-060/, /10_061-082/, /10_083-109/) write നബി (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ), which I checked in the saved texts. In Al-Anfal every honorific "stands where the site has it": the ﷺ count always equals the site's, and no honorific was added or used in a note's own wording. At first none was added (ﷺ 0) and one DOUBT stated what the site shows. On 29 Dec Rizwin decided that ﷺ is added at all 13 places, and the DOUBT was removed (see "Honorifics added"). The English now has ﷺ 13, (r) 6, (a) 4.
 - **intro.md order and meta.json.** `intro.md` reads: heading, Makkah / verse-count line, introduction, Bismillah. This is the corrected order of Al-Anfal part 01 (point C there). "### Section – 1" opens `commentary.md`. The Bismillah's translation has no full stop, because the Yunus site line has none (the Al-Anfal line has one). `meta.json` has the same fields as `008-al-anfal/meta.json`. The source is "Vishuddha Quran Vivaranam, via amanithafseer.com (no PDF available)", the status is "draft", and title_ml "യൂനുസ്" is the site heading. `part.json` has "pages": "n/a", the source slug, and no `pdf` / `pdf_pages`. Right.
 
 ## Translator's points, decided
 
 1. **Sentence-by-sentence comparison.** Done for the intro, all 14 commentary groups, the 20 verse panels and the 285 table entries. Every sentence is kept. Four wording corrections were made (below).
-2. **Missing ﷺ.** Decided as above: no ﷺ added, one DOUBT. The DOUBT said "no honorific after നബി anywhere in this post", which is not right, because (അ) stands after നൂഹ് നബി, മൂസാ നബി and സ്വാലിഹ് നബി. It now states only what the site shows (correction 1).
+2. **Missing ﷺ.** First decided as above: no ﷺ added, one DOUBT. Superseded on 29 Dec: ﷺ added at all 13 places and the DOUBT removed (see "Honorifics added"). The DOUBT said "no honorific after നബി anywhere in this post", which is not right, because (അ) stands after നൂഹ് നബി, മൂസാ നബി and സ്വാലിഹ് നബി. It now states only what the site shows (correction 1).
 3. **ZWNJ, chillu, ളള.** Confirmed (see Malayalam).
 4. **Word-table DOUBTs 5 (لَقُضِيَ moved) and 6 (duplicate كَذَٰلِكَ).** Confirmed. Each DOUBT states what the site does.
 5. **Bold/plain.** Confirmed (see Bold or plain).
@@ -46,12 +46,12 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
     - Changed: തന്റേടം "strength of mind" → "firmness of mind", as in An-Nisa' part 03 and Al-A'raf part 13 (correction 5). നജ്ജാശീ "Najashi" → "Najjashi", as in Al-Ma'idah part 14 (correction 6).
 12. **intro.md order.** Confirmed (see above).
 13. **DOUBTs 1–4 and the TN.**
-    - DOUBT 1 (honorific): reworded (correction 1).
+    - DOUBT 1 (honorific): reworded (correction 1). Removed on 29 Dec, when ﷺ was added (see "Honorifics added").
     - DOUBT 2 (vv. 7–10, the greeting with no subject): kept. It is accurate.
     - DOUBT 3 (vv. 17–18, "അങ്ങനെയുള്ള തങ്ങളെ"): kept. The quoted bytes are the site's, here spelt ള്ള, not ളള.
     - DOUBT 4 (Razi, "الا مابر"): kept. The site has these bytes, the author's Malayalam has "ആ മഹാത്മാക്കൾ", and the same passage has قبور الاكابر further on. All three were checked.
     - TN (36:39): verified. The site's Arabic stops at عَاد كَالْعُرْجُون, the data file's 36:39 ends كَٱلۡعُرۡجُونِ ٱلۡقَدِيمِ, and the Malayalam translation that follows has പഴകിയ ("old"). Kept.
-14. **Honorifics.** Confirmed: (r) 6, (a) 4, ﷺ 0.
+14. **Honorifics.** Confirmed: (r) 6, (a) 4, ﷺ 0. Now ﷺ 13 after the 29 Dec additions.
 15. **meta.json.** Confirmed.
 
 ## Corrections made (before → after)
@@ -65,8 +65,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
 
 ## Open DOUBTs and TNs
 
-Six DOUBTs and one TN:
-- v. 2 (commentary): the honorific missing after നബി in this post. None is added.
+Five DOUBTs and one TN (the v. 2 honorific DOUBT was removed on 29 Dec, when ﷺ was added):
 - vv. 7–10: ചെയ്യും ("will greet") has no printed subject.
 - vv. 17–18: "അങ്ങനെയുള്ള തങ്ങളെ", rendered as printed.
 - vv. 17–18 footnote: الا مابر in the Razi passage (likely الاكابر). The Arabic is kept as on the site.
@@ -81,6 +80,26 @@ Six DOUBTs and one TN:
 ## Points for the reviewer
 
 - This surah has no PDF. The site text is the authority, and no page image was seen.
-- **ﷺ in this post.** The site's post for verses 1–20 has no ﷺ after നബി in any of its 13 places, while the later Yunus posts have it. If the printed book is found, or you want the honorific supplied as the book surely has it, it can be added at all 13 places and the DOUBT removed. I did not add it, because nothing on the site shows it.
+- **ﷺ in this post.** The site's post for verses 1–20 has no ﷺ after നബി in any of its 13 places, while the later Yunus posts have it. Rizwin decided on 29 Dec that it is added: ﷺ now stands at all 13 places and the DOUBT is removed (see "Honorifics added").
 - The site slips rendered by sense are listed under point 9.
 - intro.md order follows Al-Anfal part 01 (the book's order as inferred from Al-A'raf and Al-An'am).
+
+## Honorifics added (Rizwin, 29 Dec)
+
+Rizwin decided: where the site leaves out the honorific after നബി in the commentary, ﷺ is added for the Prophet Muhammad and (a) for other prophets. In this post all 13 bare നബി in the commentary mean the Prophet Muhammad, so ﷺ was added 13 times. Nothing else was changed. The honorific DOUBT at v. 2 is removed, because the addition resolves it. Not touched: "(നബിയേ,)" in the v. 15 quotation and "[നബിക്ക്‌]" in the v. 20 panel (Allah's words, in verse text). (a) already stands after Nuh, Musa and Salih, so none was needed.
+
+1. v. 2: "according to the first it will be meaning the Prophet" (നബി യെ): ﷺ added (the DOUBT here removed).
+2. v. 11: "think about what the Prophet says" (നബി പറയുന്നതിനെപ്പറ്റി): ﷺ added.
+3. v. 12: "The Prophet says: ‘The matter of the true believers …" (നബി പറയുന്നു): ﷺ added.
+4. vv. 13–14: "Abu Sa'id (r) quotes that the Prophet said" (നബി അരുളിച്ചെയ്‌തതായി): ﷺ added.
+5. vv. 15–16: "are saying to the Prophet: that if you bring some other Quran" (നബി യോട്‌): ﷺ added.
+6. vv. 15–16: "Heraclius received the Prophet's letter" (നബി യുടെ കത്ത്‌): ﷺ added ("the Prophet's ﷺ letter").
+7. vv. 15–16: "learned many things by asking about the Prophet" (നബി യെക്കുറിച്ച്‌): ﷺ added.
+8. vv. 15–16: "the leader of the Prophet's enemies" (നബി യുടെ ശത്രുക്കളുടെ): ﷺ added ("the Prophet's ﷺ enemies").
+9. vv. 15–16: "that the Prophet used to tell lies before" (നബി കളവ്‌ പറഞ്ഞിരുന്നതായി): ﷺ added.
+10. vv. 15–16: "Ja'far … introducing the Prophet before Najjashi" (നബി യെ പരിചയപ്പെടുത്തിയ): ﷺ added.
+11. v. 20: "no proof of the Prophet's truthfulness" (നബി യുടെ സത്യതക്ക്‌): ﷺ added ("the Prophet's ﷺ truthfulness").
+12. v. 20: "to leave the Prophet without an answer" (നബി യെ ഉത്തരംമുട്ടിച്ചു): ﷺ added.
+13. v. 20: "making known that the Prophet has no ability to show a sign" (നബി ക്ക്‌ കഴിവില്ലെന്ന്‌): ﷺ added.
+
+Counts now: ﷺ 13, (r) 6, (a) 4.
