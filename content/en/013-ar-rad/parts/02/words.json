@@ -1,0 +1,844 @@
+{
+ "words": [
+  {
+   "verse": 12,
+   "ar": "هُوَ ٱلَّذِي",
+   "ml": "അവൻ യാതൊരുവനാണ്",
+   "en": "He is the one who"
+  },
+  {
+   "verse": 12,
+   "ar": "يُرِيكُمُ",
+   "ml": "നിങ്ങൾക്ക് കാണിച്ചു തരുന്നു",
+   "en": "shows you"
+  },
+  {
+   "verse": 12,
+   "ar": "ٱلۡبَرۡقَ",
+   "ml": "മിന്നൽ, മിന്ന്",
+   "en": "lightning, flash"
+  },
+  {
+   "verse": 12,
+   "ar": "خَوۡفٗا",
+   "ml": "ഭയമായിട്ട്, ഭയത്തിനായി",
+   "en": "as fear, for fear"
+  },
+  {
+   "verse": 12,
+   "ar": "وَطَمَعٗا",
+   "ml": "മോഹമായിട്ട്, മോഹത്തിനും",
+   "en": "as desire, and for desire"
+  },
+  {
+   "verse": 12,
+   "ar": "وَيُنشِئُ",
+   "ml": "അവൻ ഉണ്ടാക്കുകയും ചെയ്യുന്നു.",
+   "en": "He also produces."
+  },
+  {
+   "verse": 12,
+   "ar": "ٱلسَّحَابَ",
+   "ml": "മേഘം, മേഘങ്ങൾ",
+   "en": "cloud, clouds"
+  },
+  {
+   "verse": 12,
+   "ar": "ٱلثِّقَالَ",
+   "ml": "ഘനപ്പെട്ടവയായ.",
+   "en": "that are heavy."
+  },
+  {
+   "verse": 13,
+   "ar": "وَيُسَبِّحُ",
+   "ml": "തസ്ബീഹ് (പ്രകീർത്തനം-വാഴ്ത്തൽ) നടത്തുകയും ചെയ്യുന്നു.",
+   "en": "also performs tasbih (glorification-extolling)."
+  },
+  {
+   "verse": 13,
+   "ar": "ٱلرَّعۡدُ",
+   "ml": "ഇടി, ഇടിമുഴക്കം",
+   "en": "thunder, the roll of thunder"
+  },
+  {
+   "verse": 13,
+   "ar": "بِحَمۡدِهِۦ",
+   "ml": "അവന്റെ സ്തുതിയോടെ, അവനെ സ്തുതിച്ചുകൊണ്ട്",
+   "en": "with His praise, praising Him"
+  },
+  {
+   "verse": 13,
+   "ar": "وَٱلۡمَلَـٰٓئِكَةُ",
+   "ml": "മലക്കുകളും",
+   "en": "the angels too"
+  },
+  {
+   "verse": 13,
+   "ar": "مِنۡ خِيفَتِهِۦ",
+   "ml": "അവന്റെ ഭയത്താൽ, പേടി നിമിത്തം",
+   "en": "through fear of Him, because of dread"
+  },
+  {
+   "verse": 13,
+   "ar": "وَيُرۡسِلُ",
+   "ml": "അവൻ അയക്കുകയും ചെയ്യുന്നു",
+   "en": "He also sends"
+  },
+  {
+   "verse": 13,
+   "ar": "ٱلصَّوَٰعِقَ",
+   "ml": "ഇടിത്തീ (ഇടിവാൾ) കളെ",
+   "en": "thunder-fire (thunderbolt)s"
+  },
+  {
+   "verse": 13,
+   "ar": "فَيُصِيبُ بِهَا",
+   "ml": "എന്നിട്ട് അവയെ അവൻ ബാധിപ്പിക്കുന്നു.",
+   "en": "and then He makes them befall."
+  },
+  {
+   "verse": 13,
+   "ar": "مَن يَشَآءُ",
+   "ml": "അവൻ ഉദ്ദേശിക്കുന്നവർക്ക്",
+   "en": "those whom He intends"
+  },
+  {
+   "verse": 13,
+   "ar": "وَهُمۡ",
+   "ml": "അവർ, അവരോ",
+   "en": "they, as for them"
+  },
+  {
+   "verse": 13,
+   "ar": "يُجَٰدِلُونَ",
+   "ml": "തർക്കം നടത്തുന്നു",
+   "en": "carry on dispute"
+  },
+  {
+   "verse": 13,
+   "ar": "فِي ٱللَّهِ",
+   "ml": "അല്ലാഹു (വിന്റെ കാര്യത്തി)ൽ",
+   "en": "(concerning) Allah"
+  },
+  {
+   "verse": 13,
+   "ar": "وَهُوَ",
+   "ml": "അവനാകട്ടെ",
+   "en": "He, for His part"
+  },
+  {
+   "verse": 13,
+   "ar": "شَدِيدُ",
+   "ml": "കഠിനമായ (ശക്തിമത്തായ)വനാണ്",
+   "en": "is One who is severe (mighty)"
+  },
+  {
+   "verse": 13,
+   "ar": "ٱلۡمِحَالِ",
+   "ml": "തന്ത്രം, ഊക്ക്, ശക്തി, ഉഗ്രത, ക്രോധം.",
+   "en": "stratagem, force, power, fierceness, wrath."
+  },
+  {
+   "verse": 14,
+   "ar": "لَهُۥ",
+   "ml": "അവന്നാണ്, അവനോടാണ്",
+   "en": "is His, is to Him"
+  },
+  {
+   "verse": 14,
+   "ar": "دَعۡوَةُ",
+   "ml": "വിളി, പ്രാർഥന",
+   "en": "the calling, the prayer"
+  },
+  {
+   "verse": 14,
+   "ar": "ٱلۡحَقِّ",
+   "ml": "യഥാർഥ, ന്യായമായ",
+   "en": "true, rightful"
+  },
+  {
+   "verse": 14,
+   "ar": "وَٱلَّذِينَ يَدۡعُونَ",
+   "ml": "വിളിക്കുന്നവർ, പ്രാർഥിക്കുന്നവർ",
+   "en": "those whom they call, those to whom they pray"
+  },
+  {
+   "verse": 14,
+   "ar": "مِن دُونِهِۦ",
+   "ml": "അവന് പുറമെ, അവനെ കൂടാതെ",
+   "en": "besides Him, apart from Him"
+  },
+  {
+   "verse": 14,
+   "ar": "لَا يَسۡتَجِيبُونَ",
+   "ml": "അവർ ഉത്തരം നൽകുകയില്ല",
+   "en": "they will not answer"
+  },
+  {
+   "verse": 14,
+   "ar": "لَهُم",
+   "ml": "അവർക്ക്",
+   "en": "them"
+  },
+  {
+   "verse": 14,
+   "ar": "بِشَيۡءٍ",
+   "ml": "യാതൊന്നും, ഒരു കാര്യത്തിനും",
+   "en": "anything at all, in any matter"
+  },
+  {
+   "verse": 14,
+   "ar": "إِلَّا كَبَٰسِطِ",
+   "ml": "നീട്ടുന്ന (വിരുത്തുന്ന) വനെപ്പോലെയല്ലാതെ",
+   "en": "except like one who stretches out (spreads out)"
+  },
+  {
+   "verse": 14,
+   "ar": "كَفَّيۡهِ",
+   "ml": "തന്റെ കൈപത്തികളെ",
+   "en": "his palms"
+  },
+  {
+   "verse": 14,
+   "ar": "إِلَى ٱلۡمَآءِ",
+   "ml": "വെള്ളത്തിലേക്ക്",
+   "en": "towards the water"
+  },
+  {
+   "verse": 14,
+   "ar": "لِيَبۡلُغَ",
+   "ml": "അത് എത്തുവാൻ വേണ്ടി",
+   "en": "so that it may reach"
+  },
+  {
+   "verse": 14,
+   "ar": "فَاهُ",
+   "ml": "തന്റെ വായിൽ",
+   "en": "his mouth"
+  },
+  {
+   "verse": 14,
+   "ar": "وَمَا هُوَ",
+   "ml": "അതല്ലതാനും",
+   "en": "and it is not, moreover"
+  },
+  {
+   "verse": 14,
+   "ar": "بِبَٰلِغِهِۦ",
+   "ml": "അതിലെത്തുന്നത്",
+   "en": "reaching it"
+  },
+  {
+   "verse": 14,
+   "ar": "وَمَا دُعَآءُ",
+   "ml": "പ്രാർഥന (വിളി) അല്ല",
+   "en": "the prayer (calling) is not"
+  },
+  {
+   "verse": 14,
+   "ar": "ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ",
+   "en": "of the disbelievers"
+  },
+  {
+   "verse": 14,
+   "ar": "إِلَّا فِي ضَلَٰلٖ",
+   "ml": "പിഴവിൽ (വൃഥാ) അല്ലാതെ",
+   "en": "but in error (in vain)"
+  },
+  {
+   "verse": 15,
+   "ar": "وَلِلَّهِۤ",
+   "ml": "അല്ലാഹുവിന് (തന്നെ)",
+   "en": "to Allah (indeed)"
+  },
+  {
+   "verse": 15,
+   "ar": "يَسۡجُدُۤ",
+   "ml": "സുജൂദ് ചെയ്യുന്നു.",
+   "en": "do sujud."
+  },
+  {
+   "verse": 15,
+   "ar": "مَن فِي ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളിലുള്ളവർ",
+   "en": "those who are in the heavens"
+  },
+  {
+   "verse": 15,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലും",
+   "en": "and on the earth"
+  },
+  {
+   "verse": 15,
+   "ar": "طَوۡعٗا",
+   "ml": "അനുസരണപൂർവ്വം (സ്വമനസ്സാലെ)",
+   "en": "obediently (willingly)"
+  },
+  {
+   "verse": 15,
+   "ar": "وَكَرۡهٗا",
+   "ml": "അതൃപ്തിയോടും, വെറുപ്പായിക്കൊണ്ടും, നിർബന്ധിതമായും",
+   "en": "and with displeasure, and as dislike, and under compulsion"
+  },
+  {
+   "verse": 15,
+   "ar": "وَظِلَٰلُهُم",
+   "ml": "അവരുടെ നിഴലുകളും",
+   "en": "their shadows too"
+  },
+  {
+   "verse": 15,
+   "ar": "بِٱلۡغُدُوِّ",
+   "ml": "രാവിലെ",
+   "en": "in the morning"
+  },
+  {
+   "verse": 15,
+   "ar": "وَٱلۡأٓصَالِ",
+   "ml": "വൈകുന്നേരവും, വൈകുന്നേരങ്ങളിലും",
+   "en": "and in the evening, and in the evenings"
+  },
+  {
+   "verse": 16,
+   "ar": "قُلۡ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 16,
+   "ar": "مَن",
+   "ml": "ആരാണ്",
+   "en": "who is"
+  },
+  {
+   "verse": 16,
+   "ar": "رَّبُّ",
+   "ml": "റബ്ബ്, രക്ഷിതാവ്, നാഥൻ",
+   "en": "the Rabb, the Lord, the Master"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളുടെ",
+   "en": "of the heavens"
+  },
+  {
+   "verse": 16,
+   "ar": "وَٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയുടെയും",
+   "en": "and of the earth"
+  },
+  {
+   "verse": 16,
+   "ar": "قُلِ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹുവാണ്",
+   "en": "it is Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "قُلۡ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 16,
+   "ar": "أَفَٱتَّخَذۡتُم",
+   "ml": "എന്നിരിക്കെ (അപ്പോൾ) നിങ്ങൾ ആക്കിയിരിക്കയാണോ",
+   "en": "that being so (then), have you made"
+  },
+  {
+   "verse": 16,
+   "ar": "مِّن دُونِهِۦٓ",
+   "ml": "അവന്പുറമെ",
+   "en": "besides Him"
+  },
+  {
+   "verse": 16,
+   "ar": "أَوۡلِيَآءَ",
+   "ml": "ചില രക്ഷാധികാരികളെ കാര്യകർത്താക്കളെ",
+   "en": "some guardians ones in charge of affairs"
+  },
+  {
+   "verse": 16,
+   "ar": "لَا يَمۡلِكُونَ",
+   "ml": "സ്വാധീനമാക്കാത്ത, അവർ അധീനമാക്കുന്നില്ല",
+   "en": "who do not have in their power, they do not have under their control"
+  },
+  {
+   "verse": 16,
+   "ar": "لِأَنفُسِهِمۡ",
+   "ml": "തങ്ങളുടെ സ്വന്തങ്ങൾക്ക്, തങ്ങൾക്ക് തന്നെ",
+   "en": "for their own selves, for themselves indeed"
+  },
+  {
+   "verse": 16,
+   "ar": "نَفۡعٗا",
+   "ml": "ഒരു ഉപകാരത്തെ",
+   "en": "a benefit"
+  },
+  {
+   "verse": 16,
+   "ar": "وَلَا ضَرّٗا",
+   "ml": "ഒരു ഉപദ്രവത്തെയും ഇല്ല",
+   "en": "nor a harm"
+  },
+  {
+   "verse": 16,
+   "ar": "قُلۡ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 16,
+   "ar": "هَلۡ يَسۡتَوِي",
+   "ml": "സമമാകുമോ",
+   "en": "will be equal"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلۡأَعۡمَىٰ",
+   "ml": "അന്ധൻ",
+   "en": "the blind man"
+  },
+  {
+   "verse": 16,
+   "ar": "وَٱلۡبَصِيرُ",
+   "ml": "കാഴ്ചയുള്ളവനും",
+   "en": "and the one who has sight"
+  },
+  {
+   "verse": 16,
+   "ar": "أَمۡ",
+   "ml": "അതല്ല, അല്ലാത്തപക്ഷം, അതോ",
+   "en": "or, or else, or is it"
+  },
+  {
+   "verse": 16,
+   "ar": "هَلۡ تَسۡتَوِي",
+   "ml": "സമമാകുമോ",
+   "en": "will be equal"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلظُّلُمَٰتُ",
+   "ml": "അന്ധകാരങ്ങൾ, ഇരുട്ടുകൾ",
+   "en": "the darknesses, the darks"
+  },
+  {
+   "verse": 16,
+   "ar": "وَٱلنُّورُ",
+   "ml": "പ്രകാശവും",
+   "en": "and the light"
+  },
+  {
+   "verse": 16,
+   "ar": "أَمۡ جَعَلُواْ",
+   "ml": "അതല്ല അവർ ആക്കിയോ",
+   "en": "or have they made"
+  },
+  {
+   "verse": 16,
+   "ar": "لِلَّهِ",
+   "ml": "അല്ലാഹുവിന്",
+   "en": "for Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "شُرَكَآءَ",
+   "ml": "ചില പങ്കുകാരെ",
+   "en": "some partners"
+  },
+  {
+   "verse": 16,
+   "ar": "خَلَقُواْ",
+   "ml": "അവർ സൃഷ്ടിച്ചിരിക്കുന്നു",
+   "en": "they have created"
+  },
+  {
+   "verse": 16,
+   "ar": "كَخَلۡقِهِۦ",
+   "ml": "അവന്റെ സൃഷ്ടിപോലെ",
+   "en": "like His creating"
+  },
+  {
+   "verse": 16,
+   "ar": "فَتَشَٰبَهَ",
+   "ml": "എന്നിട്ട് തിരിച്ചറിയാതായി, പരസ്പരം സാദൃശ്യമായി",
+   "en": "and then it has become indistinguishable, it has become alike to one another"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلۡخَلۡقُ",
+   "ml": "സൃഷ്ടി",
+   "en": "the creation"
+  },
+  {
+   "verse": 16,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 16,
+   "ar": "قُلِ",
+   "ml": "പറയുക",
+   "en": "say"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 16,
+   "ar": "خَٰلِقُ",
+   "ml": "സ്രഷ്ടാവാകുന്നു",
+   "en": "is the Creator"
+  },
+  {
+   "verse": 16,
+   "ar": "كُلِّ شَيۡءٖ",
+   "ml": "എല്ലാ വസ്തുവിന്റെയും",
+   "en": "of every thing"
+  },
+  {
+   "verse": 16,
+   "ar": "وَهُوَ ٱلۡوَٰحِدُ",
+   "ml": "അവനത്രെ ഏകനും",
+   "en": "and it is indeed He who is the One"
+  },
+  {
+   "verse": 16,
+   "ar": "ٱلۡقَهَّـٰرُ",
+   "ml": "സർവ്വാധികാരിയായ",
+   "en": "who holds all authority"
+  },
+  {
+   "verse": 17,
+   "ar": "أَنزَلَ",
+   "ml": "അവൻ ഇറക്കി",
+   "en": "He sent down"
+  },
+  {
+   "verse": 17,
+   "ar": "مِنَ ٱلسَّمَآءِ",
+   "ml": "ആകാശത്ത്നിന്ന്",
+   "en": "from the sky"
+  },
+  {
+   "verse": 17,
+   "ar": "مَآءٗ",
+   "ml": "വെള്ളം",
+   "en": "water"
+  },
+  {
+   "verse": 17,
+   "ar": "فَسَالَتۡ",
+   "ml": "എന്നിട്ട് ഒലിച്ചു, ഒഴുകി",
+   "en": "and then trickled, flowed"
+  },
+  {
+   "verse": 17,
+   "ar": "أَوۡدِيَةُۢ",
+   "ml": "താഴ്വരകൾ",
+   "en": "valleys"
+  },
+  {
+   "verse": 17,
+   "ar": "بِقَدَرِهَا",
+   "ml": "അവയുടെ തോത (കണക്ക)നുസരിച്ചു",
+   "en": "according to their measure (proportion)"
+  },
+  {
+   "verse": 17,
+   "ar": "فَٱحۡتَمَلَ",
+   "ml": "എന്നിട്ട് വഹിച്ചുവന്നു",
+   "en": "and then carried along"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱلسَّيۡلُ",
+   "ml": "ഒഴുക്ക് (വെള്ളം)",
+   "en": "the flow (water)"
+  },
+  {
+   "verse": 17,
+   "ar": "زَبَدٗا",
+   "ml": "ഒരു (തരം) നുരയെ, പത",
+   "en": "a (kind of) foam, froth"
+  },
+  {
+   "verse": 17,
+   "ar": "رَّابِيٗا",
+   "ml": "പൊന്തിനിൽക്കുന്ന",
+   "en": "that stands risen up"
+  },
+  {
+   "verse": 17,
+   "ar": "وَمِمَّا يُوقِدُونَ",
+   "ml": "അവർ തീ കത്തിക്കുന്ന (കത്തിച്ചു പഴുപ്പിക്കുന്ന) വസ്തുവിൽ നിന്നും",
+   "en": "and from the thing on which they kindle fire (which they heat red-hot by burning)"
+  },
+  {
+   "verse": 17,
+   "ar": "عَلَيۡهِ",
+   "ml": "അതിൻമേൽ",
+   "en": "upon it"
+  },
+  {
+   "verse": 17,
+   "ar": "فِي ٱلنَّارِ",
+   "ml": "തീയിൽ",
+   "en": "in the fire"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱبۡتِغَآءَ",
+   "ml": "ആഗ്രഹിച്ചുകൊണ്ട്",
+   "en": "desiring"
+  },
+  {
+   "verse": 17,
+   "ar": "حِلۡيَةٍ",
+   "ml": "വല്ല ആഭരണത്തെയും",
+   "en": "some ornament"
+  },
+  {
+   "verse": 17,
+   "ar": "أَوۡ مَتَٰعٖ",
+   "ml": "അല്ലെങ്കിൽ ഉപകരണത്തെയും",
+   "en": "or a utensil"
+  },
+  {
+   "verse": 17,
+   "ar": "زَبَدٞ",
+   "ml": "നുരയുണ്ടായിരിക്കും",
+   "en": "there will be foam"
+  },
+  {
+   "verse": 17,
+   "ar": "مِّثۡلُهُۥ",
+   "ml": "അത്പോലുള്ള",
+   "en": "like it"
+  },
+  {
+   "verse": 17,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "thus"
+  },
+  {
+   "verse": 17,
+   "ar": "يَضۡرِبُ",
+   "ml": "ആക്കുന്നു, അടിക്കുന്നു (വിവരിക്കുന്നു)",
+   "en": "makes, strikes (describes)"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱلۡحَقَّ",
+   "ml": "യഥാർഥത്തെ, ന്യായമായതിനെ",
+   "en": "the real, the rightful"
+  },
+  {
+   "verse": 17,
+   "ar": "وَٱلۡبَٰطِلَ",
+   "ml": "അയഥാർഥത്തെ, അന്യായമായതിനെയും",
+   "en": "and the unreal, the wrongful"
+  },
+  {
+   "verse": 17,
+   "ar": "فَأَمَّا",
+   "ml": "എന്നാലപ്പോൾ",
+   "en": "but then"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱلزَّبَدُ",
+   "ml": "നുര, പത",
+   "en": "the foam, the froth"
+  },
+  {
+   "verse": 17,
+   "ar": "فَيَذۡهَبُ",
+   "ml": "അതുപോകും, നശിക്കുന്നു",
+   "en": "it will go, it perishes"
+  },
+  {
+   "verse": 17,
+   "ar": "جُفَآءٗ",
+   "ml": "പുറംതള്ളായി",
+   "en": "as cast-off"
+  },
+  {
+   "verse": 17,
+   "ar": "وَأَمَّا مَا يَنفَعُ",
+   "ml": "എന്നാൽ ഉപയോഗപ്പെടുന്നതാകട്ടെ",
+   "en": "but as for that which is of use"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱلنَّاسَ",
+   "ml": "മനുഷ്യർക്ക്",
+   "en": "to human beings"
+  },
+  {
+   "verse": 17,
+   "ar": "فَيَمۡكُثُ",
+   "ml": "അത് താമസിക്കുന്നു (തങ്ങുന്നു)",
+   "en": "it stays (remains)"
+  },
+  {
+   "verse": 17,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "in the earth"
+  },
+  {
+   "verse": 17,
+   "ar": "كَذَٰلِكَ",
+   "ml": "അപ്രകാരം",
+   "en": "thus"
+  },
+  {
+   "verse": 17,
+   "ar": "يَضۡرِبُ ٱللَّهُ",
+   "ml": "അല്ലാഹു ആക്കുന്നു (വിവരിക്കുന്നു)",
+   "en": "Allah makes (describes)"
+  },
+  {
+   "verse": 17,
+   "ar": "ٱلۡأَمۡثَالَ",
+   "ml": "ഉപമകളെ, ഉദാഹരണങ്ങളെ",
+   "en": "the parables, the examples"
+  },
+  {
+   "verse": 18,
+   "ar": "لِلَّذِينَ ٱسۡتَجَابُواْ",
+   "ml": "ഉത്തരം നൽകിയവർക്ക്",
+   "en": "for those who answered"
+  },
+  {
+   "verse": 18,
+   "ar": "لِرَبِّهِمُ",
+   "ml": "തങ്ങളുടെ റബ്ബിന്",
+   "en": "their Rabb"
+  },
+  {
+   "verse": 18,
+   "ar": "ٱلۡحُسۡنَىٰ",
+   "ml": "ഏറ്റവും നല്ലത്",
+   "en": "that which is best"
+  },
+  {
+   "verse": 18,
+   "ar": "وَٱلَّذِينَ لَمۡ يَسۡتَجِيبُواْ",
+   "ml": "ഉത്തരം ചെയ്യാത്തവർ",
+   "en": "those who did not answer"
+  },
+  {
+   "verse": 18,
+   "ar": "لَهُۥ",
+   "ml": "അവന്ന്",
+   "en": "Him"
+  },
+  {
+   "verse": 18,
+   "ar": "لَوۡ أَنَّ لَهُم",
+   "ml": "അവർക്കുണ്ടായിരുന്നുവെങ്കിൽ",
+   "en": "if they had"
+  },
+  {
+   "verse": 18,
+   "ar": "مَّا فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിലുള്ളത്",
+   "en": "what is on the earth"
+  },
+  {
+   "verse": 18,
+   "ar": "جَمِيعٗا",
+   "ml": "മുഴുവനും, സർവ്വവും",
+   "en": "all of it, the whole"
+  },
+  {
+   "verse": 18,
+   "ar": "وَمِثۡلَهُۥ",
+   "ml": "അതിന്റെ അത്രയും, അത് പോലെയുള്ളതും",
+   "en": "and as much as it, and the like of it"
+  },
+  {
+   "verse": 18,
+   "ar": "مَعَهُۥ",
+   "ml": "അതോട് കൂടി",
+   "en": "along with it"
+  },
+  {
+   "verse": 18,
+   "ar": "لَٱفۡتَدَوۡاْ",
+   "ml": "അവർ തെണ്ടം (മോചനമൂല്യം) കൊടുക്കുക തന്നെ ചെയ്യും",
+   "en": "they would indeed give ransom (price of release) *[DOUBT: തെണ്ടം rendered \"ransom\", as in earlier parts, where the meaning of this word is an open doubt.]*"
+  },
+  {
+   "verse": 18,
+   "ar": "بِهِۦٓ",
+   "ml": "അതിനെ, അത് കൊണ്ട്",
+   "en": "it, with it"
+  },
+  {
+   "verse": 18,
+   "ar": "أُوْلَـٰٓئِكَ",
+   "ml": "അക്കൂട്ടർ",
+   "en": "that party"
+  },
+  {
+   "verse": 18,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്കുണ്ടായിരിക്കും, അവർക്കത്രെ",
+   "en": "for them there will be, it is indeed for them"
+  },
+  {
+   "verse": 18,
+   "ar": "سُوٓءُ ٱلۡحِسَابِ",
+   "ml": "മോശപ്പെട്ട, (കടുത്ത) വിചാരണ",
+   "en": "the bad, (severe) reckoning"
+  },
+  {
+   "verse": 18,
+   "ar": "وَمَأۡوَىٰهُمۡ",
+   "ml": "അവരുടെ പ്രാപ്യ (സങ്കേത) സ്ഥാനം",
+   "en": "and their place of destination (resort)"
+  },
+  {
+   "verse": 18,
+   "ar": "جَهَنَّمُ",
+   "ml": "ജഹന്നമാകുന്നു",
+   "en": "is Jahannam"
+  },
+  {
+   "verse": 18,
+   "ar": "وَبِئۡسَ",
+   "ml": "എത്രയോ (വളരെ) ചീത്തയും",
+   "en": "and how (very) bad"
+  },
+  {
+   "verse": 18,
+   "ar": "ٱلۡمِهَادُ",
+   "ml": "തൊട്ടിൽ",
+   "en": "the cradle"
+  }
+ ]
+}
