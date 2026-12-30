@@ -37,3 +37,5 @@ It is to the word **أُمَّةٖ** (ummah) that we have assigned the meaning �
 *[Verses 9–11]*
 
 *[p. 2156]* It is some bad traits of man in general that Allah is pointing out. When some hardship or difficulty befalls in the midst of living in comfort and in happiness, at once showing despair about the future, and ingratitude about the comforts and conveniences received before. On the contrary, while living on in difficulty and distress, when some favour is obtained, forgetting oneself in it and rejoicing, and showing arrogance and conceit. Allah also points out that only people who are patient by habit and doers of good deeds will be ones whom these evil qualities do not touch.
+
+*[p. 2157]* A saying of the Prophet is worth remembering here. The noble Prophet says: ‘The affair of the true believer is a wonder indeed. All his affairs will be beneficial to him. If a joy befalls him, he will show gratitude. Then, it becomes good for him. If a hardship befalls him, he will also show patience. Then that too becomes good for him. This is something that no one else has except the true believers.’ (Bu ; Mu)
