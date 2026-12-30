@@ -72,3 +72,7 @@ Checked by an independent checker session on 2026-12-30. I followed TRANSLATING.
 - All 138 `ar` are byte-exact and joined to their verses. 9 of 9 Quran bold segments (plus the Bismillah) are byte-exact.
 - Honorific counts: ﷺ 6, (r) 2, (a) 1.
 - `npm run check` passes.
+
+## Note added 2026-12-30 (Hud part 02 check)
+
+The vv. 9–11 commentary was missing its last paragraph, printed at the top of p. 2157 (PDF p. 11) above the verse 12 panel: "ഒരു നബി വചനം ഇവിടെ സ്മരണീയമാകുന്നു. തിരുമേനി പറയുന്നു: ‘സത്യവിശ്വാസിയുടെ കാര്യം അൽഭുതംതന്നെ. … ഇത് സത്യവിശ്വാസികൾക്കല്ലാതെ മറ്റാർക്കും ഇല്ലാത്തതാണ്.’ (ബു ; മു)". The Hud part 02 translator had put it at the top of part 02. The part 02 checker compared it with a 300 dpi crop of the page, sentence by sentence, and moved it to the end of this part's `commentary.md`, with a *[p. 2157]* marker before it. The bare തിരുമേനി is "the noble Prophet" with no honorific, as printed (the site text adds (സ്വ); the print does not). The print has അവന്നൊര് സന്തോഷം (virama) and അവന്നൊരു ദുരിതം; both are "a". This part's status is unchanged. `part.json` still says pages 2147–2156; this part now also holds this one paragraph from p. 2157 (reviewer point).
