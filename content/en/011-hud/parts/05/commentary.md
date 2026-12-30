@@ -2,11 +2,11 @@
 
 *[p. 2193]* It is the history of the Prophet Salih (a) and of the Thamud tribe, his people, that is in this section. In the surahs A'raf, Shu'ara', Naml and Qamar, and elsewhere too, this history has been described. A description concerning al-Hijr (\*), which was the dwelling place of the Thamud tribe, can be seen in Shu'ara'.
 
-> **Note:** (\*) Look at the place in the 5th map.
+> **Note:** (\*) See the place in the 5th map.
 
 *[Verse 61]*
 
-*[p. 2194]* Just as the Prophet Nuh (a) and the Prophet Hud (a) invited their peoples, the Prophet Salih (a) too invited his people to tawhid. That, is it not, is the main subject of all the prophets. Allah created the Prophet Adam (a), the father of mankind, from soil. Although the birth of human beings after that is by way of mothers and fathers, the origin of each one's seed is from soil. Then- as He has said in Su: Hajj 5 and elsewhere- it is indeed from soil that He created human beings. That is the purport of his having said that He created you from the earth. *[DOUBT: പറഞ്ഞതിന്റെ has no printed subject. Verse 61 is the speech of Salih (a), so "his" (Salih (a)) is supplied; "His" (Allah, who relates it) is also possible.]* A hint can be seen in this verse that, while it is Allah alone who created you, and who made you able to dwell on the earth, preparing for you the facilities you need on it, there is no sense in worshipping things other than Him, is there.
+*[p. 2194]* Just as the Prophet Nuh (a) and the Prophet Hud (a) invited their peoples, the Prophet Salih (a) too invited his people to tawhid. That, is it not, is the main subject of all the prophets. Allah created the Prophet Adam (a), the father of mankind, from soil. Although the birth of human beings after that is by way of mothers and fathers, the origin of each one's seed is from soil. Then- as He has said in Su: Hajj 5 and elsewhere- it is indeed from soil that He created human beings. That is the purport of his having said that He created and made you from the earth. *[DOUBT: പറഞ്ഞതിന്റെ has no printed subject. Verse 61 is the speech of Salih (a), so "his" (Salih (a)) is supplied; "His" (Allah, who relates it) is also possible.]* A hint can be seen in this verse that, while it is Allah alone who created and made you, and who, preparing for you the facilities you need on the earth, made you able to dwell in it, there is no sense in worshipping things other than Him, is there.
 
 *[Verse 62]*
 
@@ -20,7 +20,7 @@ As we said before, here too what is chiefly intended by mercy (**رَحۡمَة�
 
 *[Verses 64–65]*
 
-Let the camel go about through the earth with its grazing and drinking. You must not harm it in any way at all. If you harm it, you will before long experience punishment from Allah: so Salih (a) warned them. *[p. 2197]* At the watering place, the turn had been fixed that one day was for them and one day for the camel. (26: 115) *[TN: the print reads 26: 115; the turns of drinking at the watering place are in 26:155 (amanithafseer.com also reads 26:155).]* They could not bear it. They stabbed it to death. Now you will be able to live in comfort for only three days. With that the punishment too will strike. There will be no change in it, indeed: so he gave forewarning. What happened too was just so.
+Let the camel go about through the earth with its grazing and drinking. You must not harm it in any way at all. If you harm it, you will before long experience punishment from Allah: so Salih (a) warned them. *[p. 2197]* At the watering place, the turn had been fixed that one day was for them and one day for the camel. (26: 115) *[TN: the reference is printed "26: 115"; the turns of drinking are in 26:155, so "115" appears to be a printing slip.]* They could not bear it. They stabbed it to death. Now you will be able to live in comfort for only three days. With that the punishment too will strike. There will be no change in it, indeed: so he gave forewarning. What happened too was just so.
 
 *[Verses 66–68]*
 
