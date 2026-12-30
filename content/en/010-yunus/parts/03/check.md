@@ -10,7 +10,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
 - **Word tables.** `skel.py` matched each Arabic run of the site with the `ar` of its entry by letter skeleton. The only differences are data-file spellings (بَرِيٓـُٔونَ, شَيۡـٔٗا, أَرَءَيۡتُمۡ, أَتَىٰكُمۡ, وَيَسۡتَنۢبِـُٔونَكَ, يُحۡيِۦ and the like), apart from v. 53: the site gives إِي "ഓ, അതെ, ഉവ്വ്‌" and وَرَبِّي "എന്റെ റബ്ബ്‌ തന്നെ സത്യം" as two entries, but the draft had an empty `ar` for the first and إِي وَرَبِّيٓ for the second. They are now split as the site has them (correction 3). I checked all 193 glosses by sense against their Malayalam.
 - **Quran Arabic (byte-exact check).** `quran.py` checked every bold Arabic segment in `commentary.md` against `data/quran-uthmani.json` with plain `seg in text`, no normalisation. All 7 occur byte for byte: وَمَا كُنَّا مُعَذِّبِينَ حَتَّىٰ نَبۡعَثَ رَسُولٗا (17:15), وَرَبِّيٓ (10:53), بَلَىٰ وَرَبِّي لَتَأۡتِيَنَّكُمۡ (34:3), قُلۡ بَلَىٰ وَرَبِّي لَتُبۡعَثُنَّ (64:7), يَٰحَسۡرَتَىٰ عَلَىٰ مَا فَرَّطتُ (39:56), رَبَّنَا غَلَبَتۡ عَلَيۡنَا شِقۡوَتُنَا (23:106) and 17:82 in full (the site's ۙ pause mark dropped). Every `words.json` `ar` is a byte-exact substring of its verse, the entries are in verse order, and joined they equal each verse apart from the dropped pause marks and the ۞ of v. 53, as settled. Before correction 3, v. 53 did not join (the empty entry gave a double space). Where the site's hand-typed Arabic differs only in spelling or vowels (رَسُولا, بلَى, بَلى, على, وَرَبِّي without the maddah), the bold text is the data-file form with no TN.
 - **References.** Checked in the data file: 17:15, 17:82, 34:3, 64:7, 39:56, 23:106 (the words quoted), and 5:103 / 5:106 (below). Ta-Ha:103, Rum:55, Ahqaf:35, Nazi'at:46, An'am: 136, 138, 139 and "the end of Surat al-Mu'minun" are as on the site. "Surat" renders സൂറത്ത്‌ / സൂറത്തുൽ and "Su:" സൂഃ.
-- **Honorifics.** Counted on the site text: (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) 7 → ﷺ 7 (vv. 41–44 ×1, vv. 46–47 ×3, v. 53 ×2, the hadith in vv. 59–60 ×1). (റ) 1 (Abu al-Ahwas) → (r) 1. (അ) 1, which is the hadith source key, not an honorific (point 4), so (a) 0. Bare തിരുമേനി ×2 in the hadith: "the noble Prophet" with no ﷺ (point 1). Bare നബി ×1 (vv. 48–52, point 5). "(നബിയേ)" in the v. 53 panel is "(O Prophet)". The English has the same counts.
+- **Honorifics.** Counted on the site text: (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) 7 → ﷺ 7 (vv. 41–44 ×1, vv. 46–47 ×3, v. 53 ×2, the hadith in vv. 59–60 ×1). (റ) 1 (Abu al-Ahwas) → (r) 1. (അ) 1, which is the hadith source key, not an honorific (point 4), so (a) 0. Bare തിരുമേനി ×2 in the hadith: "the noble Prophet" with no ﷺ (point 1). Bare നബി ×1 (vv. 48–52, point 5); on 29 Dec ﷺ was added there (see "Honorifics added"). "(നബിയേ)" in the v. 53 panel is "(O Prophet)". The English now has ﷺ 8, (r) 1, (a) 0.
 - **part.json.** "pages": "n/a", the source slug, no `pdf` / `pdf_pages`. Status set to "checked", checked_on 2026-12-29.
 
 ## Points from the brief, decided
@@ -19,7 +19,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
 2. **ഇല്ലാതെ / ഇല്ലാതേ for بَلَىٰ.** settled-practice.md has no entry for this word. Al-Anfal parts 01 and 02 render ഇല്ലാതേ / ഇല്ലാതെ "Not so", each with a DOUBT, and Al-Anfal 02 notes that it is "the same open question as in earlier surahs". Al-Baqarah 13, 16, 45 and Ali 'Imran 13 render ഇല്ലാതെ in بَلَىٰ "not without", also with a DOUBT. So no settled rendering covers it without a DOUBT. Both places (34:3 and 64:7) are now "Not so!", as the Al-Anfal parts. The one DOUBT is kept at the first place and reworded to cite both precedents (corrections 6, 7).
 3. **ഉണർത്തുക.** At-Tawbah 16 changed ഉണർത്താറുള്ളത്‌ "wont to awaken" to "wont to remind of", as earlier parts render ഉണർത്തുക "remind" or "alert". "remind" is the rendering that check chose. "Thus Allah is alerting the Prophet ﷺ" → "reminding" (correction 2).
 4. **(അ) after the Abu al-Ahwas hadith.** "(A)" is right. On the site it stands alone after the closing quotation mark ("… കാണപ്പെടട്ടെ.’ (അ)."), where a source key stands, and not after a name, where the honorific stands. Al-Baqarah 37 and Al-Anfal 02 render the source key (അ) "(A)" (Ahmad). Kept.
-5. **No ﷺ at «അല്ലാഹു നബിക്കു പഠിപ്പിക്കുകയാണ്‌».** The HTML has "നബിക്കു" with no gap or space, so nothing shows a dropped honorific. As in Yunus 01, no ﷺ is added, and no DOUBT is given.
+5. **No ﷺ at «അല്ലാഹു നബിക്കു പഠിപ്പിക്കുകയാണ്‌».** The HTML has "നബിക്കു" with no gap or space, so nothing shows a dropped honorific. As in Yunus 01, no ﷺ is added, and no DOUBT is given. Superseded on 29 Dec: ﷺ added (see "Honorifics added").
 6. **Script comparison.** Done (see above): 20 of 20 verse `ml`, 193 of 193 table `ml`, all 193 `ar` and all 7 bold segments byte-exact, the tables join to their verses (after correction 3).
 7. **v. 49/50 stray fragment.** Confirmed (see above). DOUBT kept.
 8. **وَرَبِّيٓ bold.** The site's وَرَبِّي lacks only the maddah of 10:53's word. A hand-typed verse word takes the data-file form, bold, with no TN (settled). Kept.
@@ -48,7 +48,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
 
     **Mirrored site punctuation (no TN).** "-in the period up to death, and from death up to the resurrection-" (v. 45); "– on the ground that they are deniers-, moreover" (vv. 46–47); "thus:-" (vv. 48–52); the bracket before "Gist:" of 17:82 never closed, and the run-on "… by way of it therefore it is in it …" with no stop (vv. 55–58); "Worldly gains- … may be-" (vv. 55–58); "Camel, slave, horse, sheep, all these indeed I have." with the quotation never closed (vv. 59–60); "Su: Ma'idah 106 An'am: 136, …" with no comma. In the panels: v. 49 "for my 'own self" (the site's എന്റെ 'സ്വന്തത്തിന്‌); v. 50 the quotation never closed; v. 58 "- for that very reason-" and the quotation never closed. The site's opening backtick is rendered ‘ in the commentary, as in parts 01–02.
 13. **New terms.** Checked against the glossary and the earlier parts. Kept, as before: രക്ഷാശിക്ഷകൾ "protection and punishments" (At-Tawbah 09); ആടുമാടൊട്ടകങ്ങൾ "sheep, cattle and camels" (Al-An'am 13); അന്ധവിശ്വാസം "superstition"; വ്യാഖ്യാനക്കുറിപ്പ്‌ "explanatory note"; സദുപദേശം "good counsel"; അവധി "term"; മഹ്‌ശർ "the Mahshar"; തെണ്ടം "ransom" with the standing DOUBT. New: ആധുനികാശയക്കാർ "people of modern ideas"; ശിക്ഷാവകുപ്പുകൾ "divisions of punishment"; ദയാദാക്ഷിണ്യം "kindness and compassion"; മനോരോഗങ്ങൾ "diseases of the mind"; the name Abu al-Ahwas (അബുൽ അഹ്‌വസ്വ്‌).
-14. **Honorifics.** Confirmed: ﷺ 7, (r) 1, (a) 0, bare തിരുമേനി 2, the source key (A) 1.
+14. **Honorifics.** Confirmed: ﷺ 7, (r) 1, (a) 0, bare തിരുമേനി 2, the source key (A) 1. Now ﷺ 8 after the 29 Dec addition.
 
 ## Other points checked
 
@@ -98,3 +98,12 @@ Four DOUBTs and one TN:
 - **പേരിൽ "in the name of Allah".** Now as the earlier surahs. Yunus 01 v. 17 (panel and table) has "against Allah" for അല്ലാഹുവിന്റെ പേരിൽ, which this check did not change.
 - **നാഴിക.** Kept as "nazhika", as most earlier parts; Al-A'raf 04 has "an hour's time" in its panel.
 - **v. 53 "Is that real? thus!"** "thus" renders the site's എന്ന്‌!. It could also be dropped as implied by "they inquire".
+
+## Honorifics added (Rizwin, 29 Dec)
+
+Rizwin decided: where the site leaves out the honorific after നബി in the commentary, ﷺ is added for the Prophet Muhammad and (a) for other prophets. Nothing else was changed. Not touched: "(നബിയേ)" in the v. 53 panel, and the two bare തിരുമേനി in the hadith of vv. 59–60 (no നബി before them; "നബി തിരുമേനി" there already has the formula).
+
+1. vv. 48–52: "Allah is teaching the Prophet how to reply" (അല്ലാഹു നബിക്കു പഠിപ്പിക്കുകയാണ്‌): ﷺ added (point 5 superseded).
+
+Counts now: ﷺ 8, (r) 1, (a) 0.
+- Bare തിരുമേനി (meaning Muhammad, in the hadith): "the noble Prophet" → "the noble Prophet ﷺ" (2×), applying the same 29 Dec rule.
