@@ -16,7 +16,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
 - **Bold or plain (translator's point 3).** Confirmed. ٱلۡحُسۡنَىٰ and وَزِيَادَةٞ are the verse's words, printed unvowelled (الحسنى, وزيادة). A verse word printed unvowelled takes the bold data-file form (Al-An'am 06, تبسل → **تُبۡسَلَ**). وزيادة keeps the و of the verse, so it is not a lemma form. دَارُ السلام has the nominative دَارُ where 10:25 has دَارِ ٱلسَّلَٰمِ, so it is not the verse's form and stays plain. شُرَكَاء is a lemma without the verse's suffix and case ending (شُرَكَآؤُكُمۡ, شُرَكَآؤُهُم), as part 01's حَمِيم, so it stays plain.
 - **Dots before Arabic (translator's point 4).** The HTML has "&#8230;.يَا أَيُّهَا النَّاسُ", with the dots before the Arabic in byte order. No image exists to place them by word boxes (the At-Tawbah 15–16 method), so the English keeps the site order "….**يَـٰٓأَيُّهَا ٱلنَّاسُ**", as Yunus 01 (v. 3) and Al-Anfal 01 did. The Alusi quotation's "‘……." is likewise as on the site.
 - **References.** 35:43, 48:10, 83:26 and 4:82 were checked in the data file, and each has the words quoted. 2:261, 30:14, 36:59, 37:24, Su: Qiyamah 22–25, Surah: Isra' 88, Su: Hud : 13 and Al-Baqarah 23, 24 are as on the site. "Surah:" renders the site's സൂറ: and "Su:" its സൂഃ.
-- **Honorifics (translator's point 13).** Counted on the site text: നബി (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) 6 → ﷺ 6. (റ) 9 (Sa'd ibn Abi Waqqas, Nasa'i, 'Ikrimah ibn Abi Jahl, 'Ikrimah, Alusi, Shawkani, Bukhari, Dailami, Suddi) → (r) 9. (അ) 1 (Ilyas) → (a) 1. Bare തിരുമേനി ×1 (the 10:26 hadith) is "the noble Prophet" with no ﷺ, as At-Tawbah 16. Bare നബി ×1 in "ക്വുര്‍ആന്‍ നബികെട്ടിയുണ്ടാക്കിയതാണെന്ന്‌" (vv. 37–38) is "the Prophet" with no ﷺ, as printed, and so is "(നബി)" in the v. 38 panel. The English has the same counts.
+- **Honorifics (translator's point 13).** Counted on the site text: നബി (صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ) 6 → ﷺ 6. (റ) 9 (Sa'd ibn Abi Waqqas, Nasa'i, 'Ikrimah ibn Abi Jahl, 'Ikrimah, Alusi, Shawkani, Bukhari, Dailami, Suddi) → (r) 9. (അ) 1 (Ilyas) → (a) 1. Bare തിരുമേനി ×1 (the 10:26 hadith) is "the noble Prophet" with no ﷺ, as At-Tawbah 16. Bare നബി ×1 in "ക്വുര്‍ആന്‍ നബികെട്ടിയുണ്ടാക്കിയതാണെന്ന്‌" (vv. 37–38) was first "the Prophet" with no ﷺ, as printed; on 29 Dec ﷺ was added there (see "Honorifics added"). "(നബി)" in the v. 38 panel stays without, as a verse panel. The English now has ﷺ 7, (r) 9, (a) 1.
 - **part.json.** "pages": "n/a", the source slug, no `pdf` / `pdf_pages`. Status set to "checked", checked_on 2026-12-29.
 
 ## Translator's points, decided
@@ -52,7 +52,7 @@ Checked on 2026-12-29 by an independent checker session. I followed TRANSLATING.
     - DOUBT 5 (vv. 39–40, വ്യാജമാക്കുകയുണ്ടായിട്ടുണ്ട്‌ with no subject): kept. The site's next sentences are "അതിന്‍റെ ഫലം അവര്‍ അനുഭവിക്കുകയും ചെയ്‌തിട്ടുണ്ട്‌. അത്‌ ഇവര്‍ക്കും പാഠമായിരിക്കേണ്ടതാകുന്നു.", which set അവര്‍ against ഇവര്‍. The paragraph does not otherwise name those before them. The DOUBT says this accurately and leaves "they" as it stands.
     - DOUBT 6 (v. 30 panel, "… മുൻ ചെയ്‌തുവെച്ചതു പോലെ"): kept. The site's TR has പോലെ, and its table has "അത്‌ മുന്‍ ചെയ്‌തു വെച്ചത്‌" with none. Both checked.
     - TN (v. 25, 83:26): kept. The site's Arabic is "وَفِي ذَلِكَ فَلْيَتَنَافَسِ مُتَنَافِسُونَ", without the article, and 83:26 reads ٱلۡمُتَنَٰفِسُونَ. The site gives no reference. This is not the At-Tawbah 04/16 case, where the quoted words were the verse's own and only the rest of the verse was left out. Here a word of the quotation differs from the verse and the bold text supplies the article, so the settled rule for misprinted Arabic (TN) applies. The quotation also starts within the verse, at وَفِي, which is the verse's own wording and needs no TN. The TN does not mention it.
-13. **Honorifics.** Confirmed: ﷺ 6, (r) 9, (a) 1, bare തിരുമേനി 1 (see above).
+13. **Honorifics.** Confirmed: ﷺ 6, (r) 9, (a) 1, bare തിരുമേനി 1 (see above). Now ﷺ 7 after the 29 Dec addition.
 
 ## Corrections made (before → after)
 
@@ -88,3 +88,12 @@ Eight DOUBTs and one TN:
 - **Abu al-Shaikh.** The site writes അബൂശൈഖ്‌. At-Tawbah part 10 writes "Abush-Shaikh (r)". I did not check whether it is the same person or how the book spells it there, so the translator's "Abu al-Shaikh" is left. If it is the same person, one form could be used in both places.
 - **v. 21 "My messengers".** Mirrored from the site's എന്‍റെ ദൂതന്‍മാര്‍ (the panel has "Our messengers"). Change it only if the printed book is found to read നമ്മുടെ.
 - The site slips rendered by sense are listed under point 6.
+
+## Honorifics added (Rizwin, 29 Dec)
+
+Rizwin decided: where the site leaves out the honorific after നബി in the commentary, ﷺ is added for the Prophet Muhammad and (a) for other prophets. Nothing else was changed. Not touched: "(നബിയേ)" in the v. 31 panel, "(നബി)" in the v. 38 panel (verse text), and the bare തിരുമേനി of the 10:26 hadith (no നബി before it).
+
+1. vv. 37–38: "if there is a claim that the Prophet made up the Quran" (ക്വുര്‍ആന്‍ നബികെട്ടിയുണ്ടാക്കിയതാണെന്ന്‌): ﷺ added.
+
+Counts now: ﷺ 7, (r) 9, (a) 1.
+- Bare തിരുമേനി (meaning Muhammad, in the hadith): "the noble Prophet" → "the noble Prophet ﷺ" (1×), applying the same 29 Dec rule.
