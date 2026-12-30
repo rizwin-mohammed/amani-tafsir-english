@@ -69,8 +69,8 @@
   {
    "verse": 2,
    "ar": "ٱللَّهُ ٱلَّذِي",
-   "ml": "അല്ലാഹു യാതൊരുവനാകുന്നു",
-   "en": "Allah is the one who"
+   "ml": "അല്ലാഹു യാതൊരുവനാകുന്നു.",
+   "en": "Allah is the one who."
   },
   {
    "verse": 2,
@@ -250,13 +250,13 @@
    "verse": 3,
    "ar": "زَوۡجَيۡنِ",
    "ml": "രണ്ട് ഇണകളെ",
-   "en": "two pairs"
+   "en": "two mates"
   },
   {
    "verse": 3,
    "ar": "ٱثۡنَيۡنِ",
    "ml": "രണ്ടു (വീതം) , (ഈ) രണ്ട്",
-   "en": "two (each) , two (each)"
+   "en": "two (each) , (these) two"
   },
   {
    "verse": 3,
@@ -550,7 +550,7 @@
    "verse": 6,
    "ar": "مِن قَبۡلِهِمُ",
    "ml": "അ (ഇ) വർക്ക് മുമ്പ്",
-   "en": "before th (es)e people"
+   "en": "before them (these)"
   },
   {
    "verse": 6,
@@ -670,7 +670,7 @@
    "verse": 8,
    "ar": "مَا تَحۡمِلُ",
    "ml": "ഗർഭം ധരിക്കുന്നതിനെ",
-   "en": "what conceives"
+   "en": "the conceiving"
   },
   {
    "verse": 8,
