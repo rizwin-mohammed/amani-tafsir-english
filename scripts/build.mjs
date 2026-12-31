@@ -496,6 +496,7 @@ const DUA_CASES = [
   ['after-prayer', 'After and within prayer', 'Remembrance after prayer and duas inside the prayer'],
   ['illness', 'Illness and healing', 'Ruqyah, visiting the sick, and seeing someone in trial'],
   ['distress', 'Distress and hardship', 'Anxiety, grief, calamity and times of severe distress'],
+  ['seven-fears', 'Seven fears', 'Refuge from what we fear: the future, enemies, poverty, disease, sudden loss, losing faith and what comes after death'],
   ['provision', 'Debt and provision', 'Settling debt and lawful sufficiency'],
   ['family', 'Family', 'Spouse, children and parents'],
   ['guidance', 'Guidance and steadfastness', 'A firm heart, piety and a good life'],
