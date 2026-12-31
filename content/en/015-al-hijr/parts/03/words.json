@@ -1,0 +1,550 @@
+{
+ "words": [
+  {
+   "verse": 80,
+   "ar": "وَلَقَدۡ كَذَّبَ",
+   "ml": "തീർച്ചയായും വ്യാജമാക്കിയിട്ടുണ്ട്, കളവാക്കുകയുണ്ടായി",
+   "en": "certainly have made out to be false, did treat as lies"
+  },
+  {
+   "verse": 80,
+   "ar": "أَصۡحَٰبُ ٱلۡحِجۡرِ",
+   "ml": "ഹിജ്റിലെ ആൾക്കാർ",
+   "en": "the people of Hijr"
+  },
+  {
+   "verse": 80,
+   "ar": "ٱلۡمُرۡسَلِينَ",
+   "ml": "മുർസലു(റസൂലു)കളെ, ദൂതൻമാരെ",
+   "en": "the Mursal(Rasul)s, the messengers"
+  },
+  {
+   "verse": 81,
+   "ar": "وَءَاتَيۡنَٰهُمۡ",
+   "ml": "അവർക്ക് നാം നൽകുകയും ചെയ്തു",
+   "en": "and We gave to them"
+  },
+  {
+   "verse": 81,
+   "ar": "ءَايَٰتِنَا",
+   "ml": "നമ്മുടെ ദൃഷ്ടാന്തങ്ങളെ",
+   "en": "Our signs"
+  },
+  {
+   "verse": 81,
+   "ar": "فَكَانُواْ",
+   "ml": "എന്നിട്ട് അവരായിരുന്നു",
+   "en": "then they were"
+  },
+  {
+   "verse": 81,
+   "ar": "عَنۡهَا",
+   "ml": "അവയെക്കുറിച്ച്",
+   "en": "about them"
+  },
+  {
+   "verse": 81,
+   "ar": "مُعۡرِضِينَ",
+   "ml": "തിരിഞ്ഞുകളയുന്ന (അവഗണിക്കുന്ന)വർ",
+   "en": "ones who turn away (disregard)"
+  },
+  {
+   "verse": 82,
+   "ar": "وَكَانُواْ",
+   "ml": "അവർ ആയിരുന്നു താനും",
+   "en": "and they were, moreover"
+  },
+  {
+   "verse": 82,
+   "ar": "يَنۡحِتُونَ",
+   "ml": "അവർ(വെട്ടി) തുരന്നുണ്ടാക്കും",
+   "en": "they (cut and) bore out"
+  },
+  {
+   "verse": 82,
+   "ar": "مِنَ ٱلۡجِبَالِ",
+   "ml": "മലകളിൽനിന്ന്",
+   "en": "from the mountains"
+  },
+  {
+   "verse": 82,
+   "ar": "بُيُوتًا",
+   "ml": "വീടുകളെ",
+   "en": "houses"
+  },
+  {
+   "verse": 82,
+   "ar": "ءَامِنِينَ",
+   "ml": "നിർഭയരായ നിലയിൽ",
+   "en": "in a state of being fearless"
+  },
+  {
+   "verse": 83,
+   "ar": "فَأَخَذَتۡهُمُ",
+   "ml": "അങ്ങനെ (എന്നിട്ട്) അവരെ പിടികൂടി",
+   "en": "so (then) seized them"
+  },
+  {
+   "verse": 83,
+   "ar": "ٱلصَّيۡحَةُ",
+   "ml": "ഘോരശബ്ദം",
+   "en": "the terrible sound"
+  },
+  {
+   "verse": 83,
+   "ar": "مُصۡبِحِينَ",
+   "ml": "പ്രഭാതവേളയിലായിരിക്കെ",
+   "en": "while at the time of morning"
+  },
+  {
+   "verse": 84,
+   "ar": "فَمَآ أَغۡنَىٰ",
+   "ml": "എന്നിട്ട് ധന്യമാക്കിയില്ല (തടുത്തില്ല- ഉപകരിച്ചില്ല) പര്യാപ്തമാക്കിയില്ല",
+   "en": "then did not make rich (did not ward off- did not avail) did not make sufficient"
+  },
+  {
+   "verse": 84,
+   "ar": "عَنۡهُم",
+   "ml": "അവർക്ക്, അവരിൽ നിന്ന്",
+   "en": "for them, from them"
+  },
+  {
+   "verse": 84,
+   "ar": "مَّا كَانُواْ",
+   "ml": "അവരായിരുന്നത്",
+   "en": "what they were"
+  },
+  {
+   "verse": 84,
+   "ar": "يَكۡسِبُونَ",
+   "ml": "അവർ സമ്പാദിക്കും",
+   "en": "they earn"
+  },
+  {
+   "verse": 85,
+   "ar": "وَمَا خَلَقۡنَا",
+   "ml": "നാം സൃഷ്ടിച്ചിട്ടില്ല",
+   "en": "We have not created"
+  },
+  {
+   "verse": 85,
+   "ar": "ٱلسَّمَٰوَٰتِ",
+   "ml": "ആകാശങ്ങളെ",
+   "en": "the heavens"
+  },
+  {
+   "verse": 85,
+   "ar": "وَٱلۡأَرۡضَ",
+   "ml": "ഭൂമിയെയും",
+   "en": "and the earth"
+  },
+  {
+   "verse": 85,
+   "ar": "وَمَا بَيۡنَهُمَآ",
+   "ml": "ആ രണ്ടിനുമിടയിലുള്ളതിനെയും",
+   "en": "and what is between those two"
+  },
+  {
+   "verse": 85,
+   "ar": "إِلَّا بِٱلۡحَقِّ",
+   "ml": "ന്യായപ്രകാരം (കാര്യമനുസരിച്ച് - മുറപ്രകാരം) അല്ലാതെ",
+   "en": "except in accordance with justice (in accordance with purpose - in accordance with due order)"
+  },
+  {
+   "verse": 85,
+   "ar": "وَإِنَّ ٱلسَّاعَةَ",
+   "ml": "നിശ്ചയമായും അന്ത്യസമയം",
+   "en": "surely the Hour"
+  },
+  {
+   "verse": 85,
+   "ar": "لَأٓتِيَةٞ",
+   "ml": "വരുന്നത് തന്നെ",
+   "en": "is indeed coming"
+  },
+  {
+   "verse": 85,
+   "ar": "فَٱصۡفَحِ",
+   "ml": "അതിനാൽ നീ വിട്ടു വീഴ്ച്ച ചെയ്യുക",
+   "en": "therefore you make concession"
+  },
+  {
+   "verse": 85,
+   "ar": "ٱلصَّفۡحَ",
+   "ml": "വിട്ടു വീഴ്ച്ച",
+   "en": "concession"
+  },
+  {
+   "verse": 85,
+   "ar": "ٱلۡجَمِيلَ",
+   "ml": "ഭംഗിയായ, സുന്ദരമായ",
+   "en": "graceful, beautiful"
+  },
+  {
+   "verse": 86,
+   "ar": "إِنَّ رَبَّكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 86,
+   "ar": "هُوَ",
+   "ml": "അവൻ(തന്നെ)",
+   "en": "He (Himself)"
+  },
+  {
+   "verse": 86,
+   "ar": "ٱلۡخَلَّـٰقُ",
+   "ml": "(സർവ്വ) സ്രഷ്ടാവ്",
+   "en": "the (All-) Creator"
+  },
+  {
+   "verse": 86,
+   "ar": "ٱلۡعَلِيمُ",
+   "ml": "(സർവ്വ) ജ്ഞാനി",
+   "en": "the (All-) Knower"
+  },
+  {
+   "verse": 87,
+   "ar": "وَلَقَدۡ ءَاتَيۡنَٰكَ",
+   "ml": "തീർച്ചയായും നാം നിനക്ക് നൽകിയിട്ടുണ്ട്",
+   "en": "certainly We have given you"
+  },
+  {
+   "verse": 87,
+   "ar": "سَبۡعٗا",
+   "ml": "ഏഴ് (എണ്ണം)",
+   "en": "seven (in number)"
+  },
+  {
+   "verse": 87,
+   "ar": "مِّنَ ٱلۡمَثَانِي",
+   "ml": "ആവർത്തിതങ്ങളിൽ നിന്ന്, ആവർത്തിക്കപ്പെടുന്നവയിൽപെട്ട",
+   "en": "from among the repeated ones, belonging to those that are repeated"
+  },
+  {
+   "verse": 87,
+   "ar": "وَٱلۡقُرۡءَانَ",
+   "ml": "ക്വുർആനും",
+   "en": "and the Quran"
+  },
+  {
+   "verse": 87,
+   "ar": "ٱلۡعَظِيمَ",
+   "ml": "മഹത്തായ",
+   "en": "great"
+  },
+  {
+   "verse": 88,
+   "ar": "لَا تَمُدَّنَّ",
+   "ml": "നീ നീട്ടുകയും ചെയ്യരുത്",
+   "en": "and do not you stretch out"
+  },
+  {
+   "verse": 88,
+   "ar": "عَيۡنَيۡكَ",
+   "ml": "നിന്റെ കണ്ണുകളെ(ദൃഷ്ടിയെ)",
+   "en": "your eyes(sight)"
+  },
+  {
+   "verse": 88,
+   "ar": "إِلَىٰ مَا",
+   "ml": "യാതൊന്നിലേക്ക്",
+   "en": "towards that which"
+  },
+  {
+   "verse": 88,
+   "ar": "مَتَّعۡنَا بِهِۦٓ",
+   "ml": "അത്കൊണ്ട് നാം സുഖം നൽകി",
+   "en": "We gave enjoyment with it"
+  },
+  {
+   "verse": 88,
+   "ar": "أَزۡوَٰجٗا",
+   "ml": "പലതരക്കാർക്ക്",
+   "en": "to many kinds"
+  },
+  {
+   "verse": 88,
+   "ar": "مِّنۡهُمۡ",
+   "ml": "അവരിൽനിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 88,
+   "ar": "وَلَا تَحۡزَنۡ",
+   "ml": "നീ വ്യസനിക്കുകയും ചെയ്യരുത്",
+   "en": "and do not you grieve"
+  },
+  {
+   "verse": 88,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരെപ്പറ്റി, അവരുടെ പേരിൽ",
+   "en": "about them, on their account"
+  },
+  {
+   "verse": 88,
+   "ar": "وَٱخۡفِضۡ",
+   "ml": "നീ താഴ്ത്തുകയും ചെയ്യുക",
+   "en": "and you lower"
+  },
+  {
+   "verse": 88,
+   "ar": "جَنَاحَكَ",
+   "ml": "നിന്റെ ചിറക്, പക്ഷം",
+   "en": "your wing, pinion"
+  },
+  {
+   "verse": 88,
+   "ar": "لِلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾക്ക്",
+   "en": "for the true believers"
+  },
+  {
+   "verse": 89,
+   "ar": "وَقُلۡ",
+   "ml": "നീ പറയുകയും ചെയ്യുക",
+   "en": "and you say"
+  },
+  {
+   "verse": 89,
+   "ar": "إِنِّيٓ أَنَا",
+   "ml": "നിശ്ചയമായും ഞാൻ തന്നെ",
+   "en": "surely I myself"
+  },
+  {
+   "verse": 89,
+   "ar": "ٱلنَّذِيرُ",
+   "ml": "താക്കീതു( മുന്നറിയിപ്പു) കാരൻ",
+   "en": "warn( forewarn)er"
+  },
+  {
+   "verse": 89,
+   "ar": "ٱلۡمُبِينُ",
+   "ml": "സ്പഷ്ടമായ",
+   "en": "clear"
+  },
+  {
+   "verse": 90,
+   "ar": "كَمَآ أَنزَلۡنَا",
+   "ml": "നാം അവതരിപ്പിച്ചതുപോലെ",
+   "en": "just as We sent down"
+  },
+  {
+   "verse": 90,
+   "ar": "عَلَى ٱلۡمُقۡتَسِمِينَ",
+   "ml": "ഭാഗിച്ചെടുത്തവരുടെ മേൽ",
+   "en": "upon those who divided up"
+  },
+  {
+   "verse": 91,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരു കൂട്ടരുടെ (മേൽ)",
+   "en": "(upon) a certain party"
+  },
+  {
+   "verse": 91,
+   "ar": "جَعَلُواْ",
+   "ml": "അവർ ആക്കി",
+   "en": "they made"
+  },
+  {
+   "verse": 91,
+   "ar": "ٱلۡقُرۡءَانَ",
+   "ml": "ക്വുർആനെ",
+   "en": "the Quran"
+  },
+  {
+   "verse": 91,
+   "ar": "عِضِينَ",
+   "ml": "പല അംശങ്ങൾ, ഭാഗങ്ങൾ",
+   "en": "many portions, parts"
+  },
+  {
+   "verse": 92,
+   "ar": "فَوَرَبِّكَ",
+   "ml": "എന്നാൽ നിന്റെ റബ്ബിനെ തന്നെ",
+   "en": "so by your Rabb indeed"
+  },
+  {
+   "verse": 92,
+   "ar": "لَنَسۡـَٔلَنَّهُمۡ",
+   "ml": "നിശ്ചയമായും നാം അവരോട് ചോദിക്കുക തന്നെ ചെയ്യും",
+   "en": "surely We will indeed question them"
+  },
+  {
+   "verse": 92,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "മുഴുവനും, എല്ലാവരോടും",
+   "en": "all, everyone"
+  },
+  {
+   "verse": 93,
+   "ar": "عَمَّا كَانُواْ",
+   "ml": "അവർ ആയിരുന്നതിനെപ്പറ്റി",
+   "en": "about what they were"
+  },
+  {
+   "verse": 93,
+   "ar": "يَعۡمَلُونَ",
+   "ml": "അവർ പ്രവർത്തിക്കും",
+   "en": "they do"
+  },
+  {
+   "verse": 94,
+   "ar": "فَٱصۡدَعۡ",
+   "ml": "ആകയാൽ നീ ഉറക്കെ(പരസ്യമായി) പ്രഖ്യാപനം ചെയ്യുക",
+   "en": "therefore you make proclamation aloud(publicly)"
+  },
+  {
+   "verse": 94,
+   "ar": "بِمَا تُؤۡمَرُ",
+   "ml": "നിന്നോട് കൽപിക്കപ്പെടുന്നതിനെ",
+   "en": "what you are commanded"
+  },
+  {
+   "verse": 94,
+   "ar": "وَأَعۡرِضۡ",
+   "ml": "നീ തിരിഞ്ഞു (അവഗണിച്ചു) കളയുകയും ചെയ്യുക",
+   "en": "and you turn away (disregarding)"
+  },
+  {
+   "verse": 94,
+   "ar": "عَنِ ٱلۡمُشۡرِكِينَ",
+   "ml": "മുശ്രിക്കുകളെപ്പറ്റി",
+   "en": "about the Mushriks"
+  },
+  {
+   "verse": 95,
+   "ar": "إِنَّا",
+   "ml": "നിശ്ചയമായും നാം",
+   "en": "surely We"
+  },
+  {
+   "verse": 95,
+   "ar": "كَفَيۡنَٰكَ",
+   "ml": "നിനക്ക് തടുത്തു തന്നിരിക്കുന്നു",
+   "en": "have warded off for you"
+  },
+  {
+   "verse": 95,
+   "ar": "ٱلۡمُسۡتَهۡزِءِينَ",
+   "ml": "പരിഹസിക്കുന്നവരെ",
+   "en": "those who mock"
+  },
+  {
+   "verse": 96,
+   "ar": "ٱلَّذِينَ يَجۡعَلُونَ",
+   "ml": "ആക്കുന്നവരായ",
+   "en": "who are ones who make"
+  },
+  {
+   "verse": 96,
+   "ar": "مَعَ ٱللَّهِ",
+   "ml": "അല്ലാഹുവോട്കൂടി",
+   "en": "along with Allah"
+  },
+  {
+   "verse": 96,
+   "ar": "إِلَٰهًا ءَاخَرَ",
+   "ml": "വേറെ ഇലാഹിനെ (ആരാധ്യനെ- ദൈവത്തെ )",
+   "en": "another ilah (object of worship- god )"
+  },
+  {
+   "verse": 96,
+   "ar": "فَسَوۡفَ",
+   "ml": "എന്നാൽ വഴിയെ",
+   "en": "but by and by"
+  },
+  {
+   "verse": 96,
+   "ar": "يَعۡلَمُونَ",
+   "ml": "അവർ അറിയും, അവർക്കറിയാം",
+   "en": "they will know, they know"
+  },
+  {
+   "verse": 97,
+   "ar": "وَلَقَدۡ نَعۡلَمُ",
+   "ml": "തീർച്ചയായും നാം അറിയുന്നുണ്ട്",
+   "en": "certainly We know"
+  },
+  {
+   "verse": 97,
+   "ar": "أَنَّكَ",
+   "ml": "നീ എന്ന്",
+   "en": "that you"
+  },
+  {
+   "verse": 97,
+   "ar": "يَضِيقُ",
+   "ml": "ഞെരുങ്ങുന്നു, ഇടുങ്ങിപോകുന്നു(വെന്ന്)",
+   "en": "become constricted, become narrow(that)"
+  },
+  {
+   "verse": 97,
+   "ar": "صَدۡرُكَ",
+   "ml": "നിന്റെ നെഞ്ച് (ഹൃദയം-മനസ്സ്)",
+   "en": "your breast (heart-mind)"
+  },
+  {
+   "verse": 97,
+   "ar": "بِمَا يَقُولُونَ",
+   "ml": "അവർ പറയുന്നത് കൊണ്ട്, പറയുന്നതിനാൽ",
+   "en": "because of what they say, owing to their saying"
+  },
+  {
+   "verse": 98,
+   "ar": "فَسَبِّحۡ",
+   "ml": "അതിനാൽ (എന്നാൽ) നീ തസ്ബീഹ് ചെയ്യുക, സ്തോത്രകീർത്തനം നടത്തുക",
+   "en": "therefore (so) you do tasbih, carry out singing of praise"
+  },
+  {
+   "verse": 98,
+   "ar": "بِحَمۡدِ",
+   "ml": "സ്തുതിയോടെ",
+   "en": "with praise"
+  },
+  {
+   "verse": 98,
+   "ar": "رَبِّكَ",
+   "ml": "നിന്റെ റബ്ബിന്റെ, റബ്ബിനെ",
+   "en": "of your Rabb, your Rabb"
+  },
+  {
+   "verse": 98,
+   "ar": "وَكُن",
+   "ml": "നീ ആയിരിക്കുകയും ചെയ്യുക",
+   "en": "and you be"
+  },
+  {
+   "verse": 98,
+   "ar": "مِّنَ ٱلسَّـٰجِدِينَ",
+   "ml": "സൂജൂദ് ചെയ്യുന്നവരിൽപ്പെട്ട(വൻ)",
+   "en": "(one) belonging to those who do sujud"
+  },
+  {
+   "verse": 99,
+   "ar": "وَٱعۡبُدۡ",
+   "ml": "നീ ആരാധിക്കുകയും ചെയ്യുക",
+   "en": "and you worship"
+  },
+  {
+   "verse": 99,
+   "ar": "رَبَّكَ",
+   "ml": "നിന്റെ റബ്ബിനെ",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 99,
+   "ar": "حَتَّىٰ يَأۡتِيَكَ",
+   "ml": "നിനക്ക് വരുന്നതുവരെ",
+   "en": "until comes to you"
+  },
+  {
+   "verse": 99,
+   "ar": "ٱلۡيَقِينُ",
+   "ml": "ഉറപ്പ് (മരണം)",
+   "en": "the certainty (death)"
+  }
+ ]
+}
