@@ -1,0 +1,1564 @@
+{
+ "words": [
+  {
+   "verse": 25,
+   "ar": "وَإِنَّ رَبَّكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ റബ്ബ്",
+   "en": "surely your Rabb"
+  },
+  {
+   "verse": 25,
+   "ar": "هُوَ",
+   "ml": "അവൻ തന്നെ",
+   "en": "He Himself"
+  },
+  {
+   "verse": 25,
+   "ar": "يَحۡشُرُهُمۡ",
+   "ml": "അവരെ ഒരുമിച്ചു കൂട്ടുന്നു",
+   "en": "gathers them together"
+  },
+  {
+   "verse": 25,
+   "ar": "إِنَّهُۥ حَكِيمٌ",
+   "ml": "നിശ്ചയമായും അവൻ അഗാധജ്ഞനാണ്, യുക്തിമാനാണ്",
+   "en": "surely He is Profoundly Knowing, is Sagacious"
+  },
+  {
+   "verse": 25,
+   "ar": "عَلِيمٞ",
+   "ml": "(സർവ്വ)ജ്ഞനാണ്.",
+   "en": "is (All-)Knowing."
+  },
+  {
+   "verse": 26,
+   "ar": "وَلَقَدۡ خَلَقۡنَا",
+   "ml": "തീർച്ചയായും നാം സൃഷ്ടിച്ചിട്ടുണ്ട്",
+   "en": "certainly We have created"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلۡإِنسَٰنَ",
+   "ml": "മനുഷ്യനെ",
+   "en": "man"
+  },
+  {
+   "verse": 26,
+   "ar": "مِن صَلۡصَٰلٖ",
+   "ml": "ചിലപ്പുണ്ടാക്കുന്ന( ചിലചിലപ്പുള്ള) മണ്ണിനാൽ",
+   "en": "with earth that makes a clink( that has a chila-chila clink)"
+  },
+  {
+   "verse": 26,
+   "ar": "مِّنۡ حَمَإٖ",
+   "ml": "കളി(ചെളി) മണ്ണിൽനിന്നുള്ള",
+   "en": "that is from clay(mud) earth"
+  },
+  {
+   "verse": 26,
+   "ar": "مَّسۡنُونٖ",
+   "ml": "(മൂശപിടിച്ചു- പാകപ്പെടുത്ത, രൂപപ്പെടുത്ത)പ്പെട്ട, പശിമപിടിച്ച് നാറ്റം വന്ന",
+   "en": "(moulded- prepar, shap)ed, that having become sticky has come to stink"
+  },
+  {
+   "verse": 27,
+   "ar": "وَٱلۡجَآنَّ",
+   "ml": "ജിന്നിനെയും",
+   "en": "and the jinn"
+  },
+  {
+   "verse": 27,
+   "ar": "خَلَقۡنَٰهُ",
+   "ml": "നാമതിനെ സൃഷ്ടിച്ചു",
+   "en": "We created it"
+  },
+  {
+   "verse": 27,
+   "ar": "مِن قَبۡلُ",
+   "ml": "മുമ്പ്, മുമ്പേ",
+   "en": "before, beforehand"
+  },
+  {
+   "verse": 27,
+   "ar": "مِن نَّارِ",
+   "ml": "അഗ്നിയാൽ",
+   "en": "with fire"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلسَّمُومِ",
+   "ml": "അത്യുഷ്ണമുള്ള",
+   "en": "that has extreme heat"
+  },
+  {
+   "verse": 28,
+   "ar": "وَإِذۡ قَالَ",
+   "ml": "പറഞ്ഞ സന്ദർഭം",
+   "en": "the occasion when said"
+  },
+  {
+   "verse": 28,
+   "ar": "رَبُّكَ",
+   "ml": "നിന്റെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 28,
+   "ar": "لِلۡمَلَـٰٓئِكَةِ",
+   "ml": "മലക്കുകളോട്",
+   "en": "to the angels"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنِّي",
+   "ml": "നിശ്ചയമായും ഞാൻ",
+   "en": "surely I"
+  },
+  {
+   "verse": 28,
+   "ar": "خَٰلِقُۢ",
+   "ml": "സൃഷ്ടിക്കുന്നവനാണ്",
+   "en": "am one who creates"
+  },
+  {
+   "verse": 28,
+   "ar": "بَشَرٗا",
+   "ml": "ഒരു മനുഷ്യനെ",
+   "en": "a man"
+  },
+  {
+   "verse": 28,
+   "ar": "مِّن صَلۡصَٰلٖ",
+   "ml": "ചിലപ്പുണ്ടാകുന്നതിനാൽ",
+   "en": "with that in which a clink comes about"
+  },
+  {
+   "verse": 28,
+   "ar": "مِّنۡ حَمَإٖ",
+   "ml": "കളി (ചെളി) മണ്ണിൽ നിന്നും",
+   "en": "from clay (mud) earth"
+  },
+  {
+   "verse": 28,
+   "ar": "مَّسۡنُونٖ",
+   "ml": "പാകപ്പെടുത്തപ്പെട്ട (പശിമപിടിച്ചു) നാറ്റം വന്ന",
+   "en": "that has been prepared (having become sticky) that has come to stink"
+  },
+  {
+   "verse": 29,
+   "ar": "فَإِذَا سَوَّيۡتُهُۥ",
+   "ml": "അങ്ങനെ അവനെ ഞാൻ ശരിപ്പെടുത്തിയാൽ",
+   "en": "so when I have set him right"
+  },
+  {
+   "verse": 29,
+   "ar": "وَنَفَخۡتُ",
+   "ml": "ഞാൻ ഊതുകയും",
+   "en": "and I have breathed"
+  },
+  {
+   "verse": 29,
+   "ar": "فِيهِ",
+   "ml": "അവനിൽ",
+   "en": "into him"
+  },
+  {
+   "verse": 29,
+   "ar": "مِن رُّوحِي",
+   "ml": "എന്റെ ആത്മാവിൽ നിന്ന്",
+   "en": "from My spirit"
+  },
+  {
+   "verse": 29,
+   "ar": "فَقَعُواْ",
+   "ml": "അപ്പോൾ നിങ്ങൾ വീഴുവീൻ",
+   "en": "then you fall down"
+  },
+  {
+   "verse": 29,
+   "ar": "لَهُۥ",
+   "ml": "അവന്",
+   "en": "to him"
+  },
+  {
+   "verse": 29,
+   "ar": "سَٰجِدِينَ",
+   "ml": "‘സൂജൂദ്’ ചെയ്യുന്നവരായി",
+   "en": "as ones doing ‘sujud’"
+  },
+  {
+   "verse": 30,
+   "ar": "فَسَجَدَ",
+   "ml": "എന്നിട്ട് അപ്പോൾ ‘സുജൂദ്’ ചെയ്തു",
+   "en": "then thereupon did ‘sujud’"
+  },
+  {
+   "verse": 30,
+   "ar": "ٱلۡمَلَـٰٓئِكَةُ",
+   "ml": "മലക്കുകൾ",
+   "en": "the angels"
+  },
+  {
+   "verse": 30,
+   "ar": "كُلُّهُمۡ",
+   "ml": "അവരെല്ലാം",
+   "en": "they all"
+  },
+  {
+   "verse": 30,
+   "ar": "أَجۡمَعُونَ",
+   "ml": "മുഴുവൻ",
+   "en": "in full"
+  },
+  {
+   "verse": 31,
+   "ar": "إِلَّآ إِبۡلِيسَ",
+   "ml": "ഇബ്ലീസ് ഒഴികെ",
+   "en": "except Iblis"
+  },
+  {
+   "verse": 31,
+   "ar": "أَبَىٰٓ",
+   "ml": "അവൻ വിസമ്മതിച്ചു, വിലക്കി, സമ്മതിക്കാതിരുന്നു",
+   "en": "he refused, declined, did not consent"
+  },
+  {
+   "verse": 31,
+   "ar": "أَن يَكُونَ",
+   "ml": "അവനായിരിക്കുവാൻ",
+   "en": "for him to be"
+  },
+  {
+   "verse": 31,
+   "ar": "مَعَ ٱلسَّـٰجِدِينَ",
+   "ml": "സുജൂദ് ചെയ്യുന്നവരുടെ ഒപ്പം (കൂടെ)",
+   "en": "along with (together with) those who do sujud"
+  },
+  {
+   "verse": 32,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 32,
+   "ar": "يَـٰٓإِبۡلِيسُ",
+   "ml": "ഇബ്ലീസേ",
+   "en": "O Iblis"
+  },
+  {
+   "verse": 32,
+   "ar": "مَا لَكَ",
+   "ml": "നിനക്കെന്താണ്",
+   "en": "what is with you"
+  },
+  {
+   "verse": 32,
+   "ar": "أَلَّا تَكُونَ",
+   "ml": "നീ ആകാതിരിക്കുവാൻ",
+   "en": "for your not being"
+  },
+  {
+   "verse": 32,
+   "ar": "مَعَ ٱلسَّـٰجِدِينَ",
+   "ml": "സുജൂദ് ചെയ്യുന്നവരോടൊപ്പം",
+   "en": "with those who do sujud"
+  },
+  {
+   "verse": 33,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 33,
+   "ar": "لَمۡ أَكُن",
+   "ml": "ഞാൻ ആയിട്ടില്ല, ഞാൻ ഇല്ല, ആകാവതല്ല",
+   "en": "I am not one, I will not, it is not for me"
+  },
+  {
+   "verse": 33,
+   "ar": "لِّأَسۡجُدَ",
+   "ml": "ഞാൻ ‘സുജൂദ്’ ചെയ്യാൻ",
+   "en": "for me to do ‘sujud’"
+  },
+  {
+   "verse": 33,
+   "ar": "لِبَشَرٍ",
+   "ml": "ഒരു മനുഷ്യന്",
+   "en": "to a man"
+  },
+  {
+   "verse": 33,
+   "ar": "خَلَقۡتَهُۥ",
+   "ml": "നീ അവനെ സൃഷ്ടിച്ചു",
+   "en": "You created him"
+  },
+  {
+   "verse": 33,
+   "ar": "مِن صَلۡصَٰلٖ",
+   "ml": "ചിലപ്പുണ്ടാക്കുന്നതിനാൽ",
+   "en": "with that which makes a clink"
+  },
+  {
+   "verse": 33,
+   "ar": "مِّنۡ حَمَإٖ",
+   "ml": "കളിമണ്ണിൽ നിന്ന്",
+   "en": "from clay"
+  },
+  {
+   "verse": 33,
+   "ar": "مَّسۡنُونٖ",
+   "ml": "പാകപ്പെടുത്തപ്പെട്ട, രൂപപ്പെടുത്തപ്പെട്ട",
+   "en": "that has been prepared, that has been shaped"
+  },
+  {
+   "verse": 34,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 34,
+   "ar": "فَٱخۡرُجۡ",
+   "ml": "എന്നാൽ നീ പുറത്ത്പോകുക",
+   "en": "then go out"
+  },
+  {
+   "verse": 34,
+   "ar": "مِنۡهَا",
+   "ml": "ഇതിൽ (ഇവിടെ) നിന്ന്",
+   "en": "from this (from here)"
+  },
+  {
+   "verse": 34,
+   "ar": "فَإِنَّكَ",
+   "ml": "കാരണം നിശ്ചയമായും നീ",
+   "en": "because surely you"
+  },
+  {
+   "verse": 34,
+   "ar": "رَجِيمٞ",
+   "ml": "ആട്ടപ്പെട്ടവനാണ്",
+   "en": "are one driven away"
+  },
+  {
+   "verse": 35,
+   "ar": "وَإِنَّ عَلَيۡكَ",
+   "ml": "നിശ്ചയമായും നിന്റെ മേൽ ഉണ്ട് താനും",
+   "en": "surely upon you there is, moreover"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱللَّعۡنَةَ",
+   "ml": "ശാപം",
+   "en": "the curse"
+  },
+  {
+   "verse": 35,
+   "ar": "إِلَىٰ يَوۡمِ",
+   "ml": "ദിവസം വരെ",
+   "en": "until the day"
+  },
+  {
+   "verse": 35,
+   "ar": "ٱلدِّينِ",
+   "ml": "പ്രതിഫല നടപടിയുടെ",
+   "en": "of the proceedings of recompense"
+  },
+  {
+   "verse": 36,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 36,
+   "ar": "رَبِّ",
+   "ml": "എന്റെ റബ്ബേ",
+   "en": "my Rabb"
+  },
+  {
+   "verse": 36,
+   "ar": "فَأَنظِرۡنِيٓ",
+   "ml": "എന്നാൽ നീ എന്നെ ഒഴിവാക്കി ( താമസം ചെയ്ത് - നീട്ടിവെച്ച് ) തരണേ",
+   "en": "then grant me respite ( delaying - putting off )"
+  },
+  {
+   "verse": 36,
+   "ar": "إِلَىٰ يَوۡمِ",
+   "ml": "ദിവസം വരെ",
+   "en": "until the day"
+  },
+  {
+   "verse": 36,
+   "ar": "يُبۡعَثُونَ",
+   "ml": "അവർ എഴുന്നേൽപ്പിക്കപ്പെടുന്ന",
+   "en": "on which they are raised up"
+  },
+  {
+   "verse": 37,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 37,
+   "ar": "فَإِنَّكَ",
+   "ml": "എന്നാൽ നിശ്ചയമായും നീ",
+   "en": "then surely you"
+  },
+  {
+   "verse": 37,
+   "ar": "مِنَ ٱلۡمُنظَرِينَ",
+   "ml": "ഒഴിവാക്ക (നീക്കിവെക്ക-താമസം നൽക)പ്പെട്ട വരിൽപെട്ട (വൻ)",
+   "en": "(are one) of those granted respite (put aside-granted delay)"
+  },
+  {
+   "verse": 38,
+   "ar": "إِلَىٰ يَوۡمِ",
+   "ml": "ദിവസം വരെ",
+   "en": "until the day"
+  },
+  {
+   "verse": 38,
+   "ar": "ٱلۡوَقۡتِ",
+   "ml": "(ആ) സമയത്തിന്റെ",
+   "en": "of (that) time"
+  },
+  {
+   "verse": 38,
+   "ar": "ٱلۡمَعۡلُومِ",
+   "ml": "അറിയപ്പെട്ടതായ ( നിശ്ചിത)",
+   "en": "known ( fixed)"
+  },
+  {
+   "verse": 39,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 39,
+   "ar": "رَبِّ",
+   "ml": "എന്റെ റബ്ബേ",
+   "en": "my Rabb"
+  },
+  {
+   "verse": 39,
+   "ar": "بِمَآ أَغۡوَيۡتَنِي",
+   "ml": "നീ എന്നെ വഴിപിഴവിലാക്കിയതുകൊണ്ട്",
+   "en": "because You have put me into error"
+  },
+  {
+   "verse": 39,
+   "ar": "لَأُزَيِّنَنَّ",
+   "ml": "ഞാൻ ഭംഗിയാക്കി കൊടുക്കുക തന്നെ ചെയ്യും",
+   "en": "I will indeed make beautiful"
+  },
+  {
+   "verse": 39,
+   "ar": "لَهُمۡ",
+   "ml": "അവർക്ക്",
+   "en": "to them"
+  },
+  {
+   "verse": 39,
+   "ar": "فِي ٱلۡأَرۡضِ",
+   "ml": "ഭൂമിയിൽ",
+   "en": "on the earth"
+  },
+  {
+   "verse": 39,
+   "ar": "وَلَأُغۡوِيَنَّهُمۡ",
+   "ml": "ഞാനവരെ വഴിപിഴപ്പിക്കുകയും തന്നെ ചെയ്യും",
+   "en": "and I will indeed lead them astray"
+  },
+  {
+   "verse": 39,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "മുഴുവനും",
+   "en": "all"
+  },
+  {
+   "verse": 40,
+   "ar": "إِلَّا عِبَادَكَ",
+   "ml": "നിന്റെ അടിയാന്മാരെ ഒഴികെ",
+   "en": "except Your servants"
+  },
+  {
+   "verse": 40,
+   "ar": "مِنۡهُمُ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 40,
+   "ar": "ٱلۡمُخۡلَصِينَ",
+   "ml": "നിഷ്കളങ്കരാക്കപ്പെട്ട (തനി ശുദ്ധരാക്കപ്പെട്ട)",
+   "en": "who have been made sincere (who have been made wholly pure)"
+  },
+  {
+   "verse": 41,
+   "ar": "قَالَ",
+   "ml": "അവൻ പറഞ്ഞു",
+   "en": "He said"
+  },
+  {
+   "verse": 41,
+   "ar": "هَٰذَا",
+   "ml": "ഇത്",
+   "en": "this"
+  },
+  {
+   "verse": 41,
+   "ar": "صِرَٰطٌ",
+   "ml": "ഒരു പാത ( മാർഗം) ആകുന്നു",
+   "en": "is a path ( a way)"
+  },
+  {
+   "verse": 41,
+   "ar": "عَلَيَّ",
+   "ml": "എന്റെ മേൽ (ബാധ്യസ്ഥമായ)",
+   "en": "(incumbent) upon Me"
+  },
+  {
+   "verse": 41,
+   "ar": "مُسۡتَقِيمٌ",
+   "ml": "നേരെയുള്ള, ചൊവ്വായ",
+   "en": "that is straight, upright"
+  },
+  {
+   "verse": 42,
+   "ar": "إِنَّ عِبَادِي",
+   "ml": "നിശ്ചയമായും എന്റെ അടിയാൻമാർ",
+   "en": "surely My servants"
+  },
+  {
+   "verse": 42,
+   "ar": "لَيۡسَ لَكَ",
+   "ml": "നിനക്ക് ഇല്ല",
+   "en": "you have not"
+  },
+  {
+   "verse": 42,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "over them"
+  },
+  {
+   "verse": 42,
+   "ar": "سُلۡطَٰنٌ",
+   "ml": "ഒരു അധികാര ശക്തിയും",
+   "en": "any power of authority"
+  },
+  {
+   "verse": 42,
+   "ar": "إِلَّا مَنِ ٱتَّبَعَكَ",
+   "ml": "നിന്നെ പിൻപറ്റിയവരൊഴികെ",
+   "en": "except those who followed you"
+  },
+  {
+   "verse": 42,
+   "ar": "مِنَ ٱلۡغَاوِينَ",
+   "ml": "വഴികെട്ടവരാകുന്ന, വഴി പിഴച്ചവരിൽ നിന്ന്",
+   "en": "who are ones gone astray, from among those who have strayed"
+  },
+  {
+   "verse": 43,
+   "ar": "وَإِنَّ جَهَنَّمَ",
+   "ml": "നിശ്ചയമായും ജഹന്നം",
+   "en": "surely Jahannam"
+  },
+  {
+   "verse": 43,
+   "ar": "لَمَوۡعِدُهُمۡ",
+   "ml": "അവരുടെ വാഗ്ദത്തസ്ഥാനം തന്നെ",
+   "en": "is indeed their promised place"
+  },
+  {
+   "verse": 43,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "മുഴുവനും",
+   "en": "all"
+  },
+  {
+   "verse": 44,
+   "ar": "لَهَا",
+   "ml": "അതിനുണ്ട്",
+   "en": "it has"
+  },
+  {
+   "verse": 44,
+   "ar": "سَبۡعَةُ",
+   "ml": "ഏഴ്",
+   "en": "seven"
+  },
+  {
+   "verse": 44,
+   "ar": "أَبۡوَٰبٖ",
+   "ml": "വാതിലുകൾ, കവാടങ്ങൾ",
+   "en": "doors, gateways"
+  },
+  {
+   "verse": 44,
+   "ar": "لِّكُلِّ بَابٖ",
+   "ml": "എല്ലാ വാതിലിനുമുണ്ടായിരിക്കും",
+   "en": "for every door there will be"
+  },
+  {
+   "verse": 44,
+   "ar": "مِّنۡهُمۡ",
+   "ml": "അവരിൽ നിന്ന്",
+   "en": "from among them"
+  },
+  {
+   "verse": 44,
+   "ar": "جُزۡءٞ",
+   "ml": "ഒരു ( ഓരോ ) ഭാഗം",
+   "en": "a ( each ) portion"
+  },
+  {
+   "verse": 44,
+   "ar": "مَّقۡسُومٌ",
+   "ml": "വിഹിതം (ഓഹരി) ചെയ്യപ്പെട്ട",
+   "en": "that has been allotted (apportioned)"
+  },
+  {
+   "verse": 45,
+   "ar": "إِنَّ ٱلۡمُتَّقِينَ",
+   "ml": "നിശ്ചയമായും സൂക്ഷ്മത പാലിച്ചവർ, ഭയഭക്തന്മാർ",
+   "en": "surely those who have observed caution, the God-fearing"
+  },
+  {
+   "verse": 45,
+   "ar": "فِي جَنَّـٰتٖ",
+   "ml": "തോപ്പുകളിലായിരിക്കും, സ്വർഗങ്ങളിലാണ്",
+   "en": "will be in gardens, are in Paradises"
+  },
+  {
+   "verse": 45,
+   "ar": "وَعُيُونٍ",
+   "ml": "നീരുറവു (അരുവി)കളിലും",
+   "en": "and in spring (stream)s"
+  },
+  {
+   "verse": 46,
+   "ar": "ٱدۡخُلُوهَا",
+   "ml": "അതിൽ നിങ്ങൾ പ്രവേശിക്കുവിൻ",
+   "en": "you enter into it"
+  },
+  {
+   "verse": 46,
+   "ar": "بِسَلَٰمٍ",
+   "ml": "ശാന്തിയോടെ",
+   "en": "with tranquillity"
+  },
+  {
+   "verse": 46,
+   "ar": "ءَامِنِينَ",
+   "ml": "നിർഭയരായി",
+   "en": "being without fear"
+  },
+  {
+   "verse": 47,
+   "ar": "وَنَزَعۡنَا",
+   "ml": "നാം നീക്കുകയും ചെയ്യും",
+   "en": "and We will remove"
+  },
+  {
+   "verse": 47,
+   "ar": "مَا فِي صُدُورِهِم",
+   "ml": "അവരുടെ നെഞ്ചു (ഹൃദയം) കളിലുള്ളത്",
+   "en": "what is in their chest (heart)s"
+  },
+  {
+   "verse": 47,
+   "ar": "مِّنۡ غِلٍّ",
+   "ml": "വിദ്വേഷത്തിൽ (പകയിൽ) നിന്നും,വല്ല പോരും, കെട്ടിക്കുടുക്കും",
+   "en": "of hatred (of malice),any quarrel, and entanglement"
+  },
+  {
+   "verse": 47,
+   "ar": "إِخۡوَٰنًا",
+   "ml": "സഹോദരങ്ങളായിട്ട്",
+   "en": "as brothers"
+  },
+  {
+   "verse": 47,
+   "ar": "عَلَىٰ سُرُرٖ",
+   "ml": "കട്ടിലുകളിൻമേൽ",
+   "en": "on couches"
+  },
+  {
+   "verse": 47,
+   "ar": "مُّتَقَٰبِلِينَ",
+   "ml": "പരസ്പരം അഭിമുഖരായ നിലയിൽ",
+   "en": "in the state of facing one another mutually"
+  },
+  {
+   "verse": 48,
+   "ar": "لَا يَمَسُّهُمۡ",
+   "ml": "അവരെ സ്പർശിക്ക(ബാധിക്കുക)യില്ല",
+   "en": "will not touch (affect) them"
+  },
+  {
+   "verse": 48,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 48,
+   "ar": "نَصَبٞ",
+   "ml": "ക്ഷീണം, പ്രയാസം, ബുദ്ധിമുട്ട്",
+   "en": "weariness, hardship, difficulty"
+  },
+  {
+   "verse": 48,
+   "ar": "وَمَا هُم",
+   "ml": "അവരല്ലതാനും",
+   "en": "nor are they"
+  },
+  {
+   "verse": 48,
+   "ar": "مِّنۡهَا",
+   "ml": "അതിൽ നിന്ന്",
+   "en": "from it"
+  },
+  {
+   "verse": 48,
+   "ar": "بِمُخۡرَجِينَ",
+   "ml": "പുറത്താക്കപ്പെടുന്നവർ",
+   "en": "ones who are expelled"
+  },
+  {
+   "verse": 49,
+   "ar": "نَبِّئۡ",
+   "ml": "നീ വിവരമറിയിക്കുക",
+   "en": "give information"
+  },
+  {
+   "verse": 49,
+   "ar": "عِبَادِيٓ",
+   "ml": "എന്റ അടിയാന്മാർക്ക്",
+   "en": "to My servants"
+  },
+  {
+   "verse": 49,
+   "ar": "أَنِّيٓ أَنَا",
+   "ml": "ഞാൻ തന്നെയാണ്",
+   "en": "that it is I indeed"
+  },
+  {
+   "verse": 49,
+   "ar": "ٱلۡغَفُورُ",
+   "ml": "വളരെ പൊറുക്കുന്നവൻ",
+   "en": "the One who forgives much"
+  },
+  {
+   "verse": 49,
+   "ar": "ٱلرَّحِيمُ",
+   "ml": "കരുണാനിധിയായ",
+   "en": "Ever-Merciful"
+  },
+  {
+   "verse": 50,
+   "ar": "وَأَنَّ عَذَابِي",
+   "ml": "എന്റെ ശിക്ഷയെന്നും",
+   "en": "and that My punishment"
+  },
+  {
+   "verse": 50,
+   "ar": "هُوَ ٱلۡعَذَابُ",
+   "ml": "അതാണ് ശിക്ഷ",
+   "en": "that is the punishment"
+  },
+  {
+   "verse": 50,
+   "ar": "ٱلۡأَلِيمُ",
+   "ml": "വേദനയേറിയ.",
+   "en": "painful."
+  },
+  {
+   "verse": 51,
+   "ar": "وَنَبِّئۡهُمۡ",
+   "ml": "അവർക്ക് വിവരമറിയിക്കുക",
+   "en": "give them information"
+  },
+  {
+   "verse": 51,
+   "ar": "عَن ضَيۡفِ",
+   "ml": "അതിഥികളെപ്പറ്റി",
+   "en": "about the guests"
+  },
+  {
+   "verse": 51,
+   "ar": "إِبۡرَٰهِيمَ",
+   "ml": "ഇബ്റാഹീമിന്റെ",
+   "en": "of Ibrahim"
+  },
+  {
+   "verse": 52,
+   "ar": "إِذۡ دَخَلُواْ",
+   "ml": "അവർകടന്നു വന്ന ( പ്രവേശിച്ച)പ്പോൾ",
+   "en": "when they came in ( entered)"
+  },
+  {
+   "verse": 52,
+   "ar": "عَلَيۡهِ",
+   "ml": "അദ്ദേഹത്തിന്റെ അടുക്കൽ",
+   "en": "to him"
+  },
+  {
+   "verse": 52,
+   "ar": "فَقَالُواْ",
+   "ml": "എന്നിട്ടവർ പറഞ്ഞു",
+   "en": "then they said"
+  },
+  {
+   "verse": 52,
+   "ar": "سَلَٰمٗا",
+   "ml": "സലാം എന്ന്",
+   "en": "salam"
+  },
+  {
+   "verse": 52,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 52,
+   "ar": "إِنَّا مِنكُمۡ",
+   "ml": "ഞങ്ങൾ നിങ്ങളെക്കുറിച്ച്",
+   "en": "we about you"
+  },
+  {
+   "verse": 52,
+   "ar": "وَجِلُونَ",
+   "ml": "ഭയമുള്ളവരാണ്",
+   "en": "are ones who have fear"
+  },
+  {
+   "verse": 53,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 53,
+   "ar": "لَا تَوۡجَلۡ",
+   "ml": "ഭയപ്പെടേണ്ടാ",
+   "en": "do not fear"
+  },
+  {
+   "verse": 53,
+   "ar": "إِنَّا نُبَشِّرُكَ",
+   "ml": "ഞങ്ങൾ താങ്കൾക്ക് സന്തോഷമറിയിക്കുന്നു",
+   "en": "we give you good news"
+  },
+  {
+   "verse": 53,
+   "ar": "بِغُلَٰمٍ",
+   "ml": "ഒരു ബാലനെ ( ആൺകുട്ടിയെ)പ്പറ്റി",
+   "en": "about a boy ( a male child)"
+  },
+  {
+   "verse": 53,
+   "ar": "عَلِيمٖ",
+   "ml": "ജ്ഞാനിയായ",
+   "en": "who is knowing"
+  },
+  {
+   "verse": 54,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 54,
+   "ar": "أَبَشَّرۡتُمُونِي",
+   "ml": "നിങ്ങളെനിക്ക് സന്തോഷമറിയിക്കുകയോ",
+   "en": "do you give me good news"
+  },
+  {
+   "verse": 54,
+   "ar": "عَلَىٰٓ أَن مَّسَّنِيَ",
+   "ml": "എന്നെ സ്പർശിച്ച(ബാധിച്ച)തോടെ",
+   "en": "when has touched (afflicted) me"
+  },
+  {
+   "verse": 54,
+   "ar": "ٱلۡكِبَرُ",
+   "ml": "വാർദ്ധക്യം",
+   "en": "old age"
+  },
+  {
+   "verse": 54,
+   "ar": "فَبِمَ",
+   "ml": "എനി എന്തിനെപ്പറ്റി",
+   "en": "now about what"
+  },
+  {
+   "verse": 54,
+   "ar": "تُبَشِّرُونَ",
+   "ml": "നിങ്ങൾ സന്തോഷമറിയിക്കുന്നു",
+   "en": "do you give good news"
+  },
+  {
+   "verse": 55,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 55,
+   "ar": "بَشَّرۡنَٰكَ",
+   "ml": "ഞങ്ങൾ താങ്കൾക്ക് സന്തോഷമറിയിച്ചിരിക്കുന്നു",
+   "en": "we have given you good news"
+  },
+  {
+   "verse": 55,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥം കൊണ്ട്",
+   "en": "with what is real"
+  },
+  {
+   "verse": 55,
+   "ar": "فَلَا تَكُن",
+   "ml": "ആകയാൽ താങ്കളായിരിക്കരുത്",
+   "en": "therefore do not be"
+  },
+  {
+   "verse": 55,
+   "ar": "مِّنَ ٱلۡقَٰنِطِينَ",
+   "ml": "ആശ മുറിഞ്ഞവരിൽ, നിരാശരിൽപ്പെട്ട (വൻ)",
+   "en": "(one) among those who have lost hope, among the despairing"
+  },
+  {
+   "verse": 56,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 56,
+   "ar": "وَمَن يَقۡنَطُ",
+   "ml": "ആർ ആശ മുറിയും",
+   "en": "who will lose hope"
+  },
+  {
+   "verse": 56,
+   "ar": "مِن رَّحۡمَةِ",
+   "ml": "കാരുണ്യത്തെപ്പറ്റി",
+   "en": "about the mercy"
+  },
+  {
+   "verse": 56,
+   "ar": "رَبِّهِۦٓ",
+   "ml": "തന്റെ റബ്ബിന്റെ",
+   "en": "of his Rabb"
+  },
+  {
+   "verse": 56,
+   "ar": "إِلَّا ٱلضَّآلُّونَ",
+   "ml": "വഴിപിഴച്ചവരല്ലാതെ",
+   "en": "other than those who have gone astray"
+  },
+  {
+   "verse": 57,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 57,
+   "ar": "فَمَا",
+   "ml": "എന്നാൽ (എനി) എന്താണ്",
+   "en": "then (now) what is"
+  },
+  {
+   "verse": 57,
+   "ar": "خَطۡبُكُمۡ",
+   "ml": "നിങ്ങളുടെ (പ്രധാന)വിഷയം, കാര്യം",
+   "en": "your (main) matter, affair"
+  },
+  {
+   "verse": 57,
+   "ar": "أَيُّهَا ٱلۡمُرۡسَلُونَ",
+   "ml": "ഹേ അയക്കപ്പെട്ടവരേ (ദൂതൻമാരേ)?",
+   "en": "O you who have been sent (messengers)?"
+  },
+  {
+   "verse": 58,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 58,
+   "ar": "إِنَّآ أُرۡسِلۡنَآ",
+   "ml": "ഞങ്ങൾ അയക്കപ്പെട്ടിരിക്കുന്നു",
+   "en": "we have been sent"
+  },
+  {
+   "verse": 58,
+   "ar": "إِلَىٰ قَوۡمٖ",
+   "ml": "ഒരു ജനതയിലേക്ക്",
+   "en": "to a people"
+  },
+  {
+   "verse": 58,
+   "ar": "مُّجۡرِمِينَ",
+   "ml": "കുറ്റവാളികളായ",
+   "en": "who are criminals"
+  },
+  {
+   "verse": 59,
+   "ar": "إِلَّآ ءَالَ",
+   "ml": "കുടുംബം (ആൾക്കാർ) ഒഴികെ",
+   "en": "except the family (the people)"
+  },
+  {
+   "verse": 59,
+   "ar": "لُوطٍ",
+   "ml": "ലൂത്വിന്റെ",
+   "en": "of Lut"
+  },
+  {
+   "verse": 59,
+   "ar": "إِنَّا لَمُنَجُّوهُمۡ",
+   "ml": "നിശ്ചയമായും ഞങ്ങൾ അവരെ രക്ഷിക്കുന്നവരാണ്",
+   "en": "surely we are ones who save them"
+  },
+  {
+   "verse": 59,
+   "ar": "أَجۡمَعِينَ",
+   "ml": "മുഴുവൻ, എല്ലാം",
+   "en": "entirely, all"
+  },
+  {
+   "verse": 60,
+   "ar": "إِلَّا ٱمۡرَأَتَهُۥ",
+   "ml": "അദ്ദേഹത്തിന്റെ സ്ത്രീ (ഭാര്യ)ഒഴികെ",
+   "en": "except his woman (wife)"
+  },
+  {
+   "verse": 60,
+   "ar": "قَدَّرۡنَآ",
+   "ml": "ഞങ്ങൾ കണക്കാക്കിയിരിക്കുന്നു",
+   "en": "we have reckoned"
+  },
+  {
+   "verse": 60,
+   "ar": "إِنَّهَا",
+   "ml": "നിശ്ചയമായും അവൾ",
+   "en": "that surely she"
+  },
+  {
+   "verse": 60,
+   "ar": "لَمِنَ ٱلۡغَٰبِرِينَ",
+   "ml": "(ശിക്ഷയിൽ) ശേഷിക്കുന്നവരിൽപ്പെട്ട (വൾ) എന്ന്",
+   "en": "is (one) of those who remain (in the punishment)"
+  },
+  {
+   "verse": 61,
+   "ar": "فَلَمَّا جَآءَ",
+   "ml": "അങ്ങനെ (എന്നിട്ട്) വന്നപ്പോൾ",
+   "en": "so (then) when came"
+  },
+  {
+   "verse": 61,
+   "ar": "ءَالَ لُوطٍ",
+   "ml": "ലൂത്വിന്റെ കുടുംബത്തിൽ, ആൾക്കാരിൽ",
+   "en": "to the family of Lut, to the people"
+  },
+  {
+   "verse": 61,
+   "ar": "ٱلۡمُرۡسَلُونَ",
+   "ml": "ദൂതന്മാർ",
+   "en": "the messengers"
+  },
+  {
+   "verse": 62,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 62,
+   "ar": "إِنَّكُمۡ قَوۡمٞ",
+   "ml": "നിങ്ങൾ ഒരു ജനമാണ്",
+   "en": "you are a people"
+  },
+  {
+   "verse": 62,
+   "ar": "مُّنكَرُونَ",
+   "ml": "അറിയപ്പെടാത്ത(അപരിചിതമായ)",
+   "en": "not known(strange)"
+  },
+  {
+   "verse": 63,
+   "ar": "قَالُواْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 63,
+   "ar": "بَلۡ جِئۡنَٰكَ",
+   "ml": "പക്ഷേ (എങ്കിലും) ഞങ്ങൾ താങ്കളുടെ അടുക്കൽ വന്നിരിക്കുന്നു",
+   "en": "but (nevertheless) we have come to you"
+  },
+  {
+   "verse": 63,
+   "ar": "بِمَا",
+   "ml": "യാതൊന്നും കൊണ്ട്",
+   "en": "with that which"
+  },
+  {
+   "verse": 63,
+   "ar": "كَانُواْ",
+   "ml": "അവരായിരിക്കുന്നു",
+   "en": "they have been"
+  },
+  {
+   "verse": 63,
+   "ar": "فِيهِ",
+   "ml": "അതിൽ, അതിനെപ്പറ്റി",
+   "en": "in it, about it"
+  },
+  {
+   "verse": 63,
+   "ar": "يَمۡتَرُونَ",
+   "ml": "സന്ദേഹപ്പെട്ടു (സംശയപ്പെട്ടു)കൊണ്ടിരിക്കുക",
+   "en": "keeping doubting (keeping suspecting)"
+  },
+  {
+   "verse": 64,
+   "ar": "وَأَتَيۡنَٰكَ",
+   "ml": "ഞങ്ങൾ താങ്കളുടെ അടുക്കൽ വരുകയും ചെയ്തിരിക്കുന്നു",
+   "en": "and we have come to you"
+  },
+  {
+   "verse": 64,
+   "ar": "بِٱلۡحَقِّ",
+   "ml": "യഥാർത്ഥവും കൊണ്ട്",
+   "en": "with what is real"
+  },
+  {
+   "verse": 64,
+   "ar": "وَإِنَّا",
+   "ml": "ഞങ്ങൾ",
+   "en": "we"
+  },
+  {
+   "verse": 64,
+   "ar": "لَصَٰدِقُونَ",
+   "ml": "സത്യം പറയുന്നവർ തന്നെ",
+   "en": "are indeed ones who speak the truth"
+  },
+  {
+   "verse": 65,
+   "ar": "فَأَسۡرِ",
+   "ml": "താങ്കൾ അതിനാൽ(രാവ്) യാത്ര ചെയ്യുക",
+   "en": "you therefore travel(by night)"
+  },
+  {
+   "verse": 65,
+   "ar": "بِأَهۡلِكَ",
+   "ml": "താങ്കളുടെ ആൾക്കാരെ (കുടുംബത്തെ)യും കൊണ്ട്",
+   "en": "with your people (family)"
+  },
+  {
+   "verse": 65,
+   "ar": "بِقِطۡعٖ",
+   "ml": "ഒരു അംശത്തിൽ",
+   "en": "in a portion"
+  },
+  {
+   "verse": 65,
+   "ar": "مِّنَ ٱلَّيۡلِ",
+   "ml": "രാത്രിയിൽ നിന്ന്",
+   "en": "of the night"
+  },
+  {
+   "verse": 65,
+   "ar": "وَٱتَّبِعۡ",
+   "ml": "താങ്കൾ പിന്തുടരുകയും ചെയ്യുക",
+   "en": "and you follow"
+  },
+  {
+   "verse": 65,
+   "ar": "أَدۡبَٰرَهُمۡ",
+   "ml": "അവരുടെ പിൻഭാഗങ്ങളിൽ (പിന്നാലെ)",
+   "en": "at their backs (behind them)"
+  },
+  {
+   "verse": 65,
+   "ar": "وَلَا يَلۡتَفِتۡ",
+   "ml": "തിരിഞ്ഞുനോക്കുകയും ചെയ്യരുത്",
+   "en": "and let not look back"
+  },
+  {
+   "verse": 65,
+   "ar": "مِنكُمۡ",
+   "ml": "നിങ്ങളിൽ നിന്ന്",
+   "en": "from among you"
+  },
+  {
+   "verse": 65,
+   "ar": "أَحَدٞ",
+   "ml": "ഒരാളും",
+   "en": "anyone"
+  },
+  {
+   "verse": 65,
+   "ar": "وَٱمۡضُواْ",
+   "ml": "നിങ്ങൾ നടന്നു പോകുകയും ചെയ്യുവീൻ",
+   "en": "and you walk on"
+  },
+  {
+   "verse": 65,
+   "ar": "حَيۡثُ تُؤۡمَرُونَ",
+   "ml": "നിങ്ങൾ കൽപിക്കപ്പെടുന്നേടത്തേക്ക്",
+   "en": "to where you are commanded"
+  },
+  {
+   "verse": 66,
+   "ar": "وَقَضَيۡنَآ",
+   "ml": "നാം വിധിച്ചു ( തീരുമാനം ചെയ്തു) കൊടുത്തു",
+   "en": "We decreed ( decided) for"
+  },
+  {
+   "verse": 66,
+   "ar": "إِلَيۡهِ",
+   "ml": "അദ്ദേഹത്തിന്",
+   "en": "him"
+  },
+  {
+   "verse": 66,
+   "ar": "ذَٰلِكَ ٱلۡأَمۡرَ",
+   "ml": "ആ കാര്യം",
+   "en": "that matter"
+  },
+  {
+   "verse": 66,
+   "ar": "أَنَّ دَابِرَ",
+   "ml": "പിൻഭാഗം (മൂട്) എന്ന്",
+   "en": "that the hind part (the root)"
+  },
+  {
+   "verse": 66,
+   "ar": "هَـٰٓؤُلَآءِ",
+   "ml": "ഇക്കൂട്ടരുടെ",
+   "en": "of this lot"
+  },
+  {
+   "verse": 66,
+   "ar": "مَقۡطُوعٞ",
+   "ml": "മുറിക്ക(ഛേദിക്ക)പ്പെടുന്നതാണ്(എന്ന്)",
+   "en": "is to be cut (severed)(that)"
+  },
+  {
+   "verse": 66,
+   "ar": "مُّصۡبِحِينَ",
+   "ml": "അവർ പ്രഭാതവേളയിലായിരിക്കെ",
+   "en": "while they are at the time of dawn"
+  },
+  {
+   "verse": 67,
+   "ar": "وَجَآءَ",
+   "ml": "വന്നു",
+   "en": "came"
+  },
+  {
+   "verse": 67,
+   "ar": "أَهۡلُ ٱلۡمَدِينَةِ",
+   "ml": "പട്ടണത്തിലെ ആൾക്കാർ ( പട്ടണവാസികൾ)",
+   "en": "the people of the town ( the town-dwellers)"
+  },
+  {
+   "verse": 67,
+   "ar": "يَسۡتَبۡشِرُونَ",
+   "ml": "അവർ സന്തോഷം പ്രകടിപ്പിച്ചുകൊണ്ട്",
+   "en": "they showing joy"
+  },
+  {
+   "verse": 68,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 68,
+   "ar": "إِنَّ هَـٰٓؤُلَآءِ",
+   "ml": "നിശ്ചയമായും ഇവർ",
+   "en": "surely these"
+  },
+  {
+   "verse": 68,
+   "ar": "ضَيۡفِي",
+   "ml": "എന്റെ അതിഥികളാണ്",
+   "en": "are my guests"
+  },
+  {
+   "verse": 68,
+   "ar": "فَلَا تَفۡضَحُونِ",
+   "ml": "അതിനാൽ എന്നെ നിങ്ങൾ വഷളാക്കരുത്",
+   "en": "therefore do not disgrace me"
+  },
+  {
+   "verse": 69,
+   "ar": "وَٱتَّقُواْ",
+   "ml": "നിങ്ങൾ സൂക്ഷിക്കുകയും ചെയ്‌വീൻ",
+   "en": "and you be wary of"
+  },
+  {
+   "verse": 69,
+   "ar": "ٱللَّهَ",
+   "ml": "അല്ലാഹുവിനെ",
+   "en": "Allah"
+  },
+  {
+   "verse": 69,
+   "ar": "وَلَا تُخۡزُونِ",
+   "ml": "എന്നെ നിങ്ങൾ അപമാനിക്കുകയും അരുത്",
+   "en": "and do not humiliate me"
+  },
+  {
+   "verse": 70,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറഞ്ഞു",
+   "en": "they said"
+  },
+  {
+   "verse": 70,
+   "ar": "أَوَلَمۡ نَنۡهَكَ",
+   "ml": "ഞങ്ങൾ നിന്നോട് വിരോധിച്ചിട്ടുമില്ലേ",
+   "en": "did we not also forbid you"
+  },
+  {
+   "verse": 70,
+   "ar": "عَنِ ٱلۡعَٰلَمِينَ",
+   "ml": "ലോകരെപ്പറ്റി",
+   "en": "about the people of the world"
+  },
+  {
+   "verse": 71,
+   "ar": "قَالَ",
+   "ml": "അദ്ദേഹം പറഞ്ഞു",
+   "en": "he said"
+  },
+  {
+   "verse": 71,
+   "ar": "هَـٰٓؤُلَآءِ",
+   "ml": "ഇവർ (ഇതാ)",
+   "en": "these (here)"
+  },
+  {
+   "verse": 71,
+   "ar": "بَنَاتِيٓ",
+   "ml": "എന്റെ പുത്രിമാരാണ്, എന്റെ പെൺ മക്കൾ",
+   "en": "are my daughters, my female children"
+  },
+  {
+   "verse": 71,
+   "ar": "إِن كُنتُمۡ",
+   "ml": "നിങ്ങളാണെങ്കിൽ",
+   "en": "if you are"
+  },
+  {
+   "verse": 71,
+   "ar": "فَٰعِلِينَ",
+   "ml": "ചെയ്യുന്നവർ",
+   "en": "ones who will do"
+  },
+  {
+   "verse": 72,
+   "ar": "لَعَمۡرُكَ",
+   "ml": "നിന്റെ ആയുഷ്കാലം തന്നെ",
+   "en": "by your lifetime indeed"
+  },
+  {
+   "verse": 72,
+   "ar": "إِنَّهُمۡ",
+   "ml": "നിശ്ചയമായും അവർ",
+   "en": "surely they"
+  },
+  {
+   "verse": 72,
+   "ar": "لَفِي سَكۡرَتِهِمۡ",
+   "ml": "അവരുടെ ലഹരിയിൽ (മത്തിൽ) തന്നെ",
+   "en": "in their intoxication (in their drunkenness) indeed"
+  },
+  {
+   "verse": 72,
+   "ar": "يَعۡمَهُونَ",
+   "ml": "അവർ അലഞ്ഞു നടക്കുന്നു",
+   "en": "they wander about"
+  },
+  {
+   "verse": 73,
+   "ar": "فَأَخَذَتۡهُمُ",
+   "ml": "അപ്പോൾ (എന്നിട്ട്) അവരെ പിടിച്ചു(പിടികൂടി)",
+   "en": "then (thereupon) caught (seized) them"
+  },
+  {
+   "verse": 73,
+   "ar": "ٱلصَّيۡحَةُ",
+   "ml": "ഘോരശബ്ദം",
+   "en": "the terrible sound"
+  },
+  {
+   "verse": 73,
+   "ar": "مُشۡرِقِينَ",
+   "ml": "(അവർ) ഉദയവേളയിലായികൊണ്ട്",
+   "en": "(they) being at the time of sunrise"
+  },
+  {
+   "verse": 74,
+   "ar": "فَجَعَلۡنَا",
+   "ml": "എന്നിട്ട് (അങ്ങനെ) നാം ആക്കി",
+   "en": "then (so) We made"
+  },
+  {
+   "verse": 74,
+   "ar": "عَٰلِيَهَا",
+   "ml": "അതിന്റെ മേൽഭാഗം, ഉപരിഭാഗം",
+   "en": "its top part, upper part"
+  },
+  {
+   "verse": 74,
+   "ar": "سَافِلَهَا",
+   "ml": "അതിന്റെ താഴ്ഭാഗം",
+   "en": "its lower part"
+  },
+  {
+   "verse": 74,
+   "ar": "وَأَمۡطَرۡنَا",
+   "ml": "നാം വർഷിപ്പിക്കുകയും ചെയ്തു",
+   "en": "and We rained"
+  },
+  {
+   "verse": 74,
+   "ar": "عَلَيۡهِمۡ",
+   "ml": "അവരുടെ മേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 74,
+   "ar": "حِجَارَةٗ",
+   "ml": "കല്ല്",
+   "en": "stone"
+  },
+  {
+   "verse": 74,
+   "ar": "مِّن سِجِّيلٍ",
+   "ml": "ചൂളക്കല്ലിൽ നിന്ന്, ഇഷ്ടികയാലുള്ള.",
+   "en": "of kiln-stone, that is of brick."
+  },
+  {
+   "verse": 75,
+   "ar": "إِنَّ فِي ذَٰلِكَ",
+   "ml": "നിശ്ചയമായും അതിലുണ്ട്",
+   "en": "surely in that there are"
+  },
+  {
+   "verse": 75,
+   "ar": "لَأٓيَٰتٖ",
+   "ml": "പല ദൃഷ്ടാന്തങ്ങൾ തന്നെ",
+   "en": "many signs indeed"
+  },
+  {
+   "verse": 75,
+   "ar": "لِّلۡمُتَوَسِّمِينَ",
+   "ml": "ലക്ഷണം ഗ്രഹിക്കുന്നവർക്ക്",
+   "en": "for those who grasp signs"
+  },
+  {
+   "verse": 76,
+   "ar": "وَإِنَّهَا",
+   "ml": "നിശ്ചയമായും അത് (ആകുന്നു താനും)",
+   "en": "surely it (is, moreover)"
+  },
+  {
+   "verse": 76,
+   "ar": "لَبِسَبِيلٖ",
+   "ml": "ഒരു വഴിയിൽ തന്നെയാണ് (താനും)",
+   "en": "is indeed on a way (moreover)"
+  },
+  {
+   "verse": 76,
+   "ar": "مُّقِيمٍ",
+   "ml": "നിലനിൽക്കുന്ന(സ്ഥിരമായി നിലക്കൊള്ളുന്ന).",
+   "en": "that remains(that stays permanently)."
+  },
+  {
+   "verse": 77,
+   "ar": "إِنَّ فِي ذَٰلِكَ",
+   "ml": "നിശ്ചയമായും അതിലുണ്ട്",
+   "en": "surely in that there is"
+  },
+  {
+   "verse": 77,
+   "ar": "لَأٓيَةٗ",
+   "ml": "ഒരു ദൃഷ്ടാന്തം",
+   "en": "a sign"
+  },
+  {
+   "verse": 77,
+   "ar": "لِّلۡمُؤۡمِنِينَ",
+   "ml": "സത്യവിശ്വാസികൾക്ക്.",
+   "en": "for the true believers."
+  },
+  {
+   "verse": 78,
+   "ar": "وَإِن كَانَ",
+   "ml": "നിശ്ചയമായും ആയിരുന്നു",
+   "en": "surely were"
+  },
+  {
+   "verse": 78,
+   "ar": "أَصۡحَٰبُ ٱلۡأَيۡكَةِ",
+   "ml": "മരക്കാവുകാർ, ഐകത്തിന്റെ ആൾക്കാർ",
+   "en": "the people of the grove, the people of Aikah"
+  },
+  {
+   "verse": 78,
+   "ar": "لَظَٰلِمِينَ",
+   "ml": "അക്രമികൾ തന്നെ.",
+   "en": "wrongdoers indeed."
+  },
+  {
+   "verse": 79,
+   "ar": "فَٱنتَقَمۡنَا",
+   "ml": "എന്നിട്ട് നാം ശിക്‌ഷാ നടപടിയെടുത്തു",
+   "en": "then We took punitive action"
+  },
+  {
+   "verse": 79,
+   "ar": "مِنۡهُمۡ",
+   "ml": "അവരോട്",
+   "en": "against them"
+  },
+  {
+   "verse": 79,
+   "ar": "وَإِنَّهُمَا",
+   "ml": "നിശ്ചയമയും അത് രണ്ടും",
+   "en": "surely the two of them"
+  },
+  {
+   "verse": 79,
+   "ar": "لَبِإِمَامٖ",
+   "ml": "ഒരു പിന്തുടരപ്പെടുന്ന (തുറസ്സായ) മാർഗത്തിലാണ്",
+   "en": "are on a route that is followed (open)"
+  },
+  {
+   "verse": 79,
+   "ar": "مُّبِينٖ",
+   "ml": "സ്പഷ്ടമായ.",
+   "en": "clear."
+  }
+ ]
+}
