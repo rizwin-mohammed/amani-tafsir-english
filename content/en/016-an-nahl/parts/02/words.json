@@ -1,0 +1,526 @@
+{
+ "words": [
+  {
+   "verse": 22,
+   "ar": "إِلَٰهُكُمۡ",
+   "ml": "നിങ്ങളുടെ ആരാധ്യൻ, ദൈവം",
+   "en": "your one worthy of worship, god"
+  },
+  {
+   "verse": 22,
+   "ar": "إِلَٰهٞ وَٰحِدٞ",
+   "ml": "ഒരേ ആരാധ്യനാണ്, ഏകദൈവമാകുന്നു",
+   "en": "is a single one worthy of worship, is the one God"
+  },
+  {
+   "verse": 22,
+   "ar": "فَٱلَّذِينَ لَا يُؤۡمِنُونَ",
+   "ml": "എന്നാൽ വിശ്വസിക്കാത്തവർ",
+   "en": "but those who do not believe"
+  },
+  {
+   "verse": 22,
+   "ar": "بِٱلۡأٓخِرَةِ",
+   "ml": "പരലോകത്തിൽ",
+   "en": "in the Hereafter"
+  },
+  {
+   "verse": 22,
+   "ar": "قُلُوبُهُم",
+   "ml": "അവരുടെ ഹൃദയങ്ങൾ",
+   "en": "their hearts"
+  },
+  {
+   "verse": 22,
+   "ar": "مُّنكِرَةٞ",
+   "ml": "നിഷേധിക്കുന്ന (വെറുക്കുന്ന-പ്രതിഷേധിക്കുന്ന)വയാകുന്നു",
+   "en": "are ones that deny (that loathe-that protest)"
+  },
+  {
+   "verse": 22,
+   "ar": "وَهُم",
+   "ml": "അവർ, അവരാകട്ടെ",
+   "en": "they, as for them"
+  },
+  {
+   "verse": 22,
+   "ar": "مُّسۡتَكۡبِرُونَ",
+   "ml": "അഹംഭാവം (വലുപ്പം- ഗർവ്) നടിക്കുന്നവരാണ്",
+   "en": "are ones who put on arrogance (bigness- pride)"
+  },
+  {
+   "verse": 23,
+   "ar": "لَا جَرَمَ",
+   "ml": "നിസ്സംശയം, കുറ്റമല്ല, (സത്യമായും)",
+   "en": "beyond doubt, it is no fault, (truly)"
+  },
+  {
+   "verse": 23,
+   "ar": "أَنَّ ٱللَّهَ",
+   "ml": "അല്ലാഹു (ആകുന്നു) വെന്നുള്ളത്",
+   "en": "that (it is) Allah"
+  },
+  {
+   "verse": 23,
+   "ar": "يَعۡلَمُ",
+   "ml": "അവൻ അറിയുന്നു (വെന്നുള്ളത്)",
+   "en": "He knows (that)"
+  },
+  {
+   "verse": 23,
+   "ar": "مَا يُسِرُّونَ",
+   "ml": "അവർ രഹസ്യമാക്കുന്നത്",
+   "en": "what they keep secret"
+  },
+  {
+   "verse": 23,
+   "ar": "وَمَا يُعۡلِنُونَ",
+   "ml": "അവർ പരസ്യമാക്കുന്നതും",
+   "en": "and what they make public"
+  },
+  {
+   "verse": 23,
+   "ar": "إِنَّهُۥ",
+   "ml": "നിശ്ചയമായും അവൻ",
+   "en": "surely He"
+  },
+  {
+   "verse": 23,
+   "ar": "لَا يُحِبُّ",
+   "ml": "ഇഷ്ടപ്പെടുക (സ്നേഹിക്കുക)യില്ല",
+   "en": "does not like (love)"
+  },
+  {
+   "verse": 23,
+   "ar": "ٱلۡمُسۡتَكۡبِرِينَ",
+   "ml": "അഹംഭാവം നടിക്കുന്നവരെ",
+   "en": "those who put on arrogance"
+  },
+  {
+   "verse": 24,
+   "ar": "وَإِذَا قِيلَ",
+   "ml": "പറയ (ചോദിക്ക) പ്പെട്ടാൽ",
+   "en": "when it is said (asked)"
+  },
+  {
+   "verse": 24,
+   "ar": "لَهُم",
+   "ml": "അവരോട്",
+   "en": "to them"
+  },
+  {
+   "verse": 24,
+   "ar": "مَّاذَآ",
+   "ml": "എന്തൊന്നാണ്",
+   "en": "what is it"
+  },
+  {
+   "verse": 24,
+   "ar": "أَنزَلَ",
+   "ml": "ഇറക്കിയത്",
+   "en": "that sent down"
+  },
+  {
+   "verse": 24,
+   "ar": "رَبُّكُمۡ",
+   "ml": "നിങ്ങളുടെ റബ്ബ്",
+   "en": "your Rabb"
+  },
+  {
+   "verse": 24,
+   "ar": "قَالُوٓاْ",
+   "ml": "അവർ പറയും",
+   "en": "they will say"
+  },
+  {
+   "verse": 24,
+   "ar": "أَسَٰطِيرُ",
+   "ml": "പുരാണകഥകൾ (ഐതിഹ്യങ്ങൾ) ആകുന്നു",
+   "en": "are ancient tales (legends)"
+  },
+  {
+   "verse": 24,
+   "ar": "ٱلۡأَوَّلِينَ",
+   "ml": "പൂർവ്വികന്മാരുടെ",
+   "en": "of the forebears"
+  },
+  {
+   "verse": 25,
+   "ar": "لِيَحۡمِلُوٓاْ",
+   "ml": "അവർ വഹിക്കു(പേറു) വാൻ വേണ്ടി",
+   "en": "so that they may carry (bear)"
+  },
+  {
+   "verse": 25,
+   "ar": "أَوۡزَارَهُمۡ",
+   "ml": "അവരുടെ കുറ്റങ്ങളെ, ഭാരങ്ങളെ",
+   "en": "their offences, their burdens"
+  },
+  {
+   "verse": 25,
+   "ar": "كَامِلَةٗ",
+   "ml": "പൂർത്തിയായ നിലയിൽ",
+   "en": "in a complete state"
+  },
+  {
+   "verse": 25,
+   "ar": "يَوۡمَ ٱلۡقِيَٰمَةِ",
+   "ml": "ക്വിയാമത്ത് നാളിൽ",
+   "en": "on the Day of Qiyamah"
+  },
+  {
+   "verse": 25,
+   "ar": "وَمِنۡ أَوۡزَارِ",
+   "ml": "കുറ്റ (ഭാര) ങ്ങളിൽനിന്നും (ചിലത്)",
+   "en": "and from the offence (burden)s (some)"
+  },
+  {
+   "verse": 25,
+   "ar": "ٱلَّذِينَ يُضِلُّونَهُم",
+   "ml": "അവരെ വഴിപിഴപ്പിക്കുന്നവരുടെ",
+   "en": "of those who mislead them *[TN: the table prints അവരെ വഴിപിഴപ്പിക്കുന്നവരുടെ (“of those who mislead them”); the panel of this verse has യാതൊരു കൂട്ടരെ … തങ്ങൾ വഴിപിഴപ്പിക്കുന്നുവോ (“whichever party they mislead”).]*"
+  },
+  {
+   "verse": 25,
+   "ar": "بِغَيۡرِ عِلۡمٍ",
+   "ml": "അറിവുകൂടാതെ, അറിവില്ലാതെ",
+   "en": "without knowledge, with no knowledge"
+  },
+  {
+   "verse": 25,
+   "ar": "أَلَا",
+   "ml": "അല്ലാ, അറിയുക",
+   "en": "nay, know"
+  },
+  {
+   "verse": 25,
+   "ar": "سَآءَ",
+   "ml": "വളരെ മോശം, എത്രയോ ചീത്ത",
+   "en": "very bad, how very evil"
+  },
+  {
+   "verse": 25,
+   "ar": "مَا يَزِرُونَ",
+   "ml": "അവർ വഹിക്കുന്ന(കുറ്റം പേറുന്ന)ത്.",
+   "en": "what they carry (bear as offence)."
+  },
+  {
+   "verse": 26,
+   "ar": "قَدۡ مَكَرَ",
+   "ml": "(കു) തന്ത്രം പ്രയോഗിച്ചിട്ടുണ്ട്",
+   "en": "have employed (evil) stratagem"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلَّذِينَ مِن قَبۡلِهِمۡ",
+   "ml": "ഇ (അ) വരുടെ മുമ്പുള്ളവർ",
+   "en": "those before these (them)"
+  },
+  {
+   "verse": 26,
+   "ar": "فَأَتَى",
+   "ml": "അപ്പോൾ (എന്നിട്ട്) ചെന്നു",
+   "en": "then (and then) came"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱللَّهُ",
+   "ml": "അല്ലാഹു",
+   "en": "Allah"
+  },
+  {
+   "verse": 26,
+   "ar": "بُنۡيَٰنَهُم",
+   "ml": "അവരുടെ കെട്ടിടത്തിങ്കൽ",
+   "en": "at their building"
+  },
+  {
+   "verse": 26,
+   "ar": "مِّنَ ٱلۡقَوَاعِدِ",
+   "ml": "അടിത്തറകളിലൂടെ, തറകളിൽനിന്ന്",
+   "en": "through the foundations, from the bases"
+  },
+  {
+   "verse": 26,
+   "ar": "فَخَرَّ",
+   "ml": "എന്നിട്ട് പൊളിഞ്ഞുവീണു",
+   "en": "and then collapsed"
+  },
+  {
+   "verse": 26,
+   "ar": "عَلَيۡهِمُ",
+   "ml": "അവരുടെമേൽ",
+   "en": "upon them"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلسَّقۡفُ",
+   "ml": "മേൽപുര",
+   "en": "the roof"
+  },
+  {
+   "verse": 26,
+   "ar": "مِن فَوۡقِهِمۡ",
+   "ml": "അവരുടെ മീതെ നിന്ന്",
+   "en": "from above them"
+  },
+  {
+   "verse": 26,
+   "ar": "وَأَتَىٰهُمُ",
+   "ml": "അവർക്ക് വരുകയും ചെയ്തു",
+   "en": "and came to them"
+  },
+  {
+   "verse": 26,
+   "ar": "ٱلۡعَذَابُ",
+   "ml": "ശിക്ഷ",
+   "en": "the punishment"
+  },
+  {
+   "verse": 26,
+   "ar": "مِنۡ حَيۡثُ",
+   "ml": "വിധത്തിലൂടെ",
+   "en": "by a manner"
+  },
+  {
+   "verse": 26,
+   "ar": "لَا يَشۡعُرُونَ",
+   "ml": "അവർ അറിയാത്ത",
+   "en": "in which they do not know"
+  },
+  {
+   "verse": 27,
+   "ar": "ثُمَّ",
+   "ml": "പിന്നെ, പുറമെ",
+   "en": "then, besides"
+  },
+  {
+   "verse": 27,
+   "ar": "يَوۡمَ ٱلۡقِيَٰمَةِ",
+   "ml": "ക്വിയാമത്ത് നാളിൽ",
+   "en": "on the Day of Qiyamah"
+  },
+  {
+   "verse": 27,
+   "ar": "يُخۡزِيهِمۡ",
+   "ml": "അവൻ അവരെ അപമാനപ്പെടുത്തും",
+   "en": "He will disgrace them"
+  },
+  {
+   "verse": 27,
+   "ar": "وَيَقُولُ",
+   "ml": "അവൻ പറയുകയും",
+   "en": "and He will say"
+  },
+  {
+   "verse": 27,
+   "ar": "أَيۡنَ",
+   "ml": "എവിടെ",
+   "en": "where"
+  },
+  {
+   "verse": 27,
+   "ar": "شُرَكَآءِيَ",
+   "ml": "എന്റെ പങ്കുകാർ",
+   "en": "My partners"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلَّذِينَ",
+   "ml": "യാതൊരുവർ",
+   "en": "whichever ones"
+  },
+  {
+   "verse": 27,
+   "ar": "كُنتُمۡ تُشَـٰٓقُّونَ",
+   "ml": "നിങ്ങൾ ചേരിപിരിഞ്ഞിരുന്നു (മൽസരിച്ചിരുന്നു)",
+   "en": "you had been splitting into factions (had been contending)"
+  },
+  {
+   "verse": 27,
+   "ar": "فِيهِمۡ",
+   "ml": "അവരിൽ (അവരുടെ കാര്യത്തിൽ)",
+   "en": "in them (concerning them)"
+  },
+  {
+   "verse": 27,
+   "ar": "قَالَ",
+   "ml": "പറയും",
+   "en": "will say"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلَّذِينَ أُوتُواْ",
+   "ml": "നൽകപ്പെട്ടവർ",
+   "en": "those who have been given"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلۡعِلۡمَ",
+   "ml": "അറിവ്",
+   "en": "knowledge"
+  },
+  {
+   "verse": 27,
+   "ar": "إِنَّ ٱلۡخِزۡيَ",
+   "ml": "നിശ്ചയമായും അപമാനം",
+   "en": "surely disgrace"
+  },
+  {
+   "verse": 27,
+   "ar": "ٱلۡيَوۡمَ",
+   "ml": "ഇന്ന്",
+   "en": "today"
+  },
+  {
+   "verse": 27,
+   "ar": "وَٱلسُّوٓءَ",
+   "ml": "തിന്മയും, മോശവും",
+   "en": "and evil, and badness"
+  },
+  {
+   "verse": 27,
+   "ar": "عَلَى ٱلۡكَٰفِرِينَ",
+   "ml": "അവിശ്വാസികളുടെ മേലാകുന്നു",
+   "en": "is upon the disbelievers"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱلَّذِينَ",
+   "ml": "അതായത് യാതൊരുവർ",
+   "en": "that is whichever ones"
+  },
+  {
+   "verse": 28,
+   "ar": "تَتَوَفَّىٰهُمُ",
+   "ml": "അവരെ പൂർണമായി പിടിച്ചെടുക്കും",
+   "en": "take them in full"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱلۡمَلَـٰٓئِكَةُ",
+   "ml": "മലക്കുകൾ",
+   "en": "the angels"
+  },
+  {
+   "verse": 28,
+   "ar": "ظَالِمِيٓ",
+   "ml": "അക്രമം ചെയ്യുന്നവരായിരിക്കെ, അക്രമികളായ നിലയിൽ",
+   "en": "while being ones who do wrong, in a state of being wrongdoers"
+  },
+  {
+   "verse": 28,
+   "ar": "أَنفُسِهِمۡ",
+   "ml": "തങ്ങളുടെ സ്വന്തങ്ങളോട്, തങ്ങളെത്തന്നെ",
+   "en": "to their own selves, themselves"
+  },
+  {
+   "verse": 28,
+   "ar": "فَأَلۡقَوُاْ",
+   "ml": "അപ്പോൾ അവർ ഇട്ടുകൊടുക്കും (പ്രകടിപ്പിക്കും)",
+   "en": "then they will offer (show)"
+  },
+  {
+   "verse": 28,
+   "ar": "ٱلسَّلَمَ",
+   "ml": "കീഴൊതുക്കം, സമാധാനം",
+   "en": "submissiveness, peace"
+  },
+  {
+   "verse": 28,
+   "ar": "مَا كُنَّا",
+   "ml": "ഞങ്ങളായിരുന്നില്ല",
+   "en": "we were not"
+  },
+  {
+   "verse": 28,
+   "ar": "نَعۡمَلُ",
+   "ml": "ഞങ്ങൾ പ്രവർത്തിക്കും",
+   "en": "we do"
+  },
+  {
+   "verse": 28,
+   "ar": "مِن سُوٓءِۭ",
+   "ml": "ഒരു തിന്മയും, തിന്മയിൽനിന്ന് (ഒന്നും)",
+   "en": "any evil, from evil (anything)"
+  },
+  {
+   "verse": 28,
+   "ar": "بَلَىٰٓ",
+   "ml": "ഇല്ലാതെ",
+   "en": "not so"
+  },
+  {
+   "verse": 28,
+   "ar": "إِنَّ ٱللَّهَ",
+   "ml": "നിശ്ചയമായും അല്ലാഹു",
+   "en": "surely Allah"
+  },
+  {
+   "verse": 28,
+   "ar": "عَلِيمُۢ",
+   "ml": "അറിയുന്നവനാണ്",
+   "en": "is one who knows"
+  },
+  {
+   "verse": 28,
+   "ar": "بِمَا كُنتُمۡ",
+   "ml": "നിങ്ങളായിരുന്നതുകൊണ്ട്",
+   "en": "by what you were"
+  },
+  {
+   "verse": 28,
+   "ar": "تَعۡمَلُونَ",
+   "ml": "നിങ്ങൾ പ്രവർത്തിക്കും",
+   "en": "you do"
+  },
+  {
+   "verse": 29,
+   "ar": "فَٱدۡخُلُوٓاْ",
+   "ml": "അതിനാൽ നിങ്ങൾ പ്രവേശിക്കുവിൻ",
+   "en": "therefore you enter"
+  },
+  {
+   "verse": 29,
+   "ar": "أَبۡوَٰبَ",
+   "ml": "വാതിലുകളിൽ",
+   "en": "the gates"
+  },
+  {
+   "verse": 29,
+   "ar": "جَهَنَّمَ",
+   "ml": "ജഹന്നമിന്റെ (നരകത്തിന്റെ)",
+   "en": "of Jahannam (of Hell)"
+  },
+  {
+   "verse": 29,
+   "ar": "خَٰلِدِينَ",
+   "ml": "സ്ഥിരവാസികളായിക്കൊണ്ട്",
+   "en": "as permanent dwellers"
+  },
+  {
+   "verse": 29,
+   "ar": "فِيهَا",
+   "ml": "അതിൽ",
+   "en": "in it"
+  },
+  {
+   "verse": 29,
+   "ar": "فَلَبِئۡسَ",
+   "ml": "അപ്പോൾ വളരെ (എത്രയോ) ചീത്ത തന്നെ",
+   "en": "then very (how very) evil indeed"
+  },
+  {
+   "verse": 29,
+   "ar": "مَثۡوَى",
+   "ml": "പാർപ്പിടം",
+   "en": "the abode"
+  },
+  {
+   "verse": 29,
+   "ar": "ٱلۡمُتَكَبِّرِينَ",
+   "ml": "അഹംഭാവം നടിക്കുന്നവരുടെ",
+   "en": "of those who put on arrogance"
+  }
+ ]
+}
