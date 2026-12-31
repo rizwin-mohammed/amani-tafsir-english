@@ -966,6 +966,131 @@
       "grading": "Quranic Verse & Sahih — Muttafaqun 'Alayh",
       "case": "guidance",
       "notes": "Arabic taken from quran-uthmani.json (3:8 whole)."
+    },
+    {
+      "id": "s32",
+      "chapter": 2,
+      "no": 32,
+      "title": "Fear of the future",
+      "added": true,
+      "situation": "Fear of the future",
+      "arabic": "اللَّهُمَّ رَحْمَتَكَ أَرْجُو فَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ وَأَصْلِحْ لِي شَأْنِي كُلَّهُ لَا إِلَهَ إِلَّا أَنْتَ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! നിന്റെ കാരുണ്യമാണ് ഞാൻ പ്രതീക്ഷിക്കുന്നത്. അതിനാൽ ഒരു കണ്ണിമവെട്ടുന്ന നേരത്തേക്കു പോലും എന്നെ എന്നിലേക്ക് നീ ഏൽപ്പിക്കരുതേ. എന്റെ എല്ലാ കാര്യങ്ങളും എനിക്ക് നീ നന്നാക്കിത്തരേണമേ. നീയല്ലാതെ ആരാധനക്കർഹനായി മറ്റാരുമില്ല.",
+      "en": "O Allah, it is Your mercy that I hope for, so do not leave me to myself even for the blink of an eye, and set right all my affairs for me. None has the right to be worshipped but You.",
+      "refs": "Sunan Abi Dawud 5090",
+      "grading": "Hasan per Al-Albani",
+      "case": "seven-fears",
+      "completed": {
+        "ml": "new"
+      },
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Asking Allah for His mercy, not to be left to oneself even for the blink of an eye, and for all affairs to be set right, affirming none has the right to be worshipped but Him.\" en is a direct translation of the Arabic made by Claude to match the other cards; ml was translated by Claude from the Arabic (none given). The same hadith (Abi Dawud 5090) is also cited for m10, and m18 is a related dua with similar words. Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s33",
+      "chapter": 2,
+      "no": 33,
+      "title": "People who want to harm you",
+      "added": true,
+      "situation": "People who want to harm you",
+      "arabic": "اللَّهُمَّ إِنَّا نَجْعَلُكَ فِي نُحُورِهِمْ وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! ഞങ്ങൾ നിന്നെ അവരുടെ കഴുത്തുകൾക്കു നേരെ നിർത്തുന്നു; അവരുടെ ദ്രോഹങ്ങളിൽ നിന്ന് ഞങ്ങൾ നിന്നോട് കാവൽ തേടുകയും ചെയ്യുന്നു.",
+      "en": "O Allah, we place You against their throats, and we seek refuge in You from their evils.",
+      "refs": "Sunan Abi Dawud 1537",
+      "grading": "Sahih per Al-Albani",
+      "case": "seven-fears",
+      "completed": {
+        "ml": "new"
+      },
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Placing Allah against their chests and seeking refuge in Him from their evils.\" en is a direct translation of the Arabic made by Claude to match the other cards; ml was translated by Claude from the Arabic (none given). نُحُور is the upper chest and throat; the list's meaning says \"chests\". Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s34",
+      "chapter": 2,
+      "no": 34,
+      "title": "Poverty",
+      "added": true,
+      "situation": "Poverty",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْفَقْرِ وَالْقِلَّةِ وَالذِّلَّةِ وَأَعُوذُ بِكَ مِنْ أَنْ أَظْلِمَ أَوْ أُظْلَمَ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! ദാരിദ്ര്യത്തിൽ നിന്നും ഇല്ലായ്മയിൽ നിന്നും നിന്ദ്യതയിൽ നിന്നും ഞാൻ നിന്നോട് കാവൽ തേടുന്നു. ഞാൻ അക്രമം ചെയ്യുന്നതിൽ നിന്നും ഞാൻ അക്രമിക്കപ്പെടുന്നതിൽ നിന്നും നിന്നോട് ഞാൻ കാവൽ തേടുന്നു.",
+      "en": "O Allah, I seek refuge in You from poverty, scarcity and humiliation, and I seek refuge in You from wronging others or being wronged.",
+      "refs": "Sunan Abi Dawud 1544",
+      "grading": "Sahih per Al-Albani",
+      "case": "seven-fears",
+      "completed": {
+        "ml": "new"
+      },
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Seeking refuge from poverty, insufficiency, and humiliation, and from wronging others or being wronged.\" en is a direct translation of the Arabic made by Claude to match the other cards; ml was translated by Claude from the Arabic (none given). In Abi Dawud 1544 the Prophet ﷺ commands \"Seek refuge in Allah from…\"; the list gives it as a first-person dua. Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s35",
+      "chapter": 2,
+      "no": 35,
+      "title": "Life-changing disease",
+      "added": true,
+      "situation": "Life-changing disease",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْبَرَصِ وَالْجُنُونِ وَالْجُذَامِ وَمِنْ سَيِّئِ الْأَسْقَامِ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! വെള്ളപ്പാണ്ട്, ഭ്രാന്ത്, കുഷ്ഠം എന്നിവയിൽ നിന്നും മോശമായ രോഗങ്ങളിൽ നിന്നും ഞാൻ നിന്നോട് കാവൽ തേടുന്നു.",
+      "en": "O Allah, I seek refuge in You from vitiligo (al-baras), madness, leprosy (al-judham), and from evil diseases.",
+      "refs": "Sunan Abi Dawud 1554",
+      "grading": "Sahih per Al-Albani",
+      "case": "seven-fears",
+      "completed": {
+        "ml": "new"
+      },
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Seeking refuge from leprosy, madness, elephantiasis, and evil diseases.\" en is a direct translation of the Arabic made by Claude to match the other cards; ml was translated by Claude from the Arabic (none given). The list's meaning follows a common English rendering (leprosy for البرص, elephantiasis for الجذام). البرص is usually vitiligo / white patches (വെള്ളപ്പാണ്ട്) and الجذام leprosy (കുഷ്ഠം); en and ml use these, with the Arabic words in brackets. For the reviewer. Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s36",
+      "chapter": 2,
+      "no": 36,
+      "title": "Losing everything in one day",
+      "added": true,
+      "situation": "Losing everything in one day",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ وَتَحَوُّلِ عَافِيَتِكَ وَفُجَاءَةِ نِقْمَتِكَ وَجَمِيعِ سَخَطِكَ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! നിന്റെ അനുഗ്രഹം നീങ്ങിപ്പോകുന്നതിൽ നിന്നും, നീ നൽകിയ സൗഖ്യത്തിന് മാറ്റം വരുന്നതിൽ നിന്നും, നിന്റെ ശിക്ഷ പെട്ടെന്ന് വന്നെത്തുന്നതിൽ നിന്നും, നിന്റെ എല്ലാവിധ കോപത്തിൽ നിന്നും നിന്നോട് ഞാൻ കാവൽ തേടുന്നു.",
+      "en": "O Allah, I seek refuge in You from the withdrawal of Your blessing, the change of Your protection/well-being, the suddenness of Your punishment, and from all of Your displeasure.",
+      "refs": "Sahih Muslim 2739",
+      "grading": "Sahih",
+      "case": "seven-fears",
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Seeking refuge from the removal of Allah’s blessing, a sudden change in well-being, sudden punishment, and all of His anger.\" en is a direct translation of the Arabic made by Claude to match the other cards; Same dua as s18; ml and en are copied from s18. Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s37",
+      "chapter": 2,
+      "no": 37,
+      "title": "Losing your iman",
+      "added": true,
+      "situation": "Losing your iman",
+      "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+      "quran": [],
+      "ml": "ഹൃദയങ്ങളെ മാറ്റിമറിക്കുന്നവനേ! നിന്റെ മതത്തിൽ എന്റെ ഹൃദയത്തെ നീ ഉറപ്പിച്ചു നിർത്തേണമേ.",
+      "en": "O Changer of the hearts, make my heart firm upon Your religion.",
+      "benefit": "The Prophet ﷺ said this often, and reminded that the hearts are between two fingers of Allah, Who turns them as He wills.",
+      "refs": "Jami’ at-Tirmidhi 2140",
+      "grading": "Sahih per Al-Albani",
+      "case": "seven-fears",
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Calling upon the Changer of hearts to keep the heart firm upon His religion, followed by the reminder that hearts are between two fingers of Allah.\" en is a direct translation of the Arabic made by Claude to match the other cards; Same as the first dua of s12; ml and en are its first half. Grading not given in the list; added by Claude."
+    },
+    {
+      "id": "s38",
+      "chapter": 2,
+      "no": 38,
+      "title": "What awaits after death",
+      "added": true,
+      "situation": "What awaits after death",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ جَهَنَّمَ وَمِنْ عَذَابِ الْقَبْرِ وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ وَمِنْ شَرِّ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ",
+      "quran": [],
+      "ml": "അല്ലാഹുവേ! നരക ശിക്ഷയിൽ നിന്നും, ഖബ്റിലെ ശിക്ഷയിൽ നിന്നും, ജീവിതത്തിലെയും മരണത്തിലെയും ഫിത്‌നകളിൽ നിന്നും, മസീഹുദ്ദജ്ജാലിന്റെ ഫിത്‌നയുടെ കെടുതിയിൽ നിന്നും നിന്നോട് ഞാൻ കാവൽ തേടുന്നു.",
+      "en": "O Allah, I seek refuge with You from the punishment of Hellfire, from the punishment of the grave, from the trials of life and death, and from the evil of the trial of the False Messiah (Ad-Dajjal).",
+      "refs": "Sahih Muslim 588",
+      "grading": "Sahih",
+      "case": "seven-fears",
+      "notes": "Rizwin's list \"Seven fears\" (sent in the project thread, 31 Dec 2026). Arabic, heading and reference kept as given; the timestamps in the list are left out. The list's meaning: \"Seeking refuge from the punishment of Hellfire, the punishment of the grave, the trials of life and death, and the evil of the trial of Al-Masih Ad-Dajjal.\" en is a direct translation of the Arabic made by Claude to match the other cards; Same dua as s22, in the order of this Muslim 588 wording (Hellfire before the grave); ml and en are s22's with the first two parts swapped. Grading not given in the list; added by Claude."
     }
   ]
 }
