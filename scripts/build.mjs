@@ -295,18 +295,20 @@ function buildSurah(dir, searchIndex) {
     for (const part of parts) {
       const id = `part-${part.id}`;
       const range = part.meta.verses;
+      // A part that holds only an explanatory note (no verses) names itself with "title".
+      const title = part.meta.title || `Verses ${range}`;
       const commentary = md(part.commentary, used);
       const s = STATUS[part.meta.status] || STATUS.draft;
-      sections.push(`<li class="l2"><a href="#${id}">Verses ${esc(range)}</a></li>`);
+      sections.push(`<li class="l2"><a href="#${id}">${esc(title)}</a></li>`);
       main += `<section class="part" id="${id}" data-part="${esc(part.id)}" data-verses="${esc(range)}" data-status="${esc(part.meta.status)}"${part.meta.released ? ' data-released="true"' : ''} data-version="${Number(part.meta.version || 0)}">
-<h2 data-anchor="${id}">Verses ${esc(range)}</h2>
+<h2 data-anchor="${id}">${esc(title)}</h2>
 <p class="part-meta"><span class="badge ${s.cls}">${s.label}</span>${versionNote(part.meta)} · Book pages ${esc(part.meta.pages)}</p>
-${verseTable(n, part.verses.verses)}
+${part.verses.verses.length ? verseTable(n, part.verses.verses) : ''}
 ${part.words ? `<div class="words-block"><h3 class="words-h">Meanings of the individual words</h3>${wordTable(part.words.words)}</div>` : ''}
 <div class="commentary">${commentary}</div>
 </section>\n`;
       versesDone.push(...part.verses.verses);
-      sectionIndex(commentary, `Verses ${range}`, id);
+      sectionIndex(commentary, title, id);
     }
   } else {
     const commentary = fs.existsSync(path.join(base, 'commentary.md')) ? md(read(path.join(base, 'commentary.md')), used) : '';
@@ -335,7 +337,7 @@ ${words ? `<div class="words-block"><h2 id="words" data-anchor="words">Meanings 
   // Released (whole surah, or every part of it): the review tools are switched off for it.
   const released = parts ? parts.every((p) => p.meta.released) : !!meta.released;
   const sideParts = parts
-    ? parts.map((p) => `<li><a href="#part-${esc(p.id)}" data-side="part-${esc(p.id)}">Verses ${esc(p.meta.verses)}</a></li>`)
+    ? parts.map((p) => `<li><a href="#part-${esc(p.id)}" data-side="part-${esc(p.id)}">${esc(p.meta.title || `Verses ${p.meta.verses}`)}</a></li>`)
     : [`<li><a href="#verses" data-side="verses">The text and its translation</a></li>`];
   // Moving between surahs: the neighbours that have a page, and every surah that has one.
   const at = BUILT.findIndex((b) => b.n === n);
